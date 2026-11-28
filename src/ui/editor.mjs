@@ -213,7 +213,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const filledOptional = optional.filter((s) => game.values[s.id] !== undefined).length
     const remove = h('button', { type: 'button', class: 'link-btn danger', on: { click: () => {
       draft.games.splice(index, 1); activePreview = null; drawGames(); changed()
-    } } }, `Remove ${def.short}`)
+    } } }, `Remove ${def.name.length <= 24 ? def.name : 'this game'}`) // the full name, not the tile label ("Remove FZ" was unclear)
     const set = (slot) => (value) => {
       if (value === undefined) delete game.values[slot.id]
       else game.values[slot.id] = value
@@ -225,7 +225,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
         field('In-game name', ign, counted(ign, LIMITS.ign)),
         required.map((s) => slotEditor(s, game.values[s.id], set(s))),
         optional.length ? h('details', { class: 'more', open: filledOptional > 0 },
-          h('summary', null, `More about you in ${def.short}`, h('span', { class: 'count-pill' }, filledOptional ? `${filledOptional} of ${optional.length}` : `${optional.length} more`)),
+          h('summary', null, 'More about you',h('span', { class: 'count-pill' }, filledOptional ? `${filledOptional} of ${optional.length}` : `${optional.length} more`)),
           optional.map((s) => slotEditor(s, game.values[s.id], set(s)))) : null,
         h('div', { class: 'ed-game-foot' }, remove)))
   }
