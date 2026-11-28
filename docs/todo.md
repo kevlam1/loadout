@@ -44,7 +44,7 @@ Use icons and images that exist online for free: open-source repos, community AP
 - [x] A8 (log entry 13; also a "Share…" button where the browser has a share sheet). **Share**: "Copy link" (fallback when the clipboard is blocked), link length shown, a friendly message for a broken or tampered link.
 - [x] A9 (log entry 14). **Footer and credits**: Riot's disclaimer (exact text in `CLAUDE.md`), the not-affiliated line, and a Credits page or panel generated from `assets/credits.md`.
 - [x] A10 (log entry 15). **Light/dark toggle**: manual, remembered, on top of `prefers-color-scheme`.
-- [ ] A11. (The "Ready" / "Coming soon" labels were done early in entry 13, because "Live stats" was false.) **Catalog polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added; the game search matches short names too ("lol", "val", "ssbu").
+- [x] A11 (log entry 16; the "Ready" / "Coming soon" labels came early in entry 13). **Catalog polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added; the game search matches short names too ("lol", "val", "ssbu").
 
 ## Part B: one game per round (League and Valorant are in A6)
 Each line: candidate slots, then data/icon sources **to check** (not verified yet). Run the expression question anyway; these are starting points.
@@ -159,7 +159,7 @@ Racing and sports
 - [ ] E1. Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
-- [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. Known: "SSBU" is too wide for the 30 px badge in a profile's game tiles (seen in entry 6).
+- [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [ ] E5. Card layout pass: the card looks great with 1 game and with 8.
 
 ## Part F: keep this list full

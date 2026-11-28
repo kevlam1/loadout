@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 15 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 16 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">14</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">15</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -630,6 +630,7 @@
     <li><a href="#entry-13"><span class="n">13</span><span>Sharing that always works</span></a></li>
     <li><a href="#entry-14"><span class="n">14</span><span>Footer, Riot's disclaimer and a credits page</span></a></li>
     <li><a href="#entry-15"><span class="n">15</span><span>Light and dark mode button</span></a></li>
+    <li><a href="#entry-16"><span class="n">16</span><span>The game grid, and the foundation is done</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -900,6 +901,23 @@
 <ul><li>The theme scenario passes with the system set to light and to dark, at 1280 and 390 px. A click flips the theme and the page background, the choice is saved, the saved choice wins over the system setting on the next load, and a second click switches back.</li><li>Screenshots: system light switched to dark shows the sun, and system dark switched to light shows the moon. On a phone, the nav still fits on one line.</li><li>All 6 test files and the card, editor and credits scenarios still pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>One button that flips the theme, instead of a three-way System/Light/Dark menu. It's simpler, and following the system is already the default.</li><li>The script in the page's head is the first inline script. When a Content-Security-Policy is added it has to be allowed by its hash; that's noted in <code>CLAUDE.md</code>.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-16">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-16-body">
+    <span class="num">16</span>
+    <span><span class="title">The game grid, and the foundation is done</span><span class="sum">Claude finished the foundation: ready games lead the grid and open the editor with that game added, search understands nicknames like &quot;ff14&quot;, and CLAUDE.md got slimmer.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-16-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A11, the last foundation item). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The &quot;Supported games&quot; grid moved into <code>src/ui/catalog-view.mjs</code>, built with the same safe helper as the rest of the site instead of HTML strings.</li><li>League and Valorant come first. They're links with an accent border and &quot;Add to my card →&quot;, and clicking one opens the editor with that game already added (or just opened, if it's already on the card). The other 68 are quieter and say &quot;Coming soon&quot;.</li><li>The category chips show how many games each has, and the counts follow the search.</li><li>The search matches short labels and nicknames, not just full names: &quot;ssbu&quot;, &quot;ff14&quot;, &quot;csgo&quot;, &quot;melee&quot;, &quot;dbz&quot;, &quot;acnh&quot; and more, with spaces, dashes, case and accents ignored (&quot;pokemon&quot; finds Pokémon). The nicknames are one list in <code>src/catalog.mjs</code>.</li><li>Four-letter badges like &quot;SSBU&quot; were too wide for their circle, so they use smaller text now, on the grid, the card and the editor.</li><li><code>CLAUDE.md</code> was at 177 of its 200 lines, so the plans for the later accounts phase (data model, build order, adapters, auth, verification and the Riot API notes) moved unchanged to <code>docs/accounts-plan.md</code>. It's 134 lines now, and its status section describes the site as it really is.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>New scenario <code>scripts/checks/catalog.js</code>, which passes at 1280 and 390 px, light and dark:<ul><li>70 tiles, with the two ready games first and the only links;</li><li>&quot;ssbu&quot; finds Smash Ultimate and &quot;ff14&quot; finds FFXIV;</li><li>a nonsense search says so and every chip counts 0;</li><li>Fighting shows 18;</li><li>clicking League opens the editor with League added once, even when clicked again.</li></ul></li><li>New Node checks for the search and the order (682 catalog checks now), including that every nickname belongs to a real game.</li><li>The design review caught a layout slip of Claude's own: without the line break the old grid had, the &quot;Coming soon&quot; label sat on the same line as short names (&quot;TFT Coming soon&quot;) but under long ones. It's fixed, with the name always on its own line.</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Part A is done. From the next round, the loop goes one game per round (Part B), with a polish round mixed in every five rounds.</li></ul>
   </div></div></div>
 </article>
       </section>

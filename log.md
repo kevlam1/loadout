@@ -385,6 +385,35 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 16. The game grid, and the foundation is done (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A11, the last foundation item). Claude built it on its own while I was away.
+
+**What changed**
+- The "Supported games" grid moved into `src/ui/catalog-view.mjs`, built with the same safe helper as the rest of the site instead of HTML strings.
+- League and Valorant come first. They're links with an accent border and "Add to my card →", and clicking one opens the editor with that game already added (or just opened, if it's already on the card). The other 68 are quieter and say "Coming soon".
+- The category chips show how many games each has, and the counts follow the search.
+- The search matches short labels and nicknames, not just full names: "ssbu", "ff14", "csgo", "melee", "dbz", "acnh" and more, with spaces, dashes, case and accents ignored ("pokemon" finds Pokémon). The nicknames are one list in `src/catalog.mjs`.
+- Four-letter badges like "SSBU" were too wide for their circle, so they use smaller text now, on the grid, the card and the editor.
+- `CLAUDE.md` was at 177 of its 200 lines, so the plans for the later accounts phase (data model, build order, adapters, auth, verification and the Riot API notes) moved unchanged to `docs/accounts-plan.md`. It's 134 lines now, and its status section describes the site as it really is.
+
+**What I checked**
+- New scenario `scripts/checks/catalog.js`, which passes at 1280 and 390 px, light and dark:
+  - 70 tiles, with the two ready games first and the only links;
+  - "ssbu" finds Smash Ultimate and "ff14" finds FFXIV;
+  - a nonsense search says so and every chip counts 0;
+  - Fighting shows 18;
+  - clicking League opens the editor with League added once, even when clicked again.
+- New Node checks for the search and the order (682 catalog checks now), including that every nickname belongs to a real game.
+- The design review caught a layout slip of Claude's own: without the line break the old grid had, the "Coming soon" label sat on the same line as short names ("TFT Coming soon") but under long ones. It's fixed, with the name always on its own line.
+- All 6 test files and all 5 scenarios pass.
+
+**Decisions**
+- Part A is done. From the next round, the loop goes one game per round (Part B), with a polish round mixed in every five rounds.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
