@@ -2,6 +2,7 @@
 // save it as WebP. No image packages needed. Used by scripts/fetch-data.mjs.
 //   await shrinkIcons([{ url, out, width?, height?, trim? }], { size: 96 })  ->  [{ out, bytes }]
 // trim: true cuts away fully transparent borders first (League's rank emblems are mostly empty space).
+// cover: true fills the whole box and crops the middle instead of fitting inside it (wide art like TFT Little Legends).
 // The picture is scaled to fit inside size x size, or width x height when an item gives them (wide weapon or map art),
 // keeping its shape, centred, transparent around it.
 import { writeFile, mkdir } from 'node:fs/promises'
@@ -12,8 +13,18 @@ export async function shrinkIcons(items, { size = 96, quality = 0.86 } = {}) {
   const chrome = await startChrome()
   const results = []
   try {
-    for (const { url, out, width = size, height = size, trim = false } of items) {
-      const res = await fetch(url, { signal: AbortSignal.timeout(20000) })
+    for (const { url, out, width = size, height = size, trim = false, cover = false } of items) {
+      // Up to three tries: one slow file once stopped a whole run (TFT, 2026-11-28).
+      let res
+      for (let attempt = 1; ; attempt++) {
+        try {
+          res = await fetch(url, { signal: AbortSignal.timeout(30000) })
+          if (res.ok || res.status === 404 || attempt === 3) break
+        } catch (err) {
+          if (attempt === 3) throw new Error(`${url}: ${err.message} (3 tries)`)
+        }
+        await new Promise((r) => setTimeout(r, 1500 * attempt))
+      }
       if (!res.ok) throw new Error(`${res.status} for ${url}`)
       const type = res.headers.get('content-type') || 'image/png'
       if (!type.startsWith('image/')) throw new Error(`${url} is ${type}, not an image`)
@@ -32,7 +43,7 @@ export async function shrinkIcons(items, { size = 96, quality = 0.86 } = {}) {
           }
           if (x1 >= x0) { sx = x0; sy = y0; sw = x1 - x0 + 1; sh = y1 - y0 + 1 }
         }
-        const scale = Math.min(${width} / sw, ${height} / sh)
+        const scale = (${cover} ? Math.max : Math.min)(${width} / sw, ${height} / sh)
         const w = Math.round(sw * scale), h = Math.round(sh * scale)
         const canvas = new OffscreenCanvas(${width}, ${height})
         const ctx = canvas.getContext('2d')
