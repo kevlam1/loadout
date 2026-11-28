@@ -20,6 +20,10 @@ check(() => assert.match(page, /not affiliated with or endorsed by any game publ
 // Supercell's Fan Content Policy asks for this text wherever its games' art is used (Clash Royale, Brawl Stars).
 check(() => assert.ok(page.includes('This content is not affiliated with, endorsed, sponsored, or specifically approved by Supercell and Supercell is not responsible for it.'), 'the footer has Supercell\x27s disclaimer'))
 check(() => assert.ok(page.includes('https://supercell.com/en/fan-content-policy/'), 'and links to the policy'))
+// Epic's Fan Content Policy (1.10) asks for this text word for word on any page with Fortnite content (log entry 41).
+const EPIC = 'Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.'
+check(() => assert.ok(page.includes(EPIC), 'the footer has Epic\x27s disclaimer word for word'))
+check(() => assert.ok(credits.includes(EPIC), 'and so does assets/credits.md'))
 check(() => assert.match(page, /href="#credits"/, 'the footer links to the credits'))
 
 // Every data file's source host is credited.
