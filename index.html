@@ -85,7 +85,7 @@ a.g:hover{box-shadow:0 0 0 1px var(--acc);transform:translateY(-1px)}
 .dh h3{margin:0;font-family:Georgia,serif;font-size:24px}
 .badge{font-size:12px;padding:4px 10px;border-radius:8px;background:var(--accs);color:var(--acc);font-weight:600}.badge.man{background:var(--chip);color:var(--mute)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px}
-.stat{background:var(--bg);border-radius:16px;padding:14px}.stat span{font-size:12px;color:var(--mute)}.stat b{display:block;font-size:20px;margin:2px 0}.stat small{color:var(--mute)}
+.stat{background:var(--bg);border-radius:16px;padding:14px}.stat span{font-size:12px;color:var(--mute);display:block;line-height:1.35}.stat b{display:block;font-size:20px;margin:2px 0}.stat small{color:var(--mute)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
 .row{display:flex;align-items:center;gap:12px;padding:7px 0}
 .row .n{flex:1}.bar{height:6px;border-radius:9px;background:var(--chip);margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:9px}
@@ -131,6 +131,10 @@ footer a{color:var(--ink);font-weight:600}
 @media(max-width:600px){
 .mains.rail{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;margin:0 -4px;padding-left:4px;padding-right:4px;scrollbar-width:thin}
 .mains.rail .m{flex:none;scroll-snap-align:start}
+/* Stats two to a row on phones, not one per row (log entry 34); a lone stat still spans the width (auto-fit). */
+.stats,#profile .stats{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.stat{padding:12px;min-width:0}
+.stat b{font-size:17px;overflow-wrap:anywhere}
 }
 .mains.compact{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}
 .mains.compact .m{flex-direction:column;gap:4px;padding:8px 4px;text-align:center}
