@@ -36,7 +36,7 @@ export const GAMES = [
   { ...game('fatal-fury-cotw', 'Fatal Fury: City of the Wolves', 'FF', '#8a5a3a', 'fighting', false), status: 'ready' },
   { ...game('vf5-revo', 'Virtua Fighter 5 R.E.V.O.', 'VF', '#5a6a7a', 'fighting', false), status: 'ready' },
   { ...game('uni2', 'Under Night In-Birth II', 'UNI', '#7a4a6a', 'fighting', false), status: 'ready' },
-  game('2xko', '2XKO', '2X', '#4a8a7a', 'fighting', false),
+  { ...game('2xko', '2XKO', '2X', '#4a8a7a', 'fighting', false), status: 'ready' },
   game('ssbu', 'Smash Ultimate', 'SSBU', '#a84a3a', 'smash', false),
   game('ssbm', 'Smash Melee', 'SSBM', '#5a6aa0', 'smash', false),
   game('ssb4', 'Smash 4 (Wii U)', 'SSB4', '#3a7a9a', 'smash', false),

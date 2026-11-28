@@ -37,8 +37,9 @@ import gbvsr from './gbvsr.mjs'
 import fatalFury from './fatal-fury-cotw.mjs'
 import vf5 from './vf5-revo.mjs'
 import uni2 from './uni2.mjs'
+import twoXko from './2xko.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6, tekken8, mk1, ggst, dbfz, kofXv, gbvsr, fatalFury, vf5, uni2]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6, tekken8, mk1, ggst, dbfz, kofXv, gbvsr, fatalFury, vf5, uni2, twoXko]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))

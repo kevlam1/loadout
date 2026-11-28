@@ -73,7 +73,8 @@ function fullValue(slot) {
   switch (slot.type) {
     case 'rank': {
       const withDiv = slot.tiers.find((t) => t.divisions)
-      const apex = slot.tiers.find((t) => !t.divisions)
+      const apex = slot.tiers.findLast((t) => !t.divisions)
+      if (!withDiv) return { tier: slot.tiers[0].id, points: slot.points ? 50 : undefined, peak: { tier: apex.id } } // no tier has divisions (2XKO)
       return { tier: withDiv.id, division: 0, points: slot.points ? 50 : undefined, peak: apex ? { tier: apex.id } : undefined }
     }
     case 'pick': return first(slot.source, 1)[0]
