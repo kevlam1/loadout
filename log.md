@@ -1109,6 +1109,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 44. Splitgate, under its new name (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B25: "Splitgate 2, check what it has"). Claude did it on its own while I was away.
+
+**What changed**
+- The check turned something up: splitgate.com now calls the game "SPLITGATE: Arena Reloaded", "a 4v4 competitive multiplayer game". "Splitgate 2" only survives in an old newsletter sign-up line. So the catalog shows the current name with the short label "SG".
+- The game's id stays `splitgate-2`, since ids are never changed once they could be in someone's link. Searching "splitgate 2", "splitgate" or "arena reloaded" still finds it.
+- It's the 26th ready game, with 7 slots: how I play as the headline (Slayer, Portal master, Sniper, Objective player, Support, Flex), rank, favorite weapon, and, folded away, favorite map, favorite mode, portal style and a hot take.
+- The home page lists no modes, weapons, maps or ranks, so all of those are typed in. The headline and portal style are a player's own labels. splitgate.com has no robots.txt.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios pass.
+- In headless Chrome, searching "splitgate 2" on the home grid finds the renamed game. Screenshots of a card (Portal master, Diamond, the BDR, Foregone Destruction) at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- A thin game for now, because the official site gives nothing to check against. It's on the to-do for its second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

@@ -46,6 +46,7 @@ export const SUMMARIES = {
   41: 'Claude made Fortnite ready with favorite skins from 2,898 outfits and checked mode names, and added the disclaimer Epic\'s fan content policy asks for to the footer.',
   42: 'Claude made Call of Duty: Warzone ready with playstyle, mode, a typed loadout and K/D, using only the mode names the official page gives.',
   43: 'Claude made Halo Infinite ready with a real rank picker, Bronze to Diamond with sub-ranks 1 to 6 and then Onyx, quoted from Halo Waypoint, plus playlists and typed favorites.',
+  44: 'Claude found Splitgate 2 is now called Splitgate: Arena Reloaded, renamed it while keeping its id, and made it ready with typed-in favorites.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
