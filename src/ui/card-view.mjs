@@ -3,10 +3,12 @@
 import { h, replace, initial } from './dom.mjs'
 import { renderGameDetail, headlineOf } from './slot-view.mjs'
 import { PLATFORMS } from '../card.mjs'
+import { shareBlock } from './share.mjs'
 
-// card: a checked card. options: { active: game id, warnings: [], onCopy: () => void, onSelect: (id) => void,
-// showCopy: false hides the copy button (the editor's preview has its own) }
-export function renderCard(container, card, env, { active, warnings = [], onCopy, onSelect, showCopy = true } = {}) {
+// card: a checked card. options: { active: game id, warnings: [], onSelect: (id) => void,
+// link: the card's full link for the share block (src/ui/share.mjs); leave it out to show no share block
+// (the editor's preview has its own) }
+export function renderCard(container, card, env, { active, warnings = [], onSelect, link = null } = {}) {
   const games = card.games.map((g) => ({ g, def: env.game(g.id) })).filter((x) => x.def)
   const current = games.find((x) => x.g.id === active) ?? games[0]
   const heads = new Map(games.map(({ g, def }) => [g.id, headlineOf(def, g, env)]))
@@ -20,7 +22,7 @@ export function renderCard(container, card, env, { active, warnings = [], onCopy
       h('div', null, h('b', null, String(games.length)), h('span', null, games.length === 1 ? 'Game' : 'Games')),
       card.years !== undefined ? h('div', null, h('b', null, String(card.years)), h('span', null, card.years === 1 ? 'Year gaming' : 'Years gaming')) : null),
     platformNames.length ? h('p', { class: 'platforms' }, h('span', { class: 'label' }, 'Plays on'), platformNames.join(' · ')) : null,
-    showCopy ? h('button', { class: 'btn', type: 'button', id: 'cp', on: { click: onCopy } }, 'Copy card link') : null)
+    link ? shareBlock(() => link).el : null)
 
   // With one game this panel would only repeat the first main shown right below it, so it needs two or more.
   const mainsPanel = games.filter(({ g }) => heads.get(g.id).main).length >= 2

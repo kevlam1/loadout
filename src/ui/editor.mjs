@@ -4,6 +4,7 @@
 import { h, replace } from './dom.mjs'
 import { icon } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
+import { shareBlock } from './share.mjs'
 import { envFor } from './data.mjs'
 import { checkCard, encodeCard, LIMITS, PLATFORMS } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
@@ -73,8 +74,8 @@ export async function renderEditor(container, { onView } = {}) {
   let activePreview = null
   const previewBox = h('div', { class: 'ed-preview-card' })
   const viewBtn = h('button', { type: 'button', class: 'btn' }, 'View my card')
-  const copyBtn = h('button', { type: 'button', class: 'btn ghost', on: { click: () => copyLink(copyBtn) } }, 'Copy link')
   const status = h('p', { class: 'ed-status', 'aria-live': 'polite' })
+  const share = shareBlock(() => currentLink(), { primary: false })
 
   function currentLink() {
     const result = checkCard(draftToCard(draft), env)
@@ -91,21 +92,11 @@ export async function renderEditor(container, { onView } = {}) {
   function drawPreview() {
     const result = checkCard(draftToCard({ ...draft, name: draft.name.trim() ? draft.name : 'Your name' }), env)
     if (!result.ok) { replace(previewBox, h('p', { class: 'note' }, result.problems.join(', '))); return }
-    renderCard(previewBox, result.card, env, { active: activePreview, showCopy: false, onSelect: (id) => { activePreview = id; drawPreview() } })
+    renderCard(previewBox, result.card, env, { active: activePreview, onSelect: (id) => { activePreview = id; drawPreview() } })
     const ready = !!draft.name.trim()
     viewBtn.disabled = !ready
-    copyBtn.disabled = !ready
     status.textContent = ready ? '' : 'Add your name to share your card.'
-  }
-
-  function copyLink(btn) {
-    const link = currentLink()
-    if (!btn) return
-    const label = btn.textContent
-    const done = (msg) => { btn.textContent = msg; setTimeout(() => { if (btn.isConnected) btn.textContent = label }, 1800) }
-    if (!link) return done('Add your name first')
-    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(link).then(() => done('Link copied'), () => done('Open "View my card" to share'))
-    else done('Open "View my card" to share')
+    share.refresh()
   }
 
   viewBtn.addEventListener('click', () => { const link = currentLink(); if (link) onView?.(link.slice(link.indexOf('#'))) })
@@ -380,6 +371,6 @@ export async function renderEditor(container, { onView } = {}) {
     h('div', { class: 'ed-head' }, h('h2', null, 'Make your card'), h('p', { class: 'lead' }, 'Fill in what you like. Your card updates as you go, and it stays in this browser.')),
     h('div', { class: 'ed-grid' },
       h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), gamesBox, addRow)),
-      h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), h('span', { class: 'ed-actions' }, copyBtn, viewBtn)), status, previewBox))))
+      h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, share.el, previewBox))))
   drawPreview()
 }

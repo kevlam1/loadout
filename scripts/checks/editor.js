@@ -11,13 +11,14 @@
   await wait(1000)
   expect(!$('#editor').hidden && $('#home').hidden, 'the editor replaces the home page')
   expect(getComputedStyle($('#make-nav')).visibility === 'hidden', 'the nav button hides while editing')
-  expect($('.ed-actions .btn:not(.ghost)').disabled, '"View my card" waits for a name')
+  expect($('.ed-preview-head .btn').disabled, '"View my card" waits for a name')
 
   type($('.ed input[type=text]'), 'Kev')
   await wait(200)
-  expect(!$('.ed-actions .btn:not(.ghost)').disabled, 'a name enables "View my card"')
+  expect(!$('.ed-preview-head .btn').disabled, 'a name enables "View my card"')
   expect($('.ed-preview .side h3').textContent === 'Kev', 'the preview shows the name')
   expect(!$('.ed-preview #cp'), 'the preview has no copy button of its own')
+  expect(/Your link is [\d,]+ characters/.test($('.ed-preview .share-info').textContent), 'the editor shows the link length')
 
   $('.add-btn').click() // the first ready game (League)
   await wait(900)
@@ -61,7 +62,7 @@
   expect($$('.picked-list b').map((b) => b.textContent).join(',') === 'Thresh,Leona,Nautilus', 'the draft came back')
 
   // "View my card" opens the card's link.
-  $('.ed-actions .btn:not(.ghost)').click()
+  $('.ed-preview-head .btn').click()
   await wait(1000)
   expect(location.hash.startsWith('#card=') && !$('#profile').hidden, 'View my card opens the card')
   expect($('#profile .side h3').textContent === 'Kev', 'the opened card is mine')

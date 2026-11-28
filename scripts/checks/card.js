@@ -17,6 +17,27 @@
   await wait(300)
   expect($('#profile .dh h3').textContent === 'Valorant', 'a tile switches the game')
 
+  // Sharing: the clipboard works...
+  let copied = null
+  const realClipboard = Object.getOwnPropertyDescriptor(Navigator.prototype, 'clipboard')
+  Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async (t) => { copied = t } } })
+  $('#cp').click()
+  await wait(200)
+  expect(copied === location.href, 'Copy card link copies this exact link')
+  expect($('#cp').textContent === 'Link copied', 'the button says it worked')
+  expect(/Your link is [\d,]+ characters/.test($('#profile .share-info').textContent), 'the link length is shown')
+  // ...and when every way of copying is blocked, the link is shown to copy by hand.
+  Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async () => { throw new Error('blocked') } } })
+  const realExec = document.execCommand
+  document.execCommand = () => false
+  $('#cp').click()
+  await wait(200)
+  const manual = $('#profile .share-manual input')
+  expect(manual && !$('#profile .share-manual').hidden && manual.value === location.href, 'blocked copying shows the link in a box')
+  expect(document.activeElement === manual, 'the box is focused and selected')
+  document.execCommand = realExec
+  if (realClipboard) delete navigator.clipboard
+
   const evil = b64({ v: 1, n: '<img src=x onerror=alert(1)>', b: '<script>alert(2)</script>', g: [['valorant', { 'hot-take': '<svg onload=alert(3)>' }, '<i>x</i>'], ['chess', {}]] })
   location.hash = '#card=' + evil
   await wait(1000)
@@ -27,6 +48,7 @@
   location.hash = '#card=bm9wZQ'
   await wait(700)
   expect(!!$('#profile .bad-link'), 'a broken link says so')
+  expect($('#profile .bad-link a[href="#edit"]'), 'and offers to make your own card')
   location.hash = ''
   await wait(400)
   expect($('#profile').hidden, 'clearing the address hides the card')
