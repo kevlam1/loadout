@@ -51,7 +51,7 @@ Each line: candidate slots, then data/icon sources **to check** (not verified ye
 
 MOBA and strategy
 - [x] B1 (log entry 17; 12 slots. Left for its second pass: augments, which are 1,604 entries across modes in CommunityDragon's data, and Hyper Roll ranks, which could not be confirmed). TFT: favorite traits, favorite comp (text), favorite augment, Little Legend, arena skin, rank + peak, Double Up partner. CommunityDragon TFT data (traits, champions, augments, companions).
-- [ ] B2. Wild Rift: top 3 champions, lane, rank (its own tiers), favorite item. Check whether Data Dragon icons match its roster; official site for the roster.
+- [x] B2 (log entry 18; 10 slots. Left for its second pass: Wild Rift items, and rank emblems once a source is found; Master/Grandmaster divisions are unclear in Riot's own pages). Wild Rift: top 3 champions, lane, rank (its own tiers), favorite item. Check whether Data Dragon icons match its roster; official site for the roster.
 - [ ] B3. Dota 2: top 3 heroes, position 1-5, rank medal + MMR, favorite item, favorite courier/ward (text). `odota/dotaconstants` (heroes, items) and Dota's CDN images.
 - [ ] B4. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.
 - [ ] B5. Pokémon Unite: top 3 Pokémon, role (Attacker/Defender/Supporter/Speedster/All-Rounder), lane, rank, held items. PokéAPI sprites (`PokeAPI/sprites`).

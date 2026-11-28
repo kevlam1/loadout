@@ -451,6 +451,37 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 18. Wild Rift is ready, and picking keeps your place (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B2). Claude built it on its own while I was away.
+
+**What changed**
+- Wild Rift has 10 slots:
+  - top 3 champions;
+  - main and second lane (Baron Lane, Jungle, Mid, Dragon Lane, Support, using League's position icons, since Baron and Dragon are top and bottom);
+  - Ranked from Iron to Sovereign, counted in Marks;
+  - the champion I'm learning and the one I can't stand;
+  - "Also play League on PC?";
+  - playstyle tags (including "Plays on the go") and a hot take.
+- New data: 143 champions with portraits from the official Wild Rift site, cropped to squares (515 KB). Names are spelled the way League spells them. Norra is the one Wild Rift-only champion, and 31 PC champions aren't in Wild Rift yet.
+- Fixed in the editor: after picking from the search grid, the search box got replaced, so typing the next name went nowhere. Focus now goes back into the search box, so I can type "norra", press Enter, type "ahri", press Enter, and so on.
+
+**What I checked**
+- From Riot's Wild Rift support pages:
+  - "Ranked Overview" (April 2026) lists Iron through Challenger plus Sovereign, says "Diamond and below are further subdivided into four divisions", and progress is counted in Ranked Marks.
+  - "Preferred Positions" names the lanes.
+- The pages disagree on whether Master and Grandmaster have three divisions or none, so those tiers have no divisions here and are told apart by Marks. That's noted in the game file.
+- There's no confirmed source for Wild Rift's rank emblems, so the ranks show as names. League's PC emblems would be wrong, since Sovereign doesn't exist there.
+- The data script stopped the first time on Norra, as designed, because it checks every Wild Rift champion against League's list. Now champions League doesn't have keep their official name and are marked Wild Rift only.
+- In headless Chrome, a Wild Rift card with Norra, Baron Lane and Sovereign showed with 0 broken pictures. Typing three names in a row with Enter picked all three without losing focus. The editor scenario now checks this with a remove, then type-and-Enter.
+- All 6 test files and all 5 scenarios pass.
+
+**Decisions**
+- Wild Rift items, emblems and a clear answer on Master and Grandmaster divisions are left for its second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

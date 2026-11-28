@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 17 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 18 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">16</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">17</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -632,6 +632,7 @@
     <li><a href="#entry-15"><span class="n">15</span><span>Light and dark mode button</span></a></li>
     <li><a href="#entry-16"><span class="n">16</span><span>The game grid, and the foundation is done</span></a></li>
     <li><a href="#entry-17"><span class="n">17</span><span>TFT is ready</span></a></li>
+    <li><a href="#entry-18"><span class="n">18</span><span>Wild Rift is ready, and picking keeps your place</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -936,6 +937,23 @@
 <ul><li>TFT's tiers come from Riot's &quot;Teamfight Tactics Ranked FAQ&quot; (March 2026): &quot;the same Tiers are available: Iron, Bronze, Silver, Gold, Platinum, Emerald, and Diamond, as well as Master, Grandmaster and Challenger&quot;. Riot's Double Up article says it uses &quot;the same metallic tiers ... with four divisions per tier&quot;. Hyper Roll's ranks couldn't be found on any page Claude read, so there's no Hyper Roll slot instead of a guessed one.</li><li>The data needed care:<ul><li>CommunityDragon's file has 70+ old sets and modes, so Claude used Set 17, the current regular set.</li><li>One Miss Fortune was an internal &quot;TraitClone&quot; copy, so it's left out.</li><li>&quot;Stargazer&quot; appeared 8 times as internal variants with one icon, which the script's duplicate check caught, so each trait name is kept once.</li><li>The 2,040 Little Legends are 141 species, so the pick is by species, one icon each, with no work-in-progress entries.</li><li>Augments are a tangle of 1,604 entries across modes, so they wait for TFT's second pass.</li></ul></li><li>In headless Chrome, Claude built a TFT card in the editor: Aatrox (Carry), Briar (Tank), Fizz (Flex), two traits, Gold IV and a Little Legend, with 0 broken icons and a 227-character link.</li><li>The design review caught that the Little Legend pictures are wide banners, which came out as thin strips in a square. They're cropped to fill the tile now, and Claude checked them in a screenshot.</li><li>All 6 test files and all 5 scenarios pass. The catalog scenario had &quot;2 ready games&quot; written into it, which broke when TFT became the third, so it counts the ready games from the page now.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Champions are tied to Set 17, and the label says so. When the set changes and the data is fetched again, cards that pick a champion from an old set keep everything else and show a short note.</li><li>Champion roles are Carry, Tank and Flex instead of Main, Secondary and Pocket, because that's how TFT players describe their picks.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-18">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-18-body">
+    <span class="num">18</span>
+    <span><span class="title">Wild Rift is ready, and picking keeps your place</span><span class="sum">Claude made Wild Rift ready with its own roster (including Norra), lanes and Sovereign rank from Riot's pages, and fixed the editor losing your place in the search after each pick.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-18-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B2). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Wild Rift has 10 slots:<ul><li>top 3 champions;</li><li>main and second lane (Baron Lane, Jungle, Mid, Dragon Lane, Support, using League's position icons, since Baron and Dragon are top and bottom);</li><li>Ranked from Iron to Sovereign, counted in Marks;</li><li>the champion I'm learning and the one I can't stand;</li><li>&quot;Also play League on PC?&quot;;</li><li>playstyle tags (including &quot;Plays on the go&quot;) and a hot take.</li></ul></li><li>New data: 143 champions with portraits from the official Wild Rift site, cropped to squares (515 KB). Names are spelled the way League spells them. Norra is the one Wild Rift-only champion, and 31 PC champions aren't in Wild Rift yet.</li><li>Fixed in the editor: after picking from the search grid, the search box got replaced, so typing the next name went nowhere. Focus now goes back into the search box, so I can type &quot;norra&quot;, press Enter, type &quot;ahri&quot;, press Enter, and so on.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>From Riot's Wild Rift support pages:<ul><li>&quot;Ranked Overview&quot; (April 2026) lists Iron through Challenger plus Sovereign, says &quot;Diamond and below are further subdivided into four divisions&quot;, and progress is counted in Ranked Marks.</li><li>&quot;Preferred Positions&quot; names the lanes.</li></ul></li><li>The pages disagree on whether Master and Grandmaster have three divisions or none, so those tiers have no divisions here and are told apart by Marks. That's noted in the game file.</li><li>There's no confirmed source for Wild Rift's rank emblems, so the ranks show as names. League's PC emblems would be wrong, since Sovereign doesn't exist there.</li><li>The data script stopped the first time on Norra, as designed, because it checks every Wild Rift champion against League's list. Now champions League doesn't have keep their official name and are marked Wild Rift only.</li><li>In headless Chrome, a Wild Rift card with Norra, Baron Lane and Sovereign showed with 0 broken pictures. Typing three names in a row with Enter picked all three without losing focus. The editor scenario now checks this with a remove, then type-and-Enter.</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Wild Rift items, emblems and a clear answer on Master and Grandmaster divisions are left for its second pass.</li></ul>
   </div></div></div>
 </article>
       </section>
