@@ -1,0 +1,141 @@
+# CLAUDE.md: Loadout (TCSS 490 extra artifact)
+
+Read this file first. My shared preferences are in `../CLAUDE.md` (the `TCSS 490` folder, loaded for every artifact, not in git). Keep this file under 200 lines and move anything long into `docs/`.
+
+**Requirements are not final.** The product, security, stack and data sections below were drafted by another Claude session and given to me on 2026-11-27; I kept what fits. Treat the stack, data model and build order as proposals until we build them. When something is replaced, update this file in the same session and log it.
+
+## What this project is
+- **Loadout**: a profile site that works like a card or resume for your gaming personality. Not a win/loss tracker: it shows who a person is through the games they play, their mains, and who they play. Users sign up, link their in-game accounts per game, pick their mains, and other users look them up by Loadout username (never by in-game name).
+- An **extra** artifact for TCSS 490, outside the five required ones. Artifact 5 (`../Overloaded/`) comes first: show and tell Mon Dec 7, due Sun Dec 13.
+- Repo: `https://github.com/kevlam1/loadout` (public). **Live site: `https://loadoutgg.vercel.app`**, built by Vercel from `main` on every push. Build log page: `/logs/`. Once the Portfolio links to either URL, never move or rename it.
+- Owner: Kevin Lam. Windows, IntelliJ IDEA Ultimate.
+
+## Status (2026-11-27)
+- The site is one static page, `index.html` at the repo root: the visual prototype, all data hard-coded (users Bob and Mika, the game catalog), a mock login. It was at `index/index.html` (so `/` was a 404) until 2026-11-27.
+- `index.html` is the visual reference. When the Next.js port starts, move it to `prototype/loadout.html` and keep it. Match its look and behavior, then replace the hard-coded data with the real thing.
+- Nothing from "Build order" is started.
+
+## Product rules
+- Public identity is the Loadout username. Search only matches Loadout usernames.
+- A profile lists the games a user linked. Each game shows: in-game name, headline rank/stats, optional "most played", and the user's hand-picked mains.
+- Mains are always user-chosen and carry a role label (Main / Secondary / Pocket, or "Favorite" where that fits).
+- Some games have live stats from an API, others are manual entry. Both render in the same layout, with a badge saying which.
+- Launch games: League of Legends and Valorant. Everything else in the catalog is "coming soon" until its adapter or manual form exists.
+
+## Riot API: what is checked (Riot's developer docs, read 2026-11-27)
+Pages read: `developer.riotgames.com/docs/portal`, `/docs/valorant`, `/policies/general` (last updated May 29, 2025).
+- I have a **development key**. It "deactivate[s] every 24 hours" and is for "products that are not meant for public consumption". Quote: "You may not maintain a public product with a development API key." Fine for building locally; **not allowed on the public site**.
+- **Personal key**: "just the developer or a small private community", 20 requests/1 s and 100/2 min per region, also "may not run your application for public consumption" (open alpha/beta counts). The Valorant page says "Personal Key Applications are currently not supported."
+- **Production key**: for public products, "typically requires a working prototype", 500/10 s and 30,000/10 min per region, one key per product.
+- **Valorant**: "All apps must include functionality requiring a player to opt-in to sharing their data... through RSO integration", and RSO "is only available to developers with Production Level API Keys". So live Valorant data on the public site needs a production key plus Riot Sign On. Personal-use-only apps are listed as an unapproved use case. No alternatives to ranked ladders (no MMR/ELO calculators), no scouting, no showing players who hide themselves.
+- **Not checked yet:** account-v1 Riot ID lookup (`gameName#tagLine`) rules per key type, the League (LoL) policy page, and what each VAL endpoint needs. Read `developer.riotgames.com/apis` before building an adapter.
+- Consequence: until a production key is approved, League and Valorant are **manual entry** on the live site, and adapters run only locally with the dev key. The key lives only in `.env` / Vercel env vars, never in the repo or the browser.
+
+## Security requirements (non-negotiable)
+This site stores accounts and passwords for real people. I am not a security expert and rely on you to build it safely. These rules apply to every task, even when I don't mention security. If a task would break one, stop, say so, and propose a safe alternative.
+
+Hard rules
+1. Never disable, loosen or bypass Row Level Security to "make it work". Fix the policy.
+2. Never write custom password hashing, session or token code. Use Supabase Auth.
+3. Never expose secrets to the browser. The service role key, SMTP credentials and API keys live only in server code and environment variables: never a `NEXT_PUBLIC_` prefix, never in Git, logs or error messages.
+4. The service role key only in a few server routes (recovery codes, password reset, admin), each use commented with why.
+5. Every server action and API route checks who the caller is and whether they may do this. Never trust a user id, username or role from the client.
+6. Validate every input on the server with a schema (e.g. Zod): usernames, bios, tags, in-game names, regions, mains, manual stats, search queries. Length limits and allowed characters.
+7. Never put emails, password hashes, recovery codes or tokens in public queries, URLs, logs, analytics or error output.
+8. Treat all user text as hostile: React's default escaping, never `dangerouslySetInnerHTML` with user content, never SQL by string concatenation.
+9. Treat game API data as untrusted: encode in-game names and regions in request URLs, call only hard-coded API hosts, set timeouts, validate responses before storing or rendering.
+10. No dependency without checking it is well known and maintained, and asking me (license first). Fewer is better.
+
+Defaults from day one
+- Auth cookies `HttpOnly`, `Secure`, `SameSite=Lax` or stricter (Supabase SSR helpers, no tokens in `localStorage`).
+- Security headers on all responses: Content-Security-Policy, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, frame protection. (The `/logs/` page has an inline script and style; give it a CSP that allows them, or move them out.)
+- Rate limits on signup, login, password reset, recovery-code use, search, and every route that calls an external API.
+- Generic error messages to users; server logs without personal data. Redirects only to known internal paths.
+- Uploads (avatars), if added: strict type and size limits, private-by-default bucket, never a user-controlled content type.
+- `npm audit` in CI; GitHub secret scanning and Dependabot on.
+
+Tests that must exist and pass before any feature that touches data is merged
+- An anonymous client cannot read any private column or table.
+- A logged-in user cannot read or modify another user's private rows (profile edits, linked games, mains, recovery codes).
+- A user cannot create a profile with another user's id or a reserved username.
+- Search and public profile endpoints return only the fields in `public_profiles`.
+- Login, signup and reset responses are identical whether or not an account exists.
+- Bio, tags and in-game names containing HTML or script tags render as plain text.
+
+At the end of every task, review your own diff against this section. Report any rule you could not meet, every use of the service role key, and what I should check by hand. Never call the app "secure"; say what was checked and what was not.
+
+Before public launch (real accounts): full security review of code and Supabase policies with every finding fixed; separate databases, keys and Vercel env vars for production and preview; 2FA on GitHub, Vercel and Supabase; backups and account deletion tested; a person with web security experience looks it over if possible.
+
+## Stack (proposed, not approved: each package needs its license shown and my OK)
+- Next.js (App Router) + TypeScript + React; Supabase (I have an account) for Postgres and Auth, username + password only; Tailwind with the tokens below; Zod; Vitest for adapters, Playwright for search and profile flows.
+- Until then the site stays plain HTML, CSS and JavaScript, like the prototype.
+
+## Design tokens (from the prototype)
+- Calm and warm, not neon, synthwave or retrowave. No gradients on text or buttons.
+- Rounded rectangles: cards 18-24px, buttons and chips 12-14px.
+- Light: bg `#f3f0ea`, card `#fffdf9`, ink `#1f1d1a`, muted `#7a746a`, line `#e6e0d4`, accent `#2f6f5e`, warm `#c0653b`. Dark: bg `#151412`, card `#201e1b`, ink `#f1ede4`, accent `#6fbba5`.
+- Headings: system serif (Iowan Old Style, Palatino, Georgia). Body: Inter or system sans.
+- Light and dark via `prefers-color-scheme` plus a manual toggle.
+
+## Data model (proposed)
+```
+users        id, username (unique, case-insensitive), display_name, bio, tags[], created_at
+accounts     user_id, provider, provider_user_id          -- auth
+user_games   id, user_id, game_id, ign, region, verified bool, source ('api'|'manual'), manual_stats jsonb
+user_mains   user_game_id, character_id, role, sort_order
+stats_cache  user_game_id, payload jsonb, fetched_at, expires_at
+```
+The game catalog lives in code, not the database: `GameDef { id, name, category, source: 'api'|'manual', roles, characters?, manualFields?, adapter? }`, `StatsAdapter { resolve(ign, region?) -> { externalId }, fetchStats(externalId) -> GameStats }`, `GameStats { headline, stats: {label, value, sub?}[], mostPlayed?: {name, label, pct}[] }`. The prototype's `USERS` object already has this shape (`ign`, `src`, `head`, `stats`, `top`, `mains`); keep UI props aligned with `GameStats`. The prototype's `src` flags are guesses until an adapter works.
+
+## Build order (proposed; each step works and is deployed before the next)
+1. Port the prototype to Next.js: landing, search, profile at `/u/[username]`, game catalog with chips and search.
+2. Auth and onboarding: pick a username, edit bio and tags.
+3. "Link a game" with a manual form driven by `manualFields`, plus the mains picker (reorderable, with roles).
+4. Rosters for the fighting and Smash games, so mains come from a list.
+5. League and Valorant adapters, server-side with caching (blocked on a production key for the live site, see Riot above).
+6. Account verification. 7. Remaining API games, one adapter per PR.
+
+Definition of done for v1: sign up, pick a username, link League and Valorant, see their stats, pick mains; another user searches that username and sees the full profile; looks like the prototype in light and dark, on phone and desktop.
+
+## API adapters
+All calls server-side; never ship keys to the client. Cache every response in `stats_cache` (15-60 min), back off on rate limits (Riot sends 429 with `Retry-After`), show the last cached data with a "last updated" time if the API fails. Verify current terms, access and rate limits before building each: Riot (above), Chess.com and Lichess, OpenDota, Steam Web API (TF2, CS2), Bungie (Destiny 2), Blizzard (StarCraft II), Clash Royale and Brawl Stars portals, Enka.Network (Genshin, HSR, ZZZ). Fighting games and Smash: manual, maybe start.gg or Parry.gg later.
+
+## Auth (username + password only; details unverified until built)
+- Supabase Auth identifies password users by email, so sign up with `email = <username lowercased>@<placeholder domain>`. Check which domain Supabase accepts before relying on it. Turn off "Confirm email". Log in builds the same email from the typed username.
+- A `profiles` row (id = auth user id, `username` unique on `lower(username)`) made on signup, ideally by a database trigger. The placeholder email never shows in the UI or public queries. Usernames can't change in v1.
+- Usernames: 3-20 characters, letters, numbers, `_` and `-`, a reserved-names list. Passwords: at least 8-10 characters, no composition rules; leaked-password checks if the plan has them.
+- No email means no reset: at signup, 8-10 one-time recovery codes, shown once, stored hashed, redeemed through a server route (service role). Build before public launch. CAPTCHA (hCaptcha or Turnstile) and rate limits on signup and login.
+- Optional email for recovery only, via Supabase's sender (custom SMTP before launch). If a real email becomes the auth email, username login needs a server route that never returns the email.
+- Never leak emails: only in `auth.users`, never copied to public tables; public pages read a `public_profiles` view of safe columns; never `select *` on a table with private fields; no account enumeration; never in logs, analytics or URLs.
+
+## Verification, safety and privacy
+- API games offer a "verified" badge: OAuth where possible (Riot Sign On needs a production key), else a short code the user puts in a profile field. Unverified entries show, labeled "unverified".
+- Public by default, with a per-game visibility toggle and a hide-from-search option. Block impersonation of well-known usernames. Store only ign, region and cached stats. Account and data deletion.
+- Footer: not affiliated with any game publisher. Follow each publisher's branding and API terms; no official character art without checking its license.
+
+## Files
+- `index.html`: the prototype and the live site. `README.md`: what it is, credits.
+- `log.md`: my build log (see "The log protocol"). `logs/index.html`: the `/logs/` page, **generated, never hand-edited**.
+- `scripts/make-logs-page.mjs`, `scripts/log-summaries.mjs`, `scripts/logs-template.html`: copied from `../midi-companion/` (only the output path, title, intro and links changed). `fonts/`: Plus Jakarta Sans for the logs page (SIL OFL 1.1, `fonts/ofl.txt`).
+- `.idea/` and `loadout.iml` are IntelliJ's and gitignored.
+
+## Run and check
+- No build yet. Open `index.html` in a browser, or serve the folder (`python -m http.server 8000`) to test `/logs/`.
+- `node scripts/make-logs-page.mjs` rebuilds `logs/index.html` from `log.md`. It stops if a section has no summary, numbers skip, or any word is missing from the page.
+- Check UI changes in headless Chrome at desktop and phone width (how is in `../CLAUDE.md`).
+
+## How to work with me
+- Keep steps small; after each change, say which files changed and what changed. Explain new things (Next.js, Supabase, RLS, OAuth) before building them.
+- If a request is much bigger than the time I have, say so and propose a smaller first version.
+- Commit and push only when I ask. No `Co-Authored-By` or other Claude attribution. Lowercase new file names.
+- No secrets in the repo: `.env` (gitignored) and a committed `.env.example` with names only.
+
+## The log protocol (auto logs)
+- **As we work, add to `log.md` without being asked** whenever we build, decide, check or drop something: in my first-person voice, matching the existing entries, then say what you added so I can review the diff. Never rewrite past entries without asking. List your own mistakes. Never claim a test you did not run.
+- Structure (the logs script depends on it): title and tool lines, `## What I set out to build`, numbered `## N. Title (YYYY-MM-DD)` sections with bold labels (`**What I asked for**`, `**What changed**`, `**What I checked**`, `**Decisions**`), then `## Where AI misread me, or I had to correct course` and `## Decisions and abandoned ideas`. No other `##` headings.
+- Every new numbered section gets a one-sentence summary in my voice in `scripts/log-summaries.mjs`, then run `node scripts/make-logs-page.mjs` and commit `logs/index.html` with the log.
+- Dates come from the machine clock: run `date` before writing a dated entry. Never guess from the previous entry.
+- Update the feature checklist in "What I set out to build" as items land or are dropped (name the log entry; dropped items stay, marked dropped).
+
+## Portfolio
+The Loadout card on `../Portfolio/` is added and logged from a session started in the Portfolio folder, not here. It links to the live site and `/logs/`.
