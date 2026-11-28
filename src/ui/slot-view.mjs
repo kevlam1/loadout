@@ -38,6 +38,8 @@ function rankStat(slot, value) {
 }
 
 const numberStat = (slot, value, env) => h('div', { class: 'stat' }, h('span', null, slot.label), h('b', null, value.toLocaleString('en-US')), slot.unit ? h('small', null, slot.unit) : null)
+// A text slot with display: 'stat' (a rank that has to be typed, like Pokémon UNITE's) is shown as a stat, not a quote.
+const textStat = (slot, value) => h('div', { class: 'stat' }, h('span', null, slot.label), h('b', null, value))
 
 function mainsList(slot, value, env) {
   return h('div', { class: 'block' },
@@ -61,14 +63,14 @@ const quoteBlock = (slot, value) => h('figure', { class: 'quote' }, h('figcaptio
 // ---------- a whole game ----------
 export function renderGameDetail(def, game, env) {
   const filled = def.slots.filter((s) => game.values[s.id] !== undefined)
-  const stats = filled.filter((s) => s.type === 'rank' || s.type === 'number')
+  const stats = filled.filter((s) => s.type === 'rank' || s.type === 'number' || (s.type === 'text' && s.display === 'stat'))
   const lists = filled.filter((s) => s.type === 'multi-pick')
   const favs = filled.filter((s) => s.type === 'pick' || s.type === 'choice')
   const chips = filled.filter((s) => s.type === 'chips')
-  const texts = filled.filter((s) => s.type === 'text')
+  const texts = filled.filter((s) => s.type === 'text' && s.display !== 'stat')
   const value = (s) => game.values[s.id]
   const parts = []
-  if (stats.length) parts.push(h('div', { class: 'stats' }, stats.map((s) => (s.type === 'rank' ? rankStat(s, value(s)) : numberStat(s, value(s), env)))))
+  if (stats.length) parts.push(h('div', { class: 'stats' }, stats.map((s) => (s.type === 'rank' ? rankStat(s, value(s)) : s.type === 'text' ? textStat(s, value(s)) : numberStat(s, value(s), env)))))
   // Two columns: who they play (top-N lists, then tags) on the left, favorites on the right, so the columns balance.
   if (lists.length || favs.length || chips.length) {
     parts.push(h('div', { class: 'two' },

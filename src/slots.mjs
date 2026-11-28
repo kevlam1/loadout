@@ -9,7 +9,8 @@
 //   multi-pick  [{ id, role }]  (in order, at most max)                     source, max, roles
 //   choice      'option-id'                                                options: [{ id, name, icon? }]
 //   chips       ['option-id', ...]  (at most max)                          options, max
-//   text        'a short line'                                             max (characters), placeholder?
+//   text        'a short line'                                             max (characters), placeholder?, display: 'stat'?
+//               (display: 'stat' shows it as a stat instead of a quote, for a rank that has to be typed in)
 //   number      42                                                         min, max, integer?, unit?
 // Every slot may set optional: true (shown collapsed in the editor) and help: 'a hint'.
 //
