@@ -787,6 +787,35 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 30. Pokémon: a team of 6 from all 1,025 (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B13). Claude did it on its own while I was away.
+
+**What changed**
+- Pokémon (VGC & Showdown) is the 14th ready game, with 11 slots:
+  - "My team" is the headline: up to 6, picked from all 1,025 Pokémon with their game sprites, lead first;
+  - format I play most, from Showdown's own format names (VGC, Random Battle, OU, Ubers, Doubles OU, Monotype, Little Cup, Battle Stadium Singles, 1v1, Draft);
+  - Showdown Elo and favorite Pokémon of all time;
+  - folded away: favorite types (the 18 battle types with their symbols), team style (Trick Room, Tailwind, Weather...), in-game rank, best tournament result, Championship Points, favorite region and a hot take.
+- This time Claude checked the sources before downloading anything, following the rule from entry 29. pokeapi.co's robots.txt has no rules. The Pokémon list comes from PokéAPI's GitHub data files (BSD-3), not its live API, and the pictures come from its sprites repo (CC0; the images are © The Pokémon Company). Both are in the credits.
+- Fitting 1,025 pictures into the 3 MB per-game budget: the sprites are saved at 64 px instead of 96 (they're shown at 36–44 px), and all of them come to 2.4 MB. The icon shrinker learned to crop part of a picture, clip it to a circle, and take a size and quality per icon. The type symbols are cut from the left end of each type's banner.
+- Two fixes from the design review:
+  - On the full card, "Charmander" broke onto two lines ("Charmande / r"). Compact tiles are a bit wider now, and a name that still doesn't fit ends with "…" and shows in full on hover.
+  - Chips never showed their icons, so the type chips now show their symbol, in the editor and on the card.
+
+**What I checked**
+- All 6 test files pass. The data test checks names that are easy to get wrong (Nidoran♀, Flabébé, Type: Null, Mr. Mime) and that the numbers run 1 to 1,025 with no gaps.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots of a team of six (Bulbasaur to Pecharunt) with two types and a team style, in the editor and on the card, at 1280 and 390 px in light and dark: no names cut off, and the type symbols show.
+- During the review, only one of the two types I clicked got saved. That was Claude's test script clicking a button that had already been redrawn; with fresh clicks both save, so it isn't a bug a person can hit.
+
+**Decisions**
+- Species only for now. Forms like Alolan Ninetales or Urshifu's two styles matter in VGC, so they're the first thing on this game's second pass, along with held items and Tera types.
+- The in-game rank is typed in, because Claude didn't check the ranked tier names against a source.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

@@ -62,7 +62,7 @@ MOBA and strategy
 - [x] B10 (log entry 26; 9 slots, no data lists. Left for its second pass: league as a checked list, unit and race icons from an open source). StarCraft II: race (with icons), league + MMR, favorite unit, favorite pro, favorite build (text).
 - [x] B11 (log entry 27; 8 slots. Left for its second pass: a searchable favorite card from the 8328 collectible cards, Battlegrounds heroes, a checked rank list). Hearthstone: top classes, favorite archetype, favorite card, rank + legend number, Battlegrounds rating and favorite hero. HearthstoneJSON (cards and art).
 - [x] B12 (log entry 29; 10 slots, no data lists: archetype headline, typed rank, favorite card, location and deck. Card pickers and the 12-card deck wait for a source, see Needs Kevin; a 12-card deck also needs the multi-pick limit raised from 10 to 12 in `src/slots.mjs`). Marvel Snap: favorite deck (12 cards), favorite card, favorite location, rank / Infinite, collection level. Check a community card API.
-- [ ] B13. Pokémon (VGC and Showdown): favorite team of 6 (PokéAPI sprites), format, Showdown ladder rating, favorite Pokémon of all time, regionals/worlds results.
+- [x] B13 (log entry 30; 11 slots. Left for its second pass: forms like Alolan Ninetales, Urshifu's styles and Calyrex's riders (PokéAPI's pokemon_forms.csv), held items and Tera types per team member, a checked list of in-game ranks). Pokémon (VGC and Showdown): favorite team of 6 (PokéAPI sprites), format, Showdown ladder rating, favorite Pokémon of all time, regionals/worlds results.
 
 Shooters and hero
 - [ ] B14. Apex Legends: top 3 legends with class icons, rank + peak, favorite weapon, badge flex, kill record, favorite map.

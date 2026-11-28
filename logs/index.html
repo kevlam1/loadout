@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 29 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 30 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">28</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">29</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -644,6 +644,7 @@
     <li><a href="#entry-27"><span class="n">27</span><span>Hearthstone is ready</span></a></li>
     <li><a href="#entry-28"><span class="n">28</span><span>A card with every game, and a bug my checker missed</span></a></li>
     <li><a href="#entry-29"><span class="n">29</span><span>Marvel Snap, typed in, and a source we had no right to use</span></a></li>
+    <li><a href="#entry-30"><span class="n">30</span><span>Pokémon: a team of 6 from all 1,025</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1152,6 +1153,23 @@
 <ul><li>All 6 test files pass. New tests: a card with 12 games works and a 13th game is refused. A new editor check: a full card shows the note and no add buttons.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass at 1280 and 390 px, in light and dark. The speed check passed three runs in a row after the fix.</li><li>Screenshots: the Marvel Snap form and preview look right on desktop and phone. A League picker scrolled far down shows all 173 champions with their pictures, so the skipped tiles do draw when they come into view.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Kept the 12-game limit. A card with dozens of games stops being a card, and links get long. Whether 12 stays right is on the to-do list (C20).</li><li>Claude first spread the background downloads out one game at a time, thinking they were slowing the first click. Measuring showed the data had already arrived, so it took that change back out.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-30">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-30-body">
+    <span class="num">30</span>
+    <span><span class="title">Pokémon: a team of 6 from all 1,025</span><span class="sum">Claude made Pokémon ready with a team of 6 from all 1,025 Pokémon, formats from Showdown and type symbols, after checking the sources first, and fixed names breaking in small tiles.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-30-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B13). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Pokémon (VGC &amp; Showdown) is the 14th ready game, with 11 slots:<ul><li>&quot;My team&quot; is the headline: up to 6, picked from all 1,025 Pokémon with their game sprites, lead first;</li><li>format I play most, from Showdown's own format names (VGC, Random Battle, OU, Ubers, Doubles OU, Monotype, Little Cup, Battle Stadium Singles, 1v1, Draft);</li><li>Showdown Elo and favorite Pokémon of all time;</li><li>folded away: favorite types (the 18 battle types with their symbols), team style (Trick Room, Tailwind, Weather...), in-game rank, best tournament result, Championship Points, favorite region and a hot take.</li></ul></li><li>This time Claude checked the sources before downloading anything, following the rule from entry 29. pokeapi.co's robots.txt has no rules. The Pokémon list comes from PokéAPI's GitHub data files (BSD-3), not its live API, and the pictures come from its sprites repo (CC0; the images are © The Pokémon Company). Both are in the credits.</li><li>Fitting 1,025 pictures into the 3 MB per-game budget: the sprites are saved at 64 px instead of 96 (they're shown at 36–44 px), and all of them come to 2.4 MB. The icon shrinker learned to crop part of a picture, clip it to a circle, and take a size and quality per icon. The type symbols are cut from the left end of each type's banner.</li><li>Two fixes from the design review:<ul><li>On the full card, &quot;Charmander&quot; broke onto two lines (&quot;Charmande / r&quot;). Compact tiles are a bit wider now, and a name that still doesn't fit ends with &quot;…&quot; and shows in full on hover.</li><li>Chips never showed their icons, so the type chips now show their symbol, in the editor and on the card.</li></ul></li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. The data test checks names that are easy to get wrong (Nidoran♀, Flabébé, Type: Null, Mr. Mime) and that the numbers run 1 to 1,025 with no gaps.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a team of six (Bulbasaur to Pecharunt) with two types and a team style, in the editor and on the card, at 1280 and 390 px in light and dark: no names cut off, and the type symbols show.</li><li>During the review, only one of the two types I clicked got saved. That was Claude's test script clicking a button that had already been redrawn; with fresh clicks both save, so it isn't a bug a person can hit.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Species only for now. Forms like Alolan Ninetales or Urshifu's two styles matter in VGC, so they're the first thing on this game's second pass, along with held items and Tera types.</li><li>The in-game rank is typed in, because Claude didn't check the ranked tier names against a source.</li></ul>
   </div></div></div>
 </article>
       </section>

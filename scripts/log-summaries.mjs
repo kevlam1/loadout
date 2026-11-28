@@ -32,6 +32,7 @@ export const SUMMARIES = {
   27: 'Claude made Hearthstone ready with all 11 classes shown by their original heroes, modes, archetypes and a typed rank, from HearthstoneJSON\'s public data.',
   28: 'Claude tested a card with all 12 games, fixed uneven tiles and a phone bug that pushed the card off screen, and made the page checker catch that kind of bug from now on.',
   29: 'Claude made Marvel Snap ready with typed-in cards after deleting data it copied from a site whose robots.txt forbids it, told the editor to say when a card is full, and made adding a game faster.',
+  30: 'Claude made Pokémon ready with a team of 6 from all 1,025 Pokémon, formats from Showdown and type symbols, after checking the sources first, and fixed names breaking in small tiles.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
