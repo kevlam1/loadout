@@ -1,0 +1,74 @@
+{
+ "source": "https://api.hearthstonejson.com/v1/latest/enUS/cards.collectible.json",
+ "note": "one per class, shown with its original hero",
+ "checked": "2026-11-28",
+ "count": 11,
+ "items": [
+  {
+   "id": "death-knight",
+   "name": "Death Knight",
+   "hero": "The Lich King",
+   "icon": "assets/icons/hearthstone/classes/death-knight.webp"
+  },
+  {
+   "id": "demon-hunter",
+   "name": "Demon Hunter",
+   "hero": "Illidan Stormrage",
+   "icon": "assets/icons/hearthstone/classes/demon-hunter.webp"
+  },
+  {
+   "id": "druid",
+   "name": "Druid",
+   "hero": "Malfurion Stormrage",
+   "icon": "assets/icons/hearthstone/classes/druid.webp"
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "hero": "Rexxar",
+   "icon": "assets/icons/hearthstone/classes/hunter.webp"
+  },
+  {
+   "id": "mage",
+   "name": "Mage",
+   "hero": "Jaina Proudmoore",
+   "icon": "assets/icons/hearthstone/classes/mage.webp"
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "hero": "Uther Lightbringer",
+   "icon": "assets/icons/hearthstone/classes/paladin.webp"
+  },
+  {
+   "id": "priest",
+   "name": "Priest",
+   "hero": "Anduin Wrynn",
+   "icon": "assets/icons/hearthstone/classes/priest.webp"
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "hero": "Valeera Sanguinar",
+   "icon": "assets/icons/hearthstone/classes/rogue.webp"
+  },
+  {
+   "id": "shaman",
+   "name": "Shaman",
+   "hero": "Thrall",
+   "icon": "assets/icons/hearthstone/classes/shaman.webp"
+  },
+  {
+   "id": "warlock",
+   "name": "Warlock",
+   "hero": "Gul'dan",
+   "icon": "assets/icons/hearthstone/classes/warlock.webp"
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "hero": "Garrosh Hellscream",
+   "icon": "assets/icons/hearthstone/classes/warrior.webp"
+  }
+ ]
+}

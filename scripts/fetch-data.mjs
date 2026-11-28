@@ -409,7 +409,25 @@ async function aoe2() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2 }
+// ---------- Hearthstone: HearthstoneJSON (site CC0; the card data is Copyright Blizzard) ----------
+// cards.collectible.json (8328 cards on 2026-11-28) has 11 classes (cardClass) and the original class heroes HERO_01 to
+// HERO_11. Each class is shown with its hero's art (art.hearthstonejson.com/v1/256x/<id>.jpg, cropped square).
+async function hearthstone() {
+  const cards = await getJson('https://api.hearthstonejson.com/v1/latest/enUS/cards.collectible.json')
+  const label = (cls) => ({ DEMONHUNTER: 'Demon Hunter', DEATHKNIGHT: 'Death Knight' })[cls] ?? cls[0] + cls.slice(1).toLowerCase()
+  const classes = cards.filter((c) => c.type === 'HERO' && /^HERO_\d+$/.test(c.id) && c.cardClass && c.cardClass !== 'NEUTRAL')
+    .map((h) => ({ id: slug(label(h.cardClass)), name: label(h.cardClass), hero: h.name, icon: `assets/icons/hearthstone/classes/${slug(label(h.cardClass))}.webp`, iconUrl: `https://art.hearthstonejson.com/v1/256x/${h.id}.jpg` }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  const counts = new Set(cards.map((c) => c.cardClass).filter((c) => c && c !== 'NEUTRAL'))
+  if (classes.length !== counts.size) throw new Error(`found ${classes.length} class heroes for ${counts.size} classes`)
+  return {
+    files: { 'data/hearthstone/classes.json': dataFile('https://api.hearthstonejson.com/v1/latest/enUS/cards.collectible.json', classes.map(({ iconUrl, ...rest }) => rest), 'one per class, shown with its original hero') },
+    icons: classes.map((c) => ({ url: c.iconUrl, out: out(c.icon), cover: true })),
+    iconDirs: ['assets/icons/hearthstone'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

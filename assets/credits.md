@@ -25,5 +25,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Chess | Opening families (`data/chess/openings.json`) | Lichess, `raw.githubusercontent.com/lichess-org/chess-openings` | CC0 1.0 (public domain) | 2026-11-28 |
 | Chess | Piece pictures, the "fantasy" set by Maurizio Monge (`assets/icons/chess/`) | Lichess, `github.com/lichess-org/lila` (`public/piece/fantasy`) | MIT | 2026-11-28 |
 | Age of Empires II | Civilization list and icons (`data/aoe2/civs.json`, `assets/icons/aoe2/`) | SiegeEngineers' aoe2techtree, `raw.githubusercontent.com/SiegeEngineers/aoe2techtree` | MIT; the art belongs to Microsoft | 2026-11-28 |
+| Hearthstone | Classes and their original heroes' art (`data/hearthstone/classes.json`, `assets/icons/hearthstone/`) | HearthstoneJSON, `api.hearthstonejson.com` and `art.hearthstonejson.com` | The site is CC0; the card data and art are Copyright Blizzard Entertainment | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |
