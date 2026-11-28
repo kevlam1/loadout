@@ -1,0 +1,7183 @@
+{
+ "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species.csv",
+ "note": "every species by National Dex number, English names; forms not yet included",
+ "checked": "2026-11-28",
+ "count": 1025,
+ "items": [
+  {
+   "id": "bulbasaur",
+   "name": "Bulbasaur",
+   "num": 1,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bulbasaur.webp"
+  },
+  {
+   "id": "ivysaur",
+   "name": "Ivysaur",
+   "num": 2,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ivysaur.webp"
+  },
+  {
+   "id": "venusaur",
+   "name": "Venusaur",
+   "num": 3,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/venusaur.webp"
+  },
+  {
+   "id": "charmander",
+   "name": "Charmander",
+   "num": 4,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/charmander.webp"
+  },
+  {
+   "id": "charmeleon",
+   "name": "Charmeleon",
+   "num": 5,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/charmeleon.webp"
+  },
+  {
+   "id": "charizard",
+   "name": "Charizard",
+   "num": 6,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/charizard.webp"
+  },
+  {
+   "id": "squirtle",
+   "name": "Squirtle",
+   "num": 7,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/squirtle.webp"
+  },
+  {
+   "id": "wartortle",
+   "name": "Wartortle",
+   "num": 8,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wartortle.webp"
+  },
+  {
+   "id": "blastoise",
+   "name": "Blastoise",
+   "num": 9,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/blastoise.webp"
+  },
+  {
+   "id": "caterpie",
+   "name": "Caterpie",
+   "num": 10,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/caterpie.webp"
+  },
+  {
+   "id": "metapod",
+   "name": "Metapod",
+   "num": 11,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/metapod.webp"
+  },
+  {
+   "id": "butterfree",
+   "name": "Butterfree",
+   "num": 12,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/butterfree.webp"
+  },
+  {
+   "id": "weedle",
+   "name": "Weedle",
+   "num": 13,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/weedle.webp"
+  },
+  {
+   "id": "kakuna",
+   "name": "Kakuna",
+   "num": 14,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kakuna.webp"
+  },
+  {
+   "id": "beedrill",
+   "name": "Beedrill",
+   "num": 15,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/beedrill.webp"
+  },
+  {
+   "id": "pidgey",
+   "name": "Pidgey",
+   "num": 16,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pidgey.webp"
+  },
+  {
+   "id": "pidgeotto",
+   "name": "Pidgeotto",
+   "num": 17,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pidgeotto.webp"
+  },
+  {
+   "id": "pidgeot",
+   "name": "Pidgeot",
+   "num": 18,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pidgeot.webp"
+  },
+  {
+   "id": "rattata",
+   "name": "Rattata",
+   "num": 19,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rattata.webp"
+  },
+  {
+   "id": "raticate",
+   "name": "Raticate",
+   "num": 20,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/raticate.webp"
+  },
+  {
+   "id": "spearow",
+   "name": "Spearow",
+   "num": 21,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spearow.webp"
+  },
+  {
+   "id": "fearow",
+   "name": "Fearow",
+   "num": 22,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fearow.webp"
+  },
+  {
+   "id": "ekans",
+   "name": "Ekans",
+   "num": 23,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ekans.webp"
+  },
+  {
+   "id": "arbok",
+   "name": "Arbok",
+   "num": 24,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arbok.webp"
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "num": 25,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pikachu.webp"
+  },
+  {
+   "id": "raichu",
+   "name": "Raichu",
+   "num": 26,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/raichu.webp"
+  },
+  {
+   "id": "sandshrew",
+   "name": "Sandshrew",
+   "num": 27,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sandshrew.webp"
+  },
+  {
+   "id": "sandslash",
+   "name": "Sandslash",
+   "num": 28,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sandslash.webp"
+  },
+  {
+   "id": "nidoran-f",
+   "name": "Nidoran♀",
+   "num": 29,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nidoran-f.webp"
+  },
+  {
+   "id": "nidorina",
+   "name": "Nidorina",
+   "num": 30,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nidorina.webp"
+  },
+  {
+   "id": "nidoqueen",
+   "name": "Nidoqueen",
+   "num": 31,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nidoqueen.webp"
+  },
+  {
+   "id": "nidoran-m",
+   "name": "Nidoran♂",
+   "num": 32,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nidoran-m.webp"
+  },
+  {
+   "id": "nidorino",
+   "name": "Nidorino",
+   "num": 33,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nidorino.webp"
+  },
+  {
+   "id": "nidoking",
+   "name": "Nidoking",
+   "num": 34,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nidoking.webp"
+  },
+  {
+   "id": "clefairy",
+   "name": "Clefairy",
+   "num": 35,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clefairy.webp"
+  },
+  {
+   "id": "clefable",
+   "name": "Clefable",
+   "num": 36,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clefable.webp"
+  },
+  {
+   "id": "vulpix",
+   "name": "Vulpix",
+   "num": 37,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vulpix.webp"
+  },
+  {
+   "id": "ninetales",
+   "name": "Ninetales",
+   "num": 38,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ninetales.webp"
+  },
+  {
+   "id": "jigglypuff",
+   "name": "Jigglypuff",
+   "num": 39,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jigglypuff.webp"
+  },
+  {
+   "id": "wigglytuff",
+   "name": "Wigglytuff",
+   "num": 40,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wigglytuff.webp"
+  },
+  {
+   "id": "zubat",
+   "name": "Zubat",
+   "num": 41,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zubat.webp"
+  },
+  {
+   "id": "golbat",
+   "name": "Golbat",
+   "num": 42,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/golbat.webp"
+  },
+  {
+   "id": "oddish",
+   "name": "Oddish",
+   "num": 43,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/oddish.webp"
+  },
+  {
+   "id": "gloom",
+   "name": "Gloom",
+   "num": 44,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gloom.webp"
+  },
+  {
+   "id": "vileplume",
+   "name": "Vileplume",
+   "num": 45,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vileplume.webp"
+  },
+  {
+   "id": "paras",
+   "name": "Paras",
+   "num": 46,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/paras.webp"
+  },
+  {
+   "id": "parasect",
+   "name": "Parasect",
+   "num": 47,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/parasect.webp"
+  },
+  {
+   "id": "venonat",
+   "name": "Venonat",
+   "num": 48,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/venonat.webp"
+  },
+  {
+   "id": "venomoth",
+   "name": "Venomoth",
+   "num": 49,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/venomoth.webp"
+  },
+  {
+   "id": "diglett",
+   "name": "Diglett",
+   "num": 50,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/diglett.webp"
+  },
+  {
+   "id": "dugtrio",
+   "name": "Dugtrio",
+   "num": 51,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dugtrio.webp"
+  },
+  {
+   "id": "meowth",
+   "name": "Meowth",
+   "num": 52,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meowth.webp"
+  },
+  {
+   "id": "persian",
+   "name": "Persian",
+   "num": 53,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/persian.webp"
+  },
+  {
+   "id": "psyduck",
+   "name": "Psyduck",
+   "num": 54,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/psyduck.webp"
+  },
+  {
+   "id": "golduck",
+   "name": "Golduck",
+   "num": 55,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/golduck.webp"
+  },
+  {
+   "id": "mankey",
+   "name": "Mankey",
+   "num": 56,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mankey.webp"
+  },
+  {
+   "id": "primeape",
+   "name": "Primeape",
+   "num": 57,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/primeape.webp"
+  },
+  {
+   "id": "growlithe",
+   "name": "Growlithe",
+   "num": 58,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/growlithe.webp"
+  },
+  {
+   "id": "arcanine",
+   "name": "Arcanine",
+   "num": 59,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arcanine.webp"
+  },
+  {
+   "id": "poliwag",
+   "name": "Poliwag",
+   "num": 60,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/poliwag.webp"
+  },
+  {
+   "id": "poliwhirl",
+   "name": "Poliwhirl",
+   "num": 61,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/poliwhirl.webp"
+  },
+  {
+   "id": "poliwrath",
+   "name": "Poliwrath",
+   "num": 62,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/poliwrath.webp"
+  },
+  {
+   "id": "abra",
+   "name": "Abra",
+   "num": 63,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/abra.webp"
+  },
+  {
+   "id": "kadabra",
+   "name": "Kadabra",
+   "num": 64,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kadabra.webp"
+  },
+  {
+   "id": "alakazam",
+   "name": "Alakazam",
+   "num": 65,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/alakazam.webp"
+  },
+  {
+   "id": "machop",
+   "name": "Machop",
+   "num": 66,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/machop.webp"
+  },
+  {
+   "id": "machoke",
+   "name": "Machoke",
+   "num": 67,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/machoke.webp"
+  },
+  {
+   "id": "machamp",
+   "name": "Machamp",
+   "num": 68,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/machamp.webp"
+  },
+  {
+   "id": "bellsprout",
+   "name": "Bellsprout",
+   "num": 69,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bellsprout.webp"
+  },
+  {
+   "id": "weepinbell",
+   "name": "Weepinbell",
+   "num": 70,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/weepinbell.webp"
+  },
+  {
+   "id": "victreebel",
+   "name": "Victreebel",
+   "num": 71,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/victreebel.webp"
+  },
+  {
+   "id": "tentacool",
+   "name": "Tentacool",
+   "num": 72,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tentacool.webp"
+  },
+  {
+   "id": "tentacruel",
+   "name": "Tentacruel",
+   "num": 73,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tentacruel.webp"
+  },
+  {
+   "id": "geodude",
+   "name": "Geodude",
+   "num": 74,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/geodude.webp"
+  },
+  {
+   "id": "graveler",
+   "name": "Graveler",
+   "num": 75,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/graveler.webp"
+  },
+  {
+   "id": "golem",
+   "name": "Golem",
+   "num": 76,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/golem.webp"
+  },
+  {
+   "id": "ponyta",
+   "name": "Ponyta",
+   "num": 77,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ponyta.webp"
+  },
+  {
+   "id": "rapidash",
+   "name": "Rapidash",
+   "num": 78,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rapidash.webp"
+  },
+  {
+   "id": "slowpoke",
+   "name": "Slowpoke",
+   "num": 79,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slowpoke.webp"
+  },
+  {
+   "id": "slowbro",
+   "name": "Slowbro",
+   "num": 80,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slowbro.webp"
+  },
+  {
+   "id": "magnemite",
+   "name": "Magnemite",
+   "num": 81,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magnemite.webp"
+  },
+  {
+   "id": "magneton",
+   "name": "Magneton",
+   "num": 82,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magneton.webp"
+  },
+  {
+   "id": "farfetchd",
+   "name": "Farfetch’d",
+   "num": 83,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/farfetchd.webp"
+  },
+  {
+   "id": "doduo",
+   "name": "Doduo",
+   "num": 84,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/doduo.webp"
+  },
+  {
+   "id": "dodrio",
+   "name": "Dodrio",
+   "num": 85,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dodrio.webp"
+  },
+  {
+   "id": "seel",
+   "name": "Seel",
+   "num": 86,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/seel.webp"
+  },
+  {
+   "id": "dewgong",
+   "name": "Dewgong",
+   "num": 87,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dewgong.webp"
+  },
+  {
+   "id": "grimer",
+   "name": "Grimer",
+   "num": 88,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grimer.webp"
+  },
+  {
+   "id": "muk",
+   "name": "Muk",
+   "num": 89,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/muk.webp"
+  },
+  {
+   "id": "shellder",
+   "name": "Shellder",
+   "num": 90,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shellder.webp"
+  },
+  {
+   "id": "cloyster",
+   "name": "Cloyster",
+   "num": 91,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cloyster.webp"
+  },
+  {
+   "id": "gastly",
+   "name": "Gastly",
+   "num": 92,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gastly.webp"
+  },
+  {
+   "id": "haunter",
+   "name": "Haunter",
+   "num": 93,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/haunter.webp"
+  },
+  {
+   "id": "gengar",
+   "name": "Gengar",
+   "num": 94,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gengar.webp"
+  },
+  {
+   "id": "onix",
+   "name": "Onix",
+   "num": 95,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/onix.webp"
+  },
+  {
+   "id": "drowzee",
+   "name": "Drowzee",
+   "num": 96,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drowzee.webp"
+  },
+  {
+   "id": "hypno",
+   "name": "Hypno",
+   "num": 97,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hypno.webp"
+  },
+  {
+   "id": "krabby",
+   "name": "Krabby",
+   "num": 98,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/krabby.webp"
+  },
+  {
+   "id": "kingler",
+   "name": "Kingler",
+   "num": 99,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kingler.webp"
+  },
+  {
+   "id": "voltorb",
+   "name": "Voltorb",
+   "num": 100,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/voltorb.webp"
+  },
+  {
+   "id": "electrode",
+   "name": "Electrode",
+   "num": 101,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/electrode.webp"
+  },
+  {
+   "id": "exeggcute",
+   "name": "Exeggcute",
+   "num": 102,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/exeggcute.webp"
+  },
+  {
+   "id": "exeggutor",
+   "name": "Exeggutor",
+   "num": 103,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/exeggutor.webp"
+  },
+  {
+   "id": "cubone",
+   "name": "Cubone",
+   "num": 104,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cubone.webp"
+  },
+  {
+   "id": "marowak",
+   "name": "Marowak",
+   "num": 105,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/marowak.webp"
+  },
+  {
+   "id": "hitmonlee",
+   "name": "Hitmonlee",
+   "num": 106,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hitmonlee.webp"
+  },
+  {
+   "id": "hitmonchan",
+   "name": "Hitmonchan",
+   "num": 107,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hitmonchan.webp"
+  },
+  {
+   "id": "lickitung",
+   "name": "Lickitung",
+   "num": 108,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lickitung.webp"
+  },
+  {
+   "id": "koffing",
+   "name": "Koffing",
+   "num": 109,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/koffing.webp"
+  },
+  {
+   "id": "weezing",
+   "name": "Weezing",
+   "num": 110,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/weezing.webp"
+  },
+  {
+   "id": "rhyhorn",
+   "name": "Rhyhorn",
+   "num": 111,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rhyhorn.webp"
+  },
+  {
+   "id": "rhydon",
+   "name": "Rhydon",
+   "num": 112,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rhydon.webp"
+  },
+  {
+   "id": "chansey",
+   "name": "Chansey",
+   "num": 113,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chansey.webp"
+  },
+  {
+   "id": "tangela",
+   "name": "Tangela",
+   "num": 114,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tangela.webp"
+  },
+  {
+   "id": "kangaskhan",
+   "name": "Kangaskhan",
+   "num": 115,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kangaskhan.webp"
+  },
+  {
+   "id": "horsea",
+   "name": "Horsea",
+   "num": 116,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/horsea.webp"
+  },
+  {
+   "id": "seadra",
+   "name": "Seadra",
+   "num": 117,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/seadra.webp"
+  },
+  {
+   "id": "goldeen",
+   "name": "Goldeen",
+   "num": 118,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/goldeen.webp"
+  },
+  {
+   "id": "seaking",
+   "name": "Seaking",
+   "num": 119,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/seaking.webp"
+  },
+  {
+   "id": "staryu",
+   "name": "Staryu",
+   "num": 120,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/staryu.webp"
+  },
+  {
+   "id": "starmie",
+   "name": "Starmie",
+   "num": 121,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/starmie.webp"
+  },
+  {
+   "id": "mr-mime",
+   "name": "Mr. Mime",
+   "num": 122,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mr-mime.webp"
+  },
+  {
+   "id": "scyther",
+   "name": "Scyther",
+   "num": 123,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scyther.webp"
+  },
+  {
+   "id": "jynx",
+   "name": "Jynx",
+   "num": 124,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jynx.webp"
+  },
+  {
+   "id": "electabuzz",
+   "name": "Electabuzz",
+   "num": 125,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/electabuzz.webp"
+  },
+  {
+   "id": "magmar",
+   "name": "Magmar",
+   "num": 126,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magmar.webp"
+  },
+  {
+   "id": "pinsir",
+   "name": "Pinsir",
+   "num": 127,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pinsir.webp"
+  },
+  {
+   "id": "tauros",
+   "name": "Tauros",
+   "num": 128,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tauros.webp"
+  },
+  {
+   "id": "magikarp",
+   "name": "Magikarp",
+   "num": 129,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magikarp.webp"
+  },
+  {
+   "id": "gyarados",
+   "name": "Gyarados",
+   "num": 130,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gyarados.webp"
+  },
+  {
+   "id": "lapras",
+   "name": "Lapras",
+   "num": 131,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lapras.webp"
+  },
+  {
+   "id": "ditto",
+   "name": "Ditto",
+   "num": 132,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ditto.webp"
+  },
+  {
+   "id": "eevee",
+   "name": "Eevee",
+   "num": 133,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/eevee.webp"
+  },
+  {
+   "id": "vaporeon",
+   "name": "Vaporeon",
+   "num": 134,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vaporeon.webp"
+  },
+  {
+   "id": "jolteon",
+   "name": "Jolteon",
+   "num": 135,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jolteon.webp"
+  },
+  {
+   "id": "flareon",
+   "name": "Flareon",
+   "num": 136,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flareon.webp"
+  },
+  {
+   "id": "porygon",
+   "name": "Porygon",
+   "num": 137,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/porygon.webp"
+  },
+  {
+   "id": "omanyte",
+   "name": "Omanyte",
+   "num": 138,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/omanyte.webp"
+  },
+  {
+   "id": "omastar",
+   "name": "Omastar",
+   "num": 139,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/omastar.webp"
+  },
+  {
+   "id": "kabuto",
+   "name": "Kabuto",
+   "num": 140,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kabuto.webp"
+  },
+  {
+   "id": "kabutops",
+   "name": "Kabutops",
+   "num": 141,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kabutops.webp"
+  },
+  {
+   "id": "aerodactyl",
+   "name": "Aerodactyl",
+   "num": 142,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aerodactyl.webp"
+  },
+  {
+   "id": "snorlax",
+   "name": "Snorlax",
+   "num": 143,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/snorlax.webp"
+  },
+  {
+   "id": "articuno",
+   "name": "Articuno",
+   "num": 144,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/articuno.webp"
+  },
+  {
+   "id": "zapdos",
+   "name": "Zapdos",
+   "num": 145,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zapdos.webp"
+  },
+  {
+   "id": "moltres",
+   "name": "Moltres",
+   "num": 146,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/moltres.webp"
+  },
+  {
+   "id": "dratini",
+   "name": "Dratini",
+   "num": 147,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dratini.webp"
+  },
+  {
+   "id": "dragonair",
+   "name": "Dragonair",
+   "num": 148,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dragonair.webp"
+  },
+  {
+   "id": "dragonite",
+   "name": "Dragonite",
+   "num": 149,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dragonite.webp"
+  },
+  {
+   "id": "mewtwo",
+   "name": "Mewtwo",
+   "num": 150,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mewtwo.webp"
+  },
+  {
+   "id": "mew",
+   "name": "Mew",
+   "num": 151,
+   "gen": 1,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mew.webp"
+  },
+  {
+   "id": "chikorita",
+   "name": "Chikorita",
+   "num": 152,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chikorita.webp"
+  },
+  {
+   "id": "bayleef",
+   "name": "Bayleef",
+   "num": 153,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bayleef.webp"
+  },
+  {
+   "id": "meganium",
+   "name": "Meganium",
+   "num": 154,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meganium.webp"
+  },
+  {
+   "id": "cyndaquil",
+   "name": "Cyndaquil",
+   "num": 155,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cyndaquil.webp"
+  },
+  {
+   "id": "quilava",
+   "name": "Quilava",
+   "num": 156,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/quilava.webp"
+  },
+  {
+   "id": "typhlosion",
+   "name": "Typhlosion",
+   "num": 157,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/typhlosion.webp"
+  },
+  {
+   "id": "totodile",
+   "name": "Totodile",
+   "num": 158,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/totodile.webp"
+  },
+  {
+   "id": "croconaw",
+   "name": "Croconaw",
+   "num": 159,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/croconaw.webp"
+  },
+  {
+   "id": "feraligatr",
+   "name": "Feraligatr",
+   "num": 160,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/feraligatr.webp"
+  },
+  {
+   "id": "sentret",
+   "name": "Sentret",
+   "num": 161,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sentret.webp"
+  },
+  {
+   "id": "furret",
+   "name": "Furret",
+   "num": 162,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/furret.webp"
+  },
+  {
+   "id": "hoothoot",
+   "name": "Hoothoot",
+   "num": 163,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hoothoot.webp"
+  },
+  {
+   "id": "noctowl",
+   "name": "Noctowl",
+   "num": 164,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/noctowl.webp"
+  },
+  {
+   "id": "ledyba",
+   "name": "Ledyba",
+   "num": 165,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ledyba.webp"
+  },
+  {
+   "id": "ledian",
+   "name": "Ledian",
+   "num": 166,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ledian.webp"
+  },
+  {
+   "id": "spinarak",
+   "name": "Spinarak",
+   "num": 167,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spinarak.webp"
+  },
+  {
+   "id": "ariados",
+   "name": "Ariados",
+   "num": 168,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ariados.webp"
+  },
+  {
+   "id": "crobat",
+   "name": "Crobat",
+   "num": 169,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/crobat.webp"
+  },
+  {
+   "id": "chinchou",
+   "name": "Chinchou",
+   "num": 170,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chinchou.webp"
+  },
+  {
+   "id": "lanturn",
+   "name": "Lanturn",
+   "num": 171,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lanturn.webp"
+  },
+  {
+   "id": "pichu",
+   "name": "Pichu",
+   "num": 172,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pichu.webp"
+  },
+  {
+   "id": "cleffa",
+   "name": "Cleffa",
+   "num": 173,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cleffa.webp"
+  },
+  {
+   "id": "igglybuff",
+   "name": "Igglybuff",
+   "num": 174,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/igglybuff.webp"
+  },
+  {
+   "id": "togepi",
+   "name": "Togepi",
+   "num": 175,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/togepi.webp"
+  },
+  {
+   "id": "togetic",
+   "name": "Togetic",
+   "num": 176,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/togetic.webp"
+  },
+  {
+   "id": "natu",
+   "name": "Natu",
+   "num": 177,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/natu.webp"
+  },
+  {
+   "id": "xatu",
+   "name": "Xatu",
+   "num": 178,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/xatu.webp"
+  },
+  {
+   "id": "mareep",
+   "name": "Mareep",
+   "num": 179,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mareep.webp"
+  },
+  {
+   "id": "flaaffy",
+   "name": "Flaaffy",
+   "num": 180,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flaaffy.webp"
+  },
+  {
+   "id": "ampharos",
+   "name": "Ampharos",
+   "num": 181,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ampharos.webp"
+  },
+  {
+   "id": "bellossom",
+   "name": "Bellossom",
+   "num": 182,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bellossom.webp"
+  },
+  {
+   "id": "marill",
+   "name": "Marill",
+   "num": 183,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/marill.webp"
+  },
+  {
+   "id": "azumarill",
+   "name": "Azumarill",
+   "num": 184,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/azumarill.webp"
+  },
+  {
+   "id": "sudowoodo",
+   "name": "Sudowoodo",
+   "num": 185,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sudowoodo.webp"
+  },
+  {
+   "id": "politoed",
+   "name": "Politoed",
+   "num": 186,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/politoed.webp"
+  },
+  {
+   "id": "hoppip",
+   "name": "Hoppip",
+   "num": 187,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hoppip.webp"
+  },
+  {
+   "id": "skiploom",
+   "name": "Skiploom",
+   "num": 188,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skiploom.webp"
+  },
+  {
+   "id": "jumpluff",
+   "name": "Jumpluff",
+   "num": 189,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jumpluff.webp"
+  },
+  {
+   "id": "aipom",
+   "name": "Aipom",
+   "num": 190,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aipom.webp"
+  },
+  {
+   "id": "sunkern",
+   "name": "Sunkern",
+   "num": 191,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sunkern.webp"
+  },
+  {
+   "id": "sunflora",
+   "name": "Sunflora",
+   "num": 192,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sunflora.webp"
+  },
+  {
+   "id": "yanma",
+   "name": "Yanma",
+   "num": 193,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/yanma.webp"
+  },
+  {
+   "id": "wooper",
+   "name": "Wooper",
+   "num": 194,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wooper.webp"
+  },
+  {
+   "id": "quagsire",
+   "name": "Quagsire",
+   "num": 195,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/quagsire.webp"
+  },
+  {
+   "id": "espeon",
+   "name": "Espeon",
+   "num": 196,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/espeon.webp"
+  },
+  {
+   "id": "umbreon",
+   "name": "Umbreon",
+   "num": 197,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/umbreon.webp"
+  },
+  {
+   "id": "murkrow",
+   "name": "Murkrow",
+   "num": 198,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/murkrow.webp"
+  },
+  {
+   "id": "slowking",
+   "name": "Slowking",
+   "num": 199,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slowking.webp"
+  },
+  {
+   "id": "misdreavus",
+   "name": "Misdreavus",
+   "num": 200,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/misdreavus.webp"
+  },
+  {
+   "id": "unown",
+   "name": "Unown",
+   "num": 201,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/unown.webp"
+  },
+  {
+   "id": "wobbuffet",
+   "name": "Wobbuffet",
+   "num": 202,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wobbuffet.webp"
+  },
+  {
+   "id": "girafarig",
+   "name": "Girafarig",
+   "num": 203,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/girafarig.webp"
+  },
+  {
+   "id": "pineco",
+   "name": "Pineco",
+   "num": 204,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pineco.webp"
+  },
+  {
+   "id": "forretress",
+   "name": "Forretress",
+   "num": 205,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/forretress.webp"
+  },
+  {
+   "id": "dunsparce",
+   "name": "Dunsparce",
+   "num": 206,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dunsparce.webp"
+  },
+  {
+   "id": "gligar",
+   "name": "Gligar",
+   "num": 207,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gligar.webp"
+  },
+  {
+   "id": "steelix",
+   "name": "Steelix",
+   "num": 208,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/steelix.webp"
+  },
+  {
+   "id": "snubbull",
+   "name": "Snubbull",
+   "num": 209,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/snubbull.webp"
+  },
+  {
+   "id": "granbull",
+   "name": "Granbull",
+   "num": 210,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/granbull.webp"
+  },
+  {
+   "id": "qwilfish",
+   "name": "Qwilfish",
+   "num": 211,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/qwilfish.webp"
+  },
+  {
+   "id": "scizor",
+   "name": "Scizor",
+   "num": 212,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scizor.webp"
+  },
+  {
+   "id": "shuckle",
+   "name": "Shuckle",
+   "num": 213,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shuckle.webp"
+  },
+  {
+   "id": "heracross",
+   "name": "Heracross",
+   "num": 214,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/heracross.webp"
+  },
+  {
+   "id": "sneasel",
+   "name": "Sneasel",
+   "num": 215,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sneasel.webp"
+  },
+  {
+   "id": "teddiursa",
+   "name": "Teddiursa",
+   "num": 216,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/teddiursa.webp"
+  },
+  {
+   "id": "ursaring",
+   "name": "Ursaring",
+   "num": 217,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ursaring.webp"
+  },
+  {
+   "id": "slugma",
+   "name": "Slugma",
+   "num": 218,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slugma.webp"
+  },
+  {
+   "id": "magcargo",
+   "name": "Magcargo",
+   "num": 219,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magcargo.webp"
+  },
+  {
+   "id": "swinub",
+   "name": "Swinub",
+   "num": 220,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swinub.webp"
+  },
+  {
+   "id": "piloswine",
+   "name": "Piloswine",
+   "num": 221,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/piloswine.webp"
+  },
+  {
+   "id": "corsola",
+   "name": "Corsola",
+   "num": 222,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/corsola.webp"
+  },
+  {
+   "id": "remoraid",
+   "name": "Remoraid",
+   "num": 223,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/remoraid.webp"
+  },
+  {
+   "id": "octillery",
+   "name": "Octillery",
+   "num": 224,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/octillery.webp"
+  },
+  {
+   "id": "delibird",
+   "name": "Delibird",
+   "num": 225,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/delibird.webp"
+  },
+  {
+   "id": "mantine",
+   "name": "Mantine",
+   "num": 226,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mantine.webp"
+  },
+  {
+   "id": "skarmory",
+   "name": "Skarmory",
+   "num": 227,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skarmory.webp"
+  },
+  {
+   "id": "houndour",
+   "name": "Houndour",
+   "num": 228,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/houndour.webp"
+  },
+  {
+   "id": "houndoom",
+   "name": "Houndoom",
+   "num": 229,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/houndoom.webp"
+  },
+  {
+   "id": "kingdra",
+   "name": "Kingdra",
+   "num": 230,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kingdra.webp"
+  },
+  {
+   "id": "phanpy",
+   "name": "Phanpy",
+   "num": 231,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/phanpy.webp"
+  },
+  {
+   "id": "donphan",
+   "name": "Donphan",
+   "num": 232,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/donphan.webp"
+  },
+  {
+   "id": "porygon2",
+   "name": "Porygon2",
+   "num": 233,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/porygon2.webp"
+  },
+  {
+   "id": "stantler",
+   "name": "Stantler",
+   "num": 234,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stantler.webp"
+  },
+  {
+   "id": "smeargle",
+   "name": "Smeargle",
+   "num": 235,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/smeargle.webp"
+  },
+  {
+   "id": "tyrogue",
+   "name": "Tyrogue",
+   "num": 236,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tyrogue.webp"
+  },
+  {
+   "id": "hitmontop",
+   "name": "Hitmontop",
+   "num": 237,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hitmontop.webp"
+  },
+  {
+   "id": "smoochum",
+   "name": "Smoochum",
+   "num": 238,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/smoochum.webp"
+  },
+  {
+   "id": "elekid",
+   "name": "Elekid",
+   "num": 239,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/elekid.webp"
+  },
+  {
+   "id": "magby",
+   "name": "Magby",
+   "num": 240,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magby.webp"
+  },
+  {
+   "id": "miltank",
+   "name": "Miltank",
+   "num": 241,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/miltank.webp"
+  },
+  {
+   "id": "blissey",
+   "name": "Blissey",
+   "num": 242,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/blissey.webp"
+  },
+  {
+   "id": "raikou",
+   "name": "Raikou",
+   "num": 243,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/raikou.webp"
+  },
+  {
+   "id": "entei",
+   "name": "Entei",
+   "num": 244,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/entei.webp"
+  },
+  {
+   "id": "suicune",
+   "name": "Suicune",
+   "num": 245,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/suicune.webp"
+  },
+  {
+   "id": "larvitar",
+   "name": "Larvitar",
+   "num": 246,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/larvitar.webp"
+  },
+  {
+   "id": "pupitar",
+   "name": "Pupitar",
+   "num": 247,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pupitar.webp"
+  },
+  {
+   "id": "tyranitar",
+   "name": "Tyranitar",
+   "num": 248,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tyranitar.webp"
+  },
+  {
+   "id": "lugia",
+   "name": "Lugia",
+   "num": 249,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lugia.webp"
+  },
+  {
+   "id": "ho-oh",
+   "name": "Ho-Oh",
+   "num": 250,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ho-oh.webp"
+  },
+  {
+   "id": "celebi",
+   "name": "Celebi",
+   "num": 251,
+   "gen": 2,
+   "icon": "assets/icons/pokemon-vgc/pokemon/celebi.webp"
+  },
+  {
+   "id": "treecko",
+   "name": "Treecko",
+   "num": 252,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/treecko.webp"
+  },
+  {
+   "id": "grovyle",
+   "name": "Grovyle",
+   "num": 253,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grovyle.webp"
+  },
+  {
+   "id": "sceptile",
+   "name": "Sceptile",
+   "num": 254,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sceptile.webp"
+  },
+  {
+   "id": "torchic",
+   "name": "Torchic",
+   "num": 255,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/torchic.webp"
+  },
+  {
+   "id": "combusken",
+   "name": "Combusken",
+   "num": 256,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/combusken.webp"
+  },
+  {
+   "id": "blaziken",
+   "name": "Blaziken",
+   "num": 257,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/blaziken.webp"
+  },
+  {
+   "id": "mudkip",
+   "name": "Mudkip",
+   "num": 258,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mudkip.webp"
+  },
+  {
+   "id": "marshtomp",
+   "name": "Marshtomp",
+   "num": 259,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/marshtomp.webp"
+  },
+  {
+   "id": "swampert",
+   "name": "Swampert",
+   "num": 260,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swampert.webp"
+  },
+  {
+   "id": "poochyena",
+   "name": "Poochyena",
+   "num": 261,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/poochyena.webp"
+  },
+  {
+   "id": "mightyena",
+   "name": "Mightyena",
+   "num": 262,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mightyena.webp"
+  },
+  {
+   "id": "zigzagoon",
+   "name": "Zigzagoon",
+   "num": 263,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zigzagoon.webp"
+  },
+  {
+   "id": "linoone",
+   "name": "Linoone",
+   "num": 264,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/linoone.webp"
+  },
+  {
+   "id": "wurmple",
+   "name": "Wurmple",
+   "num": 265,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wurmple.webp"
+  },
+  {
+   "id": "silcoon",
+   "name": "Silcoon",
+   "num": 266,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/silcoon.webp"
+  },
+  {
+   "id": "beautifly",
+   "name": "Beautifly",
+   "num": 267,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/beautifly.webp"
+  },
+  {
+   "id": "cascoon",
+   "name": "Cascoon",
+   "num": 268,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cascoon.webp"
+  },
+  {
+   "id": "dustox",
+   "name": "Dustox",
+   "num": 269,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dustox.webp"
+  },
+  {
+   "id": "lotad",
+   "name": "Lotad",
+   "num": 270,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lotad.webp"
+  },
+  {
+   "id": "lombre",
+   "name": "Lombre",
+   "num": 271,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lombre.webp"
+  },
+  {
+   "id": "ludicolo",
+   "name": "Ludicolo",
+   "num": 272,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ludicolo.webp"
+  },
+  {
+   "id": "seedot",
+   "name": "Seedot",
+   "num": 273,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/seedot.webp"
+  },
+  {
+   "id": "nuzleaf",
+   "name": "Nuzleaf",
+   "num": 274,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nuzleaf.webp"
+  },
+  {
+   "id": "shiftry",
+   "name": "Shiftry",
+   "num": 275,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shiftry.webp"
+  },
+  {
+   "id": "taillow",
+   "name": "Taillow",
+   "num": 276,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/taillow.webp"
+  },
+  {
+   "id": "swellow",
+   "name": "Swellow",
+   "num": 277,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swellow.webp"
+  },
+  {
+   "id": "wingull",
+   "name": "Wingull",
+   "num": 278,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wingull.webp"
+  },
+  {
+   "id": "pelipper",
+   "name": "Pelipper",
+   "num": 279,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pelipper.webp"
+  },
+  {
+   "id": "ralts",
+   "name": "Ralts",
+   "num": 280,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ralts.webp"
+  },
+  {
+   "id": "kirlia",
+   "name": "Kirlia",
+   "num": 281,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kirlia.webp"
+  },
+  {
+   "id": "gardevoir",
+   "name": "Gardevoir",
+   "num": 282,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gardevoir.webp"
+  },
+  {
+   "id": "surskit",
+   "name": "Surskit",
+   "num": 283,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/surskit.webp"
+  },
+  {
+   "id": "masquerain",
+   "name": "Masquerain",
+   "num": 284,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/masquerain.webp"
+  },
+  {
+   "id": "shroomish",
+   "name": "Shroomish",
+   "num": 285,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shroomish.webp"
+  },
+  {
+   "id": "breloom",
+   "name": "Breloom",
+   "num": 286,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/breloom.webp"
+  },
+  {
+   "id": "slakoth",
+   "name": "Slakoth",
+   "num": 287,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slakoth.webp"
+  },
+  {
+   "id": "vigoroth",
+   "name": "Vigoroth",
+   "num": 288,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vigoroth.webp"
+  },
+  {
+   "id": "slaking",
+   "name": "Slaking",
+   "num": 289,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slaking.webp"
+  },
+  {
+   "id": "nincada",
+   "name": "Nincada",
+   "num": 290,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nincada.webp"
+  },
+  {
+   "id": "ninjask",
+   "name": "Ninjask",
+   "num": 291,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ninjask.webp"
+  },
+  {
+   "id": "shedinja",
+   "name": "Shedinja",
+   "num": 292,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shedinja.webp"
+  },
+  {
+   "id": "whismur",
+   "name": "Whismur",
+   "num": 293,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/whismur.webp"
+  },
+  {
+   "id": "loudred",
+   "name": "Loudred",
+   "num": 294,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/loudred.webp"
+  },
+  {
+   "id": "exploud",
+   "name": "Exploud",
+   "num": 295,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/exploud.webp"
+  },
+  {
+   "id": "makuhita",
+   "name": "Makuhita",
+   "num": 296,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/makuhita.webp"
+  },
+  {
+   "id": "hariyama",
+   "name": "Hariyama",
+   "num": 297,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hariyama.webp"
+  },
+  {
+   "id": "azurill",
+   "name": "Azurill",
+   "num": 298,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/azurill.webp"
+  },
+  {
+   "id": "nosepass",
+   "name": "Nosepass",
+   "num": 299,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nosepass.webp"
+  },
+  {
+   "id": "skitty",
+   "name": "Skitty",
+   "num": 300,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skitty.webp"
+  },
+  {
+   "id": "delcatty",
+   "name": "Delcatty",
+   "num": 301,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/delcatty.webp"
+  },
+  {
+   "id": "sableye",
+   "name": "Sableye",
+   "num": 302,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sableye.webp"
+  },
+  {
+   "id": "mawile",
+   "name": "Mawile",
+   "num": 303,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mawile.webp"
+  },
+  {
+   "id": "aron",
+   "name": "Aron",
+   "num": 304,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aron.webp"
+  },
+  {
+   "id": "lairon",
+   "name": "Lairon",
+   "num": 305,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lairon.webp"
+  },
+  {
+   "id": "aggron",
+   "name": "Aggron",
+   "num": 306,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aggron.webp"
+  },
+  {
+   "id": "meditite",
+   "name": "Meditite",
+   "num": 307,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meditite.webp"
+  },
+  {
+   "id": "medicham",
+   "name": "Medicham",
+   "num": 308,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/medicham.webp"
+  },
+  {
+   "id": "electrike",
+   "name": "Electrike",
+   "num": 309,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/electrike.webp"
+  },
+  {
+   "id": "manectric",
+   "name": "Manectric",
+   "num": 310,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/manectric.webp"
+  },
+  {
+   "id": "plusle",
+   "name": "Plusle",
+   "num": 311,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/plusle.webp"
+  },
+  {
+   "id": "minun",
+   "name": "Minun",
+   "num": 312,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/minun.webp"
+  },
+  {
+   "id": "volbeat",
+   "name": "Volbeat",
+   "num": 313,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/volbeat.webp"
+  },
+  {
+   "id": "illumise",
+   "name": "Illumise",
+   "num": 314,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/illumise.webp"
+  },
+  {
+   "id": "roselia",
+   "name": "Roselia",
+   "num": 315,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/roselia.webp"
+  },
+  {
+   "id": "gulpin",
+   "name": "Gulpin",
+   "num": 316,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gulpin.webp"
+  },
+  {
+   "id": "swalot",
+   "name": "Swalot",
+   "num": 317,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swalot.webp"
+  },
+  {
+   "id": "carvanha",
+   "name": "Carvanha",
+   "num": 318,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/carvanha.webp"
+  },
+  {
+   "id": "sharpedo",
+   "name": "Sharpedo",
+   "num": 319,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sharpedo.webp"
+  },
+  {
+   "id": "wailmer",
+   "name": "Wailmer",
+   "num": 320,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wailmer.webp"
+  },
+  {
+   "id": "wailord",
+   "name": "Wailord",
+   "num": 321,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wailord.webp"
+  },
+  {
+   "id": "numel",
+   "name": "Numel",
+   "num": 322,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/numel.webp"
+  },
+  {
+   "id": "camerupt",
+   "name": "Camerupt",
+   "num": 323,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/camerupt.webp"
+  },
+  {
+   "id": "torkoal",
+   "name": "Torkoal",
+   "num": 324,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/torkoal.webp"
+  },
+  {
+   "id": "spoink",
+   "name": "Spoink",
+   "num": 325,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spoink.webp"
+  },
+  {
+   "id": "grumpig",
+   "name": "Grumpig",
+   "num": 326,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grumpig.webp"
+  },
+  {
+   "id": "spinda",
+   "name": "Spinda",
+   "num": 327,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spinda.webp"
+  },
+  {
+   "id": "trapinch",
+   "name": "Trapinch",
+   "num": 328,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/trapinch.webp"
+  },
+  {
+   "id": "vibrava",
+   "name": "Vibrava",
+   "num": 329,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vibrava.webp"
+  },
+  {
+   "id": "flygon",
+   "name": "Flygon",
+   "num": 330,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flygon.webp"
+  },
+  {
+   "id": "cacnea",
+   "name": "Cacnea",
+   "num": 331,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cacnea.webp"
+  },
+  {
+   "id": "cacturne",
+   "name": "Cacturne",
+   "num": 332,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cacturne.webp"
+  },
+  {
+   "id": "swablu",
+   "name": "Swablu",
+   "num": 333,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swablu.webp"
+  },
+  {
+   "id": "altaria",
+   "name": "Altaria",
+   "num": 334,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/altaria.webp"
+  },
+  {
+   "id": "zangoose",
+   "name": "Zangoose",
+   "num": 335,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zangoose.webp"
+  },
+  {
+   "id": "seviper",
+   "name": "Seviper",
+   "num": 336,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/seviper.webp"
+  },
+  {
+   "id": "lunatone",
+   "name": "Lunatone",
+   "num": 337,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lunatone.webp"
+  },
+  {
+   "id": "solrock",
+   "name": "Solrock",
+   "num": 338,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/solrock.webp"
+  },
+  {
+   "id": "barboach",
+   "name": "Barboach",
+   "num": 339,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/barboach.webp"
+  },
+  {
+   "id": "whiscash",
+   "name": "Whiscash",
+   "num": 340,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/whiscash.webp"
+  },
+  {
+   "id": "corphish",
+   "name": "Corphish",
+   "num": 341,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/corphish.webp"
+  },
+  {
+   "id": "crawdaunt",
+   "name": "Crawdaunt",
+   "num": 342,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/crawdaunt.webp"
+  },
+  {
+   "id": "baltoy",
+   "name": "Baltoy",
+   "num": 343,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/baltoy.webp"
+  },
+  {
+   "id": "claydol",
+   "name": "Claydol",
+   "num": 344,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/claydol.webp"
+  },
+  {
+   "id": "lileep",
+   "name": "Lileep",
+   "num": 345,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lileep.webp"
+  },
+  {
+   "id": "cradily",
+   "name": "Cradily",
+   "num": 346,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cradily.webp"
+  },
+  {
+   "id": "anorith",
+   "name": "Anorith",
+   "num": 347,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/anorith.webp"
+  },
+  {
+   "id": "armaldo",
+   "name": "Armaldo",
+   "num": 348,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/armaldo.webp"
+  },
+  {
+   "id": "feebas",
+   "name": "Feebas",
+   "num": 349,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/feebas.webp"
+  },
+  {
+   "id": "milotic",
+   "name": "Milotic",
+   "num": 350,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/milotic.webp"
+  },
+  {
+   "id": "castform",
+   "name": "Castform",
+   "num": 351,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/castform.webp"
+  },
+  {
+   "id": "kecleon",
+   "name": "Kecleon",
+   "num": 352,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kecleon.webp"
+  },
+  {
+   "id": "shuppet",
+   "name": "Shuppet",
+   "num": 353,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shuppet.webp"
+  },
+  {
+   "id": "banette",
+   "name": "Banette",
+   "num": 354,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/banette.webp"
+  },
+  {
+   "id": "duskull",
+   "name": "Duskull",
+   "num": 355,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/duskull.webp"
+  },
+  {
+   "id": "dusclops",
+   "name": "Dusclops",
+   "num": 356,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dusclops.webp"
+  },
+  {
+   "id": "tropius",
+   "name": "Tropius",
+   "num": 357,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tropius.webp"
+  },
+  {
+   "id": "chimecho",
+   "name": "Chimecho",
+   "num": 358,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chimecho.webp"
+  },
+  {
+   "id": "absol",
+   "name": "Absol",
+   "num": 359,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/absol.webp"
+  },
+  {
+   "id": "wynaut",
+   "name": "Wynaut",
+   "num": 360,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wynaut.webp"
+  },
+  {
+   "id": "snorunt",
+   "name": "Snorunt",
+   "num": 361,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/snorunt.webp"
+  },
+  {
+   "id": "glalie",
+   "name": "Glalie",
+   "num": 362,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/glalie.webp"
+  },
+  {
+   "id": "spheal",
+   "name": "Spheal",
+   "num": 363,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spheal.webp"
+  },
+  {
+   "id": "sealeo",
+   "name": "Sealeo",
+   "num": 364,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sealeo.webp"
+  },
+  {
+   "id": "walrein",
+   "name": "Walrein",
+   "num": 365,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/walrein.webp"
+  },
+  {
+   "id": "clamperl",
+   "name": "Clamperl",
+   "num": 366,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clamperl.webp"
+  },
+  {
+   "id": "huntail",
+   "name": "Huntail",
+   "num": 367,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/huntail.webp"
+  },
+  {
+   "id": "gorebyss",
+   "name": "Gorebyss",
+   "num": 368,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gorebyss.webp"
+  },
+  {
+   "id": "relicanth",
+   "name": "Relicanth",
+   "num": 369,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/relicanth.webp"
+  },
+  {
+   "id": "luvdisc",
+   "name": "Luvdisc",
+   "num": 370,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/luvdisc.webp"
+  },
+  {
+   "id": "bagon",
+   "name": "Bagon",
+   "num": 371,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bagon.webp"
+  },
+  {
+   "id": "shelgon",
+   "name": "Shelgon",
+   "num": 372,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shelgon.webp"
+  },
+  {
+   "id": "salamence",
+   "name": "Salamence",
+   "num": 373,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/salamence.webp"
+  },
+  {
+   "id": "beldum",
+   "name": "Beldum",
+   "num": 374,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/beldum.webp"
+  },
+  {
+   "id": "metang",
+   "name": "Metang",
+   "num": 375,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/metang.webp"
+  },
+  {
+   "id": "metagross",
+   "name": "Metagross",
+   "num": 376,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/metagross.webp"
+  },
+  {
+   "id": "regirock",
+   "name": "Regirock",
+   "num": 377,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/regirock.webp"
+  },
+  {
+   "id": "regice",
+   "name": "Regice",
+   "num": 378,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/regice.webp"
+  },
+  {
+   "id": "registeel",
+   "name": "Registeel",
+   "num": 379,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/registeel.webp"
+  },
+  {
+   "id": "latias",
+   "name": "Latias",
+   "num": 380,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/latias.webp"
+  },
+  {
+   "id": "latios",
+   "name": "Latios",
+   "num": 381,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/latios.webp"
+  },
+  {
+   "id": "kyogre",
+   "name": "Kyogre",
+   "num": 382,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kyogre.webp"
+  },
+  {
+   "id": "groudon",
+   "name": "Groudon",
+   "num": 383,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/groudon.webp"
+  },
+  {
+   "id": "rayquaza",
+   "name": "Rayquaza",
+   "num": 384,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rayquaza.webp"
+  },
+  {
+   "id": "jirachi",
+   "name": "Jirachi",
+   "num": 385,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jirachi.webp"
+  },
+  {
+   "id": "deoxys",
+   "name": "Deoxys",
+   "num": 386,
+   "gen": 3,
+   "icon": "assets/icons/pokemon-vgc/pokemon/deoxys.webp"
+  },
+  {
+   "id": "turtwig",
+   "name": "Turtwig",
+   "num": 387,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/turtwig.webp"
+  },
+  {
+   "id": "grotle",
+   "name": "Grotle",
+   "num": 388,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grotle.webp"
+  },
+  {
+   "id": "torterra",
+   "name": "Torterra",
+   "num": 389,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/torterra.webp"
+  },
+  {
+   "id": "chimchar",
+   "name": "Chimchar",
+   "num": 390,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chimchar.webp"
+  },
+  {
+   "id": "monferno",
+   "name": "Monferno",
+   "num": 391,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/monferno.webp"
+  },
+  {
+   "id": "infernape",
+   "name": "Infernape",
+   "num": 392,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/infernape.webp"
+  },
+  {
+   "id": "piplup",
+   "name": "Piplup",
+   "num": 393,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/piplup.webp"
+  },
+  {
+   "id": "prinplup",
+   "name": "Prinplup",
+   "num": 394,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/prinplup.webp"
+  },
+  {
+   "id": "empoleon",
+   "name": "Empoleon",
+   "num": 395,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/empoleon.webp"
+  },
+  {
+   "id": "starly",
+   "name": "Starly",
+   "num": 396,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/starly.webp"
+  },
+  {
+   "id": "staravia",
+   "name": "Staravia",
+   "num": 397,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/staravia.webp"
+  },
+  {
+   "id": "staraptor",
+   "name": "Staraptor",
+   "num": 398,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/staraptor.webp"
+  },
+  {
+   "id": "bidoof",
+   "name": "Bidoof",
+   "num": 399,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bidoof.webp"
+  },
+  {
+   "id": "bibarel",
+   "name": "Bibarel",
+   "num": 400,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bibarel.webp"
+  },
+  {
+   "id": "kricketot",
+   "name": "Kricketot",
+   "num": 401,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kricketot.webp"
+  },
+  {
+   "id": "kricketune",
+   "name": "Kricketune",
+   "num": 402,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kricketune.webp"
+  },
+  {
+   "id": "shinx",
+   "name": "Shinx",
+   "num": 403,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shinx.webp"
+  },
+  {
+   "id": "luxio",
+   "name": "Luxio",
+   "num": 404,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/luxio.webp"
+  },
+  {
+   "id": "luxray",
+   "name": "Luxray",
+   "num": 405,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/luxray.webp"
+  },
+  {
+   "id": "budew",
+   "name": "Budew",
+   "num": 406,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/budew.webp"
+  },
+  {
+   "id": "roserade",
+   "name": "Roserade",
+   "num": 407,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/roserade.webp"
+  },
+  {
+   "id": "cranidos",
+   "name": "Cranidos",
+   "num": 408,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cranidos.webp"
+  },
+  {
+   "id": "rampardos",
+   "name": "Rampardos",
+   "num": 409,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rampardos.webp"
+  },
+  {
+   "id": "shieldon",
+   "name": "Shieldon",
+   "num": 410,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shieldon.webp"
+  },
+  {
+   "id": "bastiodon",
+   "name": "Bastiodon",
+   "num": 411,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bastiodon.webp"
+  },
+  {
+   "id": "burmy",
+   "name": "Burmy",
+   "num": 412,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/burmy.webp"
+  },
+  {
+   "id": "wormadam",
+   "name": "Wormadam",
+   "num": 413,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wormadam.webp"
+  },
+  {
+   "id": "mothim",
+   "name": "Mothim",
+   "num": 414,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mothim.webp"
+  },
+  {
+   "id": "combee",
+   "name": "Combee",
+   "num": 415,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/combee.webp"
+  },
+  {
+   "id": "vespiquen",
+   "name": "Vespiquen",
+   "num": 416,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vespiquen.webp"
+  },
+  {
+   "id": "pachirisu",
+   "name": "Pachirisu",
+   "num": 417,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pachirisu.webp"
+  },
+  {
+   "id": "buizel",
+   "name": "Buizel",
+   "num": 418,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/buizel.webp"
+  },
+  {
+   "id": "floatzel",
+   "name": "Floatzel",
+   "num": 419,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/floatzel.webp"
+  },
+  {
+   "id": "cherubi",
+   "name": "Cherubi",
+   "num": 420,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cherubi.webp"
+  },
+  {
+   "id": "cherrim",
+   "name": "Cherrim",
+   "num": 421,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cherrim.webp"
+  },
+  {
+   "id": "shellos",
+   "name": "Shellos",
+   "num": 422,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shellos.webp"
+  },
+  {
+   "id": "gastrodon",
+   "name": "Gastrodon",
+   "num": 423,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gastrodon.webp"
+  },
+  {
+   "id": "ambipom",
+   "name": "Ambipom",
+   "num": 424,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ambipom.webp"
+  },
+  {
+   "id": "drifloon",
+   "name": "Drifloon",
+   "num": 425,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drifloon.webp"
+  },
+  {
+   "id": "drifblim",
+   "name": "Drifblim",
+   "num": 426,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drifblim.webp"
+  },
+  {
+   "id": "buneary",
+   "name": "Buneary",
+   "num": 427,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/buneary.webp"
+  },
+  {
+   "id": "lopunny",
+   "name": "Lopunny",
+   "num": 428,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lopunny.webp"
+  },
+  {
+   "id": "mismagius",
+   "name": "Mismagius",
+   "num": 429,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mismagius.webp"
+  },
+  {
+   "id": "honchkrow",
+   "name": "Honchkrow",
+   "num": 430,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/honchkrow.webp"
+  },
+  {
+   "id": "glameow",
+   "name": "Glameow",
+   "num": 431,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/glameow.webp"
+  },
+  {
+   "id": "purugly",
+   "name": "Purugly",
+   "num": 432,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/purugly.webp"
+  },
+  {
+   "id": "chingling",
+   "name": "Chingling",
+   "num": 433,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chingling.webp"
+  },
+  {
+   "id": "stunky",
+   "name": "Stunky",
+   "num": 434,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stunky.webp"
+  },
+  {
+   "id": "skuntank",
+   "name": "Skuntank",
+   "num": 435,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skuntank.webp"
+  },
+  {
+   "id": "bronzor",
+   "name": "Bronzor",
+   "num": 436,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bronzor.webp"
+  },
+  {
+   "id": "bronzong",
+   "name": "Bronzong",
+   "num": 437,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bronzong.webp"
+  },
+  {
+   "id": "bonsly",
+   "name": "Bonsly",
+   "num": 438,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bonsly.webp"
+  },
+  {
+   "id": "mime-jr",
+   "name": "Mime Jr.",
+   "num": 439,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mime-jr.webp"
+  },
+  {
+   "id": "happiny",
+   "name": "Happiny",
+   "num": 440,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/happiny.webp"
+  },
+  {
+   "id": "chatot",
+   "name": "Chatot",
+   "num": 441,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chatot.webp"
+  },
+  {
+   "id": "spiritomb",
+   "name": "Spiritomb",
+   "num": 442,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spiritomb.webp"
+  },
+  {
+   "id": "gible",
+   "name": "Gible",
+   "num": 443,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gible.webp"
+  },
+  {
+   "id": "gabite",
+   "name": "Gabite",
+   "num": 444,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gabite.webp"
+  },
+  {
+   "id": "garchomp",
+   "name": "Garchomp",
+   "num": 445,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/garchomp.webp"
+  },
+  {
+   "id": "munchlax",
+   "name": "Munchlax",
+   "num": 446,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/munchlax.webp"
+  },
+  {
+   "id": "riolu",
+   "name": "Riolu",
+   "num": 447,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/riolu.webp"
+  },
+  {
+   "id": "lucario",
+   "name": "Lucario",
+   "num": 448,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lucario.webp"
+  },
+  {
+   "id": "hippopotas",
+   "name": "Hippopotas",
+   "num": 449,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hippopotas.webp"
+  },
+  {
+   "id": "hippowdon",
+   "name": "Hippowdon",
+   "num": 450,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hippowdon.webp"
+  },
+  {
+   "id": "skorupi",
+   "name": "Skorupi",
+   "num": 451,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skorupi.webp"
+  },
+  {
+   "id": "drapion",
+   "name": "Drapion",
+   "num": 452,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drapion.webp"
+  },
+  {
+   "id": "croagunk",
+   "name": "Croagunk",
+   "num": 453,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/croagunk.webp"
+  },
+  {
+   "id": "toxicroak",
+   "name": "Toxicroak",
+   "num": 454,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toxicroak.webp"
+  },
+  {
+   "id": "carnivine",
+   "name": "Carnivine",
+   "num": 455,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/carnivine.webp"
+  },
+  {
+   "id": "finneon",
+   "name": "Finneon",
+   "num": 456,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/finneon.webp"
+  },
+  {
+   "id": "lumineon",
+   "name": "Lumineon",
+   "num": 457,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lumineon.webp"
+  },
+  {
+   "id": "mantyke",
+   "name": "Mantyke",
+   "num": 458,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mantyke.webp"
+  },
+  {
+   "id": "snover",
+   "name": "Snover",
+   "num": 459,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/snover.webp"
+  },
+  {
+   "id": "abomasnow",
+   "name": "Abomasnow",
+   "num": 460,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/abomasnow.webp"
+  },
+  {
+   "id": "weavile",
+   "name": "Weavile",
+   "num": 461,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/weavile.webp"
+  },
+  {
+   "id": "magnezone",
+   "name": "Magnezone",
+   "num": 462,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magnezone.webp"
+  },
+  {
+   "id": "lickilicky",
+   "name": "Lickilicky",
+   "num": 463,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lickilicky.webp"
+  },
+  {
+   "id": "rhyperior",
+   "name": "Rhyperior",
+   "num": 464,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rhyperior.webp"
+  },
+  {
+   "id": "tangrowth",
+   "name": "Tangrowth",
+   "num": 465,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tangrowth.webp"
+  },
+  {
+   "id": "electivire",
+   "name": "Electivire",
+   "num": 466,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/electivire.webp"
+  },
+  {
+   "id": "magmortar",
+   "name": "Magmortar",
+   "num": 467,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magmortar.webp"
+  },
+  {
+   "id": "togekiss",
+   "name": "Togekiss",
+   "num": 468,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/togekiss.webp"
+  },
+  {
+   "id": "yanmega",
+   "name": "Yanmega",
+   "num": 469,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/yanmega.webp"
+  },
+  {
+   "id": "leafeon",
+   "name": "Leafeon",
+   "num": 470,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/leafeon.webp"
+  },
+  {
+   "id": "glaceon",
+   "name": "Glaceon",
+   "num": 471,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/glaceon.webp"
+  },
+  {
+   "id": "gliscor",
+   "name": "Gliscor",
+   "num": 472,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gliscor.webp"
+  },
+  {
+   "id": "mamoswine",
+   "name": "Mamoswine",
+   "num": 473,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mamoswine.webp"
+  },
+  {
+   "id": "porygon-z",
+   "name": "Porygon-Z",
+   "num": 474,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/porygon-z.webp"
+  },
+  {
+   "id": "gallade",
+   "name": "Gallade",
+   "num": 475,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gallade.webp"
+  },
+  {
+   "id": "probopass",
+   "name": "Probopass",
+   "num": 476,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/probopass.webp"
+  },
+  {
+   "id": "dusknoir",
+   "name": "Dusknoir",
+   "num": 477,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dusknoir.webp"
+  },
+  {
+   "id": "froslass",
+   "name": "Froslass",
+   "num": 478,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/froslass.webp"
+  },
+  {
+   "id": "rotom",
+   "name": "Rotom",
+   "num": 479,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rotom.webp"
+  },
+  {
+   "id": "uxie",
+   "name": "Uxie",
+   "num": 480,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/uxie.webp"
+  },
+  {
+   "id": "mesprit",
+   "name": "Mesprit",
+   "num": 481,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mesprit.webp"
+  },
+  {
+   "id": "azelf",
+   "name": "Azelf",
+   "num": 482,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/azelf.webp"
+  },
+  {
+   "id": "dialga",
+   "name": "Dialga",
+   "num": 483,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dialga.webp"
+  },
+  {
+   "id": "palkia",
+   "name": "Palkia",
+   "num": 484,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/palkia.webp"
+  },
+  {
+   "id": "heatran",
+   "name": "Heatran",
+   "num": 485,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/heatran.webp"
+  },
+  {
+   "id": "regigigas",
+   "name": "Regigigas",
+   "num": 486,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/regigigas.webp"
+  },
+  {
+   "id": "giratina",
+   "name": "Giratina",
+   "num": 487,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/giratina.webp"
+  },
+  {
+   "id": "cresselia",
+   "name": "Cresselia",
+   "num": 488,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cresselia.webp"
+  },
+  {
+   "id": "phione",
+   "name": "Phione",
+   "num": 489,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/phione.webp"
+  },
+  {
+   "id": "manaphy",
+   "name": "Manaphy",
+   "num": 490,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/manaphy.webp"
+  },
+  {
+   "id": "darkrai",
+   "name": "Darkrai",
+   "num": 491,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/darkrai.webp"
+  },
+  {
+   "id": "shaymin",
+   "name": "Shaymin",
+   "num": 492,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shaymin.webp"
+  },
+  {
+   "id": "arceus",
+   "name": "Arceus",
+   "num": 493,
+   "gen": 4,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arceus.webp"
+  },
+  {
+   "id": "victini",
+   "name": "Victini",
+   "num": 494,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/victini.webp"
+  },
+  {
+   "id": "snivy",
+   "name": "Snivy",
+   "num": 495,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/snivy.webp"
+  },
+  {
+   "id": "servine",
+   "name": "Servine",
+   "num": 496,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/servine.webp"
+  },
+  {
+   "id": "serperior",
+   "name": "Serperior",
+   "num": 497,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/serperior.webp"
+  },
+  {
+   "id": "tepig",
+   "name": "Tepig",
+   "num": 498,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tepig.webp"
+  },
+  {
+   "id": "pignite",
+   "name": "Pignite",
+   "num": 499,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pignite.webp"
+  },
+  {
+   "id": "emboar",
+   "name": "Emboar",
+   "num": 500,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/emboar.webp"
+  },
+  {
+   "id": "oshawott",
+   "name": "Oshawott",
+   "num": 501,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/oshawott.webp"
+  },
+  {
+   "id": "dewott",
+   "name": "Dewott",
+   "num": 502,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dewott.webp"
+  },
+  {
+   "id": "samurott",
+   "name": "Samurott",
+   "num": 503,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/samurott.webp"
+  },
+  {
+   "id": "patrat",
+   "name": "Patrat",
+   "num": 504,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/patrat.webp"
+  },
+  {
+   "id": "watchog",
+   "name": "Watchog",
+   "num": 505,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/watchog.webp"
+  },
+  {
+   "id": "lillipup",
+   "name": "Lillipup",
+   "num": 506,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lillipup.webp"
+  },
+  {
+   "id": "herdier",
+   "name": "Herdier",
+   "num": 507,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/herdier.webp"
+  },
+  {
+   "id": "stoutland",
+   "name": "Stoutland",
+   "num": 508,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stoutland.webp"
+  },
+  {
+   "id": "purrloin",
+   "name": "Purrloin",
+   "num": 509,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/purrloin.webp"
+  },
+  {
+   "id": "liepard",
+   "name": "Liepard",
+   "num": 510,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/liepard.webp"
+  },
+  {
+   "id": "pansage",
+   "name": "Pansage",
+   "num": 511,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pansage.webp"
+  },
+  {
+   "id": "simisage",
+   "name": "Simisage",
+   "num": 512,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/simisage.webp"
+  },
+  {
+   "id": "pansear",
+   "name": "Pansear",
+   "num": 513,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pansear.webp"
+  },
+  {
+   "id": "simisear",
+   "name": "Simisear",
+   "num": 514,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/simisear.webp"
+  },
+  {
+   "id": "panpour",
+   "name": "Panpour",
+   "num": 515,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/panpour.webp"
+  },
+  {
+   "id": "simipour",
+   "name": "Simipour",
+   "num": 516,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/simipour.webp"
+  },
+  {
+   "id": "munna",
+   "name": "Munna",
+   "num": 517,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/munna.webp"
+  },
+  {
+   "id": "musharna",
+   "name": "Musharna",
+   "num": 518,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/musharna.webp"
+  },
+  {
+   "id": "pidove",
+   "name": "Pidove",
+   "num": 519,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pidove.webp"
+  },
+  {
+   "id": "tranquill",
+   "name": "Tranquill",
+   "num": 520,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tranquill.webp"
+  },
+  {
+   "id": "unfezant",
+   "name": "Unfezant",
+   "num": 521,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/unfezant.webp"
+  },
+  {
+   "id": "blitzle",
+   "name": "Blitzle",
+   "num": 522,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/blitzle.webp"
+  },
+  {
+   "id": "zebstrika",
+   "name": "Zebstrika",
+   "num": 523,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zebstrika.webp"
+  },
+  {
+   "id": "roggenrola",
+   "name": "Roggenrola",
+   "num": 524,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/roggenrola.webp"
+  },
+  {
+   "id": "boldore",
+   "name": "Boldore",
+   "num": 525,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/boldore.webp"
+  },
+  {
+   "id": "gigalith",
+   "name": "Gigalith",
+   "num": 526,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gigalith.webp"
+  },
+  {
+   "id": "woobat",
+   "name": "Woobat",
+   "num": 527,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/woobat.webp"
+  },
+  {
+   "id": "swoobat",
+   "name": "Swoobat",
+   "num": 528,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swoobat.webp"
+  },
+  {
+   "id": "drilbur",
+   "name": "Drilbur",
+   "num": 529,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drilbur.webp"
+  },
+  {
+   "id": "excadrill",
+   "name": "Excadrill",
+   "num": 530,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/excadrill.webp"
+  },
+  {
+   "id": "audino",
+   "name": "Audino",
+   "num": 531,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/audino.webp"
+  },
+  {
+   "id": "timburr",
+   "name": "Timburr",
+   "num": 532,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/timburr.webp"
+  },
+  {
+   "id": "gurdurr",
+   "name": "Gurdurr",
+   "num": 533,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gurdurr.webp"
+  },
+  {
+   "id": "conkeldurr",
+   "name": "Conkeldurr",
+   "num": 534,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/conkeldurr.webp"
+  },
+  {
+   "id": "tympole",
+   "name": "Tympole",
+   "num": 535,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tympole.webp"
+  },
+  {
+   "id": "palpitoad",
+   "name": "Palpitoad",
+   "num": 536,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/palpitoad.webp"
+  },
+  {
+   "id": "seismitoad",
+   "name": "Seismitoad",
+   "num": 537,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/seismitoad.webp"
+  },
+  {
+   "id": "throh",
+   "name": "Throh",
+   "num": 538,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/throh.webp"
+  },
+  {
+   "id": "sawk",
+   "name": "Sawk",
+   "num": 539,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sawk.webp"
+  },
+  {
+   "id": "sewaddle",
+   "name": "Sewaddle",
+   "num": 540,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sewaddle.webp"
+  },
+  {
+   "id": "swadloon",
+   "name": "Swadloon",
+   "num": 541,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swadloon.webp"
+  },
+  {
+   "id": "leavanny",
+   "name": "Leavanny",
+   "num": 542,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/leavanny.webp"
+  },
+  {
+   "id": "venipede",
+   "name": "Venipede",
+   "num": 543,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/venipede.webp"
+  },
+  {
+   "id": "whirlipede",
+   "name": "Whirlipede",
+   "num": 544,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/whirlipede.webp"
+  },
+  {
+   "id": "scolipede",
+   "name": "Scolipede",
+   "num": 545,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scolipede.webp"
+  },
+  {
+   "id": "cottonee",
+   "name": "Cottonee",
+   "num": 546,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cottonee.webp"
+  },
+  {
+   "id": "whimsicott",
+   "name": "Whimsicott",
+   "num": 547,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/whimsicott.webp"
+  },
+  {
+   "id": "petilil",
+   "name": "Petilil",
+   "num": 548,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/petilil.webp"
+  },
+  {
+   "id": "lilligant",
+   "name": "Lilligant",
+   "num": 549,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lilligant.webp"
+  },
+  {
+   "id": "basculin",
+   "name": "Basculin",
+   "num": 550,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/basculin.webp"
+  },
+  {
+   "id": "sandile",
+   "name": "Sandile",
+   "num": 551,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sandile.webp"
+  },
+  {
+   "id": "krokorok",
+   "name": "Krokorok",
+   "num": 552,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/krokorok.webp"
+  },
+  {
+   "id": "krookodile",
+   "name": "Krookodile",
+   "num": 553,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/krookodile.webp"
+  },
+  {
+   "id": "darumaka",
+   "name": "Darumaka",
+   "num": 554,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/darumaka.webp"
+  },
+  {
+   "id": "darmanitan",
+   "name": "Darmanitan",
+   "num": 555,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/darmanitan.webp"
+  },
+  {
+   "id": "maractus",
+   "name": "Maractus",
+   "num": 556,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/maractus.webp"
+  },
+  {
+   "id": "dwebble",
+   "name": "Dwebble",
+   "num": 557,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dwebble.webp"
+  },
+  {
+   "id": "crustle",
+   "name": "Crustle",
+   "num": 558,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/crustle.webp"
+  },
+  {
+   "id": "scraggy",
+   "name": "Scraggy",
+   "num": 559,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scraggy.webp"
+  },
+  {
+   "id": "scrafty",
+   "name": "Scrafty",
+   "num": 560,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scrafty.webp"
+  },
+  {
+   "id": "sigilyph",
+   "name": "Sigilyph",
+   "num": 561,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sigilyph.webp"
+  },
+  {
+   "id": "yamask",
+   "name": "Yamask",
+   "num": 562,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/yamask.webp"
+  },
+  {
+   "id": "cofagrigus",
+   "name": "Cofagrigus",
+   "num": 563,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cofagrigus.webp"
+  },
+  {
+   "id": "tirtouga",
+   "name": "Tirtouga",
+   "num": 564,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tirtouga.webp"
+  },
+  {
+   "id": "carracosta",
+   "name": "Carracosta",
+   "num": 565,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/carracosta.webp"
+  },
+  {
+   "id": "archen",
+   "name": "Archen",
+   "num": 566,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/archen.webp"
+  },
+  {
+   "id": "archeops",
+   "name": "Archeops",
+   "num": 567,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/archeops.webp"
+  },
+  {
+   "id": "trubbish",
+   "name": "Trubbish",
+   "num": 568,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/trubbish.webp"
+  },
+  {
+   "id": "garbodor",
+   "name": "Garbodor",
+   "num": 569,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/garbodor.webp"
+  },
+  {
+   "id": "zorua",
+   "name": "Zorua",
+   "num": 570,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zorua.webp"
+  },
+  {
+   "id": "zoroark",
+   "name": "Zoroark",
+   "num": 571,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zoroark.webp"
+  },
+  {
+   "id": "minccino",
+   "name": "Minccino",
+   "num": 572,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/minccino.webp"
+  },
+  {
+   "id": "cinccino",
+   "name": "Cinccino",
+   "num": 573,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cinccino.webp"
+  },
+  {
+   "id": "gothita",
+   "name": "Gothita",
+   "num": 574,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gothita.webp"
+  },
+  {
+   "id": "gothorita",
+   "name": "Gothorita",
+   "num": 575,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gothorita.webp"
+  },
+  {
+   "id": "gothitelle",
+   "name": "Gothitelle",
+   "num": 576,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gothitelle.webp"
+  },
+  {
+   "id": "solosis",
+   "name": "Solosis",
+   "num": 577,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/solosis.webp"
+  },
+  {
+   "id": "duosion",
+   "name": "Duosion",
+   "num": 578,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/duosion.webp"
+  },
+  {
+   "id": "reuniclus",
+   "name": "Reuniclus",
+   "num": 579,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/reuniclus.webp"
+  },
+  {
+   "id": "ducklett",
+   "name": "Ducklett",
+   "num": 580,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ducklett.webp"
+  },
+  {
+   "id": "swanna",
+   "name": "Swanna",
+   "num": 581,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swanna.webp"
+  },
+  {
+   "id": "vanillite",
+   "name": "Vanillite",
+   "num": 582,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vanillite.webp"
+  },
+  {
+   "id": "vanillish",
+   "name": "Vanillish",
+   "num": 583,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vanillish.webp"
+  },
+  {
+   "id": "vanilluxe",
+   "name": "Vanilluxe",
+   "num": 584,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vanilluxe.webp"
+  },
+  {
+   "id": "deerling",
+   "name": "Deerling",
+   "num": 585,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/deerling.webp"
+  },
+  {
+   "id": "sawsbuck",
+   "name": "Sawsbuck",
+   "num": 586,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sawsbuck.webp"
+  },
+  {
+   "id": "emolga",
+   "name": "Emolga",
+   "num": 587,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/emolga.webp"
+  },
+  {
+   "id": "karrablast",
+   "name": "Karrablast",
+   "num": 588,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/karrablast.webp"
+  },
+  {
+   "id": "escavalier",
+   "name": "Escavalier",
+   "num": 589,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/escavalier.webp"
+  },
+  {
+   "id": "foongus",
+   "name": "Foongus",
+   "num": 590,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/foongus.webp"
+  },
+  {
+   "id": "amoonguss",
+   "name": "Amoonguss",
+   "num": 591,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/amoonguss.webp"
+  },
+  {
+   "id": "frillish",
+   "name": "Frillish",
+   "num": 592,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/frillish.webp"
+  },
+  {
+   "id": "jellicent",
+   "name": "Jellicent",
+   "num": 593,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jellicent.webp"
+  },
+  {
+   "id": "alomomola",
+   "name": "Alomomola",
+   "num": 594,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/alomomola.webp"
+  },
+  {
+   "id": "joltik",
+   "name": "Joltik",
+   "num": 595,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/joltik.webp"
+  },
+  {
+   "id": "galvantula",
+   "name": "Galvantula",
+   "num": 596,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/galvantula.webp"
+  },
+  {
+   "id": "ferroseed",
+   "name": "Ferroseed",
+   "num": 597,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ferroseed.webp"
+  },
+  {
+   "id": "ferrothorn",
+   "name": "Ferrothorn",
+   "num": 598,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ferrothorn.webp"
+  },
+  {
+   "id": "klink",
+   "name": "Klink",
+   "num": 599,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/klink.webp"
+  },
+  {
+   "id": "klang",
+   "name": "Klang",
+   "num": 600,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/klang.webp"
+  },
+  {
+   "id": "klinklang",
+   "name": "Klinklang",
+   "num": 601,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/klinklang.webp"
+  },
+  {
+   "id": "tynamo",
+   "name": "Tynamo",
+   "num": 602,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tynamo.webp"
+  },
+  {
+   "id": "eelektrik",
+   "name": "Eelektrik",
+   "num": 603,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/eelektrik.webp"
+  },
+  {
+   "id": "eelektross",
+   "name": "Eelektross",
+   "num": 604,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/eelektross.webp"
+  },
+  {
+   "id": "elgyem",
+   "name": "Elgyem",
+   "num": 605,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/elgyem.webp"
+  },
+  {
+   "id": "beheeyem",
+   "name": "Beheeyem",
+   "num": 606,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/beheeyem.webp"
+  },
+  {
+   "id": "litwick",
+   "name": "Litwick",
+   "num": 607,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/litwick.webp"
+  },
+  {
+   "id": "lampent",
+   "name": "Lampent",
+   "num": 608,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lampent.webp"
+  },
+  {
+   "id": "chandelure",
+   "name": "Chandelure",
+   "num": 609,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chandelure.webp"
+  },
+  {
+   "id": "axew",
+   "name": "Axew",
+   "num": 610,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/axew.webp"
+  },
+  {
+   "id": "fraxure",
+   "name": "Fraxure",
+   "num": 611,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fraxure.webp"
+  },
+  {
+   "id": "haxorus",
+   "name": "Haxorus",
+   "num": 612,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/haxorus.webp"
+  },
+  {
+   "id": "cubchoo",
+   "name": "Cubchoo",
+   "num": 613,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cubchoo.webp"
+  },
+  {
+   "id": "beartic",
+   "name": "Beartic",
+   "num": 614,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/beartic.webp"
+  },
+  {
+   "id": "cryogonal",
+   "name": "Cryogonal",
+   "num": 615,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cryogonal.webp"
+  },
+  {
+   "id": "shelmet",
+   "name": "Shelmet",
+   "num": 616,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shelmet.webp"
+  },
+  {
+   "id": "accelgor",
+   "name": "Accelgor",
+   "num": 617,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/accelgor.webp"
+  },
+  {
+   "id": "stunfisk",
+   "name": "Stunfisk",
+   "num": 618,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stunfisk.webp"
+  },
+  {
+   "id": "mienfoo",
+   "name": "Mienfoo",
+   "num": 619,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mienfoo.webp"
+  },
+  {
+   "id": "mienshao",
+   "name": "Mienshao",
+   "num": 620,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mienshao.webp"
+  },
+  {
+   "id": "druddigon",
+   "name": "Druddigon",
+   "num": 621,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/druddigon.webp"
+  },
+  {
+   "id": "golett",
+   "name": "Golett",
+   "num": 622,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/golett.webp"
+  },
+  {
+   "id": "golurk",
+   "name": "Golurk",
+   "num": 623,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/golurk.webp"
+  },
+  {
+   "id": "pawniard",
+   "name": "Pawniard",
+   "num": 624,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pawniard.webp"
+  },
+  {
+   "id": "bisharp",
+   "name": "Bisharp",
+   "num": 625,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bisharp.webp"
+  },
+  {
+   "id": "bouffalant",
+   "name": "Bouffalant",
+   "num": 626,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bouffalant.webp"
+  },
+  {
+   "id": "rufflet",
+   "name": "Rufflet",
+   "num": 627,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rufflet.webp"
+  },
+  {
+   "id": "braviary",
+   "name": "Braviary",
+   "num": 628,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/braviary.webp"
+  },
+  {
+   "id": "vullaby",
+   "name": "Vullaby",
+   "num": 629,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vullaby.webp"
+  },
+  {
+   "id": "mandibuzz",
+   "name": "Mandibuzz",
+   "num": 630,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mandibuzz.webp"
+  },
+  {
+   "id": "heatmor",
+   "name": "Heatmor",
+   "num": 631,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/heatmor.webp"
+  },
+  {
+   "id": "durant",
+   "name": "Durant",
+   "num": 632,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/durant.webp"
+  },
+  {
+   "id": "deino",
+   "name": "Deino",
+   "num": 633,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/deino.webp"
+  },
+  {
+   "id": "zweilous",
+   "name": "Zweilous",
+   "num": 634,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zweilous.webp"
+  },
+  {
+   "id": "hydreigon",
+   "name": "Hydreigon",
+   "num": 635,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hydreigon.webp"
+  },
+  {
+   "id": "larvesta",
+   "name": "Larvesta",
+   "num": 636,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/larvesta.webp"
+  },
+  {
+   "id": "volcarona",
+   "name": "Volcarona",
+   "num": 637,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/volcarona.webp"
+  },
+  {
+   "id": "cobalion",
+   "name": "Cobalion",
+   "num": 638,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cobalion.webp"
+  },
+  {
+   "id": "terrakion",
+   "name": "Terrakion",
+   "num": 639,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/terrakion.webp"
+  },
+  {
+   "id": "virizion",
+   "name": "Virizion",
+   "num": 640,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/virizion.webp"
+  },
+  {
+   "id": "tornadus",
+   "name": "Tornadus",
+   "num": 641,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tornadus.webp"
+  },
+  {
+   "id": "thundurus",
+   "name": "Thundurus",
+   "num": 642,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/thundurus.webp"
+  },
+  {
+   "id": "reshiram",
+   "name": "Reshiram",
+   "num": 643,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/reshiram.webp"
+  },
+  {
+   "id": "zekrom",
+   "name": "Zekrom",
+   "num": 644,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zekrom.webp"
+  },
+  {
+   "id": "landorus",
+   "name": "Landorus",
+   "num": 645,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/landorus.webp"
+  },
+  {
+   "id": "kyurem",
+   "name": "Kyurem",
+   "num": 646,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kyurem.webp"
+  },
+  {
+   "id": "keldeo",
+   "name": "Keldeo",
+   "num": 647,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/keldeo.webp"
+  },
+  {
+   "id": "meloetta",
+   "name": "Meloetta",
+   "num": 648,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meloetta.webp"
+  },
+  {
+   "id": "genesect",
+   "name": "Genesect",
+   "num": 649,
+   "gen": 5,
+   "icon": "assets/icons/pokemon-vgc/pokemon/genesect.webp"
+  },
+  {
+   "id": "chespin",
+   "name": "Chespin",
+   "num": 650,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chespin.webp"
+  },
+  {
+   "id": "quilladin",
+   "name": "Quilladin",
+   "num": 651,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/quilladin.webp"
+  },
+  {
+   "id": "chesnaught",
+   "name": "Chesnaught",
+   "num": 652,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chesnaught.webp"
+  },
+  {
+   "id": "fennekin",
+   "name": "Fennekin",
+   "num": 653,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fennekin.webp"
+  },
+  {
+   "id": "braixen",
+   "name": "Braixen",
+   "num": 654,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/braixen.webp"
+  },
+  {
+   "id": "delphox",
+   "name": "Delphox",
+   "num": 655,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/delphox.webp"
+  },
+  {
+   "id": "froakie",
+   "name": "Froakie",
+   "num": 656,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/froakie.webp"
+  },
+  {
+   "id": "frogadier",
+   "name": "Frogadier",
+   "num": 657,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/frogadier.webp"
+  },
+  {
+   "id": "greninja",
+   "name": "Greninja",
+   "num": 658,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/greninja.webp"
+  },
+  {
+   "id": "bunnelby",
+   "name": "Bunnelby",
+   "num": 659,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bunnelby.webp"
+  },
+  {
+   "id": "diggersby",
+   "name": "Diggersby",
+   "num": 660,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/diggersby.webp"
+  },
+  {
+   "id": "fletchling",
+   "name": "Fletchling",
+   "num": 661,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fletchling.webp"
+  },
+  {
+   "id": "fletchinder",
+   "name": "Fletchinder",
+   "num": 662,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fletchinder.webp"
+  },
+  {
+   "id": "talonflame",
+   "name": "Talonflame",
+   "num": 663,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/talonflame.webp"
+  },
+  {
+   "id": "scatterbug",
+   "name": "Scatterbug",
+   "num": 664,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scatterbug.webp"
+  },
+  {
+   "id": "spewpa",
+   "name": "Spewpa",
+   "num": 665,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spewpa.webp"
+  },
+  {
+   "id": "vivillon",
+   "name": "Vivillon",
+   "num": 666,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vivillon.webp"
+  },
+  {
+   "id": "litleo",
+   "name": "Litleo",
+   "num": 667,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/litleo.webp"
+  },
+  {
+   "id": "pyroar",
+   "name": "Pyroar",
+   "num": 668,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pyroar.webp"
+  },
+  {
+   "id": "flabebe",
+   "name": "Flabébé",
+   "num": 669,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flabebe.webp"
+  },
+  {
+   "id": "floette",
+   "name": "Floette",
+   "num": 670,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/floette.webp"
+  },
+  {
+   "id": "florges",
+   "name": "Florges",
+   "num": 671,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/florges.webp"
+  },
+  {
+   "id": "skiddo",
+   "name": "Skiddo",
+   "num": 672,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skiddo.webp"
+  },
+  {
+   "id": "gogoat",
+   "name": "Gogoat",
+   "num": 673,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gogoat.webp"
+  },
+  {
+   "id": "pancham",
+   "name": "Pancham",
+   "num": 674,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pancham.webp"
+  },
+  {
+   "id": "pangoro",
+   "name": "Pangoro",
+   "num": 675,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pangoro.webp"
+  },
+  {
+   "id": "furfrou",
+   "name": "Furfrou",
+   "num": 676,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/furfrou.webp"
+  },
+  {
+   "id": "espurr",
+   "name": "Espurr",
+   "num": 677,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/espurr.webp"
+  },
+  {
+   "id": "meowstic",
+   "name": "Meowstic",
+   "num": 678,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meowstic.webp"
+  },
+  {
+   "id": "honedge",
+   "name": "Honedge",
+   "num": 679,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/honedge.webp"
+  },
+  {
+   "id": "doublade",
+   "name": "Doublade",
+   "num": 680,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/doublade.webp"
+  },
+  {
+   "id": "aegislash",
+   "name": "Aegislash",
+   "num": 681,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aegislash.webp"
+  },
+  {
+   "id": "spritzee",
+   "name": "Spritzee",
+   "num": 682,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spritzee.webp"
+  },
+  {
+   "id": "aromatisse",
+   "name": "Aromatisse",
+   "num": 683,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aromatisse.webp"
+  },
+  {
+   "id": "swirlix",
+   "name": "Swirlix",
+   "num": 684,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/swirlix.webp"
+  },
+  {
+   "id": "slurpuff",
+   "name": "Slurpuff",
+   "num": 685,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slurpuff.webp"
+  },
+  {
+   "id": "inkay",
+   "name": "Inkay",
+   "num": 686,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/inkay.webp"
+  },
+  {
+   "id": "malamar",
+   "name": "Malamar",
+   "num": 687,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/malamar.webp"
+  },
+  {
+   "id": "binacle",
+   "name": "Binacle",
+   "num": 688,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/binacle.webp"
+  },
+  {
+   "id": "barbaracle",
+   "name": "Barbaracle",
+   "num": 689,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/barbaracle.webp"
+  },
+  {
+   "id": "skrelp",
+   "name": "Skrelp",
+   "num": 690,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skrelp.webp"
+  },
+  {
+   "id": "dragalge",
+   "name": "Dragalge",
+   "num": 691,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dragalge.webp"
+  },
+  {
+   "id": "clauncher",
+   "name": "Clauncher",
+   "num": 692,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clauncher.webp"
+  },
+  {
+   "id": "clawitzer",
+   "name": "Clawitzer",
+   "num": 693,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clawitzer.webp"
+  },
+  {
+   "id": "helioptile",
+   "name": "Helioptile",
+   "num": 694,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/helioptile.webp"
+  },
+  {
+   "id": "heliolisk",
+   "name": "Heliolisk",
+   "num": 695,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/heliolisk.webp"
+  },
+  {
+   "id": "tyrunt",
+   "name": "Tyrunt",
+   "num": 696,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tyrunt.webp"
+  },
+  {
+   "id": "tyrantrum",
+   "name": "Tyrantrum",
+   "num": 697,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tyrantrum.webp"
+  },
+  {
+   "id": "amaura",
+   "name": "Amaura",
+   "num": 698,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/amaura.webp"
+  },
+  {
+   "id": "aurorus",
+   "name": "Aurorus",
+   "num": 699,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/aurorus.webp"
+  },
+  {
+   "id": "sylveon",
+   "name": "Sylveon",
+   "num": 700,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sylveon.webp"
+  },
+  {
+   "id": "hawlucha",
+   "name": "Hawlucha",
+   "num": 701,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hawlucha.webp"
+  },
+  {
+   "id": "dedenne",
+   "name": "Dedenne",
+   "num": 702,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dedenne.webp"
+  },
+  {
+   "id": "carbink",
+   "name": "Carbink",
+   "num": 703,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/carbink.webp"
+  },
+  {
+   "id": "goomy",
+   "name": "Goomy",
+   "num": 704,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/goomy.webp"
+  },
+  {
+   "id": "sliggoo",
+   "name": "Sliggoo",
+   "num": 705,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sliggoo.webp"
+  },
+  {
+   "id": "goodra",
+   "name": "Goodra",
+   "num": 706,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/goodra.webp"
+  },
+  {
+   "id": "klefki",
+   "name": "Klefki",
+   "num": 707,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/klefki.webp"
+  },
+  {
+   "id": "phantump",
+   "name": "Phantump",
+   "num": 708,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/phantump.webp"
+  },
+  {
+   "id": "trevenant",
+   "name": "Trevenant",
+   "num": 709,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/trevenant.webp"
+  },
+  {
+   "id": "pumpkaboo",
+   "name": "Pumpkaboo",
+   "num": 710,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pumpkaboo.webp"
+  },
+  {
+   "id": "gourgeist",
+   "name": "Gourgeist",
+   "num": 711,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gourgeist.webp"
+  },
+  {
+   "id": "bergmite",
+   "name": "Bergmite",
+   "num": 712,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bergmite.webp"
+  },
+  {
+   "id": "avalugg",
+   "name": "Avalugg",
+   "num": 713,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/avalugg.webp"
+  },
+  {
+   "id": "noibat",
+   "name": "Noibat",
+   "num": 714,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/noibat.webp"
+  },
+  {
+   "id": "noivern",
+   "name": "Noivern",
+   "num": 715,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/noivern.webp"
+  },
+  {
+   "id": "xerneas",
+   "name": "Xerneas",
+   "num": 716,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/xerneas.webp"
+  },
+  {
+   "id": "yveltal",
+   "name": "Yveltal",
+   "num": 717,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/yveltal.webp"
+  },
+  {
+   "id": "zygarde",
+   "name": "Zygarde",
+   "num": 718,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zygarde.webp"
+  },
+  {
+   "id": "diancie",
+   "name": "Diancie",
+   "num": 719,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/diancie.webp"
+  },
+  {
+   "id": "hoopa",
+   "name": "Hoopa",
+   "num": 720,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hoopa.webp"
+  },
+  {
+   "id": "volcanion",
+   "name": "Volcanion",
+   "num": 721,
+   "gen": 6,
+   "icon": "assets/icons/pokemon-vgc/pokemon/volcanion.webp"
+  },
+  {
+   "id": "rowlet",
+   "name": "Rowlet",
+   "num": 722,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rowlet.webp"
+  },
+  {
+   "id": "dartrix",
+   "name": "Dartrix",
+   "num": 723,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dartrix.webp"
+  },
+  {
+   "id": "decidueye",
+   "name": "Decidueye",
+   "num": 724,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/decidueye.webp"
+  },
+  {
+   "id": "litten",
+   "name": "Litten",
+   "num": 725,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/litten.webp"
+  },
+  {
+   "id": "torracat",
+   "name": "Torracat",
+   "num": 726,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/torracat.webp"
+  },
+  {
+   "id": "incineroar",
+   "name": "Incineroar",
+   "num": 727,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/incineroar.webp"
+  },
+  {
+   "id": "popplio",
+   "name": "Popplio",
+   "num": 728,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/popplio.webp"
+  },
+  {
+   "id": "brionne",
+   "name": "Brionne",
+   "num": 729,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/brionne.webp"
+  },
+  {
+   "id": "primarina",
+   "name": "Primarina",
+   "num": 730,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/primarina.webp"
+  },
+  {
+   "id": "pikipek",
+   "name": "Pikipek",
+   "num": 731,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pikipek.webp"
+  },
+  {
+   "id": "trumbeak",
+   "name": "Trumbeak",
+   "num": 732,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/trumbeak.webp"
+  },
+  {
+   "id": "toucannon",
+   "name": "Toucannon",
+   "num": 733,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toucannon.webp"
+  },
+  {
+   "id": "yungoos",
+   "name": "Yungoos",
+   "num": 734,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/yungoos.webp"
+  },
+  {
+   "id": "gumshoos",
+   "name": "Gumshoos",
+   "num": 735,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gumshoos.webp"
+  },
+  {
+   "id": "grubbin",
+   "name": "Grubbin",
+   "num": 736,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grubbin.webp"
+  },
+  {
+   "id": "charjabug",
+   "name": "Charjabug",
+   "num": 737,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/charjabug.webp"
+  },
+  {
+   "id": "vikavolt",
+   "name": "Vikavolt",
+   "num": 738,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/vikavolt.webp"
+  },
+  {
+   "id": "crabrawler",
+   "name": "Crabrawler",
+   "num": 739,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/crabrawler.webp"
+  },
+  {
+   "id": "crabominable",
+   "name": "Crabominable",
+   "num": 740,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/crabominable.webp"
+  },
+  {
+   "id": "oricorio",
+   "name": "Oricorio",
+   "num": 741,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/oricorio.webp"
+  },
+  {
+   "id": "cutiefly",
+   "name": "Cutiefly",
+   "num": 742,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cutiefly.webp"
+  },
+  {
+   "id": "ribombee",
+   "name": "Ribombee",
+   "num": 743,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ribombee.webp"
+  },
+  {
+   "id": "rockruff",
+   "name": "Rockruff",
+   "num": 744,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rockruff.webp"
+  },
+  {
+   "id": "lycanroc",
+   "name": "Lycanroc",
+   "num": 745,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lycanroc.webp"
+  },
+  {
+   "id": "wishiwashi",
+   "name": "Wishiwashi",
+   "num": 746,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wishiwashi.webp"
+  },
+  {
+   "id": "mareanie",
+   "name": "Mareanie",
+   "num": 747,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mareanie.webp"
+  },
+  {
+   "id": "toxapex",
+   "name": "Toxapex",
+   "num": 748,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toxapex.webp"
+  },
+  {
+   "id": "mudbray",
+   "name": "Mudbray",
+   "num": 749,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mudbray.webp"
+  },
+  {
+   "id": "mudsdale",
+   "name": "Mudsdale",
+   "num": 750,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mudsdale.webp"
+  },
+  {
+   "id": "dewpider",
+   "name": "Dewpider",
+   "num": 751,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dewpider.webp"
+  },
+  {
+   "id": "araquanid",
+   "name": "Araquanid",
+   "num": 752,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/araquanid.webp"
+  },
+  {
+   "id": "fomantis",
+   "name": "Fomantis",
+   "num": 753,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fomantis.webp"
+  },
+  {
+   "id": "lurantis",
+   "name": "Lurantis",
+   "num": 754,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lurantis.webp"
+  },
+  {
+   "id": "morelull",
+   "name": "Morelull",
+   "num": 755,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/morelull.webp"
+  },
+  {
+   "id": "shiinotic",
+   "name": "Shiinotic",
+   "num": 756,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shiinotic.webp"
+  },
+  {
+   "id": "salandit",
+   "name": "Salandit",
+   "num": 757,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/salandit.webp"
+  },
+  {
+   "id": "salazzle",
+   "name": "Salazzle",
+   "num": 758,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/salazzle.webp"
+  },
+  {
+   "id": "stufful",
+   "name": "Stufful",
+   "num": 759,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stufful.webp"
+  },
+  {
+   "id": "bewear",
+   "name": "Bewear",
+   "num": 760,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bewear.webp"
+  },
+  {
+   "id": "bounsweet",
+   "name": "Bounsweet",
+   "num": 761,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bounsweet.webp"
+  },
+  {
+   "id": "steenee",
+   "name": "Steenee",
+   "num": 762,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/steenee.webp"
+  },
+  {
+   "id": "tsareena",
+   "name": "Tsareena",
+   "num": 763,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tsareena.webp"
+  },
+  {
+   "id": "comfey",
+   "name": "Comfey",
+   "num": 764,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/comfey.webp"
+  },
+  {
+   "id": "oranguru",
+   "name": "Oranguru",
+   "num": 765,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/oranguru.webp"
+  },
+  {
+   "id": "passimian",
+   "name": "Passimian",
+   "num": 766,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/passimian.webp"
+  },
+  {
+   "id": "wimpod",
+   "name": "Wimpod",
+   "num": 767,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wimpod.webp"
+  },
+  {
+   "id": "golisopod",
+   "name": "Golisopod",
+   "num": 768,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/golisopod.webp"
+  },
+  {
+   "id": "sandygast",
+   "name": "Sandygast",
+   "num": 769,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sandygast.webp"
+  },
+  {
+   "id": "palossand",
+   "name": "Palossand",
+   "num": 770,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/palossand.webp"
+  },
+  {
+   "id": "pyukumuku",
+   "name": "Pyukumuku",
+   "num": 771,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pyukumuku.webp"
+  },
+  {
+   "id": "type-null",
+   "name": "Type: Null",
+   "num": 772,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/type-null.webp"
+  },
+  {
+   "id": "silvally",
+   "name": "Silvally",
+   "num": 773,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/silvally.webp"
+  },
+  {
+   "id": "minior",
+   "name": "Minior",
+   "num": 774,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/minior.webp"
+  },
+  {
+   "id": "komala",
+   "name": "Komala",
+   "num": 775,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/komala.webp"
+  },
+  {
+   "id": "turtonator",
+   "name": "Turtonator",
+   "num": 776,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/turtonator.webp"
+  },
+  {
+   "id": "togedemaru",
+   "name": "Togedemaru",
+   "num": 777,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/togedemaru.webp"
+  },
+  {
+   "id": "mimikyu",
+   "name": "Mimikyu",
+   "num": 778,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mimikyu.webp"
+  },
+  {
+   "id": "bruxish",
+   "name": "Bruxish",
+   "num": 779,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bruxish.webp"
+  },
+  {
+   "id": "drampa",
+   "name": "Drampa",
+   "num": 780,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drampa.webp"
+  },
+  {
+   "id": "dhelmise",
+   "name": "Dhelmise",
+   "num": 781,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dhelmise.webp"
+  },
+  {
+   "id": "jangmo-o",
+   "name": "Jangmo-o",
+   "num": 782,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/jangmo-o.webp"
+  },
+  {
+   "id": "hakamo-o",
+   "name": "Hakamo-o",
+   "num": 783,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hakamo-o.webp"
+  },
+  {
+   "id": "kommo-o",
+   "name": "Kommo-o",
+   "num": 784,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kommo-o.webp"
+  },
+  {
+   "id": "tapu-koko",
+   "name": "Tapu Koko",
+   "num": 785,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tapu-koko.webp"
+  },
+  {
+   "id": "tapu-lele",
+   "name": "Tapu Lele",
+   "num": 786,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tapu-lele.webp"
+  },
+  {
+   "id": "tapu-bulu",
+   "name": "Tapu Bulu",
+   "num": 787,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tapu-bulu.webp"
+  },
+  {
+   "id": "tapu-fini",
+   "name": "Tapu Fini",
+   "num": 788,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tapu-fini.webp"
+  },
+  {
+   "id": "cosmog",
+   "name": "Cosmog",
+   "num": 789,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cosmog.webp"
+  },
+  {
+   "id": "cosmoem",
+   "name": "Cosmoem",
+   "num": 790,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cosmoem.webp"
+  },
+  {
+   "id": "solgaleo",
+   "name": "Solgaleo",
+   "num": 791,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/solgaleo.webp"
+  },
+  {
+   "id": "lunala",
+   "name": "Lunala",
+   "num": 792,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lunala.webp"
+  },
+  {
+   "id": "nihilego",
+   "name": "Nihilego",
+   "num": 793,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nihilego.webp"
+  },
+  {
+   "id": "buzzwole",
+   "name": "Buzzwole",
+   "num": 794,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/buzzwole.webp"
+  },
+  {
+   "id": "pheromosa",
+   "name": "Pheromosa",
+   "num": 795,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pheromosa.webp"
+  },
+  {
+   "id": "xurkitree",
+   "name": "Xurkitree",
+   "num": 796,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/xurkitree.webp"
+  },
+  {
+   "id": "celesteela",
+   "name": "Celesteela",
+   "num": 797,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/celesteela.webp"
+  },
+  {
+   "id": "kartana",
+   "name": "Kartana",
+   "num": 798,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kartana.webp"
+  },
+  {
+   "id": "guzzlord",
+   "name": "Guzzlord",
+   "num": 799,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/guzzlord.webp"
+  },
+  {
+   "id": "necrozma",
+   "name": "Necrozma",
+   "num": 800,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/necrozma.webp"
+  },
+  {
+   "id": "magearna",
+   "name": "Magearna",
+   "num": 801,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/magearna.webp"
+  },
+  {
+   "id": "marshadow",
+   "name": "Marshadow",
+   "num": 802,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/marshadow.webp"
+  },
+  {
+   "id": "poipole",
+   "name": "Poipole",
+   "num": 803,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/poipole.webp"
+  },
+  {
+   "id": "naganadel",
+   "name": "Naganadel",
+   "num": 804,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/naganadel.webp"
+  },
+  {
+   "id": "stakataka",
+   "name": "Stakataka",
+   "num": 805,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stakataka.webp"
+  },
+  {
+   "id": "blacephalon",
+   "name": "Blacephalon",
+   "num": 806,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/blacephalon.webp"
+  },
+  {
+   "id": "zeraora",
+   "name": "Zeraora",
+   "num": 807,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zeraora.webp"
+  },
+  {
+   "id": "meltan",
+   "name": "Meltan",
+   "num": 808,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meltan.webp"
+  },
+  {
+   "id": "melmetal",
+   "name": "Melmetal",
+   "num": 809,
+   "gen": 7,
+   "icon": "assets/icons/pokemon-vgc/pokemon/melmetal.webp"
+  },
+  {
+   "id": "grookey",
+   "name": "Grookey",
+   "num": 810,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grookey.webp"
+  },
+  {
+   "id": "thwackey",
+   "name": "Thwackey",
+   "num": 811,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/thwackey.webp"
+  },
+  {
+   "id": "rillaboom",
+   "name": "Rillaboom",
+   "num": 812,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rillaboom.webp"
+  },
+  {
+   "id": "scorbunny",
+   "name": "Scorbunny",
+   "num": 813,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scorbunny.webp"
+  },
+  {
+   "id": "raboot",
+   "name": "Raboot",
+   "num": 814,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/raboot.webp"
+  },
+  {
+   "id": "cinderace",
+   "name": "Cinderace",
+   "num": 815,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cinderace.webp"
+  },
+  {
+   "id": "sobble",
+   "name": "Sobble",
+   "num": 816,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sobble.webp"
+  },
+  {
+   "id": "drizzile",
+   "name": "Drizzile",
+   "num": 817,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drizzile.webp"
+  },
+  {
+   "id": "inteleon",
+   "name": "Inteleon",
+   "num": 818,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/inteleon.webp"
+  },
+  {
+   "id": "skwovet",
+   "name": "Skwovet",
+   "num": 819,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skwovet.webp"
+  },
+  {
+   "id": "greedent",
+   "name": "Greedent",
+   "num": 820,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/greedent.webp"
+  },
+  {
+   "id": "rookidee",
+   "name": "Rookidee",
+   "num": 821,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rookidee.webp"
+  },
+  {
+   "id": "corvisquire",
+   "name": "Corvisquire",
+   "num": 822,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/corvisquire.webp"
+  },
+  {
+   "id": "corviknight",
+   "name": "Corviknight",
+   "num": 823,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/corviknight.webp"
+  },
+  {
+   "id": "blipbug",
+   "name": "Blipbug",
+   "num": 824,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/blipbug.webp"
+  },
+  {
+   "id": "dottler",
+   "name": "Dottler",
+   "num": 825,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dottler.webp"
+  },
+  {
+   "id": "orbeetle",
+   "name": "Orbeetle",
+   "num": 826,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/orbeetle.webp"
+  },
+  {
+   "id": "nickit",
+   "name": "Nickit",
+   "num": 827,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nickit.webp"
+  },
+  {
+   "id": "thievul",
+   "name": "Thievul",
+   "num": 828,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/thievul.webp"
+  },
+  {
+   "id": "gossifleur",
+   "name": "Gossifleur",
+   "num": 829,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gossifleur.webp"
+  },
+  {
+   "id": "eldegoss",
+   "name": "Eldegoss",
+   "num": 830,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/eldegoss.webp"
+  },
+  {
+   "id": "wooloo",
+   "name": "Wooloo",
+   "num": 831,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wooloo.webp"
+  },
+  {
+   "id": "dubwool",
+   "name": "Dubwool",
+   "num": 832,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dubwool.webp"
+  },
+  {
+   "id": "chewtle",
+   "name": "Chewtle",
+   "num": 833,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chewtle.webp"
+  },
+  {
+   "id": "drednaw",
+   "name": "Drednaw",
+   "num": 834,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drednaw.webp"
+  },
+  {
+   "id": "yamper",
+   "name": "Yamper",
+   "num": 835,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/yamper.webp"
+  },
+  {
+   "id": "boltund",
+   "name": "Boltund",
+   "num": 836,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/boltund.webp"
+  },
+  {
+   "id": "rolycoly",
+   "name": "Rolycoly",
+   "num": 837,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rolycoly.webp"
+  },
+  {
+   "id": "carkol",
+   "name": "Carkol",
+   "num": 838,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/carkol.webp"
+  },
+  {
+   "id": "coalossal",
+   "name": "Coalossal",
+   "num": 839,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/coalossal.webp"
+  },
+  {
+   "id": "applin",
+   "name": "Applin",
+   "num": 840,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/applin.webp"
+  },
+  {
+   "id": "flapple",
+   "name": "Flapple",
+   "num": 841,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flapple.webp"
+  },
+  {
+   "id": "appletun",
+   "name": "Appletun",
+   "num": 842,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/appletun.webp"
+  },
+  {
+   "id": "silicobra",
+   "name": "Silicobra",
+   "num": 843,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/silicobra.webp"
+  },
+  {
+   "id": "sandaconda",
+   "name": "Sandaconda",
+   "num": 844,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sandaconda.webp"
+  },
+  {
+   "id": "cramorant",
+   "name": "Cramorant",
+   "num": 845,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cramorant.webp"
+  },
+  {
+   "id": "arrokuda",
+   "name": "Arrokuda",
+   "num": 846,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arrokuda.webp"
+  },
+  {
+   "id": "barraskewda",
+   "name": "Barraskewda",
+   "num": 847,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/barraskewda.webp"
+  },
+  {
+   "id": "toxel",
+   "name": "Toxel",
+   "num": 848,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toxel.webp"
+  },
+  {
+   "id": "toxtricity",
+   "name": "Toxtricity",
+   "num": 849,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toxtricity.webp"
+  },
+  {
+   "id": "sizzlipede",
+   "name": "Sizzlipede",
+   "num": 850,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sizzlipede.webp"
+  },
+  {
+   "id": "centiskorch",
+   "name": "Centiskorch",
+   "num": 851,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/centiskorch.webp"
+  },
+  {
+   "id": "clobbopus",
+   "name": "Clobbopus",
+   "num": 852,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clobbopus.webp"
+  },
+  {
+   "id": "grapploct",
+   "name": "Grapploct",
+   "num": 853,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grapploct.webp"
+  },
+  {
+   "id": "sinistea",
+   "name": "Sinistea",
+   "num": 854,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sinistea.webp"
+  },
+  {
+   "id": "polteageist",
+   "name": "Polteageist",
+   "num": 855,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/polteageist.webp"
+  },
+  {
+   "id": "hatenna",
+   "name": "Hatenna",
+   "num": 856,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hatenna.webp"
+  },
+  {
+   "id": "hattrem",
+   "name": "Hattrem",
+   "num": 857,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hattrem.webp"
+  },
+  {
+   "id": "hatterene",
+   "name": "Hatterene",
+   "num": 858,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hatterene.webp"
+  },
+  {
+   "id": "impidimp",
+   "name": "Impidimp",
+   "num": 859,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/impidimp.webp"
+  },
+  {
+   "id": "morgrem",
+   "name": "Morgrem",
+   "num": 860,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/morgrem.webp"
+  },
+  {
+   "id": "grimmsnarl",
+   "name": "Grimmsnarl",
+   "num": 861,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grimmsnarl.webp"
+  },
+  {
+   "id": "obstagoon",
+   "name": "Obstagoon",
+   "num": 862,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/obstagoon.webp"
+  },
+  {
+   "id": "perrserker",
+   "name": "Perrserker",
+   "num": 863,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/perrserker.webp"
+  },
+  {
+   "id": "cursola",
+   "name": "Cursola",
+   "num": 864,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cursola.webp"
+  },
+  {
+   "id": "sirfetchd",
+   "name": "Sirfetch’d",
+   "num": 865,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sirfetchd.webp"
+  },
+  {
+   "id": "mr-rime",
+   "name": "Mr. Rime",
+   "num": 866,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mr-rime.webp"
+  },
+  {
+   "id": "runerigus",
+   "name": "Runerigus",
+   "num": 867,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/runerigus.webp"
+  },
+  {
+   "id": "milcery",
+   "name": "Milcery",
+   "num": 868,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/milcery.webp"
+  },
+  {
+   "id": "alcremie",
+   "name": "Alcremie",
+   "num": 869,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/alcremie.webp"
+  },
+  {
+   "id": "falinks",
+   "name": "Falinks",
+   "num": 870,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/falinks.webp"
+  },
+  {
+   "id": "pincurchin",
+   "name": "Pincurchin",
+   "num": 871,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pincurchin.webp"
+  },
+  {
+   "id": "snom",
+   "name": "Snom",
+   "num": 872,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/snom.webp"
+  },
+  {
+   "id": "frosmoth",
+   "name": "Frosmoth",
+   "num": 873,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/frosmoth.webp"
+  },
+  {
+   "id": "stonjourner",
+   "name": "Stonjourner",
+   "num": 874,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/stonjourner.webp"
+  },
+  {
+   "id": "eiscue",
+   "name": "Eiscue",
+   "num": 875,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/eiscue.webp"
+  },
+  {
+   "id": "indeedee",
+   "name": "Indeedee",
+   "num": 876,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/indeedee.webp"
+  },
+  {
+   "id": "morpeko",
+   "name": "Morpeko",
+   "num": 877,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/morpeko.webp"
+  },
+  {
+   "id": "cufant",
+   "name": "Cufant",
+   "num": 878,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cufant.webp"
+  },
+  {
+   "id": "copperajah",
+   "name": "Copperajah",
+   "num": 879,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/copperajah.webp"
+  },
+  {
+   "id": "dracozolt",
+   "name": "Dracozolt",
+   "num": 880,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dracozolt.webp"
+  },
+  {
+   "id": "arctozolt",
+   "name": "Arctozolt",
+   "num": 881,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arctozolt.webp"
+  },
+  {
+   "id": "dracovish",
+   "name": "Dracovish",
+   "num": 882,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dracovish.webp"
+  },
+  {
+   "id": "arctovish",
+   "name": "Arctovish",
+   "num": 883,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arctovish.webp"
+  },
+  {
+   "id": "duraludon",
+   "name": "Duraludon",
+   "num": 884,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/duraludon.webp"
+  },
+  {
+   "id": "dreepy",
+   "name": "Dreepy",
+   "num": 885,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dreepy.webp"
+  },
+  {
+   "id": "drakloak",
+   "name": "Drakloak",
+   "num": 886,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/drakloak.webp"
+  },
+  {
+   "id": "dragapult",
+   "name": "Dragapult",
+   "num": 887,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dragapult.webp"
+  },
+  {
+   "id": "zacian",
+   "name": "Zacian",
+   "num": 888,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zacian.webp"
+  },
+  {
+   "id": "zamazenta",
+   "name": "Zamazenta",
+   "num": 889,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zamazenta.webp"
+  },
+  {
+   "id": "eternatus",
+   "name": "Eternatus",
+   "num": 890,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/eternatus.webp"
+  },
+  {
+   "id": "kubfu",
+   "name": "Kubfu",
+   "num": 891,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kubfu.webp"
+  },
+  {
+   "id": "urshifu",
+   "name": "Urshifu",
+   "num": 892,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/urshifu.webp"
+  },
+  {
+   "id": "zarude",
+   "name": "Zarude",
+   "num": 893,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/zarude.webp"
+  },
+  {
+   "id": "regieleki",
+   "name": "Regieleki",
+   "num": 894,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/regieleki.webp"
+  },
+  {
+   "id": "regidrago",
+   "name": "Regidrago",
+   "num": 895,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/regidrago.webp"
+  },
+  {
+   "id": "glastrier",
+   "name": "Glastrier",
+   "num": 896,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/glastrier.webp"
+  },
+  {
+   "id": "spectrier",
+   "name": "Spectrier",
+   "num": 897,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spectrier.webp"
+  },
+  {
+   "id": "calyrex",
+   "name": "Calyrex",
+   "num": 898,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/calyrex.webp"
+  },
+  {
+   "id": "wyrdeer",
+   "name": "Wyrdeer",
+   "num": 899,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wyrdeer.webp"
+  },
+  {
+   "id": "kleavor",
+   "name": "Kleavor",
+   "num": 900,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kleavor.webp"
+  },
+  {
+   "id": "ursaluna",
+   "name": "Ursaluna",
+   "num": 901,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ursaluna.webp"
+  },
+  {
+   "id": "basculegion",
+   "name": "Basculegion",
+   "num": 902,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/basculegion.webp"
+  },
+  {
+   "id": "sneasler",
+   "name": "Sneasler",
+   "num": 903,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sneasler.webp"
+  },
+  {
+   "id": "overqwil",
+   "name": "Overqwil",
+   "num": 904,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/overqwil.webp"
+  },
+  {
+   "id": "enamorus",
+   "name": "Enamorus",
+   "num": 905,
+   "gen": 8,
+   "icon": "assets/icons/pokemon-vgc/pokemon/enamorus.webp"
+  },
+  {
+   "id": "sprigatito",
+   "name": "Sprigatito",
+   "num": 906,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sprigatito.webp"
+  },
+  {
+   "id": "floragato",
+   "name": "Floragato",
+   "num": 907,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/floragato.webp"
+  },
+  {
+   "id": "meowscarada",
+   "name": "Meowscarada",
+   "num": 908,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/meowscarada.webp"
+  },
+  {
+   "id": "fuecoco",
+   "name": "Fuecoco",
+   "num": 909,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fuecoco.webp"
+  },
+  {
+   "id": "crocalor",
+   "name": "Crocalor",
+   "num": 910,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/crocalor.webp"
+  },
+  {
+   "id": "skeledirge",
+   "name": "Skeledirge",
+   "num": 911,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/skeledirge.webp"
+  },
+  {
+   "id": "quaxly",
+   "name": "Quaxly",
+   "num": 912,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/quaxly.webp"
+  },
+  {
+   "id": "quaxwell",
+   "name": "Quaxwell",
+   "num": 913,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/quaxwell.webp"
+  },
+  {
+   "id": "quaquaval",
+   "name": "Quaquaval",
+   "num": 914,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/quaquaval.webp"
+  },
+  {
+   "id": "lechonk",
+   "name": "Lechonk",
+   "num": 915,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lechonk.webp"
+  },
+  {
+   "id": "oinkologne",
+   "name": "Oinkologne",
+   "num": 916,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/oinkologne.webp"
+  },
+  {
+   "id": "tarountula",
+   "name": "Tarountula",
+   "num": 917,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tarountula.webp"
+  },
+  {
+   "id": "spidops",
+   "name": "Spidops",
+   "num": 918,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/spidops.webp"
+  },
+  {
+   "id": "nymble",
+   "name": "Nymble",
+   "num": 919,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nymble.webp"
+  },
+  {
+   "id": "lokix",
+   "name": "Lokix",
+   "num": 920,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/lokix.webp"
+  },
+  {
+   "id": "pawmi",
+   "name": "Pawmi",
+   "num": 921,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pawmi.webp"
+  },
+  {
+   "id": "pawmo",
+   "name": "Pawmo",
+   "num": 922,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pawmo.webp"
+  },
+  {
+   "id": "pawmot",
+   "name": "Pawmot",
+   "num": 923,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pawmot.webp"
+  },
+  {
+   "id": "tandemaus",
+   "name": "Tandemaus",
+   "num": 924,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tandemaus.webp"
+  },
+  {
+   "id": "maushold",
+   "name": "Maushold",
+   "num": 925,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/maushold.webp"
+  },
+  {
+   "id": "fidough",
+   "name": "Fidough",
+   "num": 926,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fidough.webp"
+  },
+  {
+   "id": "dachsbun",
+   "name": "Dachsbun",
+   "num": 927,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dachsbun.webp"
+  },
+  {
+   "id": "smoliv",
+   "name": "Smoliv",
+   "num": 928,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/smoliv.webp"
+  },
+  {
+   "id": "dolliv",
+   "name": "Dolliv",
+   "num": 929,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dolliv.webp"
+  },
+  {
+   "id": "arboliva",
+   "name": "Arboliva",
+   "num": 930,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arboliva.webp"
+  },
+  {
+   "id": "squawkabilly",
+   "name": "Squawkabilly",
+   "num": 931,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/squawkabilly.webp"
+  },
+  {
+   "id": "nacli",
+   "name": "Nacli",
+   "num": 932,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/nacli.webp"
+  },
+  {
+   "id": "naclstack",
+   "name": "Naclstack",
+   "num": 933,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/naclstack.webp"
+  },
+  {
+   "id": "garganacl",
+   "name": "Garganacl",
+   "num": 934,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/garganacl.webp"
+  },
+  {
+   "id": "charcadet",
+   "name": "Charcadet",
+   "num": 935,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/charcadet.webp"
+  },
+  {
+   "id": "armarouge",
+   "name": "Armarouge",
+   "num": 936,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/armarouge.webp"
+  },
+  {
+   "id": "ceruledge",
+   "name": "Ceruledge",
+   "num": 937,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ceruledge.webp"
+  },
+  {
+   "id": "tadbulb",
+   "name": "Tadbulb",
+   "num": 938,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tadbulb.webp"
+  },
+  {
+   "id": "bellibolt",
+   "name": "Bellibolt",
+   "num": 939,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bellibolt.webp"
+  },
+  {
+   "id": "wattrel",
+   "name": "Wattrel",
+   "num": 940,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wattrel.webp"
+  },
+  {
+   "id": "kilowattrel",
+   "name": "Kilowattrel",
+   "num": 941,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kilowattrel.webp"
+  },
+  {
+   "id": "maschiff",
+   "name": "Maschiff",
+   "num": 942,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/maschiff.webp"
+  },
+  {
+   "id": "mabosstiff",
+   "name": "Mabosstiff",
+   "num": 943,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/mabosstiff.webp"
+  },
+  {
+   "id": "shroodle",
+   "name": "Shroodle",
+   "num": 944,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/shroodle.webp"
+  },
+  {
+   "id": "grafaiai",
+   "name": "Grafaiai",
+   "num": 945,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/grafaiai.webp"
+  },
+  {
+   "id": "bramblin",
+   "name": "Bramblin",
+   "num": 946,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bramblin.webp"
+  },
+  {
+   "id": "brambleghast",
+   "name": "Brambleghast",
+   "num": 947,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/brambleghast.webp"
+  },
+  {
+   "id": "toedscool",
+   "name": "Toedscool",
+   "num": 948,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toedscool.webp"
+  },
+  {
+   "id": "toedscruel",
+   "name": "Toedscruel",
+   "num": 949,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/toedscruel.webp"
+  },
+  {
+   "id": "klawf",
+   "name": "Klawf",
+   "num": 950,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/klawf.webp"
+  },
+  {
+   "id": "capsakid",
+   "name": "Capsakid",
+   "num": 951,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/capsakid.webp"
+  },
+  {
+   "id": "scovillain",
+   "name": "Scovillain",
+   "num": 952,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scovillain.webp"
+  },
+  {
+   "id": "rellor",
+   "name": "Rellor",
+   "num": 953,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rellor.webp"
+  },
+  {
+   "id": "rabsca",
+   "name": "Rabsca",
+   "num": 954,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/rabsca.webp"
+  },
+  {
+   "id": "flittle",
+   "name": "Flittle",
+   "num": 955,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flittle.webp"
+  },
+  {
+   "id": "espathra",
+   "name": "Espathra",
+   "num": 956,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/espathra.webp"
+  },
+  {
+   "id": "tinkatink",
+   "name": "Tinkatink",
+   "num": 957,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tinkatink.webp"
+  },
+  {
+   "id": "tinkatuff",
+   "name": "Tinkatuff",
+   "num": 958,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tinkatuff.webp"
+  },
+  {
+   "id": "tinkaton",
+   "name": "Tinkaton",
+   "num": 959,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tinkaton.webp"
+  },
+  {
+   "id": "wiglett",
+   "name": "Wiglett",
+   "num": 960,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wiglett.webp"
+  },
+  {
+   "id": "wugtrio",
+   "name": "Wugtrio",
+   "num": 961,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wugtrio.webp"
+  },
+  {
+   "id": "bombirdier",
+   "name": "Bombirdier",
+   "num": 962,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/bombirdier.webp"
+  },
+  {
+   "id": "finizen",
+   "name": "Finizen",
+   "num": 963,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/finizen.webp"
+  },
+  {
+   "id": "palafin",
+   "name": "Palafin",
+   "num": 964,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/palafin.webp"
+  },
+  {
+   "id": "varoom",
+   "name": "Varoom",
+   "num": 965,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/varoom.webp"
+  },
+  {
+   "id": "revavroom",
+   "name": "Revavroom",
+   "num": 966,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/revavroom.webp"
+  },
+  {
+   "id": "cyclizar",
+   "name": "Cyclizar",
+   "num": 967,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cyclizar.webp"
+  },
+  {
+   "id": "orthworm",
+   "name": "Orthworm",
+   "num": 968,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/orthworm.webp"
+  },
+  {
+   "id": "glimmet",
+   "name": "Glimmet",
+   "num": 969,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/glimmet.webp"
+  },
+  {
+   "id": "glimmora",
+   "name": "Glimmora",
+   "num": 970,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/glimmora.webp"
+  },
+  {
+   "id": "greavard",
+   "name": "Greavard",
+   "num": 971,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/greavard.webp"
+  },
+  {
+   "id": "houndstone",
+   "name": "Houndstone",
+   "num": 972,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/houndstone.webp"
+  },
+  {
+   "id": "flamigo",
+   "name": "Flamigo",
+   "num": 973,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flamigo.webp"
+  },
+  {
+   "id": "cetoddle",
+   "name": "Cetoddle",
+   "num": 974,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cetoddle.webp"
+  },
+  {
+   "id": "cetitan",
+   "name": "Cetitan",
+   "num": 975,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/cetitan.webp"
+  },
+  {
+   "id": "veluza",
+   "name": "Veluza",
+   "num": 976,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/veluza.webp"
+  },
+  {
+   "id": "dondozo",
+   "name": "Dondozo",
+   "num": 977,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dondozo.webp"
+  },
+  {
+   "id": "tatsugiri",
+   "name": "Tatsugiri",
+   "num": 978,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/tatsugiri.webp"
+  },
+  {
+   "id": "annihilape",
+   "name": "Annihilape",
+   "num": 979,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/annihilape.webp"
+  },
+  {
+   "id": "clodsire",
+   "name": "Clodsire",
+   "num": 980,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/clodsire.webp"
+  },
+  {
+   "id": "farigiraf",
+   "name": "Farigiraf",
+   "num": 981,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/farigiraf.webp"
+  },
+  {
+   "id": "dudunsparce",
+   "name": "Dudunsparce",
+   "num": 982,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dudunsparce.webp"
+  },
+  {
+   "id": "kingambit",
+   "name": "Kingambit",
+   "num": 983,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/kingambit.webp"
+  },
+  {
+   "id": "great-tusk",
+   "name": "Great Tusk",
+   "num": 984,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/great-tusk.webp"
+  },
+  {
+   "id": "scream-tail",
+   "name": "Scream Tail",
+   "num": 985,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/scream-tail.webp"
+  },
+  {
+   "id": "brute-bonnet",
+   "name": "Brute Bonnet",
+   "num": 986,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/brute-bonnet.webp"
+  },
+  {
+   "id": "flutter-mane",
+   "name": "Flutter Mane",
+   "num": 987,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/flutter-mane.webp"
+  },
+  {
+   "id": "slither-wing",
+   "name": "Slither Wing",
+   "num": 988,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/slither-wing.webp"
+  },
+  {
+   "id": "sandy-shocks",
+   "name": "Sandy Shocks",
+   "num": 989,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sandy-shocks.webp"
+  },
+  {
+   "id": "iron-treads",
+   "name": "Iron Treads",
+   "num": 990,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-treads.webp"
+  },
+  {
+   "id": "iron-bundle",
+   "name": "Iron Bundle",
+   "num": 991,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-bundle.webp"
+  },
+  {
+   "id": "iron-hands",
+   "name": "Iron Hands",
+   "num": 992,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-hands.webp"
+  },
+  {
+   "id": "iron-jugulis",
+   "name": "Iron Jugulis",
+   "num": 993,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-jugulis.webp"
+  },
+  {
+   "id": "iron-moth",
+   "name": "Iron Moth",
+   "num": 994,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-moth.webp"
+  },
+  {
+   "id": "iron-thorns",
+   "name": "Iron Thorns",
+   "num": 995,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-thorns.webp"
+  },
+  {
+   "id": "frigibax",
+   "name": "Frigibax",
+   "num": 996,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/frigibax.webp"
+  },
+  {
+   "id": "arctibax",
+   "name": "Arctibax",
+   "num": 997,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/arctibax.webp"
+  },
+  {
+   "id": "baxcalibur",
+   "name": "Baxcalibur",
+   "num": 998,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/baxcalibur.webp"
+  },
+  {
+   "id": "gimmighoul",
+   "name": "Gimmighoul",
+   "num": 999,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gimmighoul.webp"
+  },
+  {
+   "id": "gholdengo",
+   "name": "Gholdengo",
+   "num": 1000,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gholdengo.webp"
+  },
+  {
+   "id": "wo-chien",
+   "name": "Wo-Chien",
+   "num": 1001,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/wo-chien.webp"
+  },
+  {
+   "id": "chien-pao",
+   "name": "Chien-Pao",
+   "num": 1002,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chien-pao.webp"
+  },
+  {
+   "id": "ting-lu",
+   "name": "Ting-Lu",
+   "num": 1003,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ting-lu.webp"
+  },
+  {
+   "id": "chi-yu",
+   "name": "Chi-Yu",
+   "num": 1004,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/chi-yu.webp"
+  },
+  {
+   "id": "roaring-moon",
+   "name": "Roaring Moon",
+   "num": 1005,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/roaring-moon.webp"
+  },
+  {
+   "id": "iron-valiant",
+   "name": "Iron Valiant",
+   "num": 1006,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-valiant.webp"
+  },
+  {
+   "id": "koraidon",
+   "name": "Koraidon",
+   "num": 1007,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/koraidon.webp"
+  },
+  {
+   "id": "miraidon",
+   "name": "Miraidon",
+   "num": 1008,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/miraidon.webp"
+  },
+  {
+   "id": "walking-wake",
+   "name": "Walking Wake",
+   "num": 1009,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/walking-wake.webp"
+  },
+  {
+   "id": "iron-leaves",
+   "name": "Iron Leaves",
+   "num": 1010,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-leaves.webp"
+  },
+  {
+   "id": "dipplin",
+   "name": "Dipplin",
+   "num": 1011,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/dipplin.webp"
+  },
+  {
+   "id": "poltchageist",
+   "name": "Poltchageist",
+   "num": 1012,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/poltchageist.webp"
+  },
+  {
+   "id": "sinistcha",
+   "name": "Sinistcha",
+   "num": 1013,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/sinistcha.webp"
+  },
+  {
+   "id": "okidogi",
+   "name": "Okidogi",
+   "num": 1014,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/okidogi.webp"
+  },
+  {
+   "id": "munkidori",
+   "name": "Munkidori",
+   "num": 1015,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/munkidori.webp"
+  },
+  {
+   "id": "fezandipiti",
+   "name": "Fezandipiti",
+   "num": 1016,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/fezandipiti.webp"
+  },
+  {
+   "id": "ogerpon",
+   "name": "Ogerpon",
+   "num": 1017,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/ogerpon.webp"
+  },
+  {
+   "id": "archaludon",
+   "name": "Archaludon",
+   "num": 1018,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/archaludon.webp"
+  },
+  {
+   "id": "hydrapple",
+   "name": "Hydrapple",
+   "num": 1019,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/hydrapple.webp"
+  },
+  {
+   "id": "gouging-fire",
+   "name": "Gouging Fire",
+   "num": 1020,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/gouging-fire.webp"
+  },
+  {
+   "id": "raging-bolt",
+   "name": "Raging Bolt",
+   "num": 1021,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/raging-bolt.webp"
+  },
+  {
+   "id": "iron-boulder",
+   "name": "Iron Boulder",
+   "num": 1022,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-boulder.webp"
+  },
+  {
+   "id": "iron-crown",
+   "name": "Iron Crown",
+   "num": 1023,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/iron-crown.webp"
+  },
+  {
+   "id": "terapagos",
+   "name": "Terapagos",
+   "num": 1024,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/terapagos.webp"
+  },
+  {
+   "id": "pecharunt",
+   "name": "Pecharunt",
+   "num": 1025,
+   "gen": 9,
+   "icon": "assets/icons/pokemon-vgc/pokemon/pecharunt.webp"
+  }
+ ]
+}

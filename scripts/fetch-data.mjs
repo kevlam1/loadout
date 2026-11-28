@@ -427,7 +427,58 @@ async function hearthstone() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone }
+// ---------- Pokémon (VGC & Showdown): PokéAPI's data files and sprites ----------
+// Checked 2026-11-28 before any download (log entry 30): pokeapi.co's robots.txt has no rules; the data comes from the
+// PokeAPI/pokeapi GitHub repo (BSD-3-Clause), not the live API, and the pictures from PokeAPI/sprites (CC0 repo; "All
+// image contents within are Copyright The Pokémon Company"). Species: data/v2/csv/pokemon_species.csv (1025 on
+// 2026-11-28) with English names (local_language_id 9) from pokemon_species_names.csv. Forms (Alolan, Urshifu's styles,
+// Calyrex riders...) are left for the second pass. Each picture is the game sprite, trimmed of empty space and saved
+// at 64 px, quality 0.75, so 1025 of them fit the 3 MB budget (icons are drawn at 36 to 44 px).
+// Types: types.csv ids 1 to 18 (19 "stellar" is only a Tera type, 10001+ are not battle types); the icon is the symbol
+// at the left end of the Scarlet/Violet type banner, clipped to a circle.
+export const parseCsv = (text) => {
+  const rows = []
+  let row = [], cell = '', quoted = false
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i]
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++ } else if (c === '"') quoted = false; else cell += c
+    } else if (c === '"') quoted = true
+    else if (c === ',') { row.push(cell); cell = '' }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = '' }
+    else cell += c
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row) }
+  const [head, ...body] = rows.filter((r) => r.length > 1)
+  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i]])))
+}
+async function pokemonVgc() {
+  const csv = 'https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv'
+  const sprites = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites'
+  const getCsv = async (name) => {
+    const res = await fetch(`${csv}/${name}`, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+    if (!res.ok) throw new Error(`${res.status} for ${name}`)
+    return parseCsv(await res.text())
+  }
+  const names = new Map((await getCsv('pokemon_species_names.csv')).filter((r) => r.local_language_id === '9').map((r) => [r.pokemon_species_id, r.name]))
+  const pokemon = (await getCsv('pokemon_species.csv')).map((s) => {
+    const name = names.get(s.id)
+    if (!name) throw new Error(`no English name for species ${s.id}`)
+    return { id: s.identifier, name, num: Number(s.id), gen: Number(s.generation_id), icon: `assets/icons/pokemon-vgc/pokemon/${s.identifier}.webp` }
+  }).sort((a, b) => a.num - b.num)
+  for (const p of pokemon) if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id)) throw new Error(`odd id ${p.id}`)
+  const types = (await getCsv('types.csv')).filter((t) => Number(t.id) >= 1 && Number(t.id) <= 18)
+  return {
+    files: { 'data/pokemon-vgc/pokemon.json': dataFile(`${csv}/pokemon_species.csv`, pokemon, 'every species by National Dex number, English names; forms not yet included') },
+    icons: [
+      ...pokemon.map((p) => ({ url: `${sprites}/pokemon/${p.num}.png`, out: out(p.icon), trim: true, width: 64, height: 64, quality: 0.75 })),
+      ...types.map((t) => ({ url: `${sprites}/types/generation-ix/scarlet-violet/${t.id}.png`, out: out(`assets/icons/pokemon-vgc/types/${t.identifier}.webp`), crop: [0.03, 0, 0.22, 1], round: true })),
+    ],
+    iconDirs: ['assets/icons/pokemon-vgc'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

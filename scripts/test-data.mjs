@@ -26,6 +26,7 @@ const EXPECTED = {
   'data/chess/openings.json': 149, // 2026-11-28, opening families from lichess-org/chess-openings
   'data/aoe2/civs.json': 56, // 2026-11-28, main game civs
   'data/hearthstone/classes.json': 11, // 2026-11-28
+  'data/pokemon-vgc/pokemon.json': 1025, // 2026-11-28, every species to Pecharunt, no forms yet
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -85,5 +86,13 @@ check(() => assert.ok(read('data/valorant/weapons.json').some((w) => w.name === 
 check(() => assert.ok(read('data/valorant/maps.json').every((m) => /Sites/.test(m.sites)), 'only maps with bomb sites'))
 check(() => assert.equal(JSON.parse(readFileSync(join(root, 'data/valorant/weapons.json'), 'utf8')).iconStyle, 'mono', 'weapon art is drawn as a mask'))
 check(() => assert.ok(!read('data/valorant/maps.json').some((m) => /Range|Skirmish|District/.test(m.name))))
+// Pokémon: symbols, accents, colons and periods in names; numbers in National Dex order with no gaps.
+const mons = read('data/pokemon-vgc/pokemon.json')
+check(() => assert.equal(byId(mons, 'nidoran-f')?.name, 'Nidoran♀'))
+check(() => assert.equal(byId(mons, 'flabebe')?.name, 'Flabébé'))
+check(() => assert.equal(byId(mons, 'type-null')?.name, 'Type: Null'))
+check(() => assert.equal(byId(mons, 'mr-mime')?.name, 'Mr. Mime'))
+check(() => assert.equal(byId(mons, 'pikachu')?.num, 25))
+check(() => assert.ok(mons.every((p, i) => p.num === i + 1), 'numbers run 1, 2, 3... with no gaps'))
 
 console.log(`All data checks passed (${checks} checks).`)
