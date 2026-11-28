@@ -1071,6 +1071,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 42. Call of Duty: Warzone (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B23). Claude did it on its own while I was away.
+
+**What changed**
+- Call of Duty: Warzone is the 24th ready game, with 9 slots: how I play as the headline (Slayer, Sniper, In-game leader, Support, Stealthy, Looter), the mode I play most, favorite loadout (typed, weapon and attachments), K/D, and, folded away, wins, kill record, favorite map, squad and a hot take. The name hint says "Your Activision ID".
+- Sources: callofduty.com's robots.txt allows everything. Its Warzone page, read once, names the Battle Royale and Resurgence modes, so those two are the mode choices. Ranked and Plunder weren't on that page, so they're left out for now. There's no checked weapon or map list, so the loadout and map are typed in, as the to-do planned.
+- K/D takes decimals (1.42), and the editor's number field already allows them for slots that aren't whole numbers.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (In-game leader, Resurgence, K/D 1.42, 87 wins, a long typed loadout, Rebirth Island) at 1280 and 390 px, in light and dark: the long loadout wraps cleanly and the decimal shows right.
+
+**Decisions**
+- A small game for now. Its second pass needs a weapon list from a source that allows copying.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

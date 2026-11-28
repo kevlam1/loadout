@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 41 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 42 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">40</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">41</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -656,6 +656,7 @@
     <li><a href="#entry-39"><span class="n">39</span><span>Counter-Strike 2, with every skin</span></a></li>
     <li><a href="#entry-40"><span class="n">40</span><span>The right name hint for every game</span></a></li>
     <li><a href="#entry-41"><span class="n">41</span><span>Fortnite, and Epic's disclaimer</span></a></li>
+    <li><a href="#entry-42"><span class="n">42</span><span>Call of Duty: Warzone</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1368,6 +1369,23 @@
 <ul><li>All 6 test files pass. New checks: the Epic disclaimer is on the page and in the credits word for word, there are no placeholder outfits, each name appears once, and names are trimmed.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a card with Peely, Fishstick and Solid Snake, Zero Build, Diamond 2 and Tilted Towers, at 1280 and 390 px, and of the footer with Epic's line at desktop width.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The rank is typed in because Claude didn't check the ranked tier names.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-42">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-42-body">
+    <span class="num">42</span>
+    <span><span class="title">Call of Duty: Warzone</span><span class="sum">Claude made Call of Duty: Warzone ready with playstyle, mode, a typed loadout and K/D, using only the mode names the official page gives.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-42-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B23). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Call of Duty: Warzone is the 24th ready game, with 9 slots: how I play as the headline (Slayer, Sniper, In-game leader, Support, Stealthy, Looter), the mode I play most, favorite loadout (typed, weapon and attachments), K/D, and, folded away, wins, kill record, favorite map, squad and a hot take. The name hint says &quot;Your Activision ID&quot;.</li><li>Sources: callofduty.com's robots.txt allows everything. Its Warzone page, read once, names the Battle Royale and Resurgence modes, so those two are the mode choices. Ranked and Plunder weren't on that page, so they're left out for now. There's no checked weapon or map list, so the loadout and map are typed in, as the to-do planned.</li><li>K/D takes decimals (1.42), and the editor's number field already allows them for slots that aren't whole numbers.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (In-game leader, Resurgence, K/D 1.42, 87 wins, a long typed loadout, Rebirth Island) at 1280 and 390 px, in light and dark: the long loadout wraps cleanly and the decimal shows right.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>A small game for now. Its second pass needs a weapon list from a source that allows copying.</li></ul>
   </div></div></div>
 </article>
       </section>

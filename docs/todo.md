@@ -74,7 +74,7 @@ Shooters and hero
 - [x] B20 (log entry 38; 8 slots, nine classes with emblems from the official TF2 wiki. Left for its second pass: favorite weapon per main and favorite map from checked lists). Team Fortress 2: the nine classes as top 3, favorite weapon per main, favorite map, competitive format (6s/Highlander), hat flex (text), hours.
 - [x] B21 (log entry 39; 10 slots: role, Premier rating, 55 weapons, 2126 skins, 63 agents, FACEIT level and Elo. Left for its second pass: a checked map list, FACEIT level icons from an open source, skin pictures within the budget). Counter-Strike 2: role (entry/AWP/IGL/support/lurk), Premier rating, Faceit level (with level icons), favorite map, favorite skin (`ByMykel/CSGO-API` has weapons, skins, stickers, agents), favorite pro team.
 - [x] B22 (log entry 41; 8 slots, 2898 outfits as names, modes checked against Fortnite-API playlists, Epic's disclaimer in the footer. Left for its second pass: a checked rank list, outfit pictures within the budget, LEGO Fortnite and Ballistic once checked). Fortnite: favorite skins (fortnite-api.com cosmetics, check key rules), mode (Battle Royale, Zero Build, Creative, Festival...), rank per mode, wins, favorite drop spot (text).
-- [ ] B23. Call of Duty: Warzone: favorite loadout (weapon + attachments as text), mode, K/D, favorite map.
+- [x] B23 (log entry 42; 9 slots, all typed in or player labels except the two modes named on callofduty.com. Left for its second pass: a checked weapon list and map list). Call of Duty: Warzone: favorite loadout (weapon + attachments as text), mode, K/D, favorite map.
 - [ ] B24. Halo Infinite: rank (CSR tiers), favorite weapon, favorite map/mode, armor core.
 - [ ] B25. Splitgate 2: check what it has (factions, weapons), rank.
 
