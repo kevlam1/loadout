@@ -720,16 +720,21 @@ async function wikiRoster(title, sectionId, min) {
   const text = (s) => s.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#39;/g, '\'').replace(/&nbsp;/g, ' ').trim()
   const items = []
   const prose = [] // the section's paragraphs, for notes like "X will be released in early 2027"
-  let group = ''
-  for (const m of section.matchAll(/<(p|dt|h3|h4)[^>]*>(.*?)<\/\1>|<li(?:\s[^>]*)?>(.*?)<\/li>/gs)) {
-    if (m[2] !== undefined) { const t = text(m[2]).replace(/\u0001./g, ''); if (t && t.length < 40) group = t.replace(/\s*\[\s*edit\s*\]$/, ''); else if (t) prose.push(t); continue }
+  let group = '' // the nearest label: a sub-heading, a bold line or a table heading (<th>, entry 53)
+  let heading = '' // the nearest real sub-heading (<h3>/<h4>) only, which table headings never overwrite
+  for (const m of section.matchAll(/<(p|dt|h3|h4|th)[^>]*>(.*?)<\/\1>|<li(?:\s[^>]*)?>(.*?)<\/li>/gs)) {
+    if (m[2] !== undefined) {
+      const t = text(m[2]).replace(/\u0001./g, '').replace(/\s*\[\s*edit\s*\]$/, '')
+      if (t && t.length < 40) { group = t; if (m[1] === 'h3' || m[1] === 'h4') heading = t } else if (t) prose.push(t)
+      continue
+    }
     const full = text(m[3])
     const colon = full.indexOf(': ')
     const head = colon > 0 ? full.slice(0, colon) : full
     const notes = [...head.matchAll(/\u0001(.)/g)].map((x) => x[1]).join('')
     const name = head.replace(/\u0001./g, '').trim()
     if (!name || name.length > 40 || /[<>]/.test(name)) continue
-    items.push({ name, group, notes, desc: colon > 0 ? full.slice(colon + 2).replace(/\u0001./g, '') : '', bold: /^\s*<b[\s>]/.test(m[3]), italic: /^\s*<i[\s>]/.test(m[3]) }) // tags may carry an id (<i id="mw...">)
+    items.push({ name, group, heading, notes, desc: colon > 0 ? full.slice(colon + 2).replace(/\u0001./g, '') : '', bold: /^\s*<b[\s>]/.test(m[3]), italic: /^\s*<i[\s>]/.test(m[3]) }) // tags may carry an id (<i id="mw...">)
   }
   if (items.length < min) throw new Error(`only ${items.length} names in "${sectionId}" on ${url}`)
   return { url: `${url}#${sectionId}`, items, prose }
@@ -769,7 +774,7 @@ async function tekken8() {
 // are fighters, names after it are Kameos. Footnote lines ("↑ Unlockable via...") are too long to count as names.
 async function mk1() {
   const { url, items } = await wikiRoster('Mortal_Kombat_1', 'Characters', 40)
-  const kameoAt = items.findIndex((c) => /^Kameo Fighters/.test(c.group))
+  const kameoAt = items.findIndex((c) => /^Kameo Fighters/.test(c.heading))
   if (kameoAt < 20) throw new Error('could not find the Kameo Fighters heading after the fighters')
   const clean = (list) => list.filter((c) => !/^[↑\d]/.test(c.name))
   const fighters = clean(items.slice(0, kameoAt)).map((c) => ({ id: shortId(c.name), name: c.name, ...(c.italic ? { guest: true } : {}) })).sort((a, b) => a.name.localeCompare(b.name))
@@ -821,7 +826,25 @@ async function kof15() {
   return { files: { 'data/kof-xv/characters.json': dataFile(url, characters, 'playable fighters; role is the team (or Bosses, Single entries)') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15 }
+// Granblue Fantasy Versus: Rising: two Wikipedia articles (checked 2026-11-28, log entry 53). Rising's article says "All
+// twenty five characters from the first game return" and lists only its 4 new base characters and 12 DLC, so the 25
+// come from the first game's article ("In total, there are 25 characters"). 41 in all. Footnote lines ("↑ Guest
+// character") are dropped. Rising's DLC sits in side-by-side table columns, so its season headings can't be trusted
+// per name; the groups are "From the first game", "New in Rising" and "Rising DLC".
+async function gbvsr() {
+  const first = await wikiRoster('Granblue_Fantasy_Versus', 'Playable_characters', 20)
+  const rising = await wikiRoster('Granblue_Fantasy_Versus:_Rising', 'Playable_characters', 14)
+  const keep = (list) => list.filter((c) => !c.name.startsWith('↑'))
+  const all = [
+    ...keep(first.items).map((c) => ({ ...c, role: 'From the first game' })),
+    ...keep(rising.items).map((c) => ({ ...c, role: /additions/i.test(c.group) ? 'New in Rising' : 'Rising DLC' })),
+  ]
+  const characters = all.map((c) => ({ id: shortId(c.name), name: c.name, role: c.role, ...(c.italic ? { guest: true } : {}) }))
+  if (characters.length !== 41) throw new Error(`expected 25 + 16 = 41 characters, got ${characters.length}`)
+  return { files: { 'data/gbvsr/characters.json': dataFile(`${first.url} and ${rising.url}`, characters, 'role: From the first game, New in Rising or Rising DLC') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

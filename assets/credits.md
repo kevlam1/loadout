@@ -41,5 +41,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Guilty Gear Strive | Character names (`data/ggst/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about Arc System Works' game | 2026-11-28 |
 | Dragon Ball FighterZ | Character names (`data/dbfz/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about Bandai Namco's game | 2026-11-28 |
 | KOF XV | Fighter names by team (`data/kof-xv/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about SNK's game | 2026-11-28 |
+| Granblue Fantasy Versus: Rising | Character names (`data/gbvsr/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the Characters sections of Granblue Fantasy Versus and of Rising) | Text CC BY-SA 4.0; the names are facts about Cygames' game | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |

@@ -1,0 +1,213 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Granblue_Fantasy_Versus#Playable_characters and https://en.wikipedia.org/wiki/Granblue_Fantasy_Versus:_Rising#Playable_characters",
+ "note": "role: From the first game, New in Rising or Rising DLC",
+ "checked": "2026-11-28",
+ "count": 41,
+ "items": [
+  {
+   "id": "gran",
+   "name": "Gran",
+   "role": "From the first game"
+  },
+  {
+   "id": "katalina-aryze",
+   "name": "Katalina Aryze",
+   "role": "From the first game"
+  },
+  {
+   "id": "charlotta-fenia",
+   "name": "Charlotta Fenia",
+   "role": "From the first game"
+  },
+  {
+   "id": "lancelot",
+   "name": "Lancelot",
+   "role": "From the first game"
+  },
+  {
+   "id": "percival",
+   "name": "Percival",
+   "role": "From the first game"
+  },
+  {
+   "id": "ferry",
+   "name": "Ferry",
+   "role": "From the first game"
+  },
+  {
+   "id": "lowain",
+   "name": "Lowain",
+   "role": "From the first game"
+  },
+  {
+   "id": "ladiva",
+   "name": "Ladiva",
+   "role": "From the first game"
+  },
+  {
+   "id": "metera",
+   "name": "Metera",
+   "role": "From the first game"
+  },
+  {
+   "id": "zeta",
+   "name": "Zeta",
+   "role": "From the first game"
+  },
+  {
+   "id": "vaseraga",
+   "name": "Vaseraga",
+   "role": "From the first game"
+  },
+  {
+   "id": "beelzebub",
+   "name": "Beelzebub",
+   "role": "From the first game"
+  },
+  {
+   "id": "lunalu",
+   "name": "Lunalu",
+   "role": "From the first game"
+  },
+  {
+   "id": "narmaya",
+   "name": "Narmaya",
+   "role": "From the first game"
+  },
+  {
+   "id": "soriz",
+   "name": "Soriz",
+   "role": "From the first game"
+  },
+  {
+   "id": "djeeta",
+   "name": "Djeeta",
+   "role": "From the first game"
+  },
+  {
+   "id": "zooey",
+   "name": "Zooey",
+   "role": "From the first game"
+  },
+  {
+   "id": "belial",
+   "name": "Belial",
+   "role": "From the first game"
+  },
+  {
+   "id": "cagliostro",
+   "name": "Cagliostro",
+   "role": "From the first game"
+  },
+  {
+   "id": "yuel",
+   "name": "Yuel",
+   "role": "From the first game"
+  },
+  {
+   "id": "anre",
+   "name": "Anre",
+   "role": "From the first game"
+  },
+  {
+   "id": "eustace",
+   "name": "Eustace",
+   "role": "From the first game"
+  },
+  {
+   "id": "seox",
+   "name": "Seox",
+   "role": "From the first game"
+  },
+  {
+   "id": "vira-lillie",
+   "name": "Vira Lillie",
+   "role": "From the first game"
+  },
+  {
+   "id": "avatar-belial",
+   "name": "Avatar Belial",
+   "role": "From the first game"
+  },
+  {
+   "id": "anila",
+   "name": "Anila",
+   "role": "New in Rising"
+  },
+  {
+   "id": "siegfried",
+   "name": "Siegfried",
+   "role": "New in Rising"
+  },
+  {
+   "id": "nier",
+   "name": "Nier",
+   "role": "New in Rising"
+  },
+  {
+   "id": "grimnir",
+   "name": "Grimnir",
+   "role": "New in Rising"
+  },
+  {
+   "id": "lucilius",
+   "name": "Lucilius",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "2b",
+   "name": "2B",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "vane",
+   "name": "Vane",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "beatrix",
+   "name": "Beatrix",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "versusia",
+   "name": "Versusia",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "vikala",
+   "name": "Vikala",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "sandalphon",
+   "name": "Sandalphon",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "galleon-the-gold",
+   "name": "Galleon the Gold",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "wilnas-the-vermillion",
+   "name": "Wilnas the Vermillion",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "margaret-meg-bluemarine",
+   "name": "Margaret \"Meg\" Bluemarine",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "ilsa",
+   "name": "Ilsa",
+   "role": "Rising DLC"
+  },
+  {
+   "id": "id",
+   "name": "Id",
+   "role": "Rising DLC"
+  }
+ ]
+}

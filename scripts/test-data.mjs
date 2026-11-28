@@ -44,6 +44,7 @@ const EXPECTED = {
   'data/ggst/characters.json': 34, // 2026-11-28, base roster and Season Passes 1-5 as the table lists them
   'data/dbfz/characters.json': 45, // 2026-11-28, "for a total of 45"
   'data/kof-xv/characters.json': 61, // 2026-11-28, 39 + 12 + 6 + 2 + 2 playable bosses
+  'data/gbvsr/characters.json': 41, // 2026-11-28, 25 from the first game + 4 new + 12 DLC
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -172,6 +173,10 @@ const kof = read('data/kof-xv/characters.json')
 check(() => assert.ok(!kof.some((c) => /Re Verse|Otoma/.test(c.name)) && kof.some((c) => c.name === 'Omega Rugal')))
 check(() => assert.ok(['K\'', 'Ramón', 'Ángel', 'B. Jenet'].every((n) => kof.some((c) => c.name === n))))
 check(() => assert.equal(kof.filter((c) => c.role === 'Team Fatal Fury').length, 3, 'teams of three'))
+// Granblue Fantasy Versus: Rising: 25 + 4 + 12, no footnote lines.
+const gb = read('data/gbvsr/characters.json')
+check(() => assert.deepEqual(['From the first game', 'New in Rising', 'Rising DLC'].map((r) => gb.filter((c) => c.role === r).length), [25, 4, 12]))
+check(() => assert.ok(!gb.some((c) => c.name.startsWith('↑')) && gb.some((c) => c.name === 'Margaret "Meg" Bluemarine')))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
