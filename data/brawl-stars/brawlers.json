@@ -1,0 +1,764 @@
+{
+ "source": "https://api.brawlapi.com/v1/brawlers",
+ "note": "released brawlers; pictures from github.com/Brawlify/CDN (MIT)",
+ "checked": "2026-11-28",
+ "count": 108,
+ "items": [
+  {
+   "id": "8-bit",
+   "name": "8-Bit",
+   "role": "Damage Dealer",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/8-bit.webp"
+  },
+  {
+   "id": "alli",
+   "name": "Alli",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/alli.webp"
+  },
+  {
+   "id": "amber",
+   "name": "Amber",
+   "role": "Controller",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/amber.webp"
+  },
+  {
+   "id": "angelo",
+   "name": "Angelo",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/angelo.webp"
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "role": "Tank",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/ash.webp"
+  },
+  {
+   "id": "barley",
+   "name": "Barley",
+   "role": "Artillery",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/barley.webp"
+  },
+  {
+   "id": "bea",
+   "name": "Bea",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/bea.webp"
+  },
+  {
+   "id": "belle",
+   "name": "Belle",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/belle.webp"
+  },
+  {
+   "id": "berry",
+   "name": "Berry",
+   "role": "Support",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/berry.webp"
+  },
+  {
+   "id": "bibi",
+   "name": "Bibi",
+   "role": "Tank",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/bibi.webp"
+  },
+  {
+   "id": "bo",
+   "name": "Bo",
+   "role": "Controller",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/bo.webp"
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "role": "Tank",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/bolt.webp"
+  },
+  {
+   "id": "bonnie",
+   "name": "Bonnie",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/bonnie.webp"
+  },
+  {
+   "id": "brock",
+   "name": "Brock",
+   "role": "Marksman",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/brock.webp"
+  },
+  {
+   "id": "bull",
+   "name": "Bull",
+   "role": "Tank",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/bull.webp"
+  },
+  {
+   "id": "buster",
+   "name": "Buster",
+   "role": "Tank",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/buster.webp"
+  },
+  {
+   "id": "buzz",
+   "name": "Buzz",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/buzz.webp"
+  },
+  {
+   "id": "byron",
+   "name": "Byron",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/byron.webp"
+  },
+  {
+   "id": "carl",
+   "name": "Carl",
+   "role": "Damage Dealer",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/carl.webp"
+  },
+  {
+   "id": "charlie",
+   "name": "Charlie",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/charlie.webp"
+  },
+  {
+   "id": "chester",
+   "name": "Chester",
+   "role": "Damage Dealer",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/chester.webp"
+  },
+  {
+   "id": "chuck",
+   "name": "Chuck",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/chuck.webp"
+  },
+  {
+   "id": "clancy",
+   "name": "Clancy",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/clancy.webp"
+  },
+  {
+   "id": "colette",
+   "name": "Colette",
+   "role": "Damage Dealer",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/colette.webp"
+  },
+  {
+   "id": "colt",
+   "name": "Colt",
+   "role": "Damage Dealer",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/colt.webp"
+  },
+  {
+   "id": "cordelius",
+   "name": "Cordelius",
+   "role": "Assassin",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/cordelius.webp"
+  },
+  {
+   "id": "cosmo",
+   "name": "Cosmo",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/cosmo.webp"
+  },
+  {
+   "id": "crow",
+   "name": "Crow",
+   "role": "Assassin",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/crow.webp"
+  },
+  {
+   "id": "damian",
+   "name": "Damian",
+   "role": "Tank",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/damian.webp"
+  },
+  {
+   "id": "darryl",
+   "name": "Darryl",
+   "role": "Tank",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/darryl.webp"
+  },
+  {
+   "id": "doug",
+   "name": "Doug",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/doug.webp"
+  },
+  {
+   "id": "draco",
+   "name": "Draco",
+   "role": "Tank",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/draco.webp"
+  },
+  {
+   "id": "dynamike",
+   "name": "Dynamike",
+   "role": "Artillery",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/dynamike.webp"
+  },
+  {
+   "id": "edgar",
+   "name": "Edgar",
+   "role": "Assassin",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/edgar.webp"
+  },
+  {
+   "id": "el-primo",
+   "name": "El Primo",
+   "role": "Tank",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/el-primo.webp"
+  },
+  {
+   "id": "emz",
+   "name": "Emz",
+   "role": "Controller",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/emz.webp"
+  },
+  {
+   "id": "eve",
+   "name": "Eve",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/eve.webp"
+  },
+  {
+   "id": "fang",
+   "name": "Fang",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/fang.webp"
+  },
+  {
+   "id": "finx",
+   "name": "Finx",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/finx.webp"
+  },
+  {
+   "id": "frank",
+   "name": "Frank",
+   "role": "Tank",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/frank.webp"
+  },
+  {
+   "id": "gale",
+   "name": "Gale",
+   "role": "Controller",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/gale.webp"
+  },
+  {
+   "id": "gene",
+   "name": "Gene",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/gene.webp"
+  },
+  {
+   "id": "gigi",
+   "name": "Gigi",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/gigi.webp"
+  },
+  {
+   "id": "glowy",
+   "name": "Glowy",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/glowy.webp"
+  },
+  {
+   "id": "gray",
+   "name": "Gray",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/gray.webp"
+  },
+  {
+   "id": "griff",
+   "name": "Griff",
+   "role": "Controller",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/griff.webp"
+  },
+  {
+   "id": "grom",
+   "name": "Grom",
+   "role": "Artillery",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/grom.webp"
+  },
+  {
+   "id": "gus",
+   "name": "Gus",
+   "role": "Support",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/gus.webp"
+  },
+  {
+   "id": "hank",
+   "name": "Hank",
+   "role": "Tank",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/hank.webp"
+  },
+  {
+   "id": "jacky",
+   "name": "Jacky",
+   "role": "Tank",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/jacky.webp"
+  },
+  {
+   "id": "jae-yong",
+   "name": "Jae-Yong",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/jae-yong.webp"
+  },
+  {
+   "id": "janet",
+   "name": "Janet",
+   "role": "Marksman",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/janet.webp"
+  },
+  {
+   "id": "jessie",
+   "name": "Jessie",
+   "role": "Controller",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/jessie.webp"
+  },
+  {
+   "id": "juju",
+   "name": "Juju",
+   "role": "Artillery",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/juju.webp"
+  },
+  {
+   "id": "kaze",
+   "name": "Kaze",
+   "role": "Assassin",
+   "rarity": "Ultra Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/kaze.webp"
+  },
+  {
+   "id": "kenji",
+   "name": "Kenji",
+   "role": "Assassin",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/kenji.webp"
+  },
+  {
+   "id": "kit",
+   "name": "Kit",
+   "role": "Support",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/kit.webp"
+  },
+  {
+   "id": "larry-lawrie",
+   "name": "Larry & Lawrie",
+   "role": "Artillery",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/larry-lawrie.webp"
+  },
+  {
+   "id": "leon",
+   "name": "Leon",
+   "role": "Assassin",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/leon.webp"
+  },
+  {
+   "id": "lily",
+   "name": "Lily",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/lily.webp"
+  },
+  {
+   "id": "lola",
+   "name": "Lola",
+   "role": "Damage Dealer",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/lola.webp"
+  },
+  {
+   "id": "lou",
+   "name": "Lou",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/lou.webp"
+  },
+  {
+   "id": "lumi",
+   "name": "Lumi",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/lumi.webp"
+  },
+  {
+   "id": "maisie",
+   "name": "Maisie",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/maisie.webp"
+  },
+  {
+   "id": "mandy",
+   "name": "Mandy",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/mandy.webp"
+  },
+  {
+   "id": "max",
+   "name": "Max",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/max.webp"
+  },
+  {
+   "id": "meeple",
+   "name": "Meeple",
+   "role": "Controller",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/meeple.webp"
+  },
+  {
+   "id": "meg",
+   "name": "Meg",
+   "role": "Tank",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/meg.webp"
+  },
+  {
+   "id": "melodie",
+   "name": "Melodie",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/melodie.webp"
+  },
+  {
+   "id": "mico",
+   "name": "Mico",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/mico.webp"
+  },
+  {
+   "id": "mina",
+   "name": "Mina",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/mina.webp"
+  },
+  {
+   "id": "moe",
+   "name": "Moe",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/moe.webp"
+  },
+  {
+   "id": "mortis",
+   "name": "Mortis",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/mortis.webp"
+  },
+  {
+   "id": "mr-p",
+   "name": "Mr. P",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/mr-p.webp"
+  },
+  {
+   "id": "najia",
+   "name": "Najia",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/najia.webp"
+  },
+  {
+   "id": "nani",
+   "name": "Nani",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/nani.webp"
+  },
+  {
+   "id": "nita",
+   "name": "Nita",
+   "role": "Damage Dealer",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/nita.webp"
+  },
+  {
+   "id": "nori",
+   "name": "Nori",
+   "role": "Assassin",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/nori.webp"
+  },
+  {
+   "id": "ollie",
+   "name": "Ollie",
+   "role": "Tank",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/ollie.webp"
+  },
+  {
+   "id": "otis",
+   "name": "Otis",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/otis.webp"
+  },
+  {
+   "id": "pam",
+   "name": "Pam",
+   "role": "Support",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/pam.webp"
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "role": "Damage Dealer",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/pearl.webp"
+  },
+  {
+   "id": "penny",
+   "name": "Penny",
+   "role": "Controller",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/penny.webp"
+  },
+  {
+   "id": "pierce",
+   "name": "Pierce",
+   "role": "Marksman",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/pierce.webp"
+  },
+  {
+   "id": "piper",
+   "name": "Piper",
+   "role": "Marksman",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/piper.webp"
+  },
+  {
+   "id": "poco",
+   "name": "Poco",
+   "role": "Support",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/poco.webp"
+  },
+  {
+   "id": "r-t",
+   "name": "R-T",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/r-t.webp"
+  },
+  {
+   "id": "rico",
+   "name": "Rico",
+   "role": "Damage Dealer",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/rico.webp"
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa",
+   "role": "Tank",
+   "rarity": "Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/rosa.webp"
+  },
+  {
+   "id": "ruffs",
+   "name": "Ruffs",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/ruffs.webp"
+  },
+  {
+   "id": "sam",
+   "name": "Sam",
+   "role": "Assassin",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/sam.webp"
+  },
+  {
+   "id": "sandy",
+   "name": "Sandy",
+   "role": "Controller",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/sandy.webp"
+  },
+  {
+   "id": "shade",
+   "name": "Shade",
+   "role": "Assassin",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/shade.webp"
+  },
+  {
+   "id": "shelly",
+   "name": "Shelly",
+   "role": "Damage Dealer",
+   "rarity": "Common",
+   "icon": "assets/icons/brawl-stars/brawlers/shelly.webp"
+  },
+  {
+   "id": "sirius",
+   "name": "Sirius",
+   "role": "Controller",
+   "rarity": "Ultra Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/sirius.webp"
+  },
+  {
+   "id": "spike",
+   "name": "Spike",
+   "role": "Damage Dealer",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/spike.webp"
+  },
+  {
+   "id": "sprout",
+   "name": "Sprout",
+   "role": "Artillery",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/sprout.webp"
+  },
+  {
+   "id": "squeak",
+   "name": "Squeak",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/squeak.webp"
+  },
+  {
+   "id": "starr-nova",
+   "name": "Starr Nova",
+   "role": "Assassin",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/starr-nova.webp"
+  },
+  {
+   "id": "stu",
+   "name": "Stu",
+   "role": "Assassin",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/stu.webp"
+  },
+  {
+   "id": "surge",
+   "name": "Surge",
+   "role": "Damage Dealer",
+   "rarity": "Legendary",
+   "icon": "assets/icons/brawl-stars/brawlers/surge.webp"
+  },
+  {
+   "id": "tara",
+   "name": "Tara",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/tara.webp"
+  },
+  {
+   "id": "tick",
+   "name": "Tick",
+   "role": "Artillery",
+   "rarity": "Super Rare",
+   "icon": "assets/icons/brawl-stars/brawlers/tick.webp"
+  },
+  {
+   "id": "trunk",
+   "name": "Trunk",
+   "role": "Tank",
+   "rarity": "Epic",
+   "icon": "assets/icons/brawl-stars/brawlers/trunk.webp"
+  },
+  {
+   "id": "vince",
+   "name": "Vince",
+   "role": "Damage Dealer",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/vince.webp"
+  },
+  {
+   "id": "wendy",
+   "name": "Wendy",
+   "role": "Support",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/wendy.webp"
+  },
+  {
+   "id": "willow",
+   "name": "Willow",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/willow.webp"
+  },
+  {
+   "id": "ziggy",
+   "name": "Ziggy",
+   "role": "Controller",
+   "rarity": "Mythic",
+   "icon": "assets/icons/brawl-stars/brawlers/ziggy.webp"
+  }
+ ]
+}

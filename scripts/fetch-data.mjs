@@ -327,7 +327,40 @@ async function clashRoyale() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale }
+// ---------- Brawl Stars: BrawlAPI names and Brawlify's CDN pictures (MIT) ----------
+// api.brawlapi.com/v1/brawlers (109 on 2026-11-28; Buzz Lightyear is released: false, so left out) and /v1/gamemodes
+// (70, 61 not disabled) give names, classes and rarities by id; the pictures are in the Brawlify/CDN GitHub repo (MIT,
+// "free to use for everyone") under the same ids: brawlers/borderless/<id>.png, game-modes/regular/<id>.png, and
+// ranked/regular/<League>.png. (api.brawlify.com refused automated requests with 403; BrawlAPI is the source its README
+// names.) Rank order was checked against the numbered ranked/tiered icons: Bronze, Silver, Gold, Diamond, Mythic,
+// Legendary, Masters (I to III each), then Pro.
+async function brawlStars() {
+  const cdn = 'https://raw.githubusercontent.com/Brawlify/CDN/master'
+  const brawlers = (await getJson('https://api.brawlapi.com/v1/brawlers')).list
+    .filter((b) => b.released !== false)
+    .map((b) => ({ id: slug(b.name), name: b.name, role: b.class?.name ?? null, rarity: b.rarity?.name ?? null, icon: `assets/icons/brawl-stars/brawlers/${slug(b.name)}.webp`, iconUrl: `${cdn}/brawlers/borderless/${b.id}.png` }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  const seenMode = new Set()
+  const modes = (await getJson('https://api.brawlapi.com/v1/gamemodes')).list
+    .filter((m) => !m.disabled && m.name && (seenMode.has(m.name) ? false : (seenMode.add(m.name), true)))
+    .map((m) => ({ id: slug(m.name), name: m.name, icon: `assets/icons/brawl-stars/modes/${slug(m.name)}.webp`, iconUrl: `${cdn}/game-modes/regular/${m.id}.png` }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  const icons = [...brawlers, ...modes].map((x) => ({ url: x.iconUrl, out: out(x.icon), trim: true }))
+  for (const league of ['Bronze', 'Silver', 'Gold', 'Diamond', 'Mythic', 'Legendary', 'Masters', 'Pro']) {
+    icons.push({ url: `${cdn}/ranked/regular/${league}.png`, out: out(`assets/icons/brawl-stars/ranks/${league.toLowerCase()}.webp`), trim: true })
+  }
+  const strip = (list) => list.map(({ iconUrl, ...rest }) => rest)
+  return {
+    files: {
+      'data/brawl-stars/brawlers.json': dataFile('https://api.brawlapi.com/v1/brawlers', strip(brawlers), 'released brawlers; pictures from github.com/Brawlify/CDN (MIT)'),
+      'data/brawl-stars/modes.json': dataFile('https://api.brawlapi.com/v1/gamemodes', strip(modes), 'modes that are not disabled; pictures from github.com/Brawlify/CDN (MIT)'),
+    },
+    icons,
+    iconDirs: ['assets/icons/brawl-stars'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

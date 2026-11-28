@@ -1,0 +1,313 @@
+{
+ "source": "https://api.brawlapi.com/v1/gamemodes",
+ "note": "modes that are not disabled; pictures from github.com/Brawlify/CDN (MIT)",
+ "checked": "2026-11-28",
+ "count": 61,
+ "items": [
+  {
+   "id": "5-player-void-boss",
+   "name": "5 Player Void Boss",
+   "icon": "assets/icons/brawl-stars/modes/5-player-void-boss.webp"
+  },
+  {
+   "id": "basket-brawl",
+   "name": "Basket Brawl",
+   "icon": "assets/icons/brawl-stars/modes/basket-brawl.webp"
+  },
+  {
+   "id": "basket-brawl-2v2",
+   "name": "Basket Brawl 2v2",
+   "icon": "assets/icons/brawl-stars/modes/basket-brawl-2v2.webp"
+  },
+  {
+   "id": "big-game",
+   "name": "Big Game",
+   "icon": "assets/icons/brawl-stars/modes/big-game.webp"
+  },
+  {
+   "id": "boss-fight",
+   "name": "Boss Fight",
+   "icon": "assets/icons/brawl-stars/modes/boss-fight.webp"
+  },
+  {
+   "id": "bot-drop",
+   "name": "Bot Drop",
+   "icon": "assets/icons/brawl-stars/modes/bot-drop.webp"
+  },
+  {
+   "id": "bounty",
+   "name": "Bounty",
+   "icon": "assets/icons/brawl-stars/modes/bounty.webp"
+  },
+  {
+   "id": "brawl-arena",
+   "name": "Brawl Arena",
+   "icon": "assets/icons/brawl-stars/modes/brawl-arena.webp"
+  },
+  {
+   "id": "brawl-ball",
+   "name": "Brawl Ball",
+   "icon": "assets/icons/brawl-stars/modes/brawl-ball.webp"
+  },
+  {
+   "id": "brawl-ball-2v2",
+   "name": "Brawl Ball 2v2",
+   "icon": "assets/icons/brawl-stars/modes/brawl-ball-2v2.webp"
+  },
+  {
+   "id": "brawl-ball-5v5",
+   "name": "Brawl Ball 5v5",
+   "icon": "assets/icons/brawl-stars/modes/brawl-ball-5v5.webp"
+  },
+  {
+   "id": "brawl-hockey",
+   "name": "Brawl Hockey",
+   "icon": "assets/icons/brawl-stars/modes/brawl-hockey.webp"
+  },
+  {
+   "id": "brawl-hockey-2v2",
+   "name": "Brawl Hockey 2v2",
+   "icon": "assets/icons/brawl-stars/modes/brawl-hockey-2v2.webp"
+  },
+  {
+   "id": "carry-the-gift",
+   "name": "Carry The Gift",
+   "icon": "assets/icons/brawl-stars/modes/carry-the-gift.webp"
+  },
+  {
+   "id": "cleaning-duty",
+   "name": "Cleaning Duty",
+   "icon": "assets/icons/brawl-stars/modes/cleaning-duty.webp"
+  },
+  {
+   "id": "combat-cooking",
+   "name": "Combat Cooking",
+   "icon": "assets/icons/brawl-stars/modes/combat-cooking.webp"
+  },
+  {
+   "id": "dodgebrawl",
+   "name": "Dodgebrawl",
+   "icon": "assets/icons/brawl-stars/modes/dodgebrawl.webp"
+  },
+  {
+   "id": "duels",
+   "name": "Duels",
+   "icon": "assets/icons/brawl-stars/modes/duels.webp"
+  },
+  {
+   "id": "duo-mega-boss",
+   "name": "Duo Mega Boss",
+   "icon": "assets/icons/brawl-stars/modes/duo-mega-boss.webp"
+  },
+  {
+   "id": "duo-showdown",
+   "name": "Duo Showdown",
+   "icon": "assets/icons/brawl-stars/modes/duo-showdown.webp"
+  },
+  {
+   "id": "food-fight",
+   "name": "Food Fight",
+   "icon": "assets/icons/brawl-stars/modes/food-fight.webp"
+  },
+  {
+   "id": "gem-grab",
+   "name": "Gem Grab",
+   "icon": "assets/icons/brawl-stars/modes/gem-grab.webp"
+  },
+  {
+   "id": "gem-grab-2v2",
+   "name": "Gem Grab 2v2",
+   "icon": "assets/icons/brawl-stars/modes/gem-grab-2v2.webp"
+  },
+  {
+   "id": "gem-grab-5v5",
+   "name": "Gem Grab 5v5",
+   "icon": "assets/icons/brawl-stars/modes/gem-grab-5v5.webp"
+  },
+  {
+   "id": "heist",
+   "name": "Heist",
+   "icon": "assets/icons/brawl-stars/modes/heist.webp"
+  },
+  {
+   "id": "hide-seek",
+   "name": "Hide & Seek",
+   "icon": "assets/icons/brawl-stars/modes/hide-seek.webp"
+  },
+  {
+   "id": "hot-zone",
+   "name": "Hot Zone",
+   "icon": "assets/icons/brawl-stars/modes/hot-zone.webp"
+  },
+  {
+   "id": "hot-zone-2v2",
+   "name": "Hot Zone 2v2",
+   "icon": "assets/icons/brawl-stars/modes/hot-zone-2v2.webp"
+  },
+  {
+   "id": "hunters",
+   "name": "Hunters",
+   "icon": "assets/icons/brawl-stars/modes/hunters.webp"
+  },
+  {
+   "id": "knockout",
+   "name": "Knockout",
+   "icon": "assets/icons/brawl-stars/modes/knockout.webp"
+  },
+  {
+   "id": "knockout-2v2",
+   "name": "Knockout 2v2",
+   "icon": "assets/icons/brawl-stars/modes/knockout-2v2.webp"
+  },
+  {
+   "id": "knockout-5v5",
+   "name": "Knockout 5v5",
+   "icon": "assets/icons/brawl-stars/modes/knockout-5v5.webp"
+  },
+  {
+   "id": "loaded-duo-showdown",
+   "name": "Loaded Duo Showdown",
+   "icon": "assets/icons/brawl-stars/modes/loaded-duo-showdown.webp"
+  },
+  {
+   "id": "loaded-showdown",
+   "name": "Loaded Showdown",
+   "icon": "assets/icons/brawl-stars/modes/loaded-showdown.webp"
+  },
+  {
+   "id": "love-bombing",
+   "name": "Love Bombing",
+   "icon": "assets/icons/brawl-stars/modes/love-bombing.webp"
+  },
+  {
+   "id": "mecha-guard",
+   "name": "Mecha Guard",
+   "icon": "assets/icons/brawl-stars/modes/mecha-guard.webp"
+  },
+  {
+   "id": "mega-boss-duo-20-player",
+   "name": "Mega Boss Duo (20 Player)",
+   "icon": "assets/icons/brawl-stars/modes/mega-boss-duo-20-player.webp"
+  },
+  {
+   "id": "paint-brawl",
+   "name": "Paint Brawl",
+   "icon": "assets/icons/brawl-stars/modes/paint-brawl.webp"
+  },
+  {
+   "id": "payload",
+   "name": "Payload",
+   "icon": "assets/icons/brawl-stars/modes/payload.webp"
+  },
+  {
+   "id": "present-plunder",
+   "name": "Present Plunder",
+   "icon": "assets/icons/brawl-stars/modes/present-plunder.webp"
+  },
+  {
+   "id": "robo-rumble",
+   "name": "Robo Rumble",
+   "icon": "assets/icons/brawl-stars/modes/robo-rumble.webp"
+  },
+  {
+   "id": "safe-blast",
+   "name": "Safe Blast",
+   "icon": "assets/icons/brawl-stars/modes/safe-blast.webp"
+  },
+  {
+   "id": "samurai-smash",
+   "name": "Samurai Smash",
+   "icon": "assets/icons/brawl-stars/modes/samurai-smash.webp"
+  },
+  {
+   "id": "shadow-smash",
+   "name": "Shadow Smash",
+   "icon": "assets/icons/brawl-stars/modes/shadow-smash.webp"
+  },
+  {
+   "id": "solo-showdown",
+   "name": "Solo Showdown",
+   "icon": "assets/icons/brawl-stars/modes/solo-showdown.webp"
+  },
+  {
+   "id": "soul-collector",
+   "name": "Soul Collector",
+   "icon": "assets/icons/brawl-stars/modes/soul-collector.webp"
+  },
+  {
+   "id": "special-delivery",
+   "name": "Special Delivery",
+   "icon": "assets/icons/brawl-stars/modes/special-delivery.webp"
+  },
+  {
+   "id": "special-delivery-2v2",
+   "name": "Special Delivery 2v2",
+   "icon": "assets/icons/brawl-stars/modes/special-delivery-2v2.webp"
+  },
+  {
+   "id": "spirit-wars",
+   "name": "Spirit Wars",
+   "icon": "assets/icons/brawl-stars/modes/spirit-wars.webp"
+  },
+  {
+   "id": "subway-run",
+   "name": "Subway Run",
+   "icon": "assets/icons/brawl-stars/modes/subway-run.webp"
+  },
+  {
+   "id": "super-ball",
+   "name": "Super Ball",
+   "icon": "assets/icons/brawl-stars/modes/super-ball.webp"
+  },
+  {
+   "id": "takedown",
+   "name": "Takedown",
+   "icon": "assets/icons/brawl-stars/modes/takedown.webp"
+  },
+  {
+   "id": "token-run",
+   "name": "Token Run",
+   "icon": "assets/icons/brawl-stars/modes/token-run.webp"
+  },
+  {
+   "id": "treasure-hunt",
+   "name": "Treasure Hunt",
+   "icon": "assets/icons/brawl-stars/modes/treasure-hunt.webp"
+  },
+  {
+   "id": "trio-gem-grab",
+   "name": "Trio Gem Grab",
+   "icon": "assets/icons/brawl-stars/modes/trio-gem-grab.webp"
+  },
+  {
+   "id": "trio-showdown",
+   "name": "Trio Showdown",
+   "icon": "assets/icons/brawl-stars/modes/trio-showdown.webp"
+  },
+  {
+   "id": "trio-wipeout",
+   "name": "Trio Wipeout",
+   "icon": "assets/icons/brawl-stars/modes/trio-wipeout.webp"
+  },
+  {
+   "id": "trophy-escape",
+   "name": "Trophy Escape",
+   "icon": "assets/icons/brawl-stars/modes/trophy-escape.webp"
+  },
+  {
+   "id": "volley-brawl",
+   "name": "Volley Brawl",
+   "icon": "assets/icons/brawl-stars/modes/volley-brawl.webp"
+  },
+  {
+   "id": "wipeout",
+   "name": "Wipeout",
+   "icon": "assets/icons/brawl-stars/modes/wipeout.webp"
+  },
+  {
+   "id": "wipeout-5v5",
+   "name": "Wipeout 5v5",
+   "icon": "assets/icons/brawl-stars/modes/wipeout-5v5.webp"
+  }
+ ]
+}
