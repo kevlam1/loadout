@@ -91,7 +91,8 @@ for (const id of READY_IDS) {
   check(() => assert.equal(def.name, gameById(id).name, `${id} is joined with its catalog entry`))
   check(() => assert.ok(def.slots.length >= 5, `${id} has a rich set of slots (${def.slots.length})`))
   check(() => assert.equal(new Set(def.slots.map((s) => s.id)).size, def.slots.length, `${id} slot ids are unique`))
-  check(() => assert.ok(def.slots.some((s) => s.headline && s.type === 'multi-pick'), `${id} has a headline mains slot`))
+  check(() => assert.equal(def.slots.filter((s) => s.headline).length, 1, `${id} has exactly one headline slot`))
+  check(() => assert.ok(def.slots.some((s) => s.headline && (s.type === 'multi-pick' || s.type === 'choice') && !s.optional), `${id}: its headline is a required top-N pick or choice`))
   for (const slot of def.slots) {
     check(() => assert.deepEqual(checkSlotDef(slot, knownSources), [], `${id}/${slot.id} is a valid slot`))
     for (const o of [...(slot.options ?? []), ...(slot.tiers ?? [])]) {

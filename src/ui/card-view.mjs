@@ -29,7 +29,9 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
     ? h('div', { class: 'panel' }, h('h4', null, 'Mains across games'), h('div', { class: 'mains' },
         games.filter(({ g }) => heads.get(g.id).main).map(({ g, def }) => {
           const m = heads.get(g.id).main
-          return h('div', { class: 'm' }, m.icon, h('div', null, h('b', null, m.name), h('span', null, `${def.short} main`)))
+          // A main with no picture (StarCraft II's race) shows the game's own badge, so every tile has one.
+          const pic = m.icon ?? h('div', { class: 'dot m-dot' + (def.short.length >= 4 ? ' long' : ''), style: { background: def.color }, 'aria-hidden': 'true' }, def.short)
+          return h('div', { class: 'm' }, pic, h('div', null, h('b', null, m.name), h('span', null, `${def.short} main`)))
         })))
     : null
 

@@ -84,14 +84,22 @@ export function renderGameDetail(def, game, env) {
 }
 
 // The headline main (first of the headline slot) and a short line for a game tile: the first rank, else the mains.
+// The headline slot is a top-N pick (its first entry) or a choice (StarCraft II's race). The tile's line is the first
+// rank, else a typed rank shown as a stat (a league typed in), else the headline in words.
 export function headlineOf(def, game, env) {
   const mainsSlot = def.slots.find((s) => s.headline && game.values[s.id])
-  const main = mainsSlot ? game.values[mainsSlot.id][0] : null
-  const rankSlot = def.slots.find((s) => s.type === 'rank' && game.values[s.id])
-  const line = rankSlot ? tierText(rankSlot, game.values[rankSlot.id].tier, game.values[rankSlot.id].division)
-    : mainsSlot ? describeValue(mainsSlot, game.values[mainsSlot.id], env) : ''
-  return {
-    line,
-    main: main ? { name: env.name(mainsSlot.source, main.id), icon: itemIcon(mainsSlot, main.id, env), label: def.mainsLabel } : null,
+  let main = null
+  if (mainsSlot?.type === 'multi-pick') {
+    const first = game.values[mainsSlot.id][0]
+    main = { name: env.name(mainsSlot.source, first.id), icon: itemIcon(mainsSlot, first.id, env), label: def.mainsLabel }
+  } else if (mainsSlot?.type === 'choice') {
+    const o = optionOf(mainsSlot, game.values[mainsSlot.id])
+    main = { name: o?.name ?? game.values[mainsSlot.id], icon: icon(o?.icon, { mono: o?.mono }), label: def.mainsLabel }
   }
+  const rankSlot = def.slots.find((s) => s.type === 'rank' && game.values[s.id])
+  const typedRank = def.slots.find((s) => s.type === 'text' && s.display === 'stat' && game.values[s.id])
+  const line = rankSlot ? tierText(rankSlot, game.values[rankSlot.id].tier, game.values[rankSlot.id].division)
+    : typedRank ? game.values[typedRank.id]
+    : mainsSlot ? describeValue(mainsSlot, game.values[mainsSlot.id], env) : ''
+  return { line, main }
 }
