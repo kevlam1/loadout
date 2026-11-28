@@ -512,7 +512,50 @@ async function marvelRivals() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals }
+// ---------- Overwatch 2: OverFast API (MIT), which reads Blizzard's own site ----------
+// Checked 2026-11-28 before use (log entry 33): overfast-api.tekrop.fr's robots.txt allows everything, Blizzard's
+// overwatch.blizzard.com only blocks login and placeholder pages, and the picture hosts (a CloudFront bucket and
+// Blizzard's image CDN) have no robots.txt. /heroes (54 on 2026-11-28) gives key, name, portrait (256 px face), role
+// and subrole. /roles gives the three role icons, white SVGs, copied as they are and drawn as masks. /maps (59) is
+// narrowed to the six main modes (control, escort, hybrid, push, flashpoint, clash: 38 maps), so no arena,
+// deathmatch, practice or workshop maps; their screenshots are cropped to wide strips like Valorant's maps.
+async function overwatch() {
+  const api = 'https://overfast-api.tekrop.fr'
+  const MAIN_MODES = ['control', 'escort', 'hybrid', 'push', 'flashpoint', 'clash']
+  const ROLE = { tank: 'Tank', damage: 'Damage', support: 'Support' }
+  const cap = (s) => s[0].toUpperCase() + s.slice(1)
+  const heroes = (await getJson(`${api}/heroes`)).map((h) => {
+    if (!ROLE[h.role]) throw new Error(`unknown role "${h.role}" for ${h.name}`)
+    if (!h.portrait) throw new Error(`no portrait for ${h.name}`)
+    return { id: slug(h.name), name: h.name, role: ROLE[h.role], subrole: h.subrole ? cap(h.subrole) : undefined, icon: `assets/icons/overwatch-2/heroes/${slug(h.name)}.webp`, url: h.portrait }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  // A map whose screenshot is missing (Grímsvötn gave 404 on 2026-11-28) is kept, with no picture.
+  const hasPicture = async (url) => (await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(30000) })).ok
+  const maps = []
+  for (const m of (await getJson(`${api}/maps`)).filter((m) => m.gamemodes.some((g) => MAIN_MODES.includes(g)))) {
+    const pic = m.screenshot && (await hasPicture(m.screenshot))
+    if (!pic) console.log(`overwatch-2: no screenshot for ${m.name}, kept without a picture`)
+    maps.push({ id: slug(m.name), name: m.name, modes: m.gamemodes.filter((g) => MAIN_MODES.includes(g)).map(cap), ...(pic ? { icon: `assets/icons/overwatch-2/maps/${slug(m.name)}.webp`, url: m.screenshot } : {}) })
+  }
+  maps.sort((a, b) => a.name.localeCompare(b.name))
+  const roles = await getJson(`${api}/roles`)
+  for (const x of [...heroes, ...maps]) if (/[<>]/.test(x.name)) throw new Error(`markup in a name: ${x.name}`)
+  const strip = (list) => list.map(({ url, ...rest }) => rest)
+  return {
+    files: {
+      'data/overwatch-2/heroes.json': dataFile(`${api}/heroes`, strip(heroes), 'OverFast API (MIT), read from Blizzard\'s site; role and subrole as Blizzard lists them'),
+      'data/overwatch-2/maps.json': dataFile(`${api}/maps`, strip(maps), 'maps of the six main modes only'),
+    },
+    icons: [
+      ...heroes.map((h) => ({ url: h.url, out: out(h.icon) })),
+      ...maps.filter((m) => m.icon).map((m) => ({ url: m.url, out: out(m.icon), width: 192, height: 56, cover: true })),
+      ...roles.filter((r) => ROLE[r.key]).map((r) => ({ url: r.icon, out: out(`assets/icons/overwatch-2/roles/${r.key}.svg`), raw: true })),
+    ],
+    iconDirs: ['assets/icons/overwatch-2'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

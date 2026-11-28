@@ -28,6 +28,8 @@ const EXPECTED = {
   'data/hearthstone/classes.json': 11, // 2026-11-28
   'data/pokemon-vgc/pokemon.json': 1025, // 2026-11-28, every species to Pecharunt, no forms yet
   'data/marvel-rivals/heroes.json': 54, // 2026-11-28, the official home page's hero list
+  'data/overwatch-2/heroes.json': 54, // 2026-11-28, OverFast API
+  'data/overwatch-2/maps.json': 38, // 2026-11-28, the six main modes only
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -104,5 +106,14 @@ check(() => assert.equal(byId(rivals, 'the-punisher')?.name, 'The Punisher'))
 check(() => assert.deepEqual(byId(rivals, 'deadpool')?.roles, ['Vanguard', 'Duelist', 'Strategist']))
 check(() => assert.ok(rivals.every((h) => (h.roles ?? [h.role]).every((r) => ['Vanguard', 'Duelist', 'Strategist'].includes(r))), 'only the three roles'))
 check(() => assert.ok(!rivals.some((h) => h.name === h.name.toUpperCase()), 'no names left in capitals'))
+// Overwatch 2: accents and punctuation; only the three roles; no arena, deathmatch, practice or workshop maps.
+const owHeroes = read('data/overwatch-2/heroes.json')
+const owMaps = read('data/overwatch-2/maps.json')
+check(() => assert.equal(byId(owHeroes, 'lucio')?.name, 'Lúcio'))
+check(() => assert.equal(byId(owHeroes, 'soldier-76')?.name, 'Soldier: 76'))
+check(() => assert.equal(byId(owHeroes, 'dva')?.role, 'Tank'))
+check(() => assert.ok(owHeroes.every((h) => ['Tank', 'Damage', 'Support'].includes(h.role)), 'only the three roles'))
+check(() => assert.ok(owMaps.every((m) => m.modes.length > 0) && !owMaps.some((m) => /Practice Range|Workshop/.test(m.name)), 'main-mode maps only'))
+check(() => assert.equal(byId(owMaps, 'kings-row')?.name, 'King’s Row'))
 
 console.log(`All data checks passed (${checks} checks).`)

@@ -1,0 +1,310 @@
+{
+ "source": "https://overfast-api.tekrop.fr/maps",
+ "note": "maps of the six main modes only",
+ "checked": "2026-11-28",
+ "count": 38,
+ "items": [
+  {
+   "id": "aatlis",
+   "name": "Aatlis",
+   "modes": [
+    "Flashpoint"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/aatlis.webp"
+  },
+  {
+   "id": "antarctic-peninsula",
+   "name": "Antarctic Peninsula",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/antarctic-peninsula.webp"
+  },
+  {
+   "id": "arena-victoriae",
+   "name": "Arena Victoriae",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/arena-victoriae.webp"
+  },
+  {
+   "id": "blizzard-world",
+   "name": "Blizzard World",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/blizzard-world.webp"
+  },
+  {
+   "id": "busan",
+   "name": "Busan",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/busan.webp"
+  },
+  {
+   "id": "circuit-royal",
+   "name": "Circuit Royal",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/circuit-royal.webp"
+  },
+  {
+   "id": "colosseo",
+   "name": "Colosseo",
+   "modes": [
+    "Push"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/colosseo.webp"
+  },
+  {
+   "id": "dorado",
+   "name": "Dorado",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/dorado.webp"
+  },
+  {
+   "id": "eichenwalde",
+   "name": "Eichenwalde",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/eichenwalde.webp"
+  },
+  {
+   "id": "esperanca",
+   "name": "Esperança",
+   "modes": [
+    "Push"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/esperanca.webp"
+  },
+  {
+   "id": "gogadoro",
+   "name": "Gogadoro",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/gogadoro.webp"
+  },
+  {
+   "id": "grimsvotn",
+   "name": "Grímsvötn",
+   "modes": [
+    "Escort"
+   ]
+  },
+  {
+   "id": "hanaoka",
+   "name": "Hanaoka",
+   "modes": [
+    "Clash"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/hanaoka.webp"
+  },
+  {
+   "id": "havana",
+   "name": "Havana",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/havana.webp"
+  },
+  {
+   "id": "hollywood",
+   "name": "Hollywood",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/hollywood.webp"
+  },
+  {
+   "id": "ilios",
+   "name": "Ilios",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/ilios.webp"
+  },
+  {
+   "id": "junkertown",
+   "name": "Junkertown",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/junkertown.webp"
+  },
+  {
+   "id": "kings-row",
+   "name": "King’s Row",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/kings-row.webp"
+  },
+  {
+   "id": "lijiang-tower",
+   "name": "Lijiang Tower",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/lijiang-tower.webp"
+  },
+  {
+   "id": "midtown",
+   "name": "Midtown",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/midtown.webp"
+  },
+  {
+   "id": "neon-junction",
+   "name": "Neon Junction",
+   "modes": [
+    "Hybrid"
+   ]
+  },
+  {
+   "id": "nepal",
+   "name": "Nepal",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/nepal.webp"
+  },
+  {
+   "id": "new-junk-city",
+   "name": "New Junk City",
+   "modes": [
+    "Flashpoint"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/new-junk-city.webp"
+  },
+  {
+   "id": "new-queen-street",
+   "name": "New Queen Street",
+   "modes": [
+    "Push"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/new-queen-street.webp"
+  },
+  {
+   "id": "numbani",
+   "name": "Numbani",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/numbani.webp"
+  },
+  {
+   "id": "oasis",
+   "name": "Oasis",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/oasis.webp"
+  },
+  {
+   "id": "paraiso",
+   "name": "Paraíso",
+   "modes": [
+    "Hybrid"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/paraiso.webp"
+  },
+  {
+   "id": "place-lacroix",
+   "name": "Place Lacroix",
+   "modes": [
+    "Push"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/place-lacroix.webp"
+  },
+  {
+   "id": "redwood-dam",
+   "name": "Redwood Dam",
+   "modes": [
+    "Push"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/redwood-dam.webp"
+  },
+  {
+   "id": "rialto",
+   "name": "Rialto",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/rialto.webp"
+  },
+  {
+   "id": "route-66",
+   "name": "Route 66",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/route-66.webp"
+  },
+  {
+   "id": "runasapi",
+   "name": "Runasapi",
+   "modes": [
+    "Push"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/runasapi.webp"
+  },
+  {
+   "id": "samoa",
+   "name": "Samoa",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/samoa.webp"
+  },
+  {
+   "id": "shambali-monastery",
+   "name": "Shambali Monastery",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/shambali-monastery.webp"
+  },
+  {
+   "id": "suravasa",
+   "name": "Suravasa",
+   "modes": [
+    "Flashpoint"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/suravasa.webp"
+  },
+  {
+   "id": "throne-of-anubis",
+   "name": "Throne of Anubis",
+   "modes": [
+    "Clash"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/throne-of-anubis.webp"
+  },
+  {
+   "id": "watchpoint-gibraltar",
+   "name": "Watchpoint: Gibraltar",
+   "modes": [
+    "Escort"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/watchpoint-gibraltar.webp"
+  },
+  {
+   "id": "wuxing-university",
+   "name": "Wuxing University",
+   "modes": [
+    "Control"
+   ],
+   "icon": "assets/icons/overwatch-2/maps/wuxing-university.webp"
+  }
+ ]
+}

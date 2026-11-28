@@ -1,0 +1,386 @@
+{
+ "source": "https://overfast-api.tekrop.fr/heroes",
+ "note": "OverFast API (MIT), read from Blizzard's site; role and subrole as Blizzard lists them",
+ "checked": "2026-11-28",
+ "count": 54,
+ "items": [
+  {
+   "id": "ana",
+   "name": "Ana",
+   "role": "Support",
+   "subrole": "Tactician",
+   "icon": "assets/icons/overwatch-2/heroes/ana.webp"
+  },
+  {
+   "id": "anran",
+   "name": "Anran",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/anran.webp"
+  },
+  {
+   "id": "ashe",
+   "name": "Ashe",
+   "role": "Damage",
+   "subrole": "Sharpshooter",
+   "icon": "assets/icons/overwatch-2/heroes/ashe.webp"
+  },
+  {
+   "id": "baptiste",
+   "name": "Baptiste",
+   "role": "Support",
+   "subrole": "Tactician",
+   "icon": "assets/icons/overwatch-2/heroes/baptiste.webp"
+  },
+  {
+   "id": "bastion",
+   "name": "Bastion",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/bastion.webp"
+  },
+  {
+   "id": "brigitte",
+   "name": "Brigitte",
+   "role": "Support",
+   "subrole": "Survivor",
+   "icon": "assets/icons/overwatch-2/heroes/brigitte.webp"
+  },
+  {
+   "id": "cassidy",
+   "name": "Cassidy",
+   "role": "Damage",
+   "subrole": "Sharpshooter",
+   "icon": "assets/icons/overwatch-2/heroes/cassidy.webp"
+  },
+  {
+   "id": "dmon",
+   "name": "D.Mon",
+   "role": "Tank",
+   "subrole": "Stalwart",
+   "icon": "assets/icons/overwatch-2/heroes/dmon.webp"
+  },
+  {
+   "id": "dva",
+   "name": "D.Va",
+   "role": "Tank",
+   "subrole": "Initiator",
+   "icon": "assets/icons/overwatch-2/heroes/dva.webp"
+  },
+  {
+   "id": "doctrine",
+   "name": "Doctrine",
+   "role": "Support",
+   "subrole": "Survivor",
+   "icon": "assets/icons/overwatch-2/heroes/doctrine.webp"
+  },
+  {
+   "id": "domina",
+   "name": "Domina",
+   "role": "Tank",
+   "subrole": "Stalwart",
+   "icon": "assets/icons/overwatch-2/heroes/domina.webp"
+  },
+  {
+   "id": "doomfist",
+   "name": "Doomfist",
+   "role": "Tank",
+   "subrole": "Initiator",
+   "icon": "assets/icons/overwatch-2/heroes/doomfist.webp"
+  },
+  {
+   "id": "echo",
+   "name": "Echo",
+   "role": "Damage",
+   "subrole": "Recon",
+   "icon": "assets/icons/overwatch-2/heroes/echo.webp"
+  },
+  {
+   "id": "emre",
+   "name": "Emre",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/emre.webp"
+  },
+  {
+   "id": "freja",
+   "name": "Freja",
+   "role": "Damage",
+   "subrole": "Recon",
+   "icon": "assets/icons/overwatch-2/heroes/freja.webp"
+  },
+  {
+   "id": "genji",
+   "name": "Genji",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/genji.webp"
+  },
+  {
+   "id": "hanzo",
+   "name": "Hanzo",
+   "role": "Damage",
+   "subrole": "Sharpshooter",
+   "icon": "assets/icons/overwatch-2/heroes/hanzo.webp"
+  },
+  {
+   "id": "hazard",
+   "name": "Hazard",
+   "role": "Tank",
+   "subrole": "Initiator",
+   "icon": "assets/icons/overwatch-2/heroes/hazard.webp"
+  },
+  {
+   "id": "illari",
+   "name": "Illari",
+   "role": "Support",
+   "subrole": "Survivor",
+   "icon": "assets/icons/overwatch-2/heroes/illari.webp"
+  },
+  {
+   "id": "jetpack-cat",
+   "name": "Jetpack Cat",
+   "role": "Support",
+   "subrole": "Tactician",
+   "icon": "assets/icons/overwatch-2/heroes/jetpack-cat.webp"
+  },
+  {
+   "id": "junker-queen",
+   "name": "Junker Queen",
+   "role": "Tank",
+   "subrole": "Stalwart",
+   "icon": "assets/icons/overwatch-2/heroes/junker-queen.webp"
+  },
+  {
+   "id": "junkrat",
+   "name": "Junkrat",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/junkrat.webp"
+  },
+  {
+   "id": "juno",
+   "name": "Juno",
+   "role": "Support",
+   "subrole": "Survivor",
+   "icon": "assets/icons/overwatch-2/heroes/juno.webp"
+  },
+  {
+   "id": "kiriko",
+   "name": "Kiriko",
+   "role": "Support",
+   "subrole": "Medic",
+   "icon": "assets/icons/overwatch-2/heroes/kiriko.webp"
+  },
+  {
+   "id": "lifeweaver",
+   "name": "Lifeweaver",
+   "role": "Support",
+   "subrole": "Medic",
+   "icon": "assets/icons/overwatch-2/heroes/lifeweaver.webp"
+  },
+  {
+   "id": "lucio",
+   "name": "Lúcio",
+   "role": "Support",
+   "subrole": "Tactician",
+   "icon": "assets/icons/overwatch-2/heroes/lucio.webp"
+  },
+  {
+   "id": "mauga",
+   "name": "Mauga",
+   "role": "Tank",
+   "subrole": "Bruiser",
+   "icon": "assets/icons/overwatch-2/heroes/mauga.webp"
+  },
+  {
+   "id": "mei",
+   "name": "Mei",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/mei.webp"
+  },
+  {
+   "id": "mercy",
+   "name": "Mercy",
+   "role": "Support",
+   "subrole": "Medic",
+   "icon": "assets/icons/overwatch-2/heroes/mercy.webp"
+  },
+  {
+   "id": "mizuki",
+   "name": "Mizuki",
+   "role": "Support",
+   "subrole": "Survivor",
+   "icon": "assets/icons/overwatch-2/heroes/mizuki.webp"
+  },
+  {
+   "id": "moira",
+   "name": "Moira",
+   "role": "Support",
+   "subrole": "Medic",
+   "icon": "assets/icons/overwatch-2/heroes/moira.webp"
+  },
+  {
+   "id": "orisa",
+   "name": "Orisa",
+   "role": "Tank",
+   "subrole": "Bruiser",
+   "icon": "assets/icons/overwatch-2/heroes/orisa.webp"
+  },
+  {
+   "id": "pharah",
+   "name": "Pharah",
+   "role": "Damage",
+   "subrole": "Recon",
+   "icon": "assets/icons/overwatch-2/heroes/pharah.webp"
+  },
+  {
+   "id": "ramattra",
+   "name": "Ramattra",
+   "role": "Tank",
+   "subrole": "Stalwart",
+   "icon": "assets/icons/overwatch-2/heroes/ramattra.webp"
+  },
+  {
+   "id": "reaper",
+   "name": "Reaper",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/reaper.webp"
+  },
+  {
+   "id": "reinhardt",
+   "name": "Reinhardt",
+   "role": "Tank",
+   "subrole": "Stalwart",
+   "icon": "assets/icons/overwatch-2/heroes/reinhardt.webp"
+  },
+  {
+   "id": "roadhog",
+   "name": "Roadhog",
+   "role": "Tank",
+   "subrole": "Bruiser",
+   "icon": "assets/icons/overwatch-2/heroes/roadhog.webp"
+  },
+  {
+   "id": "shion",
+   "name": "Shion",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/shion.webp"
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "role": "Damage",
+   "subrole": "Recon",
+   "icon": "assets/icons/overwatch-2/heroes/sierra.webp"
+  },
+  {
+   "id": "sigma",
+   "name": "Sigma",
+   "role": "Tank",
+   "subrole": "Stalwart",
+   "icon": "assets/icons/overwatch-2/heroes/sigma.webp"
+  },
+  {
+   "id": "sojourn",
+   "name": "Sojourn",
+   "role": "Damage",
+   "subrole": "Sharpshooter",
+   "icon": "assets/icons/overwatch-2/heroes/sojourn.webp"
+  },
+  {
+   "id": "soldier-76",
+   "name": "Soldier: 76",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/soldier-76.webp"
+  },
+  {
+   "id": "sombra",
+   "name": "Sombra",
+   "role": "Support",
+   "subrole": "Tactician",
+   "icon": "assets/icons/overwatch-2/heroes/sombra.webp"
+  },
+  {
+   "id": "symmetra",
+   "name": "Symmetra",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/symmetra.webp"
+  },
+  {
+   "id": "torbjorn",
+   "name": "Torbjörn",
+   "role": "Damage",
+   "subrole": "Specialist",
+   "icon": "assets/icons/overwatch-2/heroes/torbjorn.webp"
+  },
+  {
+   "id": "tracer",
+   "name": "Tracer",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/tracer.webp"
+  },
+  {
+   "id": "vendetta",
+   "name": "Vendetta",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/vendetta.webp"
+  },
+  {
+   "id": "venture",
+   "name": "Venture",
+   "role": "Damage",
+   "subrole": "Flanker",
+   "icon": "assets/icons/overwatch-2/heroes/venture.webp"
+  },
+  {
+   "id": "widowmaker",
+   "name": "Widowmaker",
+   "role": "Damage",
+   "subrole": "Sharpshooter",
+   "icon": "assets/icons/overwatch-2/heroes/widowmaker.webp"
+  },
+  {
+   "id": "winston",
+   "name": "Winston",
+   "role": "Tank",
+   "subrole": "Initiator",
+   "icon": "assets/icons/overwatch-2/heroes/winston.webp"
+  },
+  {
+   "id": "wrecking-ball",
+   "name": "Wrecking Ball",
+   "role": "Tank",
+   "subrole": "Initiator",
+   "icon": "assets/icons/overwatch-2/heroes/wrecking-ball.webp"
+  },
+  {
+   "id": "wuyang",
+   "name": "Wuyang",
+   "role": "Support",
+   "subrole": "Survivor",
+   "icon": "assets/icons/overwatch-2/heroes/wuyang.webp"
+  },
+  {
+   "id": "zarya",
+   "name": "Zarya",
+   "role": "Tank",
+   "subrole": "Bruiser",
+   "icon": "assets/icons/overwatch-2/heroes/zarya.webp"
+  },
+  {
+   "id": "zenyatta",
+   "name": "Zenyatta",
+   "role": "Support",
+   "subrole": "Tactician",
+   "icon": "assets/icons/overwatch-2/heroes/zenyatta.webp"
+  }
+ ]
+}
