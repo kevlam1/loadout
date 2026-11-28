@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import { checkCard, encodeCard, decodeCard, cardFromHash, emptyCard, LIMITS, CARD_VERSION } from '../src/card.mjs'
+import { checkCard, encodeCard, decodeCard, cardFromHash, emptyCard, peekGameIds, LIMITS, CARD_VERSION } from '../src/card.mjs'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const lists = {
@@ -144,6 +144,25 @@ for (let i = 0; i < 2000; i++) {
     if (r.ok) assert.equal(checkCard(r.card, env).ok, true, 'anything decoded is a valid card')
   })
 }
+
+// ---------- in-game names ----------
+const withIgn = { name: 'Bob', games: [{ id: 'lol', ign: 'Bob#NA1', values: { position: 'support' } }, { id: 'valorant', values: {} }] }
+check(() => assert.deepEqual(checkCard(withIgn, env).card, withIgn))
+check(() => assert.deepEqual(decodeCard(encodeCard(withIgn, env), env).card, withIgn, 'ign round-trips, and a game without one stays without'))
+check(() => assert.deepEqual(decodeCard(b64('{"v":1,"n":"Bob","g":[["lol",{}]]}'), env).card.games, [{ id: 'lol', values: {} }], 'old links without ign still read'))
+check(() => {
+  const r = checkCard({ name: 'Bob', games: [{ id: 'lol', ign: 'x'.repeat(LIMITS.ign + 1), values: {} }] }, env)
+  assert.equal(r.ok, true)
+  assert.deepEqual(r.card.games, [{ id: 'lol', values: {} }], 'a too-long ign is dropped, the game stays')
+  assert.equal(r.warnings.length, 1)
+})
+check(() => assert.equal(checkCard({ name: 'Bob', games: [{ id: 'lol', ign: 'a‮b', values: {} }] }, env).card.games[0].ign, undefined))
+check(() => assert.equal(decodeCard(b64('{"v":1,"n":"Bob","g":[["lol",{},"x","extra"]]}'), env).card.games.length, 0, 'four items is not a game'))
+
+// ---------- peeking at the games in a link ----------
+check(() => assert.deepEqual(peekGameIds(link), ['lol', 'valorant']))
+check(() => assert.deepEqual(peekGameIds(b64('{"v":1,"n":"x","g":[["lol",{}],["lol",{}],["BAD ID",{}],[5,{}],"junk",["chess",{}]]}')), ['lol', 'chess'], 'unique, well-formed ids only'))
+for (const junk of ['', 'not base64!', b64('[]'), b64('{"g":{}}'), b64('nope'), 'a'.repeat(LIMITS.link + 1), undefined, 42]) check(() => assert.deepEqual(peekGameIds(junk), []))
 
 // ---------- the hash ----------
 check(() => assert.equal(cardFromHash('#card=abc_-1'), 'abc_-1'))

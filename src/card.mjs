@@ -2,9 +2,10 @@
 // No browser code here (TextEncoder, btoa and atob exist in Node too), so scripts/test-card.mjs tests it in Node.
 //
 // A card in memory:
-//   { name, bio?, tags?, platforms?, years?, games: [{ id: 'lol', values: { mains: [...], 'solo-rank': {...} } }] }
+//   { name, bio?, tags?, platforms?, years?, games: [{ id: 'lol', ign?: 'Bob#NA1', values: { mains: [...], ... } }] }
 // In a link it is compact JSON, base64url-encoded, after "#card=" (the part after # never reaches a server):
-//   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, g: [[gameId, { slotId: encodedValue }]] }
+//   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, g: [[gameId, { slotId: encodedValue }, ign?]] }
+// (ign, the in-game name, was added 2026-11-28 as an optional third item, so links without it still read.)
 //
 // env (given by the page or the tests):
 //   env.game(id)        the game's definition { id, name, slots: [...] } if it is ready, else undefined
@@ -17,7 +18,7 @@
 import { checkValue, encodeValue, decodeValue, cleanText, ID_PATTERN } from './slots.mjs'
 
 export const CARD_VERSION = 1
-export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, link: 12000 }
+export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, link: 12000 }
 export const PLATFORMS = [
   { id: 'pc', name: 'PC' },
   { id: 'playstation', name: 'PlayStation' },
@@ -82,6 +83,11 @@ function checkCardWith(input, env, readSlot) {
       const def = env.game(g.id)
       if (!def) { warnings.push(`dropped "${g.id}": not a ready game`); continue }
       if (games.some((x) => x.id === g.id)) { warnings.push(`dropped a second copy of "${g.id}"`); continue }
+      let ign
+      if (g.ign !== undefined && g.ign !== '') {
+        ign = cleanText(g.ign, LIMITS.ign)
+        if (!ign) warnings.push(`${def.name}: dropped the in-game name (up to ${LIMITS.ign} characters)`)
+      }
       const values = {}
       const raw = isPlainObject(g.values) ? g.values : {}
       for (const slot of def.slots) {
@@ -91,7 +97,7 @@ function checkCardWith(input, env, readSlot) {
         else warnings.push(`${def.name}: dropped "${slot.label}" (${result.error})`)
       }
       for (const key of Object.keys(raw)) if (!def.slots.some((s) => s.id === key)) warnings.push(`${def.name}: dropped unknown field "${String(key).slice(0, 40)}"`)
-      games.push({ id: g.id, values })
+      games.push(ign ? { id: g.id, ign, values } : { id: g.id, values })
     }
   }
   return { ok: true, card: { ...profile, games }, warnings }
@@ -123,7 +129,7 @@ export function encodeCard(card, env) {
       const def = env.game(g.id)
       const values = {}
       for (const slot of def.slots) if (own(g.values, slot.id)) values[slot.id] = encodeValue(slot, g.values[slot.id])
-      return [g.id, values]
+      return g.ign ? [g.id, values, g.ign] : [g.id, values]
     })
   }
   return toBase64Url(JSON.stringify(compact))
@@ -140,7 +146,7 @@ export function decodeCard(text, env) {
     if (!isPlainObject(compact)) return { ok: false, problems: ['not a card'] }
     if (compact.v !== CARD_VERSION) return { ok: false, problems: [`unknown card version ${String(compact.v).slice(0, 10)}`] }
     const games = compact.g === undefined ? undefined
-      : Array.isArray(compact.g) ? compact.g.map((e) => (Array.isArray(e) && e.length === 2 ? { id: e[0], values: e[1] } : null)) : compact.g
+      : Array.isArray(compact.g) ? compact.g.map((e) => (Array.isArray(e) && (e.length === 2 || e.length === 3) ? { id: e[0], values: e[1], ...(e.length === 3 ? { ign: e[2] } : {}) } : null)) : compact.g
     const input = { name: compact.n, games }
     if (own(compact, 'b')) input.bio = compact.b
     if (own(compact, 't')) input.tags = compact.t
@@ -149,6 +155,20 @@ export function decodeCard(text, env) {
     return checkCardWith(input, env, (slot, raw) => decodeValue(slot, raw, env))
   } catch (err) {
     return { ok: false, problems: ['could not read the link'] }
+  }
+}
+
+// Which games a link mentions, without checking anything else, so the page can load just their data before decoding.
+// Returns only well-formed ids (at most LIMITS.games), or [] for anything unreadable. Never throws.
+export function peekGameIds(text) {
+  try {
+    if (typeof text !== 'string' || text.length === 0 || text.length > LIMITS.link || !/^[A-Za-z0-9_-]+$/.test(text)) return []
+    const compact = JSON.parse(fromBase64Url(text))
+    if (!isPlainObject(compact) || !Array.isArray(compact.g)) return []
+    const ids = compact.g.map((e) => (Array.isArray(e) ? e[0] : null)).filter((id) => typeof id === 'string' && id.length <= 40 && ID_PATTERN.test(id))
+    return [...new Set(ids)].slice(0, LIMITS.games)
+  } catch {
+    return []
   }
 }
 
