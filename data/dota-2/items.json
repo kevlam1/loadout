@@ -1,0 +1,650 @@
+{
+ "source": "https://raw.githubusercontent.com/odota/dotaconstants/master/build/items.json",
+ "note": "rare, epic, artifact or common items of 1000+ gold, and components of 2000+ (Blink Daggers)",
+ "checked": "2026-11-28",
+ "count": 107,
+ "items": [
+  {
+   "id": "abyssal-blade",
+   "name": "Abyssal Blade",
+   "cost": 6150,
+   "icon": "assets/icons/dota-2/items/abyssal-blade.webp"
+  },
+  {
+   "id": "aeon-disk",
+   "name": "Aeon Disk",
+   "cost": 3000,
+   "icon": "assets/icons/dota-2/items/aeon-disk.webp"
+  },
+  {
+   "id": "aether-lens",
+   "name": "Aether Lens",
+   "cost": 2100,
+   "icon": "assets/icons/dota-2/items/aether-lens.webp"
+  },
+  {
+   "id": "aghanims-blessing",
+   "name": "Aghanim's Blessing",
+   "cost": 5800,
+   "icon": "assets/icons/dota-2/items/aghanims-blessing.webp"
+  },
+  {
+   "id": "aghanims-scepter",
+   "name": "Aghanim's Scepter",
+   "cost": 4200,
+   "icon": "assets/icons/dota-2/items/aghanims-scepter.webp"
+  },
+  {
+   "id": "aghanims-shard",
+   "name": "Aghanim's Shard",
+   "cost": 1400,
+   "icon": "assets/icons/dota-2/items/aghanims-shard.webp"
+  },
+  {
+   "id": "arcane-blink",
+   "name": "Arcane Blink",
+   "cost": 6800,
+   "icon": "assets/icons/dota-2/items/arcane-blink.webp"
+  },
+  {
+   "id": "arcane-boots",
+   "name": "Arcane Boots",
+   "cost": 1500,
+   "icon": "assets/icons/dota-2/items/arcane-boots.webp"
+  },
+  {
+   "id": "armlet-of-mordiggian",
+   "name": "Armlet of Mordiggian",
+   "cost": 2500,
+   "icon": "assets/icons/dota-2/items/armlet-of-mordiggian.webp"
+  },
+  {
+   "id": "assault-cuirass",
+   "name": "Assault Cuirass",
+   "cost": 5125,
+   "icon": "assets/icons/dota-2/items/assault-cuirass.webp"
+  },
+  {
+   "id": "battle-fury",
+   "name": "Battle Fury",
+   "cost": 3900,
+   "icon": "assets/icons/dota-2/items/battle-fury.webp"
+  },
+  {
+   "id": "black-king-bar",
+   "name": "Black King Bar",
+   "cost": 4050,
+   "icon": "assets/icons/dota-2/items/black-king-bar.webp"
+  },
+  {
+   "id": "blade-mail",
+   "name": "Blade Mail",
+   "cost": 2350,
+   "icon": "assets/icons/dota-2/items/blade-mail.webp"
+  },
+  {
+   "id": "blink-dagger",
+   "name": "Blink Dagger",
+   "cost": 2250,
+   "icon": "assets/icons/dota-2/items/blink-dagger.webp"
+  },
+  {
+   "id": "bloodstone",
+   "name": "Bloodstone",
+   "cost": 4700,
+   "icon": "assets/icons/dota-2/items/bloodstone.webp"
+  },
+  {
+   "id": "bloodthorn",
+   "name": "Bloodthorn",
+   "cost": 6250,
+   "icon": "assets/icons/dota-2/items/bloodthorn.webp"
+  },
+  {
+   "id": "boots-of-bearing",
+   "name": "Boots of Bearing",
+   "cost": 4225,
+   "icon": "assets/icons/dota-2/items/boots-of-bearing.webp"
+  },
+  {
+   "id": "boots-of-travel",
+   "name": "Boots of Travel",
+   "cost": 2500,
+   "icon": "assets/icons/dota-2/items/boots-of-travel.webp"
+  },
+  {
+   "id": "boots-of-travel-2",
+   "name": "Boots of Travel 2",
+   "cost": 4500,
+   "icon": "assets/icons/dota-2/items/boots-of-travel-2.webp"
+  },
+  {
+   "id": "butterfly",
+   "name": "Butterfly",
+   "cost": 5000,
+   "icon": "assets/icons/dota-2/items/butterfly.webp"
+  },
+  {
+   "id": "caduceus",
+   "name": "Caduceus",
+   "cost": 5400,
+   "icon": "assets/icons/dota-2/items/caduceus.webp"
+  },
+  {
+   "id": "consecrated-wraps",
+   "name": "Consecrated Wraps",
+   "cost": 2600,
+   "icon": "assets/icons/dota-2/items/consecrated-wraps.webp"
+  },
+  {
+   "id": "cornucopia",
+   "name": "Cornucopia",
+   "cost": 1200,
+   "icon": "assets/icons/dota-2/items/cornucopia.webp"
+  },
+  {
+   "id": "crellas-crozier",
+   "name": "Crella's Crozier",
+   "cost": 4800,
+   "icon": "assets/icons/dota-2/items/crellas-crozier.webp"
+  },
+  {
+   "id": "crimson-guard",
+   "name": "Crimson Guard",
+   "cost": 3725,
+   "icon": "assets/icons/dota-2/items/crimson-guard.webp"
+  },
+  {
+   "id": "crystalys",
+   "name": "Crystalys",
+   "cost": 2000,
+   "icon": "assets/icons/dota-2/items/crystalys.webp"
+  },
+  {
+   "id": "daedalus",
+   "name": "Daedalus",
+   "cost": 5200,
+   "icon": "assets/icons/dota-2/items/daedalus.webp"
+  },
+  {
+   "id": "dagon",
+   "name": "Dagon",
+   "cost": 3000,
+   "icon": "assets/icons/dota-2/items/dagon.webp"
+  },
+  {
+   "id": "desolator",
+   "name": "Desolator",
+   "cost": 3500,
+   "icon": "assets/icons/dota-2/items/desolator.webp"
+  },
+  {
+   "id": "diffusal-blade",
+   "name": "Diffusal Blade",
+   "cost": 2500,
+   "icon": "assets/icons/dota-2/items/diffusal-blade.webp"
+  },
+  {
+   "id": "disperser",
+   "name": "Disperser",
+   "cost": 6100,
+   "icon": "assets/icons/dota-2/items/disperser.webp"
+  },
+  {
+   "id": "divine-rapier",
+   "name": "Divine Rapier",
+   "cost": 5600,
+   "icon": "assets/icons/dota-2/items/divine-rapier.webp"
+  },
+  {
+   "id": "dragon-lance",
+   "name": "Dragon Lance",
+   "cost": 2000,
+   "icon": "assets/icons/dota-2/items/dragon-lance.webp"
+  },
+  {
+   "id": "drum-of-endurance",
+   "name": "Drum of Endurance",
+   "cost": 1625,
+   "icon": "assets/icons/dota-2/items/drum-of-endurance.webp"
+  },
+  {
+   "id": "echo-sabre",
+   "name": "Echo Sabre",
+   "cost": 2700,
+   "icon": "assets/icons/dota-2/items/echo-sabre.webp"
+  },
+  {
+   "id": "essence-distiller",
+   "name": "Essence Distiller",
+   "cost": 1775,
+   "icon": "assets/icons/dota-2/items/essence-distiller.webp"
+  },
+  {
+   "id": "eternal-shroud",
+   "name": "Eternal Shroud",
+   "cost": 3900,
+   "icon": "assets/icons/dota-2/items/eternal-shroud.webp"
+  },
+  {
+   "id": "ethereal-blade",
+   "name": "Ethereal Blade",
+   "cost": 5200,
+   "icon": "assets/icons/dota-2/items/ethereal-blade.webp"
+  },
+  {
+   "id": "euls-scepter-of-divinity",
+   "name": "Eul's Scepter of Divinity",
+   "cost": 2600,
+   "icon": "assets/icons/dota-2/items/euls-scepter-of-divinity.webp"
+  },
+  {
+   "id": "eye-of-skadi",
+   "name": "Eye of Skadi",
+   "cost": 5900,
+   "icon": "assets/icons/dota-2/items/eye-of-skadi.webp"
+  },
+  {
+   "id": "falcon-blade",
+   "name": "Falcon Blade",
+   "cost": 1125,
+   "icon": "assets/icons/dota-2/items/falcon-blade.webp"
+  },
+  {
+   "id": "force-staff",
+   "name": "Force Staff",
+   "cost": 2200,
+   "icon": "assets/icons/dota-2/items/force-staff.webp"
+  },
+  {
+   "id": "gleipnir",
+   "name": "Gleipnir",
+   "cost": 4650,
+   "icon": "assets/icons/dota-2/items/gleipnir.webp"
+  },
+  {
+   "id": "glimmer-cape",
+   "name": "Glimmer Cape",
+   "cost": 2150,
+   "icon": "assets/icons/dota-2/items/glimmer-cape.webp"
+  },
+  {
+   "id": "guardian-greaves",
+   "name": "Guardian Greaves",
+   "cost": 4350,
+   "icon": "assets/icons/dota-2/items/guardian-greaves.webp"
+  },
+  {
+   "id": "hand-of-midas",
+   "name": "Hand of Midas",
+   "cost": 2200,
+   "icon": "assets/icons/dota-2/items/hand-of-midas.webp"
+  },
+  {
+   "id": "heart-of-tarrasque",
+   "name": "Heart of Tarrasque",
+   "cost": 5300,
+   "icon": "assets/icons/dota-2/items/heart-of-tarrasque.webp"
+  },
+  {
+   "id": "heavens-halberd",
+   "name": "Heaven's Halberd",
+   "cost": 2400,
+   "icon": "assets/icons/dota-2/items/heavens-halberd.webp"
+  },
+  {
+   "id": "helm-of-the-dominator",
+   "name": "Helm of the Dominator",
+   "cost": 2550,
+   "icon": "assets/icons/dota-2/items/helm-of-the-dominator.webp"
+  },
+  {
+   "id": "helm-of-the-overlord",
+   "name": "Helm of the Overlord",
+   "cost": 5650,
+   "icon": "assets/icons/dota-2/items/helm-of-the-overlord.webp"
+  },
+  {
+   "id": "holy-locket",
+   "name": "Holy Locket",
+   "cost": 2250,
+   "icon": "assets/icons/dota-2/items/holy-locket.webp"
+  },
+  {
+   "id": "hurricane-pike",
+   "name": "Hurricane Pike",
+   "cost": 4550,
+   "icon": "assets/icons/dota-2/items/hurricane-pike.webp"
+  },
+  {
+   "id": "hydras-breath",
+   "name": "Hydra's Breath",
+   "cost": 5900,
+   "icon": "assets/icons/dota-2/items/hydras-breath.webp"
+  },
+  {
+   "id": "kaya",
+   "name": "Kaya",
+   "cost": 2000,
+   "icon": "assets/icons/dota-2/items/kaya.webp"
+  },
+  {
+   "id": "kaya-and-sange",
+   "name": "Kaya and Sange",
+   "cost": 4000,
+   "icon": "assets/icons/dota-2/items/kaya-and-sange.webp"
+  },
+  {
+   "id": "khanda",
+   "name": "Khanda",
+   "cost": 5600,
+   "icon": "assets/icons/dota-2/items/khanda.webp"
+  },
+  {
+   "id": "linkens-sphere",
+   "name": "Linken's Sphere",
+   "cost": 4800,
+   "icon": "assets/icons/dota-2/items/linkens-sphere.webp"
+  },
+  {
+   "id": "lotus-orb",
+   "name": "Lotus Orb",
+   "cost": 3850,
+   "icon": "assets/icons/dota-2/items/lotus-orb.webp"
+  },
+  {
+   "id": "maelstrom",
+   "name": "Maelstrom",
+   "cost": 2950,
+   "icon": "assets/icons/dota-2/items/maelstrom.webp"
+  },
+  {
+   "id": "mage-slayer",
+   "name": "Mage Slayer",
+   "cost": 3100,
+   "icon": "assets/icons/dota-2/items/mage-slayer.webp"
+  },
+  {
+   "id": "manta-style",
+   "name": "Manta Style",
+   "cost": 4550,
+   "icon": "assets/icons/dota-2/items/manta-style.webp"
+  },
+  {
+   "id": "mask-of-madness",
+   "name": "Mask of Madness",
+   "cost": 1800,
+   "icon": "assets/icons/dota-2/items/mask-of-madness.webp"
+  },
+  {
+   "id": "mekansm",
+   "name": "Mekansm",
+   "cost": 1775,
+   "icon": "assets/icons/dota-2/items/mekansm.webp"
+  },
+  {
+   "id": "meteor-hammer",
+   "name": "Meteor Hammer",
+   "cost": 2750,
+   "icon": "assets/icons/dota-2/items/meteor-hammer.webp"
+  },
+  {
+   "id": "mjollnir",
+   "name": "Mjollnir",
+   "cost": 5500,
+   "icon": "assets/icons/dota-2/items/mjollnir.webp"
+  },
+  {
+   "id": "monkey-king-bar",
+   "name": "Monkey King Bar",
+   "cost": 5000,
+   "icon": "assets/icons/dota-2/items/monkey-king-bar.webp"
+  },
+  {
+   "id": "necronomicon",
+   "name": "Necronomicon",
+   "cost": 2700,
+   "icon": "assets/icons/dota-2/items/necronomicon.webp"
+  },
+  {
+   "id": "nullifier",
+   "name": "Nullifier",
+   "cost": 4350,
+   "icon": "assets/icons/dota-2/items/nullifier.webp"
+  },
+  {
+   "id": "oblivion-staff",
+   "name": "Oblivion Staff",
+   "cost": 1625,
+   "icon": "assets/icons/dota-2/items/oblivion-staff.webp"
+  },
+  {
+   "id": "octarine-core",
+   "name": "Octarine Core",
+   "cost": 5100,
+   "icon": "assets/icons/dota-2/items/octarine-core.webp"
+  },
+  {
+   "id": "orchid-malevolence",
+   "name": "Orchid Malevolence",
+   "cost": 3275,
+   "icon": "assets/icons/dota-2/items/orchid-malevolence.webp"
+  },
+  {
+   "id": "overwhelming-blink",
+   "name": "Overwhelming Blink",
+   "cost": 6800,
+   "icon": "assets/icons/dota-2/items/overwhelming-blink.webp"
+  },
+  {
+   "id": "parasma",
+   "name": "Parasma",
+   "cost": 5975,
+   "icon": "assets/icons/dota-2/items/parasma.webp"
+  },
+  {
+   "id": "pavise",
+   "name": "Pavise",
+   "cost": 1250,
+   "icon": "assets/icons/dota-2/items/pavise.webp"
+  },
+  {
+   "id": "perseverance",
+   "name": "Perseverance",
+   "cost": 1400,
+   "icon": "assets/icons/dota-2/items/perseverance.webp"
+  },
+  {
+   "id": "phase-boots",
+   "name": "Phase Boots",
+   "cost": 1450,
+   "icon": "assets/icons/dota-2/items/phase-boots.webp"
+  },
+  {
+   "id": "phylactery",
+   "name": "Phylactery",
+   "cost": 2600,
+   "icon": "assets/icons/dota-2/items/phylactery.webp"
+  },
+  {
+   "id": "pipe-of-insight",
+   "name": "Pipe of Insight",
+   "cost": 3725,
+   "icon": "assets/icons/dota-2/items/pipe-of-insight.webp"
+  },
+  {
+   "id": "pocket-roshan",
+   "name": "Pocket Roshan",
+   "cost": 1000,
+   "icon": "assets/icons/dota-2/items/pocket-roshan.webp"
+  },
+  {
+   "id": "power-treads",
+   "name": "Power Treads",
+   "cost": 1400,
+   "icon": "assets/icons/dota-2/items/power-treads.webp"
+  },
+  {
+   "id": "radiance",
+   "name": "Radiance",
+   "cost": 4700,
+   "icon": "assets/icons/dota-2/items/radiance.webp"
+  },
+  {
+   "id": "refresher-orb",
+   "name": "Refresher Orb",
+   "cost": 5000,
+   "icon": "assets/icons/dota-2/items/refresher-orb.webp"
+  },
+  {
+   "id": "ristuls-devotion",
+   "name": "Ristul's Devotion",
+   "cost": 3800,
+   "icon": "assets/icons/dota-2/items/ristuls-devotion.webp"
+  },
+  {
+   "id": "rod-of-atos",
+   "name": "Rod of Atos",
+   "cost": 2250,
+   "icon": "assets/icons/dota-2/items/rod-of-atos.webp"
+  },
+  {
+   "id": "sange",
+   "name": "Sange",
+   "cost": 2000,
+   "icon": "assets/icons/dota-2/items/sange.webp"
+  },
+  {
+   "id": "sange-and-yasha",
+   "name": "Sange and Yasha",
+   "cost": 4000,
+   "icon": "assets/icons/dota-2/items/sange-and-yasha.webp"
+  },
+  {
+   "id": "satanic",
+   "name": "Satanic",
+   "cost": 5050,
+   "icon": "assets/icons/dota-2/items/satanic.webp"
+  },
+  {
+   "id": "scythe-of-vyse",
+   "name": "Scythe of Vyse",
+   "cost": 5200,
+   "icon": "assets/icons/dota-2/items/scythe-of-vyse.webp"
+  },
+  {
+   "id": "shadow-blade",
+   "name": "Shadow Blade",
+   "cost": 3250,
+   "icon": "assets/icons/dota-2/items/shadow-blade.webp"
+  },
+  {
+   "id": "shivas-guard",
+   "name": "Shiva's Guard",
+   "cost": 4500,
+   "icon": "assets/icons/dota-2/items/shivas-guard.webp"
+  },
+  {
+   "id": "silver-edge",
+   "name": "Silver Edge",
+   "cost": 5700,
+   "icon": "assets/icons/dota-2/items/silver-edge.webp"
+  },
+  {
+   "id": "skull-basher",
+   "name": "Skull Basher",
+   "cost": 2875,
+   "icon": "assets/icons/dota-2/items/skull-basher.webp"
+  },
+  {
+   "id": "skypiercer",
+   "name": "Skypiercer",
+   "cost": 6000,
+   "icon": "assets/icons/dota-2/items/skypiercer.webp"
+  },
+  {
+   "id": "solar-crest",
+   "name": "Solar Crest",
+   "cost": 2575,
+   "icon": "assets/icons/dota-2/items/solar-crest.webp"
+  },
+  {
+   "id": "soul-booster",
+   "name": "Soul Booster",
+   "cost": 3000,
+   "icon": "assets/icons/dota-2/items/soul-booster.webp"
+  },
+  {
+   "id": "specialists-array",
+   "name": "Specialist's Array",
+   "cost": 2550,
+   "icon": "assets/icons/dota-2/items/specialists-array.webp"
+  },
+  {
+   "id": "spirit-vessel",
+   "name": "Spirit Vessel",
+   "cost": 2725,
+   "icon": "assets/icons/dota-2/items/spirit-vessel.webp"
+  },
+  {
+   "id": "starforge",
+   "name": "Starforge",
+   "cost": 6000,
+   "icon": "assets/icons/dota-2/items/starforge.webp"
+  },
+  {
+   "id": "swift-blink",
+   "name": "Swift Blink",
+   "cost": 6800,
+   "icon": "assets/icons/dota-2/items/swift-blink.webp"
+  },
+  {
+   "id": "vanguard",
+   "name": "Vanguard",
+   "cost": 1700,
+   "icon": "assets/icons/dota-2/items/vanguard.webp"
+  },
+  {
+   "id": "veil-of-discord",
+   "name": "Veil of Discord",
+   "cost": 1700,
+   "icon": "assets/icons/dota-2/items/veil-of-discord.webp"
+  },
+  {
+   "id": "vladmirs-offering",
+   "name": "Vladmir's Offering",
+   "cost": 2200,
+   "icon": "assets/icons/dota-2/items/vladmirs-offering.webp"
+  },
+  {
+   "id": "wind-waker",
+   "name": "Wind Waker",
+   "cost": 6800,
+   "icon": "assets/icons/dota-2/items/wind-waker.webp"
+  },
+  {
+   "id": "witch-blade",
+   "name": "Witch Blade",
+   "cost": 2775,
+   "icon": "assets/icons/dota-2/items/witch-blade.webp"
+  },
+  {
+   "id": "wraith-pact",
+   "name": "Wraith Pact",
+   "cost": 3800,
+   "icon": "assets/icons/dota-2/items/wraith-pact.webp"
+  },
+  {
+   "id": "yasha",
+   "name": "Yasha",
+   "cost": 2000,
+   "icon": "assets/icons/dota-2/items/yasha.webp"
+  },
+  {
+   "id": "yasha-and-kaya",
+   "name": "Yasha and Kaya",
+   "cost": 4000,
+   "icon": "assets/icons/dota-2/items/yasha-and-kaya.webp"
+  }
+ ]
+}

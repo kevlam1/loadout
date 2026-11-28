@@ -1,0 +1,1514 @@
+{
+ "source": "https://raw.githubusercontent.com/odota/dotaconstants/master/build/heroes.json",
+ "checked": "2026-11-28",
+ "count": 127,
+ "items": [
+  {
+   "id": "abaddon",
+   "name": "Abaddon",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Carry",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/abaddon.webp"
+  },
+  {
+   "id": "alchemist",
+   "name": "Alchemist",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Support",
+    "Durable",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/alchemist.webp"
+  },
+  {
+   "id": "ancient-apparition",
+   "name": "Ancient Apparition",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/ancient-apparition.webp"
+  },
+  {
+   "id": "anti-mage",
+   "name": "Anti-Mage",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/anti-mage.webp"
+  },
+  {
+   "id": "arc-warden",
+   "name": "Arc Warden",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/arc-warden.webp"
+  },
+  {
+   "id": "axe",
+   "name": "Axe",
+   "attribute": "str",
+   "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Carry"
+   ],
+   "icon": "assets/icons/dota-2/heroes/axe.webp"
+  },
+  {
+   "id": "bane",
+   "name": "Bane",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/bane.webp"
+  },
+  {
+   "id": "batrider",
+   "name": "Batrider",
+   "attribute": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/batrider.webp"
+  },
+  {
+   "id": "beastmaster",
+   "name": "Beastmaster",
+   "attribute": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/beastmaster.webp"
+  },
+  {
+   "id": "bloodseeker",
+   "name": "Bloodseeker",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/bloodseeker.webp"
+  },
+  {
+   "id": "bounty-hunter",
+   "name": "Bounty Hunter",
+   "attribute": "agi",
+   "roles": [
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/bounty-hunter.webp"
+  },
+  {
+   "id": "brewmaster",
+   "name": "Brewmaster",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/brewmaster.webp"
+  },
+  {
+   "id": "bristleback",
+   "name": "Bristleback",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/bristleback.webp"
+  },
+  {
+   "id": "broodmother",
+   "name": "Broodmother",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/broodmother.webp"
+  },
+  {
+   "id": "centaur-warrunner",
+   "name": "Centaur Warrunner",
+   "attribute": "str",
+   "roles": [
+    "Durable",
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/centaur-warrunner.webp"
+  },
+  {
+   "id": "chaos-knight",
+   "name": "Chaos Knight",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Durable",
+    "Pusher",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/chaos-knight.webp"
+  },
+  {
+   "id": "chen",
+   "name": "Chen",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/chen.webp"
+  },
+  {
+   "id": "clinkz",
+   "name": "Clinkz",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/clinkz.webp"
+  },
+  {
+   "id": "clockwerk",
+   "name": "Clockwerk",
+   "attribute": "str",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/clockwerk.webp"
+  },
+  {
+   "id": "crystal-maiden",
+   "name": "Crystal Maiden",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/crystal-maiden.webp"
+  },
+  {
+   "id": "dark-seer",
+   "name": "Dark Seer",
+   "attribute": "int",
+   "roles": [
+    "Initiator",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/dark-seer.webp"
+  },
+  {
+   "id": "dark-willow",
+   "name": "Dark Willow",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/dark-willow.webp"
+  },
+  {
+   "id": "dawnbreaker",
+   "name": "Dawnbreaker",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/dawnbreaker.webp"
+  },
+  {
+   "id": "dazzle",
+   "name": "Dazzle",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/dazzle.webp"
+  },
+  {
+   "id": "death-prophet",
+   "name": "Death Prophet",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/death-prophet.webp"
+  },
+  {
+   "id": "disruptor",
+   "name": "Disruptor",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/disruptor.webp"
+  },
+  {
+   "id": "doom",
+   "name": "Doom",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/doom.webp"
+  },
+  {
+   "id": "dragon-knight",
+   "name": "Dragon Knight",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Durable",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/dragon-knight.webp"
+  },
+  {
+   "id": "drow-ranger",
+   "name": "Drow Ranger",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/drow-ranger.webp"
+  },
+  {
+   "id": "earth-spirit",
+   "name": "Earth Spirit",
+   "attribute": "str",
+   "roles": [
+    "Nuker",
+    "Escape",
+    "Disabler",
+    "Initiator",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/earth-spirit.webp"
+  },
+  {
+   "id": "earthshaker",
+   "name": "Earthshaker",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/earthshaker.webp"
+  },
+  {
+   "id": "elder-titan",
+   "name": "Elder Titan",
+   "attribute": "str",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/elder-titan.webp"
+  },
+  {
+   "id": "ember-spirit",
+   "name": "Ember Spirit",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Disabler",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/ember-spirit.webp"
+  },
+  {
+   "id": "enchantress",
+   "name": "Enchantress",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Pusher",
+    "Durable",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/enchantress.webp"
+  },
+  {
+   "id": "enigma",
+   "name": "Enigma",
+   "attribute": "all",
+   "roles": [
+    "Disabler",
+    "Initiator",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/enigma.webp"
+  },
+  {
+   "id": "faceless-void",
+   "name": "Faceless Void",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Escape",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/faceless-void.webp"
+  },
+  {
+   "id": "grimstroke",
+   "name": "Grimstroke",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/grimstroke.webp"
+  },
+  {
+   "id": "gyrocopter",
+   "name": "Gyrocopter",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/gyrocopter.webp"
+  },
+  {
+   "id": "hoodwink",
+   "name": "Hoodwink",
+   "attribute": "agi",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/hoodwink.webp"
+  },
+  {
+   "id": "huskar",
+   "name": "Huskar",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/huskar.webp"
+  },
+  {
+   "id": "invoker",
+   "name": "Invoker",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler",
+    "Escape",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/invoker.webp"
+  },
+  {
+   "id": "io",
+   "name": "Io",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/io.webp"
+  },
+  {
+   "id": "jakiro",
+   "name": "Jakiro",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Pusher",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/jakiro.webp"
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/juggernaut.webp"
+  },
+  {
+   "id": "keeper-of-the-light",
+   "name": "Keeper of the Light",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/keeper-of-the-light.webp"
+  },
+  {
+   "id": "kez",
+   "name": "Kez",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/kez.webp"
+  },
+  {
+   "id": "kunkka",
+   "name": "Kunkka",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Support",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/kunkka.webp"
+  },
+  {
+   "id": "largo",
+   "name": "Largo",
+   "attribute": "str",
+   "roles": [
+    "Durable",
+    "Disabler",
+    "Support"
+   ],
+   "icon": "assets/icons/dota-2/heroes/largo.webp"
+  },
+  {
+   "id": "legion-commander",
+   "name": "Legion Commander",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/legion-commander.webp"
+  },
+  {
+   "id": "leshrac",
+   "name": "Leshrac",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Support",
+    "Nuker",
+    "Pusher",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/leshrac.webp"
+  },
+  {
+   "id": "lich",
+   "name": "Lich",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/lich.webp"
+  },
+  {
+   "id": "lifestealer",
+   "name": "Lifestealer",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/lifestealer.webp"
+  },
+  {
+   "id": "lina",
+   "name": "Lina",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/lina.webp"
+  },
+  {
+   "id": "lion",
+   "name": "Lion",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/lion.webp"
+  },
+  {
+   "id": "lone-druid",
+   "name": "Lone Druid",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/lone-druid.webp"
+  },
+  {
+   "id": "luna",
+   "name": "Luna",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/luna.webp"
+  },
+  {
+   "id": "lycan",
+   "name": "Lycan",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Durable",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/lycan.webp"
+  },
+  {
+   "id": "magnus",
+   "name": "Magnus",
+   "attribute": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/magnus.webp"
+  },
+  {
+   "id": "marci",
+   "name": "Marci",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/marci.webp"
+  },
+  {
+   "id": "mars",
+   "name": "Mars",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/mars.webp"
+  },
+  {
+   "id": "medusa",
+   "name": "Medusa",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/medusa.webp"
+  },
+  {
+   "id": "meepo",
+   "name": "Meepo",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Disabler",
+    "Initiator",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/meepo.webp"
+  },
+  {
+   "id": "mirana",
+   "name": "Mirana",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Support",
+    "Escape",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/mirana.webp"
+  },
+  {
+   "id": "monkey-king",
+   "name": "Monkey King",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/monkey-king.webp"
+  },
+  {
+   "id": "morphling",
+   "name": "Morphling",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Durable",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/morphling.webp"
+  },
+  {
+   "id": "muerta",
+   "name": "Muerta",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/muerta.webp"
+  },
+  {
+   "id": "naga-siren",
+   "name": "Naga Siren",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Support",
+    "Pusher",
+    "Disabler",
+    "Initiator",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/naga-siren.webp"
+  },
+  {
+   "id": "natures-prophet",
+   "name": "Nature's Prophet",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/natures-prophet.webp"
+  },
+  {
+   "id": "necrophos",
+   "name": "Necrophos",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Durable",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/necrophos.webp"
+  },
+  {
+   "id": "night-stalker",
+   "name": "Night Stalker",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/night-stalker.webp"
+  },
+  {
+   "id": "nyx-assassin",
+   "name": "Nyx Assassin",
+   "attribute": "all",
+   "roles": [
+    "Disabler",
+    "Nuker",
+    "Initiator",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/nyx-assassin.webp"
+  },
+  {
+   "id": "ogre-magi",
+   "name": "Ogre Magi",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Durable",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/ogre-magi.webp"
+  },
+  {
+   "id": "omniknight",
+   "name": "Omniknight",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/omniknight.webp"
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/oracle.webp"
+  },
+  {
+   "id": "outworld-devourer",
+   "name": "Outworld Devourer",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/outworld-devourer.webp"
+  },
+  {
+   "id": "pangolier",
+   "name": "Pangolier",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Disabler",
+    "Durable",
+    "Escape",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/pangolier.webp"
+  },
+  {
+   "id": "phantom-assassin",
+   "name": "Phantom Assassin",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/phantom-assassin.webp"
+  },
+  {
+   "id": "phantom-lancer",
+   "name": "Phantom Lancer",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Pusher",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/phantom-lancer.webp"
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Initiator",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/phoenix.webp"
+  },
+  {
+   "id": "primal-beast",
+   "name": "Primal Beast",
+   "attribute": "str",
+   "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/primal-beast.webp"
+  },
+  {
+   "id": "puck",
+   "name": "Puck",
+   "attribute": "int",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/puck.webp"
+  },
+  {
+   "id": "pudge",
+   "name": "Pudge",
+   "attribute": "str",
+   "roles": [
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/pudge.webp"
+  },
+  {
+   "id": "pugna",
+   "name": "Pugna",
+   "attribute": "int",
+   "roles": [
+    "Nuker",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/pugna.webp"
+  },
+  {
+   "id": "queen-of-pain",
+   "name": "Queen of Pain",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/queen-of-pain.webp"
+  },
+  {
+   "id": "razor",
+   "name": "Razor",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Nuker",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/razor.webp"
+  },
+  {
+   "id": "riki",
+   "name": "Riki",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/riki.webp"
+  },
+  {
+   "id": "ring-master",
+   "name": "Ring Master",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Escape",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/ring-master.webp"
+  },
+  {
+   "id": "rubick",
+   "name": "Rubick",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/rubick.webp"
+  },
+  {
+   "id": "sand-king",
+   "name": "Sand King",
+   "attribute": "all",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Support",
+    "Nuker",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/sand-king.webp"
+  },
+  {
+   "id": "shadow-demon",
+   "name": "Shadow Demon",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/shadow-demon.webp"
+  },
+  {
+   "id": "shadow-fiend",
+   "name": "Shadow Fiend",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/shadow-fiend.webp"
+  },
+  {
+   "id": "shadow-shaman",
+   "name": "Shadow Shaman",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Pusher",
+    "Disabler",
+    "Nuker",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/shadow-shaman.webp"
+  },
+  {
+   "id": "silencer",
+   "name": "Silencer",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Support",
+    "Disabler",
+    "Initiator",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/silencer.webp"
+  },
+  {
+   "id": "skywrath-mage",
+   "name": "Skywrath Mage",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/skywrath-mage.webp"
+  },
+  {
+   "id": "slardar",
+   "name": "Slardar",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/slardar.webp"
+  },
+  {
+   "id": "slark",
+   "name": "Slark",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/slark.webp"
+  },
+  {
+   "id": "snapfire",
+   "name": "Snapfire",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/snapfire.webp"
+  },
+  {
+   "id": "sniper",
+   "name": "Sniper",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/sniper.webp"
+  },
+  {
+   "id": "spectre",
+   "name": "Spectre",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/spectre.webp"
+  },
+  {
+   "id": "spirit-breaker",
+   "name": "Spirit Breaker",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Initiator",
+    "Disabler",
+    "Durable",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/spirit-breaker.webp"
+  },
+  {
+   "id": "storm-spirit",
+   "name": "Storm Spirit",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Initiator",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/storm-spirit.webp"
+  },
+  {
+   "id": "sven",
+   "name": "Sven",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/sven.webp"
+  },
+  {
+   "id": "techies",
+   "name": "Techies",
+   "attribute": "all",
+   "roles": [
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/techies.webp"
+  },
+  {
+   "id": "templar-assassin",
+   "name": "Templar Assassin",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/templar-assassin.webp"
+  },
+  {
+   "id": "terrorblade",
+   "name": "Terrorblade",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/terrorblade.webp"
+  },
+  {
+   "id": "tidehunter",
+   "name": "Tidehunter",
+   "attribute": "str",
+   "roles": [
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Nuker",
+    "Carry"
+   ],
+   "icon": "assets/icons/dota-2/heroes/tidehunter.webp"
+  },
+  {
+   "id": "timbersaw",
+   "name": "Timbersaw",
+   "attribute": "str",
+   "roles": [
+    "Nuker",
+    "Durable",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/timbersaw.webp"
+  },
+  {
+   "id": "tinker",
+   "name": "Tinker",
+   "attribute": "int",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/tinker.webp"
+  },
+  {
+   "id": "tiny",
+   "name": "Tiny",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Pusher",
+    "Initiator",
+    "Durable",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/tiny.webp"
+  },
+  {
+   "id": "treant-protector",
+   "name": "Treant Protector",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Durable",
+    "Disabler",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/treant-protector.webp"
+  },
+  {
+   "id": "troll-warlord",
+   "name": "Troll Warlord",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Pusher",
+    "Disabler",
+    "Durable"
+   ],
+   "icon": "assets/icons/dota-2/heroes/troll-warlord.webp"
+  },
+  {
+   "id": "tusk",
+   "name": "Tusk",
+   "attribute": "str",
+   "roles": [
+    "Initiator",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/tusk.webp"
+  },
+  {
+   "id": "underlord",
+   "name": "Underlord",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Durable",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/underlord.webp"
+  },
+  {
+   "id": "undying",
+   "name": "Undying",
+   "attribute": "str",
+   "roles": [
+    "Support",
+    "Durable",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/undying.webp"
+  },
+  {
+   "id": "ursa",
+   "name": "Ursa",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/ursa.webp"
+  },
+  {
+   "id": "vengeful-spirit",
+   "name": "Vengeful Spirit",
+   "attribute": "agi",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/vengeful-spirit.webp"
+  },
+  {
+   "id": "venomancer",
+   "name": "Venomancer",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Initiator",
+    "Pusher",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/venomancer.webp"
+  },
+  {
+   "id": "viper",
+   "name": "Viper",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Durable",
+    "Initiator",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/viper.webp"
+  },
+  {
+   "id": "visage",
+   "name": "Visage",
+   "attribute": "all",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Durable",
+    "Disabler",
+    "Pusher"
+   ],
+   "icon": "assets/icons/dota-2/heroes/visage.webp"
+  },
+  {
+   "id": "void-spirit",
+   "name": "Void Spirit",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Escape",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/void-spirit.webp"
+  },
+  {
+   "id": "warlock",
+   "name": "Warlock",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Initiator",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/warlock.webp"
+  },
+  {
+   "id": "weaver",
+   "name": "Weaver",
+   "attribute": "agi",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "icon": "assets/icons/dota-2/heroes/weaver.webp"
+  },
+  {
+   "id": "windranger",
+   "name": "Windranger",
+   "attribute": "all",
+   "roles": [
+    "Carry",
+    "Support",
+    "Disabler",
+    "Escape",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/windranger.webp"
+  },
+  {
+   "id": "winter-wyvern",
+   "name": "Winter Wyvern",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Disabler",
+    "Nuker"
+   ],
+   "icon": "assets/icons/dota-2/heroes/winter-wyvern.webp"
+  },
+  {
+   "id": "witch-doctor",
+   "name": "Witch Doctor",
+   "attribute": "int",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "icon": "assets/icons/dota-2/heroes/witch-doctor.webp"
+  },
+  {
+   "id": "wraith-king",
+   "name": "Wraith King",
+   "attribute": "str",
+   "roles": [
+    "Carry",
+    "Support",
+    "Durable",
+    "Disabler",
+    "Initiator"
+   ],
+   "icon": "assets/icons/dota-2/heroes/wraith-king.webp"
+  },
+  {
+   "id": "zeus",
+   "name": "Zeus",
+   "attribute": "int",
+   "roles": [
+    "Nuker",
+    "Carry"
+   ],
+   "icon": "assets/icons/dota-2/heroes/zeus.webp"
+  }
+ ]
+}

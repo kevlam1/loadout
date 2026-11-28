@@ -230,7 +230,41 @@ async function wildRift() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift }
+// ---------- Dota 2: OpenDota's dotaconstants (MIT) and odota/web (MIT) ----------
+// dotaconstants/build/heroes.json (127 heroes on 2026-11-28) and items.json; pictures on Valve's CDN. Favorite items:
+// quality rare, epic, artifact or common, or a component of 2000+ gold (the Blink Daggers), costing 1000+ (no Aegis).
+// Medal icons: odota/web public/assets/images/dota2/rank_icons/rank_icon_1..8.png (Herald .. Immortal, the names in its
+// src/lang/en-US.json rank_tier_1..8).
+async function dota() {
+  const consts = 'https://raw.githubusercontent.com/odota/dotaconstants/master/build'
+  const cdn = 'https://cdn.cloudflare.steamstatic.com'
+  const icons = []
+  const heroes = Object.values(await getJson(`${consts}/heroes.json`))
+    .map((x) => ({ id: slug(x.localized_name), name: x.localized_name, attribute: x.primary_attr, roles: x.roles, icon: `assets/icons/dota-2/heroes/${slug(x.localized_name)}.webp`, iconUrl: cdn + x.img }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const x of heroes) icons.push({ url: x.iconUrl, out: out(x.icon), cover: true })
+  const seen = new Set()
+  const items = Object.entries(await getJson(`${consts}/items.json`))
+    // " - " names are variants of another item ("Aghanim's Shard - Consumable", "Aghanim's Blessing - Roshan").
+    .filter(([key, x]) => x.dname && !key.startsWith('recipe') && !/ - /.test(x.dname) && (x.cost ?? 0) >= 1000 && (['rare', 'epic', 'artifact', 'common'].includes(x.qual) || (x.qual === 'component' && x.cost >= 2000)))
+    .filter(([, x]) => (seen.has(x.dname) ? false : (seen.add(x.dname), true)))
+    .map(([, x]) => ({ id: slug(x.dname), name: x.dname, cost: x.cost, icon: `assets/icons/dota-2/items/${slug(x.dname)}.webp`, iconUrl: cdn + x.img }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const x of items) icons.push({ url: x.iconUrl, out: out(x.icon), cover: true })
+  const medals = ['herald', 'guardian', 'crusader', 'archon', 'legend', 'ancient', 'divine', 'immortal']
+  medals.forEach((m, i) => icons.push({ url: `https://raw.githubusercontent.com/odota/web/master/public/assets/images/dota2/rank_icons/rank_icon_${i + 1}.png`, out: out(`assets/icons/dota-2/ranks/${m}.webp`), trim: true }))
+  const strip = (list) => list.map(({ iconUrl, ...rest }) => rest)
+  return {
+    files: {
+      'data/dota-2/heroes.json': dataFile(`${consts}/heroes.json`, strip(heroes)),
+      'data/dota-2/items.json': dataFile(`${consts}/items.json`, strip(items), 'rare, epic, artifact or common items of 1000+ gold, and components of 2000+ (Blink Daggers)'),
+    },
+    icons,
+    iconDirs: ['assets/icons/dota-2'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
