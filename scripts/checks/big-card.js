@@ -1,4 +1,4 @@
-// Scenario for scripts/check-pages.mjs: builds a card with every ready game filled in (picks, ranks, choices, tags,
+// Scenario for scripts/check-pages.mjs: builds a card with the first 12 ready games (a card holds 12) filled in (picks, ranks, choices, tags,
 // numbers, text) through the site's own modules, opens its link, and checks the layout holds. Throws on a failure.
 // Run: node scripts/check-pages.mjs <out-dir> / --js-file=scripts/checks/big-card.js --name=big
 (async () => {
@@ -35,7 +35,7 @@
   const tiles = document.querySelectorAll('#profile .tile').length
   expect(tiles === Math.min(12, games.length), `one tile per game (${tiles})`)
   const mains = document.querySelectorAll('#profile .panel .mains .m').length
-  expect(mains >= games.length, 'mains across games lists every game')
+  expect(mains >= Math.min(12, games.length), `mains across games lists every game on the card (${mains})`)
   // Click through every game tile; each must show its detail with no page errors.
   for (let i = 0; i < tiles; i++) {
     document.querySelectorAll('#profile .tile')[i].click()

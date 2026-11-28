@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { CATEGORIES, GAMES, gameById, gameByName, categoryLabel } from '../src/catalog.mjs'
 import { READY_IDS, gameDef, sourcesFor } from '../src/games/index.mjs'
 import { checkSlotDef, checkValue } from '../src/slots.mjs'
-import { checkCard, encodeCard, decodeCard } from '../src/card.mjs'
+import { checkCard, encodeCard, decodeCard, LIMITS } from '../src/card.mjs'
 import { loadEnv } from './lib/env.mjs'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
@@ -114,11 +114,14 @@ for (const id of READY_IDS) {
 // The white Valorant role icons are flagged mono, so the page tints them (they vanish on the light theme otherwise).
 check(() => assert.ok(gameDef('valorant').slots.find((s) => s.id === 'role').options.filter((o) => o.icon).every((o) => o.mono === true)))
 
-// Both ready games on one card, everything filled.
-const both = checkCard({ name: 'Tester', games: READY_IDS.map((id) => ({ id, values: Object.fromEntries(gameDef(id).slots.map((s) => [s.id, strip(fullValue(s))])) })) }, env)
+// The most games a card holds (LIMITS.games, 12), every slot filled. With more ready games than that, the first 12.
+const fullGame = (id) => ({ id, values: Object.fromEntries(gameDef(id).slots.map((s) => [s.id, strip(fullValue(s))])) })
+const both = checkCard({ name: 'Tester', games: READY_IDS.slice(0, LIMITS.games).map((id) => ({ id, values: Object.fromEntries(gameDef(id).slots.map((s) => [s.id, strip(fullValue(s))])) })) }, env)
 check(() => assert.equal(both.ok, true))
 const bothLink = encodeCard(both.card, env)
 check(() => assert.deepEqual(decodeCard(bothLink, env).card, both.card))
-console.log(`  every ready game, every slot filled: ${bothLink.length} characters`)
+console.log(`  ${Math.min(READY_IDS.length, LIMITS.games)} ready games, every slot filled: ${bothLink.length} characters`)
+// One game too many is refused as a whole card, not trimmed.
+if (READY_IDS.length > LIMITS.games) check(() => assert.equal(checkCard({ name: 'Tester', games: READY_IDS.slice(0, LIMITS.games + 1).map(fullGame) }, env).ok, false, 'a 13th game is refused'))
 
 console.log(`All catalog checks passed (${checks} checks).`)
