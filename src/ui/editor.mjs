@@ -341,7 +341,10 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     }
     function drawGrid() {
       const f = fold(q)
-      const shown = items.filter((it) => (!f || fold(it.name).includes(f)) && (!role || roleOf(it) === role || it.roles?.includes(role)))
+      // The search also matches an item's group ("fatal fury" finds Team Fatal Fury), which matters when there are too
+      // many groups for filter chips (KOF XV has 19 teams; log entry 51).
+      const inGroup = (it) => [roleOf(it), ...(it.roles ?? [])].some((g) => g && fold(g).includes(f))
+      const shown = items.filter((it) => (!f || fold(it.name).includes(f) || inGroup(it)) && (!role || roleOf(it) === role || it.roles?.includes(role)))
       const tile = (it) => {
         const on = isOn(it.id)
         return h('button', { type: 'button', class: 'pk', 'aria-pressed': on ? 'true' : 'false', disabled: !on && isFull() ? true : null, title: it.name, on: { click: () => onPick(it.id) } },
