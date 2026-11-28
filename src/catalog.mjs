@@ -60,7 +60,7 @@ export const GAMES = [
   { ...game('cs2', 'Counter-Strike 2', 'CS2', '#8a7a4a', 'shooters', true), status: 'ready' },
   { ...game('fortnite', 'Fortnite', 'FN', '#5a6aa8', 'shooters', true), status: 'ready' },
   { ...game('warzone', 'Call of Duty: Warzone', 'WZ', '#5a6a4a', 'shooters', false), status: 'ready' },
-  game('halo-infinite', 'Halo Infinite', 'HI', '#4a7a6a', 'shooters', false),
+  { ...game('halo-infinite', 'Halo Infinite', 'HI', '#4a7a6a', 'shooters', false), status: 'ready' },
   game('splitgate-2', 'Splitgate 2', 'SG2', '#4a80a0', 'shooters', false),
   { ...game('dota-2', 'Dota 2', 'DOTA', '#a04a3a', 'moba-strategy', true), status: 'ready' },
   game('smite-2', 'Smite 2', 'SM2', '#a08a3a', 'moba-strategy', false),
