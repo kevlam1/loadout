@@ -36,7 +36,7 @@ export default {
     { id: 'spell', type: 'pick', label: 'Favorite summoner spell', source: 'lol/spells', optional: true, help: 'Besides Flash, if you can' },
     { id: 'learning', type: 'pick', label: "Champion I'm learning", source: 'lol/champions', optional: true },
     { id: 'nemesis', type: 'pick', label: "Champion I can't stand", source: 'lol/champions', optional: true },
-    { id: 'mastery', type: 'number', label: 'Mastery points on my main', optional: true, min: 0, max: 100000000, integer: true, unit: 'pts' },
+    { id: 'mastery', type: 'number', label: 'Mastery points on my main', optional: true, min: 0, max: 100000000, integer: true },
     { id: 'playstyle', type: 'chips', label: 'Playstyle', optional: true, max: 3, options: [
       { id: 'aggressive', name: 'Aggressive' }, { id: 'roamer', name: 'Roamer' }, { id: 'farmer', name: 'Farmer' },
       { id: 'shotcaller', name: 'Shotcaller' }, { id: 'one-trick', name: 'One-trick' }, { id: 'team-player', name: 'Team player' },

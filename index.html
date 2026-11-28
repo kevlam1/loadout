@@ -81,6 +81,47 @@ footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
 .mbox{background:var(--card);border-radius:24px;padding:26px;width:100%;max-width:380px}
 .mbox input{width:100%;margin:6px 0 14px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
 .mbox label{font-size:13px;color:var(--mute)}
+/* ---------- card view (src/ui/card-view.mjs, slot-view.mjs) ---------- */
+.ic{width:36px;height:36px;border-radius:11px;background:var(--chip);object-fit:contain;flex:none;display:block}
+.ic.wide{width:80px;height:32px;border-radius:9px;padding:2px 4px}
+.ic.mono{position:relative}
+.ic.mono i{position:absolute;inset:6px;background:var(--ink);-webkit-mask:var(--mask) center/contain no-repeat;mask:var(--mask) center/contain no-repeat}
+.ic.wide.mono i{inset:4px 8px}
+.ic.tier{width:44px;height:44px;background:transparent;border-radius:0}
+#profile .stats{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.rank-row{display:flex;align-items:center;gap:8px;margin:6px 0 2px}
+.rank-row b{margin:0}
+.stat small{display:block}
+.stat .peak{color:var(--acc);font-weight:600;margin-top:2px}
+.block{margin-bottom:18px}
+.block:last-child{margin-bottom:0}
+.favs{display:grid;gap:8px}
+.fav{display:flex;align-items:center;gap:12px;background:var(--bg);border-radius:14px;padding:8px 14px 8px 8px;min-height:52px}
+.fav span{display:block;font-size:12px;color:var(--mute)}
+.fav b{display:block;line-height:1.25}
+.quote{margin:18px 0 0;padding:12px 16px;background:var(--bg);border-left:3px solid var(--acc);border-radius:0 14px 14px 0}
+.quote figcaption{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:1px}
+.quote blockquote{margin:4px 0 0;font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:18px;overflow-wrap:anywhere}
+.note{color:var(--mute);font-size:14px;margin:0 0 14px}
+.note.warn{background:var(--chip);border-radius:12px;padding:8px 12px}
+.platforms{font-size:14px;margin:0 0 14px}
+.platforms .label{display:block;font-size:12px;color:var(--mute)}
+.ign{margin:-8px 0 16px}
+.ign b{color:var(--ink);font-weight:600}
+.side h3,.side p,.dh h3,.fav b,.m b{overflow-wrap:anywhere}
+.tile span{min-height:1.5em;display:block}
+.bad-link h3{margin:0 0 6px;font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:24px}
+.bad-link p{margin:0;color:var(--mute)}
+/* Phones: the side panel becomes a compact header (avatar beside the name) so the games show sooner. */
+@media(max-width:820px){
+.who{display:flex;align-items:center;gap:14px}
+.who .av{width:60px;height:60px;border-radius:18px;font-size:28px;flex:none}
+.who h3{margin:0}
+.side{padding:18px}
+.side .counts{margin:12px 0}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.tile{padding:10px}
+}
 </style>
 </head>
 <body>
@@ -124,22 +165,17 @@ footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
 // The game list lives in src/catalog.mjs. The drawing code below still uses the prototype array shape
 // [name, short, color, live, category label], so it is rebuilt here.
 import { GAMES as CATALOG, categoryLabel } from "./src/catalog.mjs";
+import { decodeCard, encodeCard, checkCard, cardFromHash, peekGameIds } from "./src/card.mjs";
+import { envFor } from "./src/ui/data.mjs";
+import { renderCard } from "./src/ui/card-view.mjs";
+import { h, replace } from "./src/ui/dom.mjs";
+import { SAMPLES } from "./src/samples.mjs";
 var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
 var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.prototypeLive?1:0,categoryLabel(g.category)]});
 var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
-var USERS={bob:{name:"Bob",bio:"Support main on the ladder, Ken main in the arcade. Always down for a set.",tags:["Support main","Ranked grinder","Casual Smash"],joined:"Nov 2026",games:{
-"League of Legends":{ign:"Bob#NA1",src:"Riot API",head:"Diamond II · Solo/Duo",stats:[["Solo/Duo","Diamond II","72 LP"],["Flex","Gold I","40 LP"],["Win rate","54%","last 50 games"]],top:[["Thresh","142 games",100],["Lulu","98 games",69],["Nautilus","64 games",45]],mains:[["Thresh","Main"],["Karma","Pocket"],["Rakan","Pocket"]]},
-"Valorant":{ign:"Bob#1337",src:"Riot API",head:"Platinum 3",stats:[["Rank","Platinum 3","48 RR"],["Peak","Diamond 1","Act 2"],["K/D","1.08","last 20 matches"]],top:[["Sage","86 games",100],["Killjoy","61 games",71],["Omen","33 games",38]],mains:[["Killjoy","Main"],["Cypher","Pocket"]]},
-"Street Fighter 6":{ign:"BobKen",src:"Manual",head:"Diamond 2 · Ken",stats:[["Rank","Diamond 2","Ranked Mode"],["Controls","Classic","Input type"],["Platform","PS5","Cross-play on"]],top:null,mains:[["Ken","Main"],["Luke","Secondary"],["Cammy","Pocket"]]},
-"Smash Ultimate":{ign:"BOB",src:"Manual",head:"Steve · Pikachu",stats:[["Online","Elite Smash","Reached last season"],["Local","PR #12","Home region"],["Tag","BOB","Tournament tag"]],top:null,mains:[["Steve","Main"],["Pikachu","Secondary"],["Kazuya","Pocket"]]}}},
-mika:{name:"Mika",bio:"Melee lifer and Tekken enjoyer. Genshin on the side for the music and the lore.",tags:["Tournament regular","Rushdown","Lore nerd"],joined:"Oct 2026",games:{
-"Smash Melee":{ign:"MIKA",src:"Manual",head:"Falco · Marth",stats:[["Tag","MIKA","Tournament tag"],["Local","PR #4","Home region"],["Playing since","2019","Years"]],top:null,mains:[["Falco","Main"],["Marth","Secondary"],["Fox","Pocket"]]},
-"Tekken 8":{ign:"MikaK",src:"Manual",head:"Emperor · Jin",stats:[["Rank","Emperor","Ranked"],["Platform","PC","Steam"],["Playstyle","Rushdown","Self-described"]],top:null,mains:[["Jin","Main"],["Law","Secondary"],["Reina","Pocket"]]},
-"Genshin Impact":{ign:"UID 712345678",src:"Enka.Network",head:"Adventure Rank 60",stats:[["Adventure Rank","60","Live"],["Achievements","812","Unlocked"],["Spiral Abyss","36★","Last cycle"]],top:null,mains:[["Furina","Main"],["Xiangling","Secondary"],["Nahida","Pocket"]]}}}};
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function gm(n){return GAMES.filter(function(g){return g[0]===n})[0]||[n,n.slice(0,2),"#777",0]}
-function ini(n){return esc(n.replace(/[^A-Za-z0-9 ]/g,"").slice(0,2))}
 function drawGrid(){
 $("chips").innerHTML=CATS.map(function(c){return '<button class="chip'+(c===cat?" on":"")+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("");
 $("games").innerHTML=GAMES.filter(function(g){return (cat==="All"||g[4]===cat)&&g[0].toLowerCase().indexOf(gq)>-1}).map(function(g){return '<div class="g"><div class="dot" style="background:'+g[2]+'">'+g[1]+'</div><b>'+g[0]+'</b><br><small class="'+(g[3]?"live":"")+'">'+(g[3]?"Live stats":"Manual")+'</small></div>'}).join("")||'<p class="lead">No games match that search.</p>';
@@ -148,25 +184,45 @@ Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){b.on
 // A module's variables aren't global, so the search box is wired here instead of with an inline oninput.
 $("gs").addEventListener("input",function(){gq=this.value.trim().toLowerCase();drawGrid()});
 drawGrid();
-function view(u,active,noScroll){
-var names=Object.keys(u.games);active=active||names[0];var d=u.games[active];var g=gm(active);
-var pins=names.map(function(n){var gg=gm(n);return '<div class="m"><div class="ac" style="background:'+gg[2]+';color:#fff">'+ini(u.games[n].mains[0][0])+'</div><div><b>'+esc(u.games[n].mains[0][0])+'</b><span>'+esc(gg[1])+' main</span></div></div>'}).join("");
-var tiles=names.map(function(n){var gg=gm(n);return '<button class="tile'+(n===active?" on":"")+'" data-g="'+esc(n)+'"><div class="dot" style="background:'+gg[2]+'">'+esc(gg[1])+'</div><b>'+esc(n)+'</b><span>'+esc(u.games[n].head)+'</span></button>'}).join("");
-var stats=d.stats.map(function(s){return '<div class="stat"><span>'+s[0]+'</span><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'</small></div>'}).join("");
-var top=d.top?'<div><h4>Most played</h4>'+d.top.map(function(t){return '<div class="row"><div class="ac">'+ini(t[0])+'</div><div class="n"><b>'+esc(t[0])+'</b> <span style="color:var(--mute);font-size:13px">'+t[1]+'</span><div class="bar"><i style="width:'+t[2]+'%"></i></div></div></div>'}).join("")+'</div>':"";
-var mains='<div><h4>Picked by '+esc(u.name)+'</h4><div class="mains">'+d.mains.map(function(m){return '<div class="m"><div class="ac">'+ini(m[0])+'</div><div><b>'+esc(m[0])+'</b><span>'+m[1]+'</span></div></div>'}).join("")+'</div></div>';
-$("profile").hidden=false;
-$("profile").innerHTML='<div class="pg"><aside class="side"><div class="av">'+esc(u.name[0])+'</div><h3>'+esc(u.name)+'</h3><div class="handle">@'+esc(u.name.toLowerCase())+'</div><p>'+esc(u.bio)+'</p><div class="tags">'+u.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join("")+'</div><div class="counts"><div><b>'+names.length+'</b><span>Games</span></div><div><b>'+esc(u.joined)+'</b><span>Joined</span></div></div><button class="btn ghost" id="cp">Copy profile link</button></aside>'
-+'<div><div class="panel"><h4>Mains across games</h4><div class="mains">'+pins+'</div></div>'
-+'<div class="panel"><h4>Games</h4><div class="tiles">'+tiles+'</div></div>'
-+'<div class="panel"><div class="dh"><h3>'+esc(active)+'</h3><span class="badge'+(d.src==="Manual"?" man":"")+'">'+(d.src==="Manual"?"Entered manually":"Live · "+d.src)+'</span></div><div class="handle" style="margin:-8px 0 14px">In-game name: '+esc(d.ign)+'</div><div class="stats">'+stats+'</div><div class="two">'+top+mains+'</div></div></div></div>';
-if(!noScroll)$("profile").scrollIntoView({behavior:"smooth",block:"start"});
-Array.prototype.forEach.call(document.querySelectorAll(".tile"),function(b){b.onclick=function(){view(u,b.getAttribute("data-g"),true)}});
-$("cp").onclick=function(){this.textContent="Link copied (mock)"};
+// ---------- cards: #card=... in the address shows that card (src/card.mjs, src/ui/card-view.mjs) ----------
+var reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var current={text:null,card:null,env:null,warnings:[],active:null};
+async function showCardFromHash(scroll){
+  var text=cardFromHash(location.hash);
+  if(text===null){$("profile").hidden=true;current.text=null;return}
+  var env;
+  try{env=await envFor(peekGameIds(text))}catch(e){env=null}
+  var result=env?decodeCard(text,env):{ok:false};
+  $("profile").hidden=false;
+  if(!result.ok){
+    replace($("profile"),h("div",{class:"panel bad-link",role:"alert"},h("h3",null,"This card link doesn't work"),h("p",null,"It may have been cut off when it was copied. Ask for the link again, or look someone up below.")));
+  }else{
+    current={text:text,card:result.card,env:env,warnings:result.warnings,active:current.text===text?current.active:null};
+    drawCard();
+  }
+  if(scroll)$("profile").scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"});
 }
-$("sf").onsubmit=function(e){e.preventDefault();var k=$("q").value.trim().toLowerCase();var u=USERS[k];
-if(u){$("err").textContent="";view(u)}else{$("profile").hidden=true;$("err").textContent="No Loadout user named “"+$("q").value.trim()+"” yet. Try Bob or Mika."}};
-Array.prototype.forEach.call(document.querySelectorAll(".tu"),function(a){a.onclick=function(){$("q").value=a.textContent;$("sf").dispatchEvent(new Event("submit",{cancelable:true}))}});
+function drawCard(){
+  renderCard($("profile"),current.card,current.env,{active:current.active,warnings:current.warnings,onCopy:copyCardLink,onSelect:function(id){current.active=id;drawCard();var t=document.querySelector("#profile .tile.on");if(t)t.focus()}});
+}
+function copyCardLink(){
+  var btn=$("cp"),done=function(msg){btn.textContent=msg;setTimeout(function(){if(btn.isConnected)btn.textContent="Copy card link"},1800)};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){done("Link copied")},function(){done("Copy it from the address bar")});
+  else done("Copy it from the address bar");
+}
+window.addEventListener("hashchange",function(){showCardFromHash(true)});
+showCardFromHash(true);
+// ---------- search: finds the sample cards by name and opens their link ----------
+$("sf").onsubmit=async function(e){
+  e.preventDefault();
+  var typed=$("q").value.trim(),card=SAMPLES[typed.toLowerCase()];
+  if(!card){$("err").textContent=typed?"No Loadout card named “"+typed+"” yet. Try Bob or Mika.":"Type a name to look someone up.";return}
+  $("err").textContent="";
+  var env=await envFor(card.games.map(function(g){return g.id}));
+  var hash="#card="+encodeCard(checkCard(card,env).card,env);
+  if(location.hash===hash)showCardFromHash(true);else location.hash=hash;
+};
+Array.prototype.forEach.call(document.querySelectorAll(".tu"),function(a){a.onclick=function(){$("q").value=a.textContent;$("sf").requestSubmit()}});
 ["open","open2"].forEach(function(i){$(i).onclick=function(){$("m").classList.add("on")}});
 $("go").onclick=function(){$("m").classList.remove("on")};
 $("m").onclick=function(e){if(e.target===$("m"))$("m").classList.remove("on")};

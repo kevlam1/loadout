@@ -1,0 +1,47 @@
+// Draws a whole card into the profile section, in the prototype's layout: a side panel (name, bio, tags, platforms,
+// counts, copy link), "Mains across games", the game tiles, and the chosen game's detail.
+import { h, replace, initial } from './dom.mjs'
+import { renderGameDetail, headlineOf } from './slot-view.mjs'
+import { PLATFORMS } from '../card.mjs'
+
+// card: a checked card. options: { active: game id, warnings: [], onCopy: () => void, onSelect: (id) => void }
+export function renderCard(container, card, env, { active, warnings = [], onCopy, onSelect } = {}) {
+  const games = card.games.map((g) => ({ g, def: env.game(g.id) })).filter((x) => x.def)
+  const current = games.find((x) => x.g.id === active) ?? games[0]
+  const heads = new Map(games.map(({ g, def }) => [g.id, headlineOf(def, g, env)]))
+
+  const platformNames = (card.platforms ?? []).map((id) => PLATFORMS.find((p) => p.id === id)?.name ?? id)
+  const side = h('aside', { class: 'side' },
+    h('div', { class: 'who' }, h('div', { class: 'av', 'aria-hidden': 'true' }, initial(card.name)), h('h3', null, card.name)),
+    card.bio ? h('p', null, card.bio) : null,
+    card.tags?.length ? h('div', { class: 'tags' }, card.tags.map((t) => h('span', null, t))) : null,
+    h('div', { class: 'counts' },
+      h('div', null, h('b', null, String(games.length)), h('span', null, games.length === 1 ? 'Game' : 'Games')),
+      card.years !== undefined ? h('div', null, h('b', null, String(card.years)), h('span', null, card.years === 1 ? 'Year gaming' : 'Years gaming')) : null),
+    platformNames.length ? h('p', { class: 'platforms' }, h('span', { class: 'label' }, 'Plays on'), platformNames.join(' · ')) : null,
+    h('button', { class: 'btn', type: 'button', id: 'cp', on: { click: onCopy } }, 'Copy card link'))
+
+  // With one game this panel would only repeat the first main shown right below it, so it needs two or more.
+  const mainsPanel = games.filter(({ g }) => heads.get(g.id).main).length >= 2
+    ? h('div', { class: 'panel' }, h('h4', null, 'Mains across games'), h('div', { class: 'mains' },
+        games.filter(({ g }) => heads.get(g.id).main).map(({ g, def }) => {
+          const m = heads.get(g.id).main
+          return h('div', { class: 'm' }, m.icon, h('div', null, h('b', null, m.name), h('span', null, `${def.short} main`)))
+        })))
+    : null
+
+  const tiles = games.length > 1 ? h('div', { class: 'panel' }, h('h4', null, 'Games'), h('div', { class: 'tiles', role: 'tablist', 'aria-label': 'Games on this card' },
+    games.map(({ g, def }) => h('button', {
+      class: 'tile' + (g === current.g ? ' on' : ''), type: 'button', role: 'tab', 'aria-selected': g === current.g ? 'true' : 'false',
+      on: { click: () => onSelect?.(g.id) },
+    }, h('div', { class: 'dot', style: { background: def.color } }, def.short), h('b', null, def.name), h('span', null, heads.get(g.id).line || ' '))))) : null
+
+  const detail = current ? h('div', { class: 'panel', role: games.length > 1 ? 'tabpanel' : null },
+    h('div', { class: 'dh' }, h('h3', null, current.def.name), h('span', { class: 'badge man', title: 'Everything on a card is filled in by the player' }, 'Self-reported')),
+    current.g.ign ? h('div', { class: 'handle ign' }, 'In-game name: ', h('b', null, current.g.ign)) : null,
+    renderGameDetail(current.def, current.g, env)) : h('div', { class: 'panel' }, h('p', { class: 'note' }, 'No games on this card yet.'))
+
+  const note = warnings.length ? h('p', { class: 'note warn' }, `Some parts of this card couldn't be shown (${warnings.length}). It may have been made with an older version of Loadout.`) : null
+
+  replace(container, h('div', { class: 'pg' }, side, h('div', null, note, mainsPanel, tiles, detail)))
+}
