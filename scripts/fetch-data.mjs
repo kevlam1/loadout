@@ -784,7 +784,21 @@ async function mk1() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1 }
+// Guilty Gear Strive: Wikipedia's article "Guilty_Gear_Strive" (checked 2026-11-28, log entry 49): the base roster and
+// Season Passes 1 to 5 in one table, 34 names; Lucy Kushinada (Cyberpunk: Edgerunners) is the guest, in italics. The
+// paragraph under the table still counts 31 (15 base, 16 DLC); the table adds Season Pass 5's Queen Dizzy, Jam and
+// Robo-Ky, announced on March 22, 2026. Release dates were not checked; the list is as the table gives it.
+// "Asuka R♯ / Asuka R. Kreutz" is one fighter, kept as Asuka R♯.
+async function ggst() {
+  const { url, items } = await wikiRoster('Guilty_Gear_Strive', 'Characters', 30)
+  const characters = items.map((c) => {
+    const name = c.name.split(/\s*\/\s*/)[0].trim() // "Asuka R♯ /Asuka R. Kreutz" (the page has no space after "/")
+    return { id: shortId(name), name, ...(c.italic ? { guest: true } : {}) }
+  })
+  return { files: { 'data/ggst/characters.json': dataFile(url, characters, 'base roster and Season Passes 1-5, in the order the table lists them') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

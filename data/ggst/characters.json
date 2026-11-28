@@ -1,0 +1,145 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Guilty_Gear_Strive#Characters",
+ "note": "base roster and Season Passes 1-5, in the order the table lists them",
+ "checked": "2026-11-28",
+ "count": 34,
+ "items": [
+  {
+   "id": "sol-badguy",
+   "name": "Sol Badguy"
+  },
+  {
+   "id": "ky-kiske",
+   "name": "Ky Kiske"
+  },
+  {
+   "id": "may",
+   "name": "May"
+  },
+  {
+   "id": "axl-low",
+   "name": "Axl Low"
+  },
+  {
+   "id": "chipp-zanuff",
+   "name": "Chipp Zanuff"
+  },
+  {
+   "id": "potemkin",
+   "name": "Potemkin"
+  },
+  {
+   "id": "faust",
+   "name": "Faust"
+  },
+  {
+   "id": "millia-rage",
+   "name": "Millia Rage"
+  },
+  {
+   "id": "zato-1",
+   "name": "Zato-1"
+  },
+  {
+   "id": "giovanna",
+   "name": "Giovanna"
+  },
+  {
+   "id": "ramlethal-valentine",
+   "name": "Ramlethal Valentine"
+  },
+  {
+   "id": "leo-whitefang",
+   "name": "Leo Whitefang"
+  },
+  {
+   "id": "nagoriyuki",
+   "name": "Nagoriyuki"
+  },
+  {
+   "id": "anji-mito",
+   "name": "Anji Mito"
+  },
+  {
+   "id": "i-no",
+   "name": "I-No"
+  },
+  {
+   "id": "goldlewis-dickinson",
+   "name": "Goldlewis Dickinson"
+  },
+  {
+   "id": "jack-o",
+   "name": "Jack-O'"
+  },
+  {
+   "id": "happy-chaos",
+   "name": "Happy Chaos"
+  },
+  {
+   "id": "baiken",
+   "name": "Baiken"
+  },
+  {
+   "id": "testament",
+   "name": "Testament"
+  },
+  {
+   "id": "bridget",
+   "name": "Bridget"
+  },
+  {
+   "id": "sin-kiske",
+   "name": "Sin Kiske"
+  },
+  {
+   "id": "bedman",
+   "name": "Bedman?"
+  },
+  {
+   "id": "asuka-r",
+   "name": "Asuka R♯"
+  },
+  {
+   "id": "johnny",
+   "name": "Johnny"
+  },
+  {
+   "id": "elphelt-valentine",
+   "name": "Elphelt Valentine"
+  },
+  {
+   "id": "aba",
+   "name": "A.B.A"
+  },
+  {
+   "id": "slayer",
+   "name": "Slayer"
+  },
+  {
+   "id": "queen-dizzy",
+   "name": "Queen Dizzy"
+  },
+  {
+   "id": "venom",
+   "name": "Venom"
+  },
+  {
+   "id": "unika",
+   "name": "Unika"
+  },
+  {
+   "id": "lucy-kushinada",
+   "name": "Lucy Kushinada",
+   "guest": true
+  },
+  {
+   "id": "jam-kuradoberi",
+   "name": "Jam Kuradoberi"
+  },
+  {
+   "id": "robo-ky",
+   "name": "Robo-Ky"
+  }
+ ]
+}
