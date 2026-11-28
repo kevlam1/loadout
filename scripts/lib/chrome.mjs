@@ -13,10 +13,16 @@ export async function startChrome() {
   const profile = await mkdtemp(join(tmpdir(), 'cdp-loadout-'))
   const debugPort = 9300 + Math.floor(Math.random() * 600)
   const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${debugPort}`, `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'])
+  // Chrome can hold files in its profile for a moment after it is stopped (a profile was left behind once,
+  // 2026-11-28), so the delete is retried a few times before giving up with a message.
   const close = async () => {
     proc.kill()
-    await sleep(800)
-    await rm(profile, { recursive: true, force: true }).catch((e) => console.log(`Could not delete the Chrome profile ${profile}: ${e.message}`))
+    for (let attempt = 1; attempt <= 6; attempt++) {
+      await sleep(attempt === 1 ? 800 : 700)
+      try { await rm(profile, { recursive: true, force: true }); return } catch (e) {
+        if (attempt === 6) console.log(`Could not delete the Chrome profile ${profile}: ${e.message}`)
+      }
+    }
   }
   try {
     let targets
