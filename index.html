@@ -99,7 +99,7 @@ footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
 
 <h2>Supported games</h2>
 <p class="lead">Launching with League and Valorant. Fighting games and every popular Smash are on the roadmap so you can list your mains.</p>
-<input class="gs" id="gs" type="search" placeholder="Search games…" aria-label="Search games" oninput="gq=this.value.trim().toLowerCase();drawGrid()">
+<input class="gs" id="gs" type="search" placeholder="Search games…" aria-label="Search games">
 <div class="chips" id="chips"></div>
 <div class="grid" id="games"></div>
 
@@ -120,19 +120,12 @@ footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
 <p class="hint" style="text-align:center">Mock form. Real auth comes next.</p>
 </div></div>
 
-<script>
+<script type="module">
+// The game list lives in src/catalog.mjs. The drawing code below still uses the prototype array shape
+// [name, short, color, live, category label], so it is rebuilt here.
+import { GAMES as CATALOG, categoryLabel } from "./src/catalog.mjs";
 var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
-var GAMES=[
-["League of Legends","LoL","#8a7240",1,M],["Valorant","VA","#b5474f",1,S],["TFT","TFT","#4a6a9a",1,M],["Chess","♞","#6f8a58",1,M],
-["Apex Legends","AP","#a84545",1,S],["Marvel Rivals","MR","#a84a55",1,S],["Deadlock","DL","#9a7a3a",0,S],["Rainbow Six Siege","R6","#7a7050",0,S],["Destiny 2","D2","#6a6f85",1,S],["Team Fortress 2","TF2","#b8693a",1,S],
-["Street Fighter 6","SF6","#b0503a",0,F],["KOF XV","KOF","#4a4f7a",0,F],["Tekken 8","T8","#8a3f3f",0,F],["Mortal Kombat 1","MK1","#8a6a30",0,F],["Guilty Gear Strive","GG","#5a4a6a",0,F],["Dragon Ball FighterZ","FZ","#c07a30",0,F],["Granblue Fantasy Versus: Rising","GBV","#4a7a8a",0,F],["Fatal Fury: City of the Wolves","FF","#8a5a3a",0,F],["Virtua Fighter 5 R.E.V.O.","VF","#5a6a7a",0,F],["Under Night In-Birth II","UNI","#7a4a6a",0,F],["2XKO","2X","#4a8a7a",0,F],
-["Smash Ultimate","SSBU","#a84a3a",0,SM],["Smash Melee","SSBM","#5a6aa0",0,SM],["Smash 4 (Wii U)","SSB4","#3a7a9a",0,SM],["Smash Brawl","SSBB","#7a6a9a",0,SM],["Smash 64","64","#a07a30",0,SM],
-["Rocket League","RL","#4a78a8",0,R],["MCSR","MC","#5a8a4a",1,R],["War Thunder","WT","#8a6a4a",0,R],["FFXIV","XIV","#5a70a8",0,R],["Monster Hunter","MH","#a8683a",0,R],["Stardew Valley","SV","#6a9a4a",0,R],["Uma Musume","UM","#b8607f",0,R],
-["Rivals of Aether 2","RoA","#4a7a9a",0,F],["Brawlhalla","BH","#9a6a3a",0,F],["Marvel vs. Capcom (MVC2 & Collection)","MVC","#a04a50",0,F],["Skullgirls","SG","#8a4a7a",0,F],["Melty Blood: Type Lumina","MB","#6a5a8a",0,F],["Killer Instinct","KI","#5a6a8a",0,F],["Tekken 7","T7","#7a4a4a",0,F],
-["Overwatch 2","OW","#c0763a",0,S],["Counter-Strike 2","CS2","#8a7a4a",1,S],["Fortnite","FN","#5a6aa8",1,S],["Call of Duty: Warzone","WZ","#5a6a4a",0,S],["Halo Infinite","HI","#4a7a6a",0,S],["Splitgate 2","SG2","#4a80a0",0,S],
-["Dota 2","DOTA","#a04a3a",1,M],["Smite 2","SM2","#a08a3a",0,M],["Pokémon Unite","PU","#c0883a",0,M],["Wild Rift","WR","#4a7a9a",0,M],["Clash Royale","CR","#4a68a8",1,M],["Brawl Stars","BS","#c09a3a",1,M],["Age of Empires II","AoE","#8a7a4a",1,M],["StarCraft II","SC2","#4a6a8a",1,M],["Hearthstone","HS","#9a6a3a",0,M],["Marvel Snap","SNP","#7a4a8a",0,M],["Pokémon (VGC & Showdown)","PKM","#b0504a",0,M],
-["Mario Kart 8 Deluxe","MK8","#c0503a",0,RS],["Gran Turismo 7","GT7","#4a5a8a",0,RS],["iRacing","iR","#4a7a9a",1,RS],["EA FC","FC","#4a8a5a",0,RS],["Madden","NFL","#4a6a4a",0,RS],["Fall Guys","FG","#c06a8a",0,RS],
-["Genshin Impact","GI","#5a8a9a",1,R],["Honkai: Star Rail","HSR","#6a5a9a",1,R],["Zenless Zone Zero","ZZZ","#a0803a",1,R],["Elden Ring","ER","#8a7a4a",0,R],["Minecraft","MINE","#6a8a4a",0,R],["Animal Crossing","AC","#5a9a6a",0,R],["Splatoon 3","SP3","#a04a8a",0,R]];
+var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.prototypeLive?1:0,categoryLabel(g.category)]});
 var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
 var USERS={bob:{name:"Bob",bio:"Support main on the ladder, Ken main in the arcade. Always down for a set.",tags:["Support main","Ranked grinder","Casual Smash"],joined:"Nov 2026",games:{
 "League of Legends":{ign:"Bob#NA1",src:"Riot API",head:"Diamond II · Solo/Duo",stats:[["Solo/Duo","Diamond II","72 LP"],["Flex","Gold I","40 LP"],["Win rate","54%","last 50 games"]],top:[["Thresh","142 games",100],["Lulu","98 games",69],["Nautilus","64 games",45]],mains:[["Thresh","Main"],["Karma","Pocket"],["Rakan","Pocket"]]},
@@ -152,6 +145,8 @@ $("chips").innerHTML=CATS.map(function(c){return '<button class="chip'+(c===cat?
 $("games").innerHTML=GAMES.filter(function(g){return (cat==="All"||g[4]===cat)&&g[0].toLowerCase().indexOf(gq)>-1}).map(function(g){return '<div class="g"><div class="dot" style="background:'+g[2]+'">'+g[1]+'</div><b>'+g[0]+'</b><br><small class="'+(g[3]?"live":"")+'">'+(g[3]?"Live stats":"Manual")+'</small></div>'}).join("")||'<p class="lead">No games match that search.</p>';
 Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.getAttribute("data-c");drawGrid()}});
 }
+// A module's variables aren't global, so the search box is wired here instead of with an inline oninput.
+$("gs").addEventListener("input",function(){gq=this.value.trim().toLowerCase();drawGrid()});
 drawGrid();
 function view(u,active,noScroll){
 var names=Object.keys(u.games);active=active||names[0];var d=u.games[active];var g=gm(active);
