@@ -53,8 +53,8 @@ MOBA and strategy
 - [x] B1 (log entry 17; 12 slots. Left for its second pass: augments, which are 1,604 entries across modes in CommunityDragon's data, and Hyper Roll ranks, which could not be confirmed). TFT: favorite traits, favorite comp (text), favorite augment, Little Legend, arena skin, rank + peak, Double Up partner. CommunityDragon TFT data (traits, champions, augments, companions).
 - [x] B2 (log entry 18; 10 slots. Left for its second pass: Wild Rift items, and rank emblems once a source is found; Master/Grandmaster divisions are unclear in Riot's own pages). Wild Rift: top 3 champions, lane, rank (its own tiers), favorite item. Check whether Data Dragon icons match its roster; official site for the roster.
 - [x] B3 (log entry 19; 10 slots. Left for its second pass: couriers and wards, Valve's own medal and attribute wording once a readable Valve page is found). Dota 2: top 3 heroes, position 1-5, rank medal + MMR, favorite item, favorite courier/ward (text). `odota/dotaconstants` (heroes, items) and Dota's CDN images.
-- [ ] B4. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.
-- [ ] B5. Pokémon Unite: top 3 Pokémon, role (Attacker/Defender/Supporter/Speedster/All-Rounder), lane, rank, held items. PokéAPI sprites (`PokeAPI/sprites`).
+- [ ] B4 BLOCKED (log entry 20): smite2.com builds its god list with scripts after the page loads, and the only data behind it is Hi-Rez's internal content API, which was not probed (the permission check refused it as unauthorized access, rightly). Needs a public source: a fan wiki that allows reading, or Kevin's OK to type the gods from the in-game list. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.
+- [x] B5 (log entry 20; 9 slots; ranked classes unconfirmed so the rank is text; UNITE ends March 23, 2027). Pokémon Unite: top 3 Pokémon, role (Attacker/Defender/Supporter/Speedster/All-Rounder), lane, rank, held items. PokéAPI sprites (`PokeAPI/sprites`).
 - [ ] B6. Clash Royale: current deck of 8 (card picks), favorite card, trophies/arena, best season finish, clan. RoyaleAPI's `cr-api-assets` / `cr-api-data`.
 - [ ] B7. Brawl Stars: top 3 brawlers, trophies, favorite mode, favorite skin, club. Brawlify / BrawlAPI assets.
 - [ ] B8. Chess: Chess.com and Lichess ratings per time control (typed), favorite opening as White and as Black (`lichess-org/chess-openings`, CC0), favorite piece, favorite player, title (FM/IM/GM...), piece-set icons from Lichess (check each set's license).
@@ -166,4 +166,5 @@ Racing and sports
 - [ ] F1. **Whenever fewer than 20 items are open, spend one round brainstorming at least 15 new ideas** (new slots, new games beyond the catalog, card features, UI ideas, fun extras) and add them to the right part. Never finish a night with an empty list.
 
 ## Needs Kevin (do not start alone)
+- Smite 2 (B4): a source for the god list. The official page builds it with scripts and its data API is internal. Options: a wiki that allows reading, or OK to type the gods from the in-game list.
 - Accounts, username search, Supabase, Next.js, any npm package, anything paid, a custom domain.

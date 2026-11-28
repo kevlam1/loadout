@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 19 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 20 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">18</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">19</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -634,6 +634,7 @@
     <li><a href="#entry-17"><span class="n">17</span><span>TFT is ready</span></a></li>
     <li><a href="#entry-18"><span class="n">18</span><span>Wild Rift is ready, and picking keeps your place</span></a></li>
     <li><a href="#entry-19"><span class="n">19</span><span>Dota 2 is ready</span></a></li>
+    <li><a href="#entry-20"><span class="n">20</span><span>Smite 2 is blocked, Pokémon Unite is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -972,6 +973,23 @@
 <ul><li>Valve's own pages build their text with scripts, so they came back empty, and the community wikis refused automated reads. Instead of guessing, the medal names come from OpenDota's English text file (&quot;rank_tier_1 = Herald&quot; through &quot;rank_tier_8 = Immortal&quot;), and its icon set has 1 to 5 stars, with none for Immortal.</li><li>The game file says plainly which labels weren't checked against Valve: the &quot;Pos 1 to 5&quot; names (community terms) and &quot;Universal&quot; for the all-attribute heroes (the data only says <code>all</code>).</li><li>Items: the rule keeps rare, epic, artifact and common items of 1,000+ gold plus the Blink Daggers. Claude's first run also kept variants like &quot;Aghanim's Shard - Consumable&quot;, so names with &quot; - &quot; are left out now, and the real Scepter, Shard and every Blink and boot are kept.</li><li>In headless Chrome, a sheet of medals, heroes and items had 0 broken pictures, and hero faces survive the square crop. A card with Invoker, Pudge and Crystal Maiden, Mid (Pos 2) and Ancient showed correctly.</li><li>The design review changed &quot;Ancient 1 star&quot; to &quot;Ancient 1&quot;, the way players say it, with &quot;The number is your stars&quot; as the hint in the editor.</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Couriers, wards and Valve's own wording for medals and attributes wait for Dota's second pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-20">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-20-body">
+    <span class="num">20</span>
+    <span><span class="title">Smite 2 is blocked, Pokémon Unite is ready</span><span class="sum">Smite 2 got blocked because its only data source is an internal API, so Claude moved on and made Pokémon Unite ready, including a slot for the game ending in March 2027.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-20-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B4 and B5). Claude did this on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Smite 2 is blocked. Its official gods page builds the list with scripts after it loads, and the only data behind it is Hi-Rez's internal content API. Claude tried a few addresses on it, and the permission check stopped it as unauthorized access. That was right: it's not a public source, so Claude didn't try to work around it. Typing the gods from memory would break the facts-first rule. It's on the &quot;Needs Kevin&quot; list with two options: a wiki that allows reading, or my OK to type the gods from the in-game list.</li><li>So this round moved on to Pokémon Unite, which has 9 slots:<ul><li>top 3 Pokémon;</li><li>favorite battle type (Attacker, Speedster, All-Rounder, Defender, Supporter);</li><li>ranked class;</li><li>the Pokémon I'm learning and the one I can't stand;</li><li>playstyle tags;</li><li>&quot;Playing until the end?&quot;;</li><li>a hot take.</li></ul></li><li>New data: 79 Pokémon with their battle types and roster art from the official roster page (373 KB of icons). The page wrote one name in lower case (&quot;ceruledge&quot;), so names get capitalized.</li><li>A text slot can now be shown as a stat instead of a quote (<code>display: 'stat'</code>), for a rank that has to be typed in.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>The battle types are the official page's own labels.</li><li>No readable official page describes UNITE's ranked classes (the how-to-play page is gone, and the support site refused automated reads), so the rank is typed in rather than picked from a list Claude would have had to make up.</li><li>While checking, the official news page turned out to say &quot;Pokémon UNITE End of Service&quot; (October 26, 2026): the service ends March 23, 2027. That became the &quot;Playing until the end?&quot; slot, with the date as its hint.</li><li>In headless Chrome, a Unite card with Pikachu, Ceruledge, Mr. Mime and Attacker showed with 0 broken pictures. The design review caught that the typed rank looked like a hot-take quote, so it shows as a stat now (&quot;Ultra 3&quot;).</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Probing a company's internal API is off limits, even when it would make a game work. A blocked game waits for me instead.</li></ul>
   </div></div></div>
 </article>
       </section>

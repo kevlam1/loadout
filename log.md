@@ -510,6 +510,36 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 20. Smite 2 is blocked, Pokémon Unite is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B4 and B5). Claude did this on its own while I was away.
+
+**What changed**
+- Smite 2 is blocked. Its official gods page builds the list with scripts after it loads, and the only data behind it is Hi-Rez's internal content API. Claude tried a few addresses on it, and the permission check stopped it as unauthorized access. That was right: it's not a public source, so Claude didn't try to work around it. Typing the gods from memory would break the facts-first rule. It's on the "Needs Kevin" list with two options: a wiki that allows reading, or my OK to type the gods from the in-game list.
+- So this round moved on to Pokémon Unite, which has 9 slots:
+  - top 3 Pokémon;
+  - favorite battle type (Attacker, Speedster, All-Rounder, Defender, Supporter);
+  - ranked class;
+  - the Pokémon I'm learning and the one I can't stand;
+  - playstyle tags;
+  - "Playing until the end?";
+  - a hot take.
+- New data: 79 Pokémon with their battle types and roster art from the official roster page (373 KB of icons). The page wrote one name in lower case ("ceruledge"), so names get capitalized.
+- A text slot can now be shown as a stat instead of a quote (`display: 'stat'`), for a rank that has to be typed in.
+
+**What I checked**
+- The battle types are the official page's own labels.
+- No readable official page describes UNITE's ranked classes (the how-to-play page is gone, and the support site refused automated reads), so the rank is typed in rather than picked from a list Claude would have had to make up.
+- While checking, the official news page turned out to say "Pokémon UNITE End of Service" (October 26, 2026): the service ends March 23, 2027. That became the "Playing until the end?" slot, with the date as its hint.
+- In headless Chrome, a Unite card with Pikachu, Ceruledge, Mr. Mime and Attacker showed with 0 broken pictures. The design review caught that the typed rank looked like a hot-take quote, so it shows as a stat now ("Ultra 3").
+- All 6 test files and all 5 scenarios pass.
+
+**Decisions**
+- Probing a company's internal API is off limits, even when it would make a game work. A blocked game waits for me instead.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
