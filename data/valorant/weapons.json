@@ -1,0 +1,134 @@
+{
+ "source": "https://valorant-api.com/v1/weapons",
+ "checked": "2026-11-28",
+ "count": 21,
+ "items": [
+  {
+   "id": "ares",
+   "name": "Ares",
+   "category": "Heavy Weapons",
+   "icon": "assets/icons/valorant/weapons/ares.webp"
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "category": "Pistols",
+   "icon": "assets/icons/valorant/weapons/bandit.webp"
+  },
+  {
+   "id": "bucky",
+   "name": "Bucky",
+   "category": "Shotguns",
+   "icon": "assets/icons/valorant/weapons/bucky.webp"
+  },
+  {
+   "id": "bulldog",
+   "name": "Bulldog",
+   "category": "Rifles",
+   "icon": "assets/icons/valorant/weapons/bulldog.webp"
+  },
+  {
+   "id": "classic",
+   "name": "Classic",
+   "category": "Pistols",
+   "icon": "assets/icons/valorant/weapons/classic.webp"
+  },
+  {
+   "id": "frenzy",
+   "name": "Frenzy",
+   "category": "Pistols",
+   "icon": "assets/icons/valorant/weapons/frenzy.webp"
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "category": "Pistols",
+   "icon": "assets/icons/valorant/weapons/ghost.webp"
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian",
+   "category": "Rifles",
+   "icon": "assets/icons/valorant/weapons/guardian.webp"
+  },
+  {
+   "id": "judge",
+   "name": "Judge",
+   "category": "Shotguns",
+   "icon": "assets/icons/valorant/weapons/judge.webp"
+  },
+  {
+   "id": "marshal",
+   "name": "Marshal",
+   "category": "Sniper Rifles",
+   "icon": "assets/icons/valorant/weapons/marshal.webp"
+  },
+  {
+   "id": "melee",
+   "name": "Melee",
+   "category": "Melee",
+   "icon": "assets/icons/valorant/weapons/melee.webp"
+  },
+  {
+   "id": "odin",
+   "name": "Odin",
+   "category": "Heavy Weapons",
+   "icon": "assets/icons/valorant/weapons/odin.webp"
+  },
+  {
+   "id": "operator",
+   "name": "Operator",
+   "category": "Sniper Rifles",
+   "icon": "assets/icons/valorant/weapons/operator.webp"
+  },
+  {
+   "id": "outlaw",
+   "name": "Outlaw",
+   "category": "Sniper Rifles",
+   "icon": "assets/icons/valorant/weapons/outlaw.webp"
+  },
+  {
+   "id": "phantom",
+   "name": "Phantom",
+   "category": "Rifles",
+   "icon": "assets/icons/valorant/weapons/phantom.webp"
+  },
+  {
+   "id": "sheriff",
+   "name": "Sheriff",
+   "category": "Pistols",
+   "icon": "assets/icons/valorant/weapons/sheriff.webp"
+  },
+  {
+   "id": "shorty",
+   "name": "Shorty",
+   "category": "Pistols",
+   "icon": "assets/icons/valorant/weapons/shorty.webp"
+  },
+  {
+   "id": "spectre",
+   "name": "Spectre",
+   "category": "SMGs",
+   "icon": "assets/icons/valorant/weapons/spectre.webp"
+  },
+  {
+   "id": "stinger",
+   "name": "Stinger",
+   "category": "SMGs",
+   "icon": "assets/icons/valorant/weapons/stinger.webp"
+  },
+  {
+   "id": "vandal",
+   "name": "Vandal",
+   "category": "Rifles",
+   "icon": "assets/icons/valorant/weapons/vandal.webp"
+  },
+  {
+   "id": "warden",
+   "name": "Warden",
+   "category": "Rifles",
+   "icon": "assets/icons/valorant/weapons/warden.webp"
+  }
+ ],
+ "iconStyle": "mono"
+}

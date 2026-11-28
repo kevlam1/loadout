@@ -1,0 +1,53 @@
+{
+ "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/summoner.json",
+ "note": "spells with the CLASSIC mode",
+ "checked": "2026-11-28",
+ "count": 9,
+ "items": [
+  {
+   "id": "barrier",
+   "name": "Barrier",
+   "icon": "assets/icons/lol/spells/barrier.webp"
+  },
+  {
+   "id": "cleanse",
+   "name": "Cleanse",
+   "icon": "assets/icons/lol/spells/cleanse.webp"
+  },
+  {
+   "id": "exhaust",
+   "name": "Exhaust",
+   "icon": "assets/icons/lol/spells/exhaust.webp"
+  },
+  {
+   "id": "flash",
+   "name": "Flash",
+   "icon": "assets/icons/lol/spells/flash.webp"
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "icon": "assets/icons/lol/spells/ghost.webp"
+  },
+  {
+   "id": "heal",
+   "name": "Heal",
+   "icon": "assets/icons/lol/spells/heal.webp"
+  },
+  {
+   "id": "ignite",
+   "name": "Ignite",
+   "icon": "assets/icons/lol/spells/ignite.webp"
+  },
+  {
+   "id": "smite",
+   "name": "Smite",
+   "icon": "assets/icons/lol/spells/smite.webp"
+  },
+  {
+   "id": "teleport",
+   "name": "Teleport",
+   "icon": "assets/icons/lol/spells/teleport.webp"
+  }
+ ]
+}

@@ -1,10 +1,12 @@
 // Copies game data (rosters, items...) from community and official sources into data/<game>/*.json, and shrinks their
-// icons into assets/icons/<game>/... as 96 px WebP (scripts/lib/icons.mjs). Run by hand when a game's data changes:
+// icons into assets/icons/<game>/... as WebP (scripts/lib/icons.mjs). Run by hand when a game's data changes:
 //   node scripts/fetch-data.mjs            all games
 //   node scripts/fetch-data.mjs lol        one game
 // The site never calls these sources itself. Every file records its source and the date it was fetched.
-// Add a game: write one async function below that returns { file: { ... }, icons: [{ url, out }] } and add it to FETCHERS.
-import { writeFile, mkdir, readdir, rm } from 'node:fs/promises'
+// Add a game: write one async function below that returns { files: { path: content }, icons: [{ url, out }], iconDirs }
+// and add it to FETCHERS. Icons for slot options written by hand in src/games/<id>.mjs (rank tiers, positions, roles)
+// are downloaded here too, so every icon comes from one script.
+import { writeFile, mkdir, rm } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { shrinkIcons } from './lib/icons.mjs'
@@ -20,36 +22,119 @@ async function getJson(url) {
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`)
   return res.json()
 }
+const dataFile = (source, items, note) => ({ source, ...(note ? { note } : {}), checked: today, count: items.length, items })
+const out = (path) => join(root, path)
 
-// ---------- League of Legends: CommunityDragon ----------
-// champion-summary.json has 262 entries (2026-11-28): ids 1-999 are the real champions (173, the same ids as Riot's Data
-// Dragon champion.json), id -1 is a "None" placeholder, and ids 60001+ are copies of champions for a game mode.
+// ---------- League of Legends: CommunityDragon and Riot's Data Dragon ----------
 async function lol() {
-  const base = 'https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1'
-  const raw = await getJson(`${base}/champion-summary.json`)
-  const champions = raw
-    .filter((c) => c.id > 0 && c.id < 1000)
+  const cd = 'https://raw.communitydragon.org/latest'
+  const cdGame = `${cd}/plugins/rcp-be-lol-game-data/global/default/v1`
+  const version = (await getJson('https://ddragon.leagueoflegends.com/api/versions.json'))[0]
+  const dd = `https://ddragon.leagueoflegends.com/cdn/${version}`
+  const icons = []
+
+  // Champions. champion-summary.json has 262 entries (2026-11-28): ids 1-999 are the real champions (173, the same ids as
+  // Data Dragon's champion.json), id -1 is a "None" placeholder, ids 60001+ are copies of champions for a game mode.
+  const rawChamps = await getJson(`${cdGame}/champion-summary.json`)
+  const champions = rawChamps.filter((c) => c.id > 0 && c.id < 1000)
     .map((c) => ({ id: slug(c.name), name: c.name, title: c.description, roles: c.roles, icon: `assets/icons/lol/champions/${slug(c.name)}.webp`, riotId: c.id }))
     .sort((a, b) => a.name.localeCompare(b.name))
+  for (const c of champions) icons.push({ url: `${cdGame}/champion-icons/${c.riotId}.png`, out: out(c.icon) })
+
+  // Items: finished Summoner's Rift items people pick as a favorite. Rule (checked 2026-11-28 on Data Dragon 16.23.1):
+  // on map 11, purchasable, not hidden, not champion-only, nothing builds from it, and either a finished boot or 2000+ gold
+  // and not a consumable or trinket. Ids of 10000 and up are game-mode copies (Arena) and are left out; a name that
+  // repeats keeps its lowest id. ("depth" is not used: Infinity Edge and Rabadon's Deathcap have depth below 3.)
+  const rawItems = (await getJson(`${dd}/data/en_US/item.json`)).data
+  const seen = new Set()
+  const items = Object.entries(rawItems)
+    .filter(([key, i]) => Number(key) < 10000 && i.maps?.['11'] && i.gold?.purchasable && !i.hideFromAll && !i.requiredChampion && !i.requiredAlly && i.inStore !== false && !(i.into?.length))
+    .filter(([, i]) => (i.tags || []).includes('Boots') || (i.gold.total >= 2000 && !(i.tags || []).some((t) => t === 'Consumable' || t === 'Trinket')))
+    .sort((a, b) => Number(a[0]) - Number(b[0]))
+    .filter(([, i]) => (seen.has(i.name) ? false : (seen.add(i.name), true)))
+    .map(([key, i]) => ({ id: slug(i.name), name: i.name, boots: (i.tags || []).includes('Boots') || undefined, icon: `assets/icons/lol/items/${slug(i.name)}.webp`, riotId: Number(key) }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const i of items) icons.push({ url: `${dd}/img/item/${i.riotId}.png`, out: out(i.icon) })
+
+  // Keystone runes: the first row of each rune tree.
+  const trees = await getJson(`${dd}/data/en_US/runesReforged.json`)
+  const keystones = trees.flatMap((t) => t.slots[0].runes.map((r) => ({ id: slug(r.name), name: r.name, tree: t.name, icon: `assets/icons/lol/keystones/${slug(r.name)}.webp`, iconPath: r.icon })))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const k of keystones) icons.push({ url: `https://ddragon.leagueoflegends.com/cdn/img/${k.iconPath}`, out: out(k.icon) })
+
+  // Summoner spells available in normal Summoner's Rift games ("CLASSIC" mode).
+  const rawSpells = Object.values((await getJson(`${dd}/data/en_US/summoner.json`)).data)
+  const spells = rawSpells.filter((s) => s.modes.includes('CLASSIC'))
+    .map((s) => ({ id: slug(s.name), name: s.name, icon: `assets/icons/lol/spells/${slug(s.name)}.webp`, file: s.image.full }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const s of spells) icons.push({ url: `${dd}/img/spell/${s.file}`, out: out(s.icon) })
+
+  // Icons for the options written in src/games/lol.mjs: rank emblems and positions (both from the game client's files).
+  for (const tier of ['iron', 'bronze', 'silver', 'gold', 'platinum', 'emerald', 'diamond', 'master', 'grandmaster', 'challenger']) {
+    icons.push({ url: `${cd}/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-emblem/emblem-${tier}.png`, out: out(`assets/icons/lol/ranks/${tier}.webp`), trim: true })
+  }
+  for (const pos of ['top', 'jungle', 'middle', 'bottom', 'utility', 'fill']) {
+    icons.push({ url: `${cd}/plugins/rcp-fe-lol-clash/global/default/assets/images/position-selector/positions/icon-position-${pos}.png`, out: out(`assets/icons/lol/positions/${pos}.webp`) })
+  }
+
   return {
-    files: { 'data/lol/champions.json': { source: `${base}/champion-summary.json`, note: 'ids 1-999 only (real champions)', checked: today, count: champions.length, items: champions } },
-    icons: champions.map((c) => ({ url: `${base}/champion-icons/${c.riotId}.png`, out: join(root, c.icon) })),
-    iconDir: 'assets/icons/lol/champions',
+    files: {
+      'data/lol/champions.json': dataFile(`${cdGame}/champion-summary.json`, champions, 'ids 1-999 only (real champions)'),
+      'data/lol/items.json': dataFile(`${dd}/data/en_US/item.json`, items, 'finished Summoner\'s Rift items: boots, or 2000+ gold; ids under 10000; repeats keep the lowest id'),
+      'data/lol/keystones.json': dataFile(`${dd}/data/en_US/runesReforged.json`, keystones.map(({ iconPath, ...k }) => k), 'first row of each rune tree'),
+      'data/lol/spells.json': dataFile(`${dd}/data/en_US/summoner.json`, spells.map(({ file, ...s }) => s), 'spells with the CLASSIC mode'),
+    },
+    icons,
+    iconDirs: ['assets/icons/lol'],
   }
 }
 
 // ---------- Valorant: valorant-api.com ----------
 async function valorant() {
-  const url = 'https://valorant-api.com/v1/agents?isPlayableCharacter=true'
-  const raw = await getJson(url)
-  if (raw.status !== 200 || !Array.isArray(raw.data)) throw new Error('valorant-api.com agents: unexpected response')
-  const agents = raw.data
-    .map((a) => ({ id: slug(a.displayName), name: a.displayName, role: a.role?.displayName ?? null, icon: `assets/icons/valorant/agents/${slug(a.displayName)}.webp`, iconUrl: a.displayIconSmall || a.displayIcon, uuid: a.uuid }))
+  const api = 'https://valorant-api.com/v1'
+  const icons = []
+
+  const rawAgents = await getJson(`${api}/agents?isPlayableCharacter=true`)
+  if (rawAgents.status !== 200 || !Array.isArray(rawAgents.data)) throw new Error('valorant-api.com agents: unexpected response')
+  const agents = rawAgents.data
+    .map((a) => ({ id: slug(a.displayName), name: a.displayName, role: a.role?.displayName ?? null, icon: `assets/icons/valorant/agents/${slug(a.displayName)}.webp`, iconUrl: a.displayIconSmall || a.displayIcon, uuid: a.uuid, roleIcon: a.role?.displayIcon }))
     .sort((a, b) => a.name.localeCompare(b.name))
+  for (const a of agents) icons.push({ url: a.iconUrl, out: out(a.icon) })
+  const roleIcons = new Map(agents.filter((a) => a.role && a.roleIcon).map((a) => [slug(a.role), a.roleIcon]))
+  for (const [role, url] of roleIcons) icons.push({ url, out: out(`assets/icons/valorant/roles/${role}.webp`) })
+
+  // Weapons (21 on 2026-11-28, Melee included). Their art is wide, so the icons are 160 x 64.
+  const rawWeapons = await getJson(`${api}/weapons`)
+  const weapons = rawWeapons.data
+    .map((w) => ({ id: slug(w.displayName), name: w.displayName, category: w.shopData?.category ?? 'Melee', icon: `assets/icons/valorant/weapons/${slug(w.displayName)}.webp`, iconUrl: w.displayIcon }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const w of weapons) icons.push({ url: w.iconUrl, out: out(w.icon), width: 160, height: 64 })
+
+  // Maps: only maps with bomb sites (tacticalDescription like "A/B Sites"), so no deathmatch, skirmish or training maps.
+  const rawMaps = await getJson(`${api}/maps`)
+  const maps = rawMaps.data.filter((m) => m.tacticalDescription && m.listViewIcon)
+    .map((m) => ({ id: slug(m.displayName), name: m.displayName, sites: m.tacticalDescription, icon: `assets/icons/valorant/maps/${slug(m.displayName)}.webp`, iconUrl: m.listViewIcon }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const m of maps) icons.push({ url: m.iconUrl, out: out(m.icon), width: 192, height: 56 })
+
+  // Rank icons for the tiers written in src/games/valorant.mjs: the newest tier table, one icon per tier (its division 1).
+  const tables = await getJson(`${api}/competitivetiers`)
+  const table = tables.data[tables.data.length - 1]
+  for (const tier of ['iron', 'bronze', 'silver', 'gold', 'platinum', 'diamond', 'ascendant', 'immortal', 'radiant']) {
+    const entry = table.tiers.find((t) => t.tierName.toLowerCase() === `${tier} 1` || t.tierName.toLowerCase() === tier)
+    if (!entry?.smallIcon) throw new Error(`no rank icon for ${tier} in ${table.assetObjectName}`)
+    icons.push({ url: entry.largeIcon || entry.smallIcon, out: out(`assets/icons/valorant/ranks/${tier}.webp`) })
+  }
+
   return {
-    files: { 'data/valorant/agents.json': { source: url, checked: today, count: agents.length, items: agents.map(({ iconUrl, ...rest }) => rest) } },
-    icons: agents.map((a) => ({ url: a.iconUrl, out: join(root, a.icon) })),
-    iconDir: 'assets/icons/valorant/agents',
+    files: {
+      'data/valorant/agents.json': dataFile(`${api}/agents?isPlayableCharacter=true`, agents.map(({ iconUrl, roleIcon, ...rest }) => rest)),
+      // The weapon art is a pale silhouette: iconStyle 'mono' tells the page to draw it as a mask in the text color.
+      'data/valorant/weapons.json': { ...dataFile(`${api}/weapons`, weapons.map(({ iconUrl, ...rest }) => rest)), iconStyle: 'mono' },
+      'data/valorant/maps.json': dataFile(`${api}/maps`, maps.map(({ iconUrl, ...rest }) => rest), 'maps with bomb sites only'),
+    },
+    icons,
+    iconDirs: ['assets/icons/valorant'],
   }
 }
 
@@ -59,18 +144,17 @@ const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
 for (const name of wanted.length ? wanted : Object.keys(FETCHERS)) {
   const started = Date.now()
-  const { files, icons, iconDir } = await FETCHERS[name]()
+  const { files, icons, iconDirs = [] } = await FETCHERS[name]()
   for (const [path, content] of Object.entries(files)) {
     const ids = content.items.map((i) => i.id)
     if (new Set(ids).size !== ids.length) throw new Error(`${path}: two items share an id`)
-    await mkdir(dirname(join(root, path)), { recursive: true })
-    await writeFile(join(root, path), JSON.stringify(content, null, 1) + '\n')
+    await mkdir(dirname(out(path)), { recursive: true })
+    await writeFile(out(path), JSON.stringify(content, null, 1) + '\n')
     console.log(`${name}: wrote ${path} (${content.count} items)`)
   }
-  // Start the icon folder clean, so a removed character's icon doesn't linger.
-  if (iconDir) await rm(join(root, iconDir), { recursive: true, force: true })
+  // Start the icon folders clean, so a removed character's icon doesn't linger.
+  for (const dir of iconDirs) await rm(out(dir), { recursive: true, force: true })
   const shrunk = await shrinkIcons(icons)
   const total = shrunk.reduce((s, r) => s + r.bytes, 0)
-  const onDisk = iconDir ? (await readdir(join(root, iconDir))).length : shrunk.length
-  console.log(`${name}: ${shrunk.length} icons, ${(total / 1024).toFixed(0)} KB in all, ${onDisk} files in ${iconDir} (${((Date.now() - started) / 1000).toFixed(0)} s)`)
+  console.log(`${name}: ${shrunk.length} icons, ${(total / 1024).toFixed(0)} KB in all (${((Date.now() - started) / 1000).toFixed(0)} s)`)
 }

@@ -1,0 +1,680 @@
+{
+ "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/item.json",
+ "note": "finished Summoner's Rift items: boots, or 2000+ gold; ids under 10000; repeats keep the lowest id",
+ "checked": "2026-11-28",
+ "count": 111,
+ "items": [
+  {
+   "id": "abyssal-mask",
+   "name": "Abyssal Mask",
+   "icon": "assets/icons/lol/items/abyssal-mask.webp",
+   "riotId": 8020
+  },
+  {
+   "id": "actualizer",
+   "name": "Actualizer",
+   "icon": "assets/icons/lol/items/actualizer.webp",
+   "riotId": 2522
+  },
+  {
+   "id": "archangels-staff",
+   "name": "Archangel's Staff",
+   "icon": "assets/icons/lol/items/archangels-staff.webp",
+   "riotId": 3003
+  },
+  {
+   "id": "ardent-censer",
+   "name": "Ardent Censer",
+   "icon": "assets/icons/lol/items/ardent-censer.webp",
+   "riotId": 3504
+  },
+  {
+   "id": "armored-advance",
+   "name": "Armored Advance",
+   "boots": true,
+   "icon": "assets/icons/lol/items/armored-advance.webp",
+   "riotId": 3174
+  },
+  {
+   "id": "axiom-arc",
+   "name": "Axiom Arc",
+   "icon": "assets/icons/lol/items/axiom-arc.webp",
+   "riotId": 6696
+  },
+  {
+   "id": "bandlepipes",
+   "name": "Bandlepipes",
+   "icon": "assets/icons/lol/items/bandlepipes.webp",
+   "riotId": 2524
+  },
+  {
+   "id": "banshees-veil",
+   "name": "Banshee's Veil",
+   "icon": "assets/icons/lol/items/banshees-veil.webp",
+   "riotId": 3102
+  },
+  {
+   "id": "bastionbreaker",
+   "name": "Bastionbreaker",
+   "icon": "assets/icons/lol/items/bastionbreaker.webp",
+   "riotId": 2520
+  },
+  {
+   "id": "black-cleaver",
+   "name": "Black Cleaver",
+   "icon": "assets/icons/lol/items/black-cleaver.webp",
+   "riotId": 3071
+  },
+  {
+   "id": "blackfire-torch",
+   "name": "Blackfire Torch",
+   "icon": "assets/icons/lol/items/blackfire-torch.webp",
+   "riotId": 2503
+  },
+  {
+   "id": "blade-of-the-ruined-king",
+   "name": "Blade of The Ruined King",
+   "icon": "assets/icons/lol/items/blade-of-the-ruined-king.webp",
+   "riotId": 3153
+  },
+  {
+   "id": "bloodletters-curse",
+   "name": "Bloodletter's Curse",
+   "icon": "assets/icons/lol/items/bloodletters-curse.webp",
+   "riotId": 8010
+  },
+  {
+   "id": "bloodthirster",
+   "name": "Bloodthirster",
+   "icon": "assets/icons/lol/items/bloodthirster.webp",
+   "riotId": 3072
+  },
+  {
+   "id": "chainlaced-crushers",
+   "name": "Chainlaced Crushers",
+   "boots": true,
+   "icon": "assets/icons/lol/items/chainlaced-crushers.webp",
+   "riotId": 3173
+  },
+  {
+   "id": "chempunk-chainsword",
+   "name": "Chempunk Chainsword",
+   "icon": "assets/icons/lol/items/chempunk-chainsword.webp",
+   "riotId": 6609
+  },
+  {
+   "id": "cosmic-drive",
+   "name": "Cosmic Drive",
+   "icon": "assets/icons/lol/items/cosmic-drive.webp",
+   "riotId": 4629
+  },
+  {
+   "id": "crimson-lucidity",
+   "name": "Crimson Lucidity",
+   "boots": true,
+   "icon": "assets/icons/lol/items/crimson-lucidity.webp",
+   "riotId": 3171
+  },
+  {
+   "id": "cryptbloom",
+   "name": "Cryptbloom",
+   "icon": "assets/icons/lol/items/cryptbloom.webp",
+   "riotId": 3137
+  },
+  {
+   "id": "dawncore",
+   "name": "Dawncore",
+   "icon": "assets/icons/lol/items/dawncore.webp",
+   "riotId": 6621
+  },
+  {
+   "id": "dead-mans-plate",
+   "name": "Dead Man's Plate",
+   "icon": "assets/icons/lol/items/dead-mans-plate.webp",
+   "riotId": 3742
+  },
+  {
+   "id": "deaths-dance",
+   "name": "Death's Dance",
+   "icon": "assets/icons/lol/items/deaths-dance.webp",
+   "riotId": 6333
+  },
+  {
+   "id": "dusk-and-dawn",
+   "name": "Dusk and Dawn",
+   "icon": "assets/icons/lol/items/dusk-and-dawn.webp",
+   "riotId": 2510
+  },
+  {
+   "id": "echoes-of-helia",
+   "name": "Echoes of Helia",
+   "icon": "assets/icons/lol/items/echoes-of-helia.webp",
+   "riotId": 6620
+  },
+  {
+   "id": "eclipse",
+   "name": "Eclipse",
+   "icon": "assets/icons/lol/items/eclipse.webp",
+   "riotId": 6692
+  },
+  {
+   "id": "edge-of-night",
+   "name": "Edge of Night",
+   "icon": "assets/icons/lol/items/edge-of-night.webp",
+   "riotId": 3814
+  },
+  {
+   "id": "endless-hunger",
+   "name": "Endless Hunger",
+   "icon": "assets/icons/lol/items/endless-hunger.webp",
+   "riotId": 2517
+  },
+  {
+   "id": "essence-reaver",
+   "name": "Essence Reaver",
+   "icon": "assets/icons/lol/items/essence-reaver.webp",
+   "riotId": 3508
+  },
+  {
+   "id": "experimental-hexplate",
+   "name": "Experimental Hexplate",
+   "icon": "assets/icons/lol/items/experimental-hexplate.webp",
+   "riotId": 3073
+  },
+  {
+   "id": "fiendhunter-bolts",
+   "name": "Fiendhunter Bolts",
+   "icon": "assets/icons/lol/items/fiendhunter-bolts.webp",
+   "riotId": 2512
+  },
+  {
+   "id": "force-of-nature",
+   "name": "Force of Nature",
+   "icon": "assets/icons/lol/items/force-of-nature.webp",
+   "riotId": 4401
+  },
+  {
+   "id": "frozen-heart",
+   "name": "Frozen Heart",
+   "icon": "assets/icons/lol/items/frozen-heart.webp",
+   "riotId": 3110
+  },
+  {
+   "id": "guardian-angel",
+   "name": "Guardian Angel",
+   "icon": "assets/icons/lol/items/guardian-angel.webp",
+   "riotId": 3026
+  },
+  {
+   "id": "guinsoos-rageblade",
+   "name": "Guinsoo's Rageblade",
+   "icon": "assets/icons/lol/items/guinsoos-rageblade.webp",
+   "riotId": 3124
+  },
+  {
+   "id": "heartsteel",
+   "name": "Heartsteel",
+   "icon": "assets/icons/lol/items/heartsteel.webp",
+   "riotId": 3084
+  },
+  {
+   "id": "hexoptics-c44",
+   "name": "Hexoptics C44",
+   "icon": "assets/icons/lol/items/hexoptics-c44.webp",
+   "riotId": 2523
+  },
+  {
+   "id": "hextech-gunblade",
+   "name": "Hextech Gunblade",
+   "icon": "assets/icons/lol/items/hextech-gunblade.webp",
+   "riotId": 3146
+  },
+  {
+   "id": "hextech-rocketbelt",
+   "name": "Hextech Rocketbelt",
+   "icon": "assets/icons/lol/items/hextech-rocketbelt.webp",
+   "riotId": 3152
+  },
+  {
+   "id": "hollow-radiance",
+   "name": "Hollow Radiance",
+   "icon": "assets/icons/lol/items/hollow-radiance.webp",
+   "riotId": 6664
+  },
+  {
+   "id": "horizon-focus",
+   "name": "Horizon Focus",
+   "icon": "assets/icons/lol/items/horizon-focus.webp",
+   "riotId": 4628
+  },
+  {
+   "id": "hubris",
+   "name": "Hubris",
+   "icon": "assets/icons/lol/items/hubris.webp",
+   "riotId": 6697
+  },
+  {
+   "id": "hullbreaker",
+   "name": "Hullbreaker",
+   "icon": "assets/icons/lol/items/hullbreaker.webp",
+   "riotId": 3181
+  },
+  {
+   "id": "iceborn-gauntlet",
+   "name": "Iceborn Gauntlet",
+   "icon": "assets/icons/lol/items/iceborn-gauntlet.webp",
+   "riotId": 6662
+  },
+  {
+   "id": "immortal-path",
+   "name": "Immortal Path",
+   "boots": true,
+   "icon": "assets/icons/lol/items/immortal-path.webp",
+   "riotId": 3168
+  },
+  {
+   "id": "immortal-shieldbow",
+   "name": "Immortal Shieldbow",
+   "icon": "assets/icons/lol/items/immortal-shieldbow.webp",
+   "riotId": 6673
+  },
+  {
+   "id": "imperial-mandate",
+   "name": "Imperial Mandate",
+   "icon": "assets/icons/lol/items/imperial-mandate.webp",
+   "riotId": 4005
+  },
+  {
+   "id": "infinity-edge",
+   "name": "Infinity Edge",
+   "icon": "assets/icons/lol/items/infinity-edge.webp",
+   "riotId": 3031
+  },
+  {
+   "id": "jaksho-the-protean",
+   "name": "Jak'Sho, The Protean",
+   "icon": "assets/icons/lol/items/jaksho-the-protean.webp",
+   "riotId": 6665
+  },
+  {
+   "id": "kaenic-rookern",
+   "name": "Kaenic Rookern",
+   "icon": "assets/icons/lol/items/kaenic-rookern.webp",
+   "riotId": 2504
+  },
+  {
+   "id": "knights-vow",
+   "name": "Knight's Vow",
+   "icon": "assets/icons/lol/items/knights-vow.webp",
+   "riotId": 3109
+  },
+  {
+   "id": "kraken-slayer",
+   "name": "Kraken Slayer",
+   "icon": "assets/icons/lol/items/kraken-slayer.webp",
+   "riotId": 6672
+  },
+  {
+   "id": "liandrys-torment",
+   "name": "Liandry's Torment",
+   "icon": "assets/icons/lol/items/liandrys-torment.webp",
+   "riotId": 6653
+  },
+  {
+   "id": "lich-bane",
+   "name": "Lich Bane",
+   "icon": "assets/icons/lol/items/lich-bane.webp",
+   "riotId": 3100
+  },
+  {
+   "id": "locket-of-the-iron-solari",
+   "name": "Locket of the Iron Solari",
+   "icon": "assets/icons/lol/items/locket-of-the-iron-solari.webp",
+   "riotId": 3190
+  },
+  {
+   "id": "lord-dominiks-regards",
+   "name": "Lord Dominik's Regards",
+   "icon": "assets/icons/lol/items/lord-dominiks-regards.webp",
+   "riotId": 3036
+  },
+  {
+   "id": "ludens-echo",
+   "name": "Luden's Echo",
+   "icon": "assets/icons/lol/items/ludens-echo.webp",
+   "riotId": 6655
+  },
+  {
+   "id": "malignance",
+   "name": "Malignance",
+   "icon": "assets/icons/lol/items/malignance.webp",
+   "riotId": 3118
+  },
+  {
+   "id": "manamune",
+   "name": "Manamune",
+   "icon": "assets/icons/lol/items/manamune.webp",
+   "riotId": 3004
+  },
+  {
+   "id": "maw-of-malmortius",
+   "name": "Maw of Malmortius",
+   "icon": "assets/icons/lol/items/maw-of-malmortius.webp",
+   "riotId": 3156
+  },
+  {
+   "id": "mercurial-scimitar",
+   "name": "Mercurial Scimitar",
+   "icon": "assets/icons/lol/items/mercurial-scimitar.webp",
+   "riotId": 3139
+  },
+  {
+   "id": "mikaels-blessing",
+   "name": "Mikael's Blessing",
+   "icon": "assets/icons/lol/items/mikaels-blessing.webp",
+   "riotId": 3222
+  },
+  {
+   "id": "moonstone-renewer",
+   "name": "Moonstone Renewer",
+   "icon": "assets/icons/lol/items/moonstone-renewer.webp",
+   "riotId": 6617
+  },
+  {
+   "id": "morellonomicon",
+   "name": "Morellonomicon",
+   "icon": "assets/icons/lol/items/morellonomicon.webp",
+   "riotId": 3165
+  },
+  {
+   "id": "mortal-reminder",
+   "name": "Mortal Reminder",
+   "icon": "assets/icons/lol/items/mortal-reminder.webp",
+   "riotId": 3033
+  },
+  {
+   "id": "nashors-tooth",
+   "name": "Nashor's Tooth",
+   "icon": "assets/icons/lol/items/nashors-tooth.webp",
+   "riotId": 3115
+  },
+  {
+   "id": "navori-flickerblade",
+   "name": "Navori Flickerblade",
+   "icon": "assets/icons/lol/items/navori-flickerblade.webp",
+   "riotId": 6675
+  },
+  {
+   "id": "overlords-bloodmail",
+   "name": "Overlord's Bloodmail",
+   "icon": "assets/icons/lol/items/overlords-bloodmail.webp",
+   "riotId": 2501
+  },
+  {
+   "id": "phantom-dancer",
+   "name": "Phantom Dancer",
+   "icon": "assets/icons/lol/items/phantom-dancer.webp",
+   "riotId": 3046
+  },
+  {
+   "id": "profane-hydra",
+   "name": "Profane Hydra",
+   "icon": "assets/icons/lol/items/profane-hydra.webp",
+   "riotId": 6698
+  },
+  {
+   "id": "protoplasm-harness",
+   "name": "Protoplasm Harness",
+   "icon": "assets/icons/lol/items/protoplasm-harness.webp",
+   "riotId": 2525
+  },
+  {
+   "id": "rabadons-deathcap",
+   "name": "Rabadon's Deathcap",
+   "icon": "assets/icons/lol/items/rabadons-deathcap.webp",
+   "riotId": 3089
+  },
+  {
+   "id": "randuins-omen",
+   "name": "Randuin's Omen",
+   "icon": "assets/icons/lol/items/randuins-omen.webp",
+   "riotId": 3143
+  },
+  {
+   "id": "rapid-firecannon",
+   "name": "Rapid Firecannon",
+   "icon": "assets/icons/lol/items/rapid-firecannon.webp",
+   "riotId": 3094
+  },
+  {
+   "id": "ravenous-hydra",
+   "name": "Ravenous Hydra",
+   "icon": "assets/icons/lol/items/ravenous-hydra.webp",
+   "riotId": 3074
+  },
+  {
+   "id": "redemption",
+   "name": "Redemption",
+   "icon": "assets/icons/lol/items/redemption.webp",
+   "riotId": 3107
+  },
+  {
+   "id": "riftmaker",
+   "name": "Riftmaker",
+   "icon": "assets/icons/lol/items/riftmaker.webp",
+   "riotId": 4633
+  },
+  {
+   "id": "rod-of-ages",
+   "name": "Rod of Ages",
+   "icon": "assets/icons/lol/items/rod-of-ages.webp",
+   "riotId": 6657
+  },
+  {
+   "id": "runaans-hurricane",
+   "name": "Runaan's Hurricane",
+   "icon": "assets/icons/lol/items/runaans-hurricane.webp",
+   "riotId": 3085
+  },
+  {
+   "id": "rylais-crystal-scepter",
+   "name": "Rylai's Crystal Scepter",
+   "icon": "assets/icons/lol/items/rylais-crystal-scepter.webp",
+   "riotId": 3116
+  },
+  {
+   "id": "serpents-fang",
+   "name": "Serpent's Fang",
+   "icon": "assets/icons/lol/items/serpents-fang.webp",
+   "riotId": 6695
+  },
+  {
+   "id": "seryldas-grudge",
+   "name": "Serylda's Grudge",
+   "icon": "assets/icons/lol/items/seryldas-grudge.webp",
+   "riotId": 6694
+  },
+  {
+   "id": "shadowflame",
+   "name": "Shadowflame",
+   "icon": "assets/icons/lol/items/shadowflame.webp",
+   "riotId": 4645
+  },
+  {
+   "id": "shurelyas-battlesong",
+   "name": "Shurelya's Battlesong",
+   "icon": "assets/icons/lol/items/shurelyas-battlesong.webp",
+   "riotId": 2065
+  },
+  {
+   "id": "spear-of-shojin",
+   "name": "Spear of Shojin",
+   "icon": "assets/icons/lol/items/spear-of-shojin.webp",
+   "riotId": 3161
+  },
+  {
+   "id": "spellslingers-shoes",
+   "name": "Spellslinger's Shoes",
+   "boots": true,
+   "icon": "assets/icons/lol/items/spellslingers-shoes.webp",
+   "riotId": 3175
+  },
+  {
+   "id": "spirit-visage",
+   "name": "Spirit Visage",
+   "icon": "assets/icons/lol/items/spirit-visage.webp",
+   "riotId": 3065
+  },
+  {
+   "id": "staff-of-flowing-water",
+   "name": "Staff of Flowing Water",
+   "icon": "assets/icons/lol/items/staff-of-flowing-water.webp",
+   "riotId": 6616
+  },
+  {
+   "id": "statikk-shiv",
+   "name": "Statikk Shiv",
+   "icon": "assets/icons/lol/items/statikk-shiv.webp",
+   "riotId": 3087
+  },
+  {
+   "id": "steraks-gage",
+   "name": "Sterak's Gage",
+   "icon": "assets/icons/lol/items/steraks-gage.webp",
+   "riotId": 3053
+  },
+  {
+   "id": "stormrazor",
+   "name": "Stormrazor",
+   "icon": "assets/icons/lol/items/stormrazor.webp",
+   "riotId": 3095
+  },
+  {
+   "id": "stormsurge",
+   "name": "Stormsurge",
+   "icon": "assets/icons/lol/items/stormsurge.webp",
+   "riotId": 4646
+  },
+  {
+   "id": "stridebreaker",
+   "name": "Stridebreaker",
+   "icon": "assets/icons/lol/items/stridebreaker.webp",
+   "riotId": 6631
+  },
+  {
+   "id": "sundered-sky",
+   "name": "Sundered Sky",
+   "icon": "assets/icons/lol/items/sundered-sky.webp",
+   "riotId": 6610
+  },
+  {
+   "id": "sunfire-aegis",
+   "name": "Sunfire Aegis",
+   "icon": "assets/icons/lol/items/sunfire-aegis.webp",
+   "riotId": 3068
+  },
+  {
+   "id": "swiftmarch",
+   "name": "Swiftmarch",
+   "boots": true,
+   "icon": "assets/icons/lol/items/swiftmarch.webp",
+   "riotId": 3170
+  },
+  {
+   "id": "terminus",
+   "name": "Terminus",
+   "icon": "assets/icons/lol/items/terminus.webp",
+   "riotId": 3302
+  },
+  {
+   "id": "the-collector",
+   "name": "The Collector",
+   "icon": "assets/icons/lol/items/the-collector.webp",
+   "riotId": 6676
+  },
+  {
+   "id": "thornmail",
+   "name": "Thornmail",
+   "icon": "assets/icons/lol/items/thornmail.webp",
+   "riotId": 3075
+  },
+  {
+   "id": "titanic-hydra",
+   "name": "Titanic Hydra",
+   "icon": "assets/icons/lol/items/titanic-hydra.webp",
+   "riotId": 3748
+  },
+  {
+   "id": "trinity-force",
+   "name": "Trinity Force",
+   "icon": "assets/icons/lol/items/trinity-force.webp",
+   "riotId": 3078
+  },
+  {
+   "id": "umbral-glaive",
+   "name": "Umbral Glaive",
+   "icon": "assets/icons/lol/items/umbral-glaive.webp",
+   "riotId": 3179
+  },
+  {
+   "id": "unending-despair",
+   "name": "Unending Despair",
+   "icon": "assets/icons/lol/items/unending-despair.webp",
+   "riotId": 2502
+  },
+  {
+   "id": "void-staff",
+   "name": "Void Staff",
+   "icon": "assets/icons/lol/items/void-staff.webp",
+   "riotId": 3135
+  },
+  {
+   "id": "voltaic-cyclosword",
+   "name": "Voltaic Cyclosword",
+   "icon": "assets/icons/lol/items/voltaic-cyclosword.webp",
+   "riotId": 6699
+  },
+  {
+   "id": "warmogs-armor",
+   "name": "Warmog's Armor",
+   "icon": "assets/icons/lol/items/warmogs-armor.webp",
+   "riotId": 3083
+  },
+  {
+   "id": "winters-approach",
+   "name": "Winter's Approach",
+   "icon": "assets/icons/lol/items/winters-approach.webp",
+   "riotId": 3119
+  },
+  {
+   "id": "wits-end",
+   "name": "Wit's End",
+   "icon": "assets/icons/lol/items/wits-end.webp",
+   "riotId": 3091
+  },
+  {
+   "id": "youmuus-ghostblade",
+   "name": "Youmuu's Ghostblade",
+   "icon": "assets/icons/lol/items/youmuus-ghostblade.webp",
+   "riotId": 3142
+  },
+  {
+   "id": "yun-tal-wildarrows",
+   "name": "Yun Tal Wildarrows",
+   "icon": "assets/icons/lol/items/yun-tal-wildarrows.webp",
+   "riotId": 3032
+  },
+  {
+   "id": "zekes-convergence",
+   "name": "Zeke's Convergence",
+   "icon": "assets/icons/lol/items/zekes-convergence.webp",
+   "riotId": 3050
+  },
+  {
+   "id": "zhonyas-hourglass",
+   "name": "Zhonya's Hourglass",
+   "icon": "assets/icons/lol/items/zhonyas-hourglass.webp",
+   "riotId": 3157
+  }
+ ]
+}

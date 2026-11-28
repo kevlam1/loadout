@@ -1,0 +1,86 @@
+{
+ "source": "https://valorant-api.com/v1/maps",
+ "note": "maps with bomb sites only",
+ "checked": "2026-11-28",
+ "count": 13,
+ "items": [
+  {
+   "id": "abyss",
+   "name": "Abyss",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/abyss.webp"
+  },
+  {
+   "id": "ascent",
+   "name": "Ascent",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/ascent.webp"
+  },
+  {
+   "id": "bind",
+   "name": "Bind",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/bind.webp"
+  },
+  {
+   "id": "breeze",
+   "name": "Breeze",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/breeze.webp"
+  },
+  {
+   "id": "corrode",
+   "name": "Corrode",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/corrode.webp"
+  },
+  {
+   "id": "fracture",
+   "name": "Fracture",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/fracture.webp"
+  },
+  {
+   "id": "haven",
+   "name": "Haven",
+   "sites": "A/B/C Sites",
+   "icon": "assets/icons/valorant/maps/haven.webp"
+  },
+  {
+   "id": "icebox",
+   "name": "Icebox",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/icebox.webp"
+  },
+  {
+   "id": "lotus",
+   "name": "Lotus",
+   "sites": "A/B/C Sites",
+   "icon": "assets/icons/valorant/maps/lotus.webp"
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/pearl.webp"
+  },
+  {
+   "id": "split",
+   "name": "Split",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/split.webp"
+  },
+  {
+   "id": "summit",
+   "name": "Summit",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/summit.webp"
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset",
+   "sites": "A/B Sites",
+   "icon": "assets/icons/valorant/maps/sunset.webp"
+  }
+ ]
+}

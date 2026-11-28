@@ -1,0 +1,110 @@
+{
+ "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/runesReforged.json",
+ "note": "first row of each rune tree",
+ "checked": "2026-11-28",
+ "count": 17,
+ "items": [
+  {
+   "id": "aftershock",
+   "name": "Aftershock",
+   "tree": "Resolve",
+   "icon": "assets/icons/lol/keystones/aftershock.webp"
+  },
+  {
+   "id": "arcane-comet",
+   "name": "Arcane Comet",
+   "tree": "Sorcery",
+   "icon": "assets/icons/lol/keystones/arcane-comet.webp"
+  },
+  {
+   "id": "conqueror",
+   "name": "Conqueror",
+   "tree": "Precision",
+   "icon": "assets/icons/lol/keystones/conqueror.webp"
+  },
+  {
+   "id": "dark-harvest",
+   "name": "Dark Harvest",
+   "tree": "Domination",
+   "icon": "assets/icons/lol/keystones/dark-harvest.webp"
+  },
+  {
+   "id": "deathfire-touch",
+   "name": "Deathfire Touch",
+   "tree": "Sorcery",
+   "icon": "assets/icons/lol/keystones/deathfire-touch.webp"
+  },
+  {
+   "id": "electrocute",
+   "name": "Electrocute",
+   "tree": "Domination",
+   "icon": "assets/icons/lol/keystones/electrocute.webp"
+  },
+  {
+   "id": "first-strike",
+   "name": "First Strike",
+   "tree": "Inspiration",
+   "icon": "assets/icons/lol/keystones/first-strike.webp"
+  },
+  {
+   "id": "fleet-footwork",
+   "name": "Fleet Footwork",
+   "tree": "Precision",
+   "icon": "assets/icons/lol/keystones/fleet-footwork.webp"
+  },
+  {
+   "id": "glacial-augment",
+   "name": "Glacial Augment",
+   "tree": "Inspiration",
+   "icon": "assets/icons/lol/keystones/glacial-augment.webp"
+  },
+  {
+   "id": "grasp-of-the-undying",
+   "name": "Grasp of the Undying",
+   "tree": "Resolve",
+   "icon": "assets/icons/lol/keystones/grasp-of-the-undying.webp"
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian",
+   "tree": "Resolve",
+   "icon": "assets/icons/lol/keystones/guardian.webp"
+  },
+  {
+   "id": "hail-of-blades",
+   "name": "Hail of Blades",
+   "tree": "Domination",
+   "icon": "assets/icons/lol/keystones/hail-of-blades.webp"
+  },
+  {
+   "id": "lethal-tempo",
+   "name": "Lethal Tempo",
+   "tree": "Precision",
+   "icon": "assets/icons/lol/keystones/lethal-tempo.webp"
+  },
+  {
+   "id": "press-the-attack",
+   "name": "Press the Attack",
+   "tree": "Precision",
+   "icon": "assets/icons/lol/keystones/press-the-attack.webp"
+  },
+  {
+   "id": "stormraiders-surge",
+   "name": "Stormraider's Surge",
+   "tree": "Sorcery",
+   "icon": "assets/icons/lol/keystones/stormraiders-surge.webp"
+  },
+  {
+   "id": "summon-aery",
+   "name": "Summon Aery",
+   "tree": "Sorcery",
+   "icon": "assets/icons/lol/keystones/summon-aery.webp"
+  },
+  {
+   "id": "unsealed-spellbook",
+   "name": "Unsealed Spellbook",
+   "tree": "Inspiration",
+   "icon": "assets/icons/lol/keystones/unsealed-spellbook.webp"
+  }
+ ]
+}
