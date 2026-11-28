@@ -43,6 +43,7 @@ const EXPECTED = {
   'data/mk1/kameos.json': 21, // 2026-11-28, 15 + 6
   'data/ggst/characters.json': 34, // 2026-11-28, base roster and Season Passes 1-5 as the table lists them
   'data/dbfz/characters.json': 45, // 2026-11-28, "for a total of 45"
+  'data/kof-xv/characters.json': 61, // 2026-11-28, 39 + 12 + 6 + 2 + 2 playable bosses
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -166,6 +167,11 @@ check(() => assert.deepEqual(gg.filter((c) => c.guest).map((c) => c.name), ['Luc
 const fz = read('data/dbfz/characters.json')
 check(() => assert.ok(['Goku', 'Goku (SSGSS)', 'Goku (Ultra Instinct)', 'Broly (DBS)', 'Android 21 (Lab Coat)'].every((n) => fz.some((c) => c.name === n))))
 check(() => assert.ok(!fz.some((c) => /\(\s|\s\)/.test(c.name)), 'no spaces just inside brackets'))
+// KOF XV: no non-playable bosses, the playable ones kept, accents and apostrophes intact, teams as groups.
+const kof = read('data/kof-xv/characters.json')
+check(() => assert.ok(!kof.some((c) => /Re Verse|Otoma/.test(c.name)) && kof.some((c) => c.name === 'Omega Rugal')))
+check(() => assert.ok(['K\'', 'Ramón', 'Ángel', 'B. Jenet'].every((n) => kof.some((c) => c.name === n))))
+check(() => assert.equal(kof.filter((c) => c.role === 'Team Fatal Fury').length, 3, 'teams of three'))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))

@@ -1,0 +1,313 @@
+{
+ "source": "https://en.wikipedia.org/wiki/The_King_of_Fighters_XV#Characters",
+ "note": "playable fighters; role is the team (or Bosses, Single entries)",
+ "checked": "2026-11-28",
+ "count": 61,
+ "items": [
+  {
+   "id": "shunei",
+   "name": "Shun'ei",
+   "role": "Team Hero"
+  },
+  {
+   "id": "meitenkun",
+   "name": "Meitenkun",
+   "role": "Team Hero"
+  },
+  {
+   "id": "benimaru-nikaido",
+   "name": "Benimaru Nikaido",
+   "role": "Team Hero"
+  },
+  {
+   "id": "kyo-kusanagi",
+   "name": "Kyo Kusanagi",
+   "role": "Team Sacred Treasures"
+  },
+  {
+   "id": "iori-yagami",
+   "name": "Iori Yagami",
+   "role": "Team Sacred Treasures"
+  },
+  {
+   "id": "chizuru-kagura",
+   "name": "Chizuru Kagura",
+   "role": "Team Sacred Treasures"
+  },
+  {
+   "id": "terry-bogard",
+   "name": "Terry Bogard",
+   "role": "Team Fatal Fury"
+  },
+  {
+   "id": "andy-bogard",
+   "name": "Andy Bogard",
+   "role": "Team Fatal Fury"
+  },
+  {
+   "id": "joe-higashi",
+   "name": "Joe Higashi",
+   "role": "Team Fatal Fury"
+  },
+  {
+   "id": "yashiro-nanakase",
+   "name": "Yashiro Nanakase",
+   "role": "Team Orochi"
+  },
+  {
+   "id": "shermie",
+   "name": "Shermie",
+   "role": "Team Orochi"
+  },
+  {
+   "id": "chris",
+   "name": "Chris",
+   "role": "Team Orochi"
+  },
+  {
+   "id": "ryo-sakazaki",
+   "name": "Ryo Sakazaki",
+   "role": "Team Art of Fighting"
+  },
+  {
+   "id": "robert-garcia",
+   "name": "Robert Garcia",
+   "role": "Team Art of Fighting"
+  },
+  {
+   "id": "king",
+   "name": "King",
+   "role": "Team Art of Fighting"
+  },
+  {
+   "id": "leona-heidern",
+   "name": "Leona Heidern",
+   "role": "Team Ikari"
+  },
+  {
+   "id": "ralf-jones",
+   "name": "Ralf Jones",
+   "role": "Team Ikari"
+  },
+  {
+   "id": "clark-still",
+   "name": "Clark Still",
+   "role": "Team Ikari"
+  },
+  {
+   "id": "blue-mary",
+   "name": "Blue Mary",
+   "role": "Team Secret Agent"
+  },
+  {
+   "id": "vanessa",
+   "name": "Vanessa",
+   "role": "Team Secret Agent"
+  },
+  {
+   "id": "luong",
+   "name": "Luong",
+   "role": "Team Secret Agent"
+  },
+  {
+   "id": "athena-asamiya",
+   "name": "Athena Asamiya",
+   "role": "Team Super Heroine"
+  },
+  {
+   "id": "mai-shiranui",
+   "name": "Mai Shiranui",
+   "role": "Team Super Heroine"
+  },
+  {
+   "id": "yuri-sakazaki",
+   "name": "Yuri Sakazaki",
+   "role": "Team Super Heroine"
+  },
+  {
+   "id": "antonov",
+   "name": "Antonov",
+   "role": "Team G.A.W."
+  },
+  {
+   "id": "ramon",
+   "name": "Ramón",
+   "role": "Team G.A.W."
+  },
+  {
+   "id": "the-king-of-dinosaurs",
+   "name": "The King of Dinosaurs",
+   "role": "Team G.A.W."
+  },
+  {
+   "id": "isla",
+   "name": "Isla",
+   "role": "Team Rival"
+  },
+  {
+   "id": "heidern",
+   "name": "Heidern",
+   "role": "Team Rival"
+  },
+  {
+   "id": "dolores",
+   "name": "Dolores",
+   "role": "Team Rival"
+  },
+  {
+   "id": "k",
+   "name": "K'",
+   "role": "Team K'"
+  },
+  {
+   "id": "maxima",
+   "name": "Maxima",
+   "role": "Team K'"
+  },
+  {
+   "id": "whip",
+   "name": "Whip",
+   "role": "Team K'"
+  },
+  {
+   "id": "krohnen-mcdougall",
+   "name": "Krohnen McDougall",
+   "role": "Team Krohnen"
+  },
+  {
+   "id": "kula-diamond",
+   "name": "Kula Diamond",
+   "role": "Team Krohnen"
+  },
+  {
+   "id": "angel",
+   "name": "Ángel",
+   "role": "Team Krohnen"
+  },
+  {
+   "id": "ash-crimson",
+   "name": "Ash Crimson",
+   "role": "Team Ash"
+  },
+  {
+   "id": "elisabeth-blanctorche",
+   "name": "Elisabeth Blanctorche",
+   "role": "Team Ash"
+  },
+  {
+   "id": "kukri",
+   "name": "Kukri",
+   "role": "Team Ash"
+  },
+  {
+   "id": "omega-rugal",
+   "name": "Omega Rugal",
+   "role": "Bosses"
+  },
+  {
+   "id": "goenitz",
+   "name": "Goenitz",
+   "role": "Bosses"
+  },
+  {
+   "id": "rock-howard",
+   "name": "Rock Howard",
+   "role": "Team Garou"
+  },
+  {
+   "id": "b-jenet",
+   "name": "B. Jenet",
+   "role": "Team Garou"
+  },
+  {
+   "id": "gato",
+   "name": "Gato",
+   "role": "Team Garou"
+  },
+  {
+   "id": "geese-howard",
+   "name": "Geese Howard",
+   "role": "Team South Town"
+  },
+  {
+   "id": "billy-kane",
+   "name": "Billy Kane",
+   "role": "Team South Town"
+  },
+  {
+   "id": "ryuji-yamazaki",
+   "name": "Ryuji Yamazaki",
+   "role": "Team South Town"
+  },
+  {
+   "id": "orochi-yashiro",
+   "name": "Orochi Yashiro",
+   "role": "Team Awakened Orochi"
+  },
+  {
+   "id": "orochi-shermie",
+   "name": "Orochi Shermie",
+   "role": "Team Awakened Orochi"
+  },
+  {
+   "id": "orochi-chris",
+   "name": "Orochi Chris",
+   "role": "Team Awakened Orochi"
+  },
+  {
+   "id": "haohmaru",
+   "name": "Haohmaru",
+   "role": "Team Samurai"
+  },
+  {
+   "id": "nakoruru",
+   "name": "Nakoruru",
+   "role": "Team Samurai"
+  },
+  {
+   "id": "darli-dagger",
+   "name": "Darli Dagger",
+   "role": "Team Samurai"
+  },
+  {
+   "id": "shingo-yabuki",
+   "name": "Shingo Yabuki",
+   "role": "Single entries"
+  },
+  {
+   "id": "kim-kaphwan",
+   "name": "Kim Kaphwan",
+   "role": "Single entries"
+  },
+  {
+   "id": "sylvie-paula-paula",
+   "name": "Sylvie Paula Paula",
+   "role": "Single entries"
+  },
+  {
+   "id": "najd",
+   "name": "Najd",
+   "role": "Single entries"
+  },
+  {
+   "id": "duo-lon",
+   "name": "Duo Lon",
+   "role": "Single entries"
+  },
+  {
+   "id": "hinako-shijo",
+   "name": "Hinako Shijo",
+   "role": "Single entries"
+  },
+  {
+   "id": "mature",
+   "name": "Mature",
+   "role": "Single entries"
+  },
+  {
+   "id": "vice",
+   "name": "Vice",
+   "role": "Single entries"
+  }
+ ]
+}

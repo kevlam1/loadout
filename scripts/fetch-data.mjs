@@ -810,7 +810,18 @@ async function dbfz() {
   return { files: { 'data/dbfz/characters.json': dataFile(url, characters, 'base roster, FighterZ Passes 1-3 and additional DLC, in the table\'s order') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz }
+// The King of Fighters XV: Wikipedia's article "The_King_of_Fighters_XV" (checked 2026-11-28, log entry 51). Fighters
+// are listed by team ("Team Hero", "Team Fatal Fury"...), then "Bosses", then the DLC teams and "Single Entries". The
+// footnote b marks the two non-playable bosses (Re Verse, Otoma=Raga), left out; c marks the two free playable bosses
+// (Omega Rugal, Goenitz), kept. That gives 61: 39 at launch, 12 in Season 1, 6 in Season 2, 2 later and the 2 bosses,
+// the same sum as the article's text. Italics mean newcomers here, not guests. The team is the picker's filter.
+async function kof15() {
+  const { url, items } = await wikiRoster('The_King_of_Fighters_XV', 'Characters', 50)
+  const characters = items.filter((c) => !c.notes.includes('b')).map((c) => ({ id: shortId(c.name), name: c.name, role: c.group === 'Single Entries' ? 'Single entries' : c.group }))
+  return { files: { 'data/kof-xv/characters.json': dataFile(url, characters, 'playable fighters; role is the team (or Bosses, Single entries)') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
