@@ -1,4 +1,4 @@
-// Sample cards: made-up players (not real people) that show what a card looks like. Search finds them by name.
+// Sample cards: made-up players (not real people) that show what a card looks like. The home page's "See an example" buttons open them.
 // They use only ready games. The prototype also gave Bob Smash Ultimate, and Mika Smash Melee, Tekken 8 and Genshin
 // Impact; those come back as each game becomes ready (to-do B44, B45, B27, B49). Bob's Street Fighter 6 is back (log entry 45).
 // scripts/test-samples.mjs checks every sample is a valid card with no warnings.
