@@ -34,6 +34,7 @@ export const SUMMARIES = {
   29: 'Claude made Marvel Snap ready with typed-in cards after deleting data it copied from a site whose robots.txt forbids it, told the editor to say when a card is full, and made adding a game faster.',
   30: 'Claude made Pokémon ready with a team of 6 from all 1,025 Pokémon, formats from Showdown and type symbols, after checking the sources first, and fixed names breaking in small tiles.',
   31: 'Claude made Apex Legends ready with everything typed in, because EA reserves its content against scraping, and moved typed names like a main legend from quotes into Favorites in every game.',
+  32: 'Claude made Marvel Rivals ready with all 54 heroes, their roles and portraits from the official home page, after checking it had no rules against that.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

@@ -839,6 +839,27 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 32. Marvel Rivals, from the official hero list (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B15). Claude did it on its own while I was away.
+
+**What changed**
+- Marvel Rivals is the 16th ready game, with 9 slots: top 3 heroes as the headline (Main, Secondary, Pocket), main role (Vanguard, Duelist, Strategist or Flex), competitive rank typed in, and, folded away, favorite Team-Up, peak rank, team style, favorite costume, favorite map and a hot take.
+- The 54 heroes, their roles and their head portraits come from the official home page, which lists every hero with a role tag. Deadpool is tagged with all three roles, so he shows under every role filter in the picker. Before using it, Claude checked that marvelrivals.com and its picture host have no robots.txt, and found no reuse terms on the site; it's in the credits with the art credited to Marvel and NetEase. A community API was also on the list, but it was down (502).
+- The page writes most names in capitals, so the script title-cases them ("SPIDER-MAN" becomes "Spider-Man", "CLOAK&DAGGER" becomes "Cloak & Dagger", "JEFF THE LAND SHARK" becomes "Jeff the Land Shark"). It stops with an error if a role it doesn't know turns up, a picture comes from another host, or fewer than 40 heroes are found.
+- The rank is typed in because the rank tiers aren't on the official pages Claude read. "Team-Up" is the game's own word, checked on the home page.
+
+**What I checked**
+- All 6 test files pass. New data checks: Cloak & Dagger, Spider-Man, Jeff the Land Shark and The Punisher are spelled right, Deadpool has all three roles, there are only the three roles, and no name is left in capitals.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots of the picker and of a card with Luna Snow, Mantis and Cloak & Dagger at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- The picker's role filters come out in first-seen order (Strategist, Vanguard, Duelist). The game's order would read better. It's noted for this game's second pass, along with a checked rank list.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

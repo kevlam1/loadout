@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 31 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 32 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">30</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">31</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -646,6 +646,7 @@
     <li><a href="#entry-29"><span class="n">29</span><span>Marvel Snap, typed in, and a source we had no right to use</span></a></li>
     <li><a href="#entry-30"><span class="n">30</span><span>Pokémon: a team of 6 from all 1,025</span></a></li>
     <li><a href="#entry-31"><span class="n">31</span><span>Apex Legends, typed in, and names that look like favorites</span></a></li>
+    <li><a href="#entry-32"><span class="n">32</span><span>Marvel Rivals, from the official hero list</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1188,6 +1189,23 @@
 <ul><li>All 6 test files pass, including 4 new slot checks: <code>fav</code> and <code>stat</code> are accepted, a made-up display and a display on a number are refused.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a filled-in Apex card at 1280 and 390 px, light and dark: stats on top, the main legend under Favorites, and only the hot take as a quote.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>On phones, a game's stats stack one per row and take a lot of height. That's true for every game, so it waits for a polish round.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-32">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-32-body">
+    <span class="num">32</span>
+    <span><span class="title">Marvel Rivals, from the official hero list</span><span class="sum">Claude made Marvel Rivals ready with all 54 heroes, their roles and portraits from the official home page, after checking it had no rules against that.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-32-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B15). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Marvel Rivals is the 16th ready game, with 9 slots: top 3 heroes as the headline (Main, Secondary, Pocket), main role (Vanguard, Duelist, Strategist or Flex), competitive rank typed in, and, folded away, favorite Team-Up, peak rank, team style, favorite costume, favorite map and a hot take.</li><li>The 54 heroes, their roles and their head portraits come from the official home page, which lists every hero with a role tag. Deadpool is tagged with all three roles, so he shows under every role filter in the picker. Before using it, Claude checked that marvelrivals.com and its picture host have no robots.txt, and found no reuse terms on the site; it's in the credits with the art credited to Marvel and NetEase. A community API was also on the list, but it was down (502).</li><li>The page writes most names in capitals, so the script title-cases them (&quot;SPIDER-MAN&quot; becomes &quot;Spider-Man&quot;, &quot;CLOAK&amp;DAGGER&quot; becomes &quot;Cloak &amp; Dagger&quot;, &quot;JEFF THE LAND SHARK&quot; becomes &quot;Jeff the Land Shark&quot;). It stops with an error if a role it doesn't know turns up, a picture comes from another host, or fewer than 40 heroes are found.</li><li>The rank is typed in because the rank tiers aren't on the official pages Claude read. &quot;Team-Up&quot; is the game's own word, checked on the home page.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: Cloak &amp; Dagger, Spider-Man, Jeff the Land Shark and The Punisher are spelled right, Deadpool has all three roles, there are only the three roles, and no name is left in capitals.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of the picker and of a card with Luna Snow, Mantis and Cloak &amp; Dagger at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The picker's role filters come out in first-seen order (Strategist, Vanguard, Duelist). The game's order would read better. It's noted for this game's second pass, along with a checked rank list.</li></ul>
   </div></div></div>
 </article>
       </section>
