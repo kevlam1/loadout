@@ -1050,6 +1050,27 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 41. Fortnite, and Epic's disclaimer (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B22). Claude did it on its own while I was away.
+
+**What changed**
+- Fortnite is the 23rd ready game, with 8 slots: favorite skins as the headline (up to 3, picked from 2,898 outfits by name), the mode I play most (Battle Royale, Zero Build, Reload, Blitz Royale, Creative, Festival), rank, and, folded away, wins, favorite drop spot, style, favorite emote and a hot take. The name hint says "Your Epic name".
+- Sources, checked before downloading: Fortnite-API's robots.txt allows everything, and its outfit list works without an API key. Epic's own robots.txt explicitly allows Claude's agents. The mode names were checked against Fortnite-API's list of playlists. LEGO, Ballistic and Save the World weren't in it, so they're left out for now.
+- Epic's Fan Content Policy allows free, noncommercial fan sites, but asks for this disclaimer on every page with its content: "Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic." It's in the footer and the credits now, and a test checks it word for word.
+- Data clean-up: non-player outfits (ids ending in _NPC) and placeholder names ("TBD", "null", "NPC") are left out. Names are trimmed, and each is kept once because style variants share a name. 3,073 outfits came down to 2,898. There are too many for pictures within the icon budget, so they're names only, and on a card they show as name pills.
+
+**What I checked**
+- All 6 test files pass. New checks: the Epic disclaimer is on the page and in the credits word for word, there are no placeholder outfits, each name appears once, and names are trimmed.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots of a card with Peely, Fishstick and Solid Snake, Zero Build, Diamond 2 and Tilted Towers, at 1280 and 390 px, and of the footer with Epic's line at desktop width.
+
+**Decisions**
+- The rank is typed in because Claude didn't check the ranked tier names.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

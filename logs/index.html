@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 40 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 41 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">39</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">40</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -655,6 +655,7 @@
     <li><a href="#entry-38"><span class="n">38</span><span>Team Fortress 2, nine classes</span></a></li>
     <li><a href="#entry-39"><span class="n">39</span><span>Counter-Strike 2, with every skin</span></a></li>
     <li><a href="#entry-40"><span class="n">40</span><span>The right name hint for every game</span></a></li>
+    <li><a href="#entry-41"><span class="n">41</span><span>Fortnite, and Epic's disclaimer</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1350,6 +1351,23 @@
 <ul><li>All 6 test files pass. The catalog test now checks every hint is a short plain line.</li><li>All 7 browser scenarios pass.</li><li>Claude opened the editor for six games in headless Chrome and read the hint each one shows: Name#TAG, Name#1234, the # tag, the chess one, the Steam one and the default. A phone screenshot shows Marvel Snap's field with the default.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>No per-game length limits. The old to-do idea was a placeholder and a max length per game, but one 40-character limit is simpler and safe for all of them.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-41">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-41-body">
+    <span class="num">41</span>
+    <span><span class="title">Fortnite, and Epic's disclaimer</span><span class="sum">Claude made Fortnite ready with favorite skins from 2,898 outfits and checked mode names, and added the disclaimer Epic's fan content policy asks for to the footer.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-41-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B22). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Fortnite is the 23rd ready game, with 8 slots: favorite skins as the headline (up to 3, picked from 2,898 outfits by name), the mode I play most (Battle Royale, Zero Build, Reload, Blitz Royale, Creative, Festival), rank, and, folded away, wins, favorite drop spot, style, favorite emote and a hot take. The name hint says &quot;Your Epic name&quot;.</li><li>Sources, checked before downloading: Fortnite-API's robots.txt allows everything, and its outfit list works without an API key. Epic's own robots.txt explicitly allows Claude's agents. The mode names were checked against Fortnite-API's list of playlists. LEGO, Ballistic and Save the World weren't in it, so they're left out for now.</li><li>Epic's Fan Content Policy allows free, noncommercial fan sites, but asks for this disclaimer on every page with its content: &quot;Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.&quot; It's in the footer and the credits now, and a test checks it word for word.</li><li>Data clean-up: non-player outfits (ids ending in _NPC) and placeholder names (&quot;TBD&quot;, &quot;null&quot;, &quot;NPC&quot;) are left out. Names are trimmed, and each is kept once because style variants share a name. 3,073 outfits came down to 2,898. There are too many for pictures within the icon budget, so they're names only, and on a card they show as name pills.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New checks: the Epic disclaimer is on the page and in the credits word for word, there are no placeholder outfits, each name appears once, and names are trimmed.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a card with Peely, Fishstick and Solid Snake, Zero Build, Diamond 2 and Tilted Towers, at 1280 and 390 px, and of the footer with Epic's line at desktop width.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The rank is typed in because Claude didn't check the ranked tier names.</li></ul>
   </div></div></div>
 </article>
       </section>
