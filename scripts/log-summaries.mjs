@@ -51,6 +51,7 @@ export const SUMMARIES = {
   46: 'In a polish round Claude replaced the name lookup, which could only ever find the two samples, with "See an example" buttons under the one main button.',
   47: 'Claude made Tekken 8 ready with 43 playable characters, using Wikipedia\'s own footnotes to leave out bosses and an unreleased guest, and gave Mika her Jin main back.',
   48: 'Claude made Mortal Kombat 1 ready with 35 fighters and a separate list of 21 Kameos from Wikipedia, and fixed the roster helper so guests in italics are flagged.',
+  49: 'Claude made Guilty Gear Strive ready with 34 characters from Wikipedia\'s roster table and a favorite song slot, since the music is part of the game\'s identity.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

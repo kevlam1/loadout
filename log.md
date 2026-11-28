@@ -1213,6 +1213,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 49. Guilty Gear Strive, with a favorite song (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B29: characters, rank or floor, favorite song). Claude did it on its own while I was away.
+
+**What changed**
+- Guilty Gear Strive is the 30th ready game, with 7 slots: top 3 characters as the headline, rank or floor (typed), favorite song, and, folded away, style (including Setplay), go-to combo, lobby avatar and a hot take. The soundtrack is part of how Guilty Gear players show who they are, so the song has its own slot.
+- The roster is the 34 characters in Wikipedia's roster table, the base roster and Season Passes 1 to 5, with Lucy Kushinada (Cyberpunk: Edgerunners) flagged as the guest. The paragraph under the table still counts 31; the table adds Season Pass 5's Queen Dizzy, Jam and Robo-Ky, which the article says were announced on March 22, 2026. Claude didn't check their release dates, so the list is "as the table gives it".
+- "Asuka R♯ / Asuka R. Kreutz" is one fighter, kept as "Asuka R♯". The first try didn't split the name because the page has no space after the slash, so the split now allows either.
+
+**What I checked**
+- All 6 test files pass. New data checks: I-No, Jack-O', Bedman?, A.B.A and Asuka R♯ are spelled right, no name has a slash left in it, and Lucy is the one guest.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (May, Asuka R♯, Jack-O', Celestial, a favorite song) at 1280 and 390 px, in light and dark. The ♯ sign shows correctly.
+
+**Decisions**
+- When an article's text and its table disagree, follow the table, which is the more recently edited part, and write down the difference.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
