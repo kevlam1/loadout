@@ -1129,6 +1129,28 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 45. Street Fighter 6, and Bob gets his Ken back (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B26), the first fighting game. Claude did it on its own while I was away.
+
+**What changed**
+- Street Fighter 6 is the 27th ready game, with 9 slots: top 3 characters as the headline, controls (Classic, Modern, Dynamic), League rank, and, folded away, Master Rate, what I play (Fighting Ground, World Tour, Battle Hub), favorite Drive move, World Tour avatar, style and a hot take.
+- Capcom's streetfighter.com refuses automated requests (403, even for robots.txt), so nothing comes from it. The roster comes from Wikipedia's article, whose robots.txt allows article pages: 34 characters, the base roster of 18 and Seasons 1 to 4, grouped by season so the picker can filter by season. The guests (Terry, Mai, Tifa) are flagged. There are no pictures. Claude didn't check whether every Season 4 character is already out, so the list is "as Wikipedia lists it".
+- The controls and modes are quoted from the same article. League rank names weren't in it, so the rank is typed in.
+- A new helper, `wikiRoster`, reads the roster lists from any Wikipedia article's Characters section, for the fighting games that come next. It stops if the section is missing or has too few names.
+- Bob's sample card gets Street Fighter 6 back as the prototype had it: Ken (Main), Luke, Cammy, Diamond 2, Classic. His bio already said "Ken main in the arcade". The card scenario expected exactly two game tiles for Bob, so it now counts the games on his sample instead.
+
+**What I checked**
+- All 6 test files pass. New data checks: A.K.I., M. Bison, E. Honda, Chun-Li and C. Viper are spelled right, the base roster has 18, and the guests are Mai, Terry and Tifa. The sample test passes with Bob's new game.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots of a card (Juri, Cammy, A.K.I., Diamond 3, MR 1,620) and of Bob's card on his new Street Fighter 6 tile, at 1280 and 390 px, in light and dark. A top-3 list without pictures still reads clearly.
+
+**Decisions**
+- Rosters from Wikipedia for fighting games, since a list of characters is a fact and the publishers' sites refuse automated requests or have no list. Pictures wait for an open source.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

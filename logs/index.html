@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 44 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 45 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">43</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">44</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -659,6 +659,7 @@
     <li><a href="#entry-42"><span class="n">42</span><span>Call of Duty: Warzone</span></a></li>
     <li><a href="#entry-43"><span class="n">43</span><span>Halo Infinite, with the real CSR ranks</span></a></li>
     <li><a href="#entry-44"><span class="n">44</span><span>Splitgate, under its new name</span></a></li>
+    <li><a href="#entry-45"><span class="n">45</span><span>Street Fighter 6, and Bob gets his Ken back</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1422,6 +1423,23 @@
 <ul><li>All 6 test files pass. All 7 browser scenarios pass.</li><li>In headless Chrome, searching &quot;splitgate 2&quot; on the home grid finds the renamed game. Screenshots of a card (Portal master, Diamond, the BDR, Foregone Destruction) at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>A thin game for now, because the official site gives nothing to check against. It's on the to-do for its second pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-45">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-45-body">
+    <span class="num">45</span>
+    <span><span class="title">Street Fighter 6, and Bob gets his Ken back</span><span class="sum">Claude made Street Fighter 6 ready with 34 characters from Wikipedia grouped by season and the three control types, and gave Bob his Ken main back.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-45-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B26), the first fighting game. Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Street Fighter 6 is the 27th ready game, with 9 slots: top 3 characters as the headline, controls (Classic, Modern, Dynamic), League rank, and, folded away, Master Rate, what I play (Fighting Ground, World Tour, Battle Hub), favorite Drive move, World Tour avatar, style and a hot take.</li><li>Capcom's streetfighter.com refuses automated requests (403, even for robots.txt), so nothing comes from it. The roster comes from Wikipedia's article, whose robots.txt allows article pages: 34 characters, the base roster of 18 and Seasons 1 to 4, grouped by season so the picker can filter by season. The guests (Terry, Mai, Tifa) are flagged. There are no pictures. Claude didn't check whether every Season 4 character is already out, so the list is &quot;as Wikipedia lists it&quot;.</li><li>The controls and modes are quoted from the same article. League rank names weren't in it, so the rank is typed in.</li><li>A new helper, <code>wikiRoster</code>, reads the roster lists from any Wikipedia article's Characters section, for the fighting games that come next. It stops if the section is missing or has too few names.</li><li>Bob's sample card gets Street Fighter 6 back as the prototype had it: Ken (Main), Luke, Cammy, Diamond 2, Classic. His bio already said &quot;Ken main in the arcade&quot;. The card scenario expected exactly two game tiles for Bob, so it now counts the games on his sample instead.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: A.K.I., M. Bison, E. Honda, Chun-Li and C. Viper are spelled right, the base roster has 18, and the guests are Mai, Terry and Tifa. The sample test passes with Bob's new game.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a card (Juri, Cammy, A.K.I., Diamond 3, MR 1,620) and of Bob's card on his new Street Fighter 6 tile, at 1280 and 390 px, in light and dark. A top-3 list without pictures still reads clearly.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Rosters from Wikipedia for fighting games, since a list of characters is a fact and the publishers' sites refuse automated requests or have no list. Pictures wait for an open source.</li></ul>
   </div></div></div>
 </article>
       </section>

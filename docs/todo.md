@@ -78,10 +78,10 @@ Shooters and hero
 - [x] B24 (log entry 43; 7 slots: playlist, a real CSR rank picker from Halo Waypoint, typed weapon, map and armor core. Left for its second pass: show the CSR box only for Onyx, checked weapon and map lists). Halo Infinite: rank (CSR tiers), favorite weapon, favorite map/mode, armor core.
 - [x] B25 (log entry 44; renamed to Splitgate: Arena Reloaded, its current name on splitgate.com, id kept; 7 slots, all typed or player labels. Left for its second pass: modes, weapons, maps and ranks once a source lists them). Splitgate 2: check what it has (factions, weapons), rank.
 
-Sample cards (`src/samples.mjs`): when one of these lands, give it back to its sample: Bob gets Street Fighter 6 (Ken Main, Luke, Cammy; Diamond 2, Classic) and Smash Ultimate (Steve, Pikachu, Kazuya; Elite Smash, PR #12, tag BOB); Mika gets Smash Melee (Falco, Marth, Fox; PR #4, tag MIKA), Tekken 8 (Jin, Law, Reina; Emperor) and Genshin Impact (Furina, Xiangling, Nahida; AR 60). These come from the prototype.
+Sample cards (`src/samples.mjs`): when one of these lands, give it back to its sample: Bob gets Street Fighter 6 (done, log entry 45) and Smash Ultimate (Steve, Pikachu, Kazuya; Elite Smash, PR #12, tag BOB); Mika gets Smash Melee (Falco, Marth, Fox; PR #4, tag MIKA), Tekken 8 (Jin, Law, Reina; Emperor) and Genshin Impact (Furina, Xiangling, Nahida; AR 60). These come from the prototype.
 
 Fighting (shared slots: main + subs, control type, rank, tag, tournament results, favorite stage, favorite combo as text)
-- [ ] B26. Street Fighter 6: characters, Classic/Modern, League rank + MR, avatar name, favorite Drive move (text).
+- [x] B26 (log entry 45; 9 slots, 34 characters from Wikipedia grouped by season, Classic/Modern/Dynamic, typed League rank, MR. Left for its second pass: a checked League rank list, character pictures from an open source). Street Fighter 6: characters, Classic/Modern, League rank + MR, avatar name, favorite Drive move (text).
 - [ ] B27. Tekken 8: characters, rank, prowess, favorite move.
 - [ ] B28. Mortal Kombat 1: fighters plus Kameo, rank, favorite fatality (text).
 - [ ] B29. Guilty Gear Strive: characters, rank or floor, favorite song (the soundtrack is part of the identity).
