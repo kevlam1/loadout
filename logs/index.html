@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 13 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 14 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">12</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">13</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -628,6 +628,7 @@
     <li><a href="#entry-11"><span class="n">11</span><span>Opening a card link shows the card</span></a></li>
     <li><a href="#entry-12"><span class="n">12</span><span>The card editor</span></a></li>
     <li><a href="#entry-13"><span class="n">13</span><span>Sharing that always works</span></a></li>
+    <li><a href="#entry-14"><span class="n">14</span><span>Footer, Riot's disclaimer and a credits page</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -864,6 +865,23 @@
 <ul><li>The card scenario now copies with a working clipboard (the exact link is copied and the button says &quot;Link copied&quot;), then with every way of copying blocked (the box appears, focused, holding exactly the link). It also checks the broken-link buttons. The editor scenario checks the link length is shown. Both pass at 1280 and 390 px, light and dark.</li><li>Screenshots of the blocked-copy box on a phone and of the broken-link message look right. In the browser, the grid has 2 &quot;Ready&quot; and 68 &quot;Coming soon&quot; labels and nothing else.</li><li>All 5 test files pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The length note is a friendly heads-up, not a limit, because no exact cutoff is known for chat apps. The hard limit in the card format stays at 12,000 characters.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-14">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-14-body">
+    <span class="num">14</span>
+    <span><span class="title">Footer, Riot's disclaimer and a credits page</span><span class="sum">Claude added a footer with Riot's required disclaimer, a credits page built from the credits file, and a test that fails if a new icon source is not credited.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-14-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A9). Claude built it on its own while I was away. My usage limit ran out partway through this round; when it reset, the loop picked up from the uncommitted work.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The footer says Loadout is a free, noncommercial class project, not affiliated with or endorsed by any game publisher, and carries Riot's &quot;Legal Jibber Jabber&quot; disclaimer word for word. It links to Credits and to the source on GitHub.</li><li>New credits view at <code>#credits</code>. It's built from <code>assets/credits.md</code> when the page opens, so it can't drift from the file: one card per source, with what it is, where it came from, its license or terms, and the date it was copied.</li><li>Added the Plus Jakarta Sans font (used on the build log page) to the credits file, and replaced an &quot;As above&quot; in one row with the actual terms, since each row now shows on its own.</li><li>New test <code>scripts/test-credits.mjs</code>: every data file's source and every icon folder must be in the credits file, and the footer must have Riot's disclaimer exactly. If a future game round forgets to credit its icons, the tests fail.</li><li>From the end of the last round: a temporary Chrome profile was left behind a second time. Killing only Chrome's main process left its helper processes writing into the folder after it was deleted. The launcher now asks Chrome to quit properly, waits for it, deletes the folder and checks it's really gone. Four runs in a row afterwards left nothing behind.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>The new credits scenario (<code>scripts/checks/credits.js</code>) passes at 1280 and 390 px, light and dark: the footer has the disclaimer, the Credits link opens the view, and all 8 rows of the file show.</li><li>Screenshots of the credits page and the footer on a phone look right. The first footer screenshot caught the page mid-scroll, because the site scrolls smoothly; Claude retook it with an instant scroll.</li><li>All 6 test files pass (43 new credits checks), and the card and editor scenarios still pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>No link to <code>/logs/</code> in the footer. The build log is for my portfolio, like MIDI Companion's.</li></ul>
   </div></div></div>
 </article>
       </section>

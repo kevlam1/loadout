@@ -340,6 +340,28 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 14. Footer, Riot's disclaimer and a credits page (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A9). Claude built it on its own while I was away. My usage limit ran out partway through this round; when it reset, the loop picked up from the uncommitted work.
+
+**What changed**
+- The footer says Loadout is a free, noncommercial class project, not affiliated with or endorsed by any game publisher, and carries Riot's "Legal Jibber Jabber" disclaimer word for word. It links to Credits and to the source on GitHub.
+- New credits view at `#credits`. It's built from `assets/credits.md` when the page opens, so it can't drift from the file: one card per source, with what it is, where it came from, its license or terms, and the date it was copied.
+- Added the Plus Jakarta Sans font (used on the build log page) to the credits file, and replaced an "As above" in one row with the actual terms, since each row now shows on its own.
+- New test `scripts/test-credits.mjs`: every data file's source and every icon folder must be in the credits file, and the footer must have Riot's disclaimer exactly. If a future game round forgets to credit its icons, the tests fail.
+- From the end of the last round: a temporary Chrome profile was left behind a second time. Killing only Chrome's main process left its helper processes writing into the folder after it was deleted. The launcher now asks Chrome to quit properly, waits for it, deletes the folder and checks it's really gone. Four runs in a row afterwards left nothing behind.
+
+**What I checked**
+- The new credits scenario (`scripts/checks/credits.js`) passes at 1280 and 390 px, light and dark: the footer has the disclaimer, the Credits link opens the view, and all 8 rows of the file show.
+- Screenshots of the credits page and the footer on a phone look right. The first footer screenshot caught the page mid-scroll, because the site scrolls smoothly; Claude retook it with an instant scroll.
+- All 6 test files pass (43 new credits checks), and the card and editor scenarios still pass.
+
+**Decisions**
+- No link to `/logs/` in the footer. The build log is for my portfolio, like MIDI Companion's.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

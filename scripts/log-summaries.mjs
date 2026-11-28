@@ -16,6 +16,7 @@ export const SUMMARIES = {
   11: 'Claude made card links open a real card on the page, turned Bob and Mika into sample cards, added in-game names, and fixed four layout problems its design review found.',
   12: 'Claude built the card editor with searchable icon pickers, a live preview and a saved draft, replaced the mock login, and fixed a squeezed name on phones before pushing.',
   13: 'Claude made copying a card link work even when the clipboard is blocked, added a phone share button and the link length, and replaced the false "Live stats" labels.',
+  14: 'Claude added a footer with Riot\'s required disclaimer, a credits page built from the credits file, and a test that fails if a new icon source is not credited.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
