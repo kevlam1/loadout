@@ -1,0 +1,159 @@
+// The card: a player's profile plus the games they show, each with its slot values (src/slots.mjs).
+// No browser code here (TextEncoder, btoa and atob exist in Node too), so scripts/test-card.mjs tests it in Node.
+//
+// A card in memory:
+//   { name, bio?, tags?, platforms?, years?, games: [{ id: 'lol', values: { mains: [...], 'solo-rank': {...} } }] }
+// In a link it is compact JSON, base64url-encoded, after "#card=" (the part after # never reaches a server):
+//   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, g: [[gameId, { slotId: encodedValue }]] }
+//
+// env (given by the page or the tests):
+//   env.game(id)        the game's definition { id, name, slots: [...] } if it is ready, else undefined
+//   env.has(source, id) whether a data list (like 'lol/champions') has an item
+//   env.name(source, id) an item's name
+//
+// decodeCard never throws. A link that isn't a card at all fails; a single game or slot that is unknown or invalid
+// (a game removed later, a renamed slot, a champion that no longer exists) is dropped with a warning, so old links
+// keep showing everything that still makes sense.
+import { checkValue, encodeValue, decodeValue, cleanText, ID_PATTERN } from './slots.mjs'
+
+export const CARD_VERSION = 1
+export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, link: 12000 }
+export const PLATFORMS = [
+  { id: 'pc', name: 'PC' },
+  { id: 'playstation', name: 'PlayStation' },
+  { id: 'xbox', name: 'Xbox' },
+  { id: 'switch', name: 'Switch' },
+  { id: 'mobile', name: 'Mobile' },
+]
+
+export const emptyCard = () => ({ name: '', games: [] })
+const isPlainObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v) && Object.getPrototypeOf(v) === Object.prototype
+const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key)
+
+// ---------- checking the profile part ----------
+function checkProfile(input, problems) {
+  const out = {}
+  const name = cleanText(input.name, LIMITS.name)
+  if (!name) { problems.push(`name: 1 to ${LIMITS.name} characters`); return null }
+  out.name = name
+  if (input.bio !== undefined && input.bio !== '') {
+    const bio = cleanText(input.bio, LIMITS.bio)
+    if (bio === null) { problems.push(`bio: up to ${LIMITS.bio} characters, no control characters`); return null }
+    if (bio) out.bio = bio
+  }
+  if (input.tags !== undefined) {
+    if (!Array.isArray(input.tags) || input.tags.length > LIMITS.tags) { problems.push(`tags: up to ${LIMITS.tags}`); return null }
+    const tags = []
+    for (const t of input.tags) {
+      const tag = cleanText(t, LIMITS.tag)
+      if (!tag) { problems.push(`tags: each 1 to ${LIMITS.tag} characters`); return null }
+      if (!tags.some((x) => x.toLowerCase() === tag.toLowerCase())) tags.push(tag)
+    }
+    if (tags.length) out.tags = tags
+  }
+  if (input.platforms !== undefined) {
+    if (!Array.isArray(input.platforms) || !input.platforms.every((p) => PLATFORMS.some((x) => x.id === p)) || new Set(input.platforms).size !== input.platforms.length) {
+      problems.push('platforms: known platforms, each once'); return null
+    }
+    if (input.platforms.length) out.platforms = PLATFORMS.map((p) => p.id).filter((id) => input.platforms.includes(id))
+  }
+  if (input.years !== undefined) {
+    if (!Number.isInteger(input.years) || input.years < 0 || input.years > LIMITS.years) { problems.push(`years: 0 to ${LIMITS.years}`); return null }
+    out.years = input.years
+  }
+  return out
+}
+
+// ---------- checking a whole card (from the editor, or after decoding) ----------
+// Returns { ok: true, card, warnings } or { ok: false, problems }.
+// readSlot(slot, raw) turns one stored value into a checked one: checkValue for cards in memory, decodeValue for links.
+function checkCardWith(input, env, readSlot) {
+  const problems = []
+  const warnings = []
+  if (!isPlainObject(input)) return { ok: false, problems: ['not a card'] }
+  const profile = checkProfile(input, problems)
+  if (!profile) return { ok: false, problems }
+  const games = []
+  if (input.games !== undefined) {
+    if (!Array.isArray(input.games)) return { ok: false, problems: ['games: must be a list'] }
+    if (input.games.length > LIMITS.games) return { ok: false, problems: [`games: up to ${LIMITS.games}`] }
+    for (const g of input.games) {
+      if (!isPlainObject(g) || typeof g.id !== 'string' || !ID_PATTERN.test(g.id) || g.id.length > 40) { warnings.push('dropped a game that was not readable'); continue }
+      const def = env.game(g.id)
+      if (!def) { warnings.push(`dropped "${g.id}": not a ready game`); continue }
+      if (games.some((x) => x.id === g.id)) { warnings.push(`dropped a second copy of "${g.id}"`); continue }
+      const values = {}
+      const raw = isPlainObject(g.values) ? g.values : {}
+      for (const slot of def.slots) {
+        if (!own(raw, slot.id)) continue
+        const result = readSlot(slot, raw[slot.id])
+        if (result.ok) values[slot.id] = result.value
+        else warnings.push(`${def.name}: dropped "${slot.label}" (${result.error})`)
+      }
+      for (const key of Object.keys(raw)) if (!def.slots.some((s) => s.id === key)) warnings.push(`${def.name}: dropped unknown field "${String(key).slice(0, 40)}"`)
+      games.push({ id: g.id, values })
+    }
+  }
+  return { ok: true, card: { ...profile, games }, warnings }
+}
+
+export const checkCard = (input, env) => checkCardWith(input, env, (slot, value) => checkValue(slot, value, env))
+
+// ---------- links ----------
+function toBase64Url(text) {
+  const bytes = new TextEncoder().encode(text)
+  let binary = ''
+  for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000))
+  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+}
+function fromBase64Url(text) {
+  const binary = atob(text.replace(/-/g, '+').replace(/_/g, '/'))
+  return new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(binary, (c) => c.charCodeAt(0)))
+}
+
+// The card must already be checked (checkCard). Returns the text that goes after "#card=".
+export function encodeCard(card, env) {
+  const compact = { v: CARD_VERSION, n: card.name }
+  if (card.bio) compact.b = card.bio
+  if (card.tags?.length) compact.t = card.tags
+  if (card.platforms?.length) compact.p = card.platforms
+  if (card.years !== undefined) compact.y = card.years
+  if (card.games.length) {
+    compact.g = card.games.map((g) => {
+      const def = env.game(g.id)
+      const values = {}
+      for (const slot of def.slots) if (own(g.values, slot.id)) values[slot.id] = encodeValue(slot, g.values[slot.id])
+      return [g.id, values]
+    })
+  }
+  return toBase64Url(JSON.stringify(compact))
+}
+
+// Reads the text after "#card=". Returns { ok: true, card, warnings } or { ok: false, problems }. Never throws.
+export function decodeCard(text, env) {
+  try {
+    if (typeof text !== 'string' || text.length === 0) return { ok: false, problems: ['empty link'] }
+    if (text.length > LIMITS.link) return { ok: false, problems: ['link too long'] }
+    if (!/^[A-Za-z0-9_-]+$/.test(text)) return { ok: false, problems: ['not a card link'] }
+    let compact
+    try { compact = JSON.parse(fromBase64Url(text)) } catch { return { ok: false, problems: ['not a card link'] } }
+    if (!isPlainObject(compact)) return { ok: false, problems: ['not a card'] }
+    if (compact.v !== CARD_VERSION) return { ok: false, problems: [`unknown card version ${String(compact.v).slice(0, 10)}`] }
+    const games = compact.g === undefined ? undefined
+      : Array.isArray(compact.g) ? compact.g.map((e) => (Array.isArray(e) && e.length === 2 ? { id: e[0], values: e[1] } : null)) : compact.g
+    const input = { name: compact.n, games }
+    if (own(compact, 'b')) input.bio = compact.b
+    if (own(compact, 't')) input.tags = compact.t
+    if (own(compact, 'p')) input.platforms = compact.p
+    if (own(compact, 'y')) input.years = compact.y
+    return checkCardWith(input, env, (slot, raw) => decodeValue(slot, raw, env))
+  } catch (err) {
+    return { ok: false, problems: ['could not read the link'] }
+  }
+}
+
+// The card part of a URL hash: "#card=abc" -> "abc", anything else -> null.
+export function cardFromHash(hash) {
+  const m = /^#card=([A-Za-z0-9_-]*)$/.exec(hash || '')
+  return m ? m[1] : null
+}
