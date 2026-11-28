@@ -194,6 +194,30 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 9. The card and its link (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A4). Claude built it on its own while I was away.
+
+**What changed**
+- Added `src/card.mjs`. A card is a display name, an optional bio, up to 6 tags, platforms (PC, PlayStation, Xbox, Switch, Mobile), years gaming, and up to 12 games, each with its slot values.
+- A card turns into a link: short JSON with a version number, packed into URL-safe text after `#card=`. The part after `#` never gets sent to a server, so nothing about a card ends up in anyone's server logs. A full two-game card came out at 530 characters.
+- Reading a link is strict about the card itself (no name, wrong version, not a card: refused) but forgiving about pieces of it. A game that isn't ready, a slot that no longer exists or a champion that was removed gets dropped with a warning, so old links keep showing whatever still makes sense.
+- Links over 12,000 characters are refused before anything is read, and tricks like a `__proto__` key in a link can't reach the card or change how JavaScript objects behave.
+- Added `scripts/test-card.mjs` (2,060 checks).
+
+**What I checked**
+- A full card goes into a link and comes back exactly the same. Every profile limit is tested at its edge. HTML in a name stays plain text.
+- 13 kinds of broken link are refused (empty, bad characters, too long, not JSON, an array, the wrong version, no name, invalid UTF-8...), and 2,000 randomly generated links never crashed it. Anything it accepts passes the card checker again.
+- Claude planted 6 bugs in `src/card.mjs` to test the tests. 5 were caught at first. Removing the link-length limit got through, because the test's "too long" link was garbage that failed for other reasons. Claude added a test with a link that is a valid card except for its length, and that bug is caught now. The file was restored byte for byte.
+
+**Decisions**
+- Drop bad pieces with a warning instead of refusing the whole card, so a link made today still works after a game's slots change.
+- Slot values are stored under the slot's id, not its position, so reordering slots in a game never breaks old links.
+- Version 1 of the link format. A future format can be added without breaking these links.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 8 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 9 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">7</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">8</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -623,6 +623,7 @@
     <li><a href="#entry-6"><span class="n">6</span><span>The game catalog moves into its own file</span></a></li>
     <li><a href="#entry-7"><span class="n">7</span><span>Champion and agent lists with their icons</span></a></li>
     <li><a href="#entry-8"><span class="n">8</span><span>The slot system</span></a></li>
+    <li><a href="#entry-9"><span class="n">9</span><span>The card and its link</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -774,6 +775,23 @@
 <ul><li>All 440 checks pass, including 19 kinds of junk thrown at every slot type, HTML in text (kept as plain text), emoji and accents counted as one character each, and round trips through the link form.</li><li>Claude broke <code>src/slots.mjs</code> on purpose in 6 ways (no control-character check, duplicate picks allowed, no division required, no text limit, the top-N limit off by one, picks not checked against the list). The tests caught all 6, and the file was restored byte for byte.</li><li>Claude's mistake: its first junk list counted 0 as junk, but 0 is a real number of hours, so its own test failed; it took 0 out of the shared junk list.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The to-do item also asked for the code that draws each slot on the page. That's browser code that needs screenshots, so it moved to the card view (A5) and the editor (A7). This round is pure logic that Node can test completely.</li><li>Links store short arrays (a rank like <code>[&quot;master&quot;]</code>), with the defaults dropped, so a full card's link stays short.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-9">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-9-body">
+    <span class="num">9</span>
+    <span><span class="title">The card and its link</span><span class="sum">Claude built the card and its shareable link, which keeps the card out of server logs and drops broken pieces instead of breaking, and fixed a test that had let one planted bug through.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-9-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A4). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Added <code>src/card.mjs</code>. A card is a display name, an optional bio, up to 6 tags, platforms (PC, PlayStation, Xbox, Switch, Mobile), years gaming, and up to 12 games, each with its slot values.</li><li>A card turns into a link: short JSON with a version number, packed into URL-safe text after <code>#card=</code>. The part after <code>#</code> never gets sent to a server, so nothing about a card ends up in anyone's server logs. A full two-game card came out at 530 characters.</li><li>Reading a link is strict about the card itself (no name, wrong version, not a card: refused) but forgiving about pieces of it. A game that isn't ready, a slot that no longer exists or a champion that was removed gets dropped with a warning, so old links keep showing whatever still makes sense.</li><li>Links over 12,000 characters are refused before anything is read, and tricks like a <code>__proto__</code> key in a link can't reach the card or change how JavaScript objects behave.</li><li>Added <code>scripts/test-card.mjs</code> (2,060 checks).</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>A full card goes into a link and comes back exactly the same. Every profile limit is tested at its edge. HTML in a name stays plain text.</li><li>13 kinds of broken link are refused (empty, bad characters, too long, not JSON, an array, the wrong version, no name, invalid UTF-8...), and 2,000 randomly generated links never crashed it. Anything it accepts passes the card checker again.</li><li>Claude planted 6 bugs in <code>src/card.mjs</code> to test the tests. 5 were caught at first. Removing the link-length limit got through, because the test's &quot;too long&quot; link was garbage that failed for other reasons. Claude added a test with a link that is a valid card except for its length, and that bug is caught now. The file was restored byte for byte.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Drop bad pieces with a warning instead of refusing the whole card, so a link made today still works after a game's slots change.</li><li>Slot values are stored under the slot's id, not its position, so reordering slots in a game never breaks old links.</li><li>Version 1 of the link format. A future format can be added without breaking these links.</li></ul>
   </div></div></div>
 </article>
       </section>
