@@ -13,5 +13,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | League of Legends | Rank emblems and position icons (`assets/icons/lol/ranks/`, `positions/`) | CommunityDragon (the game client's files) | Made under Riot's "Legal Jibber Jabber" policy | 2026-11-28 |
 | Valorant | Agent list and icons (`data/valorant/agents.json`, `assets/icons/valorant/agents/`) | valorant-api.com (unofficial) | No terms found on its homepage | 2026-11-28 |
 | Valorant | Role icons, weapons, maps, rank icons (`assets/icons/valorant/roles/`, `ranks/`, `data/valorant/weapons.json`, `maps.json`) | valorant-api.com (unofficial) | No terms found on its homepage | 2026-11-28 |
+| TFT | Set 17 champions and traits, and Little Legends by species (`data/tft/`, `assets/icons/tft/`); rank emblems reuse League's | CommunityDragon, `raw.communitydragon.org` (`cdragon/tft/en_us.json`, game textures, `companions.json`) | Made under Riot's "Legal Jibber Jabber" policy | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |

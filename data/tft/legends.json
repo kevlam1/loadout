@@ -1,0 +1,623 @@
+{
+ "source": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/companions.json",
+ "note": "one per species, lowest level, not work in progress",
+ "checked": "2026-11-28",
+ "count": 123,
+ "items": [
+  {
+   "id": "aatrox",
+   "name": "Aatrox",
+   "icon": "assets/icons/tft/legends/aatrox.webp"
+  },
+  {
+   "id": "abyssia",
+   "name": "Abyssia",
+   "icon": "assets/icons/tft/legends/abyssia.webp"
+  },
+  {
+   "id": "ahri",
+   "name": "Ahri",
+   "icon": "assets/icons/tft/legends/ahri.webp"
+  },
+  {
+   "id": "akali",
+   "name": "Akali",
+   "icon": "assets/icons/tft/legends/akali.webp"
+  },
+  {
+   "id": "amumu",
+   "name": "Amumu",
+   "icon": "assets/icons/tft/legends/amumu.webp"
+  },
+  {
+   "id": "annie",
+   "name": "Annie",
+   "icon": "assets/icons/tft/legends/annie.webp"
+  },
+  {
+   "id": "ao-shin",
+   "name": "Ao Shin",
+   "icon": "assets/icons/tft/legends/ao-shin.webp"
+  },
+  {
+   "id": "ashe",
+   "name": "Ashe",
+   "icon": "assets/icons/tft/legends/ashe.webp"
+  },
+  {
+   "id": "astronyan",
+   "name": "Astronyan",
+   "icon": "assets/icons/tft/legends/astronyan.webp"
+  },
+  {
+   "id": "astrovix",
+   "name": "Astrovix",
+   "icon": "assets/icons/tft/legends/astrovix.webp"
+  },
+  {
+   "id": "baron",
+   "name": "Baron",
+   "icon": "assets/icons/tft/legends/baron.webp"
+  },
+  {
+   "id": "bellswayer",
+   "name": "Bellswayer",
+   "icon": "assets/icons/tft/legends/bellswayer.webp"
+  },
+  {
+   "id": "blepup",
+   "name": "Blepup",
+   "icon": "assets/icons/tft/legends/blepup.webp"
+  },
+  {
+   "id": "blubble",
+   "name": "Blubble",
+   "icon": "assets/icons/tft/legends/blubble.webp"
+  },
+  {
+   "id": "bobabear",
+   "name": "Bobabear",
+   "icon": "assets/icons/tft/legends/bobabear.webp"
+  },
+  {
+   "id": "bun-bun",
+   "name": "Bun Bun",
+   "icon": "assets/icons/tft/legends/bun-bun.webp"
+  },
+  {
+   "id": "bungo",
+   "name": "Bungo",
+   "icon": "assets/icons/tft/legends/bungo.webp"
+  },
+  {
+   "id": "burno",
+   "name": "Burno",
+   "icon": "assets/icons/tft/legends/burno.webp"
+  },
+  {
+   "id": "caitlyn",
+   "name": "Caitlyn",
+   "icon": "assets/icons/tft/legends/caitlyn.webp"
+  },
+  {
+   "id": "chip",
+   "name": "Chip",
+   "icon": "assets/icons/tft/legends/chip.webp"
+  },
+  {
+   "id": "choncc",
+   "name": "Choncc",
+   "icon": "assets/icons/tft/legends/choncc.webp"
+  },
+  {
+   "id": "craggle",
+   "name": "Craggle",
+   "icon": "assets/icons/tft/legends/craggle.webp"
+  },
+  {
+   "id": "cuppy",
+   "name": "Cuppy",
+   "icon": "assets/icons/tft/legends/cuppy.webp"
+  },
+  {
+   "id": "dango",
+   "name": "Dango",
+   "icon": "assets/icons/tft/legends/dango.webp"
+  },
+  {
+   "id": "doughcat",
+   "name": "DoughCat",
+   "icon": "assets/icons/tft/legends/doughcat.webp"
+  },
+  {
+   "id": "dowsie",
+   "name": "Dowsie",
+   "icon": "assets/icons/tft/legends/dowsie.webp"
+  },
+  {
+   "id": "duckbill",
+   "name": "Duckbill",
+   "icon": "assets/icons/tft/legends/duckbill.webp"
+  },
+  {
+   "id": "ekko",
+   "name": "Ekko",
+   "icon": "assets/icons/tft/legends/ekko.webp"
+  },
+  {
+   "id": "elder-dragon",
+   "name": "Elder Dragon",
+   "icon": "assets/icons/tft/legends/elder-dragon.webp"
+  },
+  {
+   "id": "ezreal",
+   "name": "Ezreal",
+   "icon": "assets/icons/tft/legends/ezreal.webp"
+  },
+  {
+   "id": "featherknight",
+   "name": "Featherknight",
+   "icon": "assets/icons/tft/legends/featherknight.webp"
+  },
+  {
+   "id": "fenroar",
+   "name": "Fenroar",
+   "icon": "assets/icons/tft/legends/fenroar.webp"
+  },
+  {
+   "id": "flutterbug",
+   "name": "Flutterbug",
+   "icon": "assets/icons/tft/legends/flutterbug.webp"
+  },
+  {
+   "id": "furyhorn",
+   "name": "Furyhorn",
+   "icon": "assets/icons/tft/legends/furyhorn.webp"
+  },
+  {
+   "id": "fuwa",
+   "name": "Fuwa",
+   "icon": "assets/icons/tft/legends/fuwa.webp"
+  },
+  {
+   "id": "galio",
+   "name": "Galio",
+   "icon": "assets/icons/tft/legends/galio.webp"
+  },
+  {
+   "id": "garen",
+   "name": "Garen",
+   "icon": "assets/icons/tft/legends/garen.webp"
+  },
+  {
+   "id": "gloop",
+   "name": "Gloop",
+   "icon": "assets/icons/tft/legends/gloop.webp"
+  },
+  {
+   "id": "grizzle",
+   "name": "Grizzle",
+   "icon": "assets/icons/tft/legends/grizzle.webp"
+  },
+  {
+   "id": "gwen",
+   "name": "Gwen",
+   "icon": "assets/icons/tft/legends/gwen.webp"
+  },
+  {
+   "id": "hamlet",
+   "name": "Hamlet",
+   "icon": "assets/icons/tft/legends/hamlet.webp"
+  },
+  {
+   "id": "hauntling",
+   "name": "Hauntling",
+   "icon": "assets/icons/tft/legends/hauntling.webp"
+  },
+  {
+   "id": "hundun",
+   "name": "Hundun",
+   "icon": "assets/icons/tft/legends/hundun.webp"
+  },
+  {
+   "id": "hushtail",
+   "name": "Hushtail",
+   "icon": "assets/icons/tft/legends/hushtail.webp"
+  },
+  {
+   "id": "irelia",
+   "name": "Irelia",
+   "icon": "assets/icons/tft/legends/irelia.webp"
+  },
+  {
+   "id": "janna",
+   "name": "Janna",
+   "icon": "assets/icons/tft/legends/janna.webp"
+  },
+  {
+   "id": "jhin",
+   "name": "Jhin",
+   "icon": "assets/icons/tft/legends/jhin.webp"
+  },
+  {
+   "id": "jinx",
+   "name": "Jinx",
+   "icon": "assets/icons/tft/legends/jinx.webp"
+  },
+  {
+   "id": "kapi",
+   "name": "Kapi",
+   "icon": "assets/icons/tft/legends/kapi.webp"
+  },
+  {
+   "id": "katarina",
+   "name": "Katarina",
+   "icon": "assets/icons/tft/legends/katarina.webp"
+  },
+  {
+   "id": "kayle",
+   "name": "Kayle",
+   "icon": "assets/icons/tft/legends/kayle.webp"
+  },
+  {
+   "id": "khatsai",
+   "name": "Khat'Sai",
+   "icon": "assets/icons/tft/legends/khatsai.webp"
+  },
+  {
+   "id": "kiko",
+   "name": "Kiko",
+   "icon": "assets/icons/tft/legends/kiko.webp"
+  },
+  {
+   "id": "knife-hound",
+   "name": "Knife Hound",
+   "icon": "assets/icons/tft/legends/knife-hound.webp"
+  },
+  {
+   "id": "knife-pup",
+   "name": "Knife Pup",
+   "icon": "assets/icons/tft/legends/knife-pup.webp"
+  },
+  {
+   "id": "leblanc",
+   "name": "Leblanc",
+   "icon": "assets/icons/tft/legends/leblanc.webp"
+  },
+  {
+   "id": "lee-sin",
+   "name": "Lee Sin",
+   "icon": "assets/icons/tft/legends/lee-sin.webp"
+  },
+  {
+   "id": "lightcharger",
+   "name": "Lightcharger",
+   "icon": "assets/icons/tft/legends/lightcharger.webp"
+  },
+  {
+   "id": "lumie",
+   "name": "Lumie",
+   "icon": "assets/icons/tft/legends/lumie.webp"
+  },
+  {
+   "id": "lux",
+   "name": "Lux",
+   "icon": "assets/icons/tft/legends/lux.webp"
+  },
+  {
+   "id": "malphite",
+   "name": "Malphite",
+   "icon": "assets/icons/tft/legends/malphite.webp"
+  },
+  {
+   "id": "melisma",
+   "name": "Melisma",
+   "icon": "assets/icons/tft/legends/melisma.webp"
+  },
+  {
+   "id": "minion",
+   "name": "Minion",
+   "icon": "assets/icons/tft/legends/minion.webp"
+  },
+  {
+   "id": "miss-fortune",
+   "name": "Miss Fortune",
+   "icon": "assets/icons/tft/legends/miss-fortune.webp"
+  },
+  {
+   "id": "molediver",
+   "name": "Molediver",
+   "icon": "assets/icons/tft/legends/molediver.webp"
+  },
+  {
+   "id": "mordekaiser",
+   "name": "Mordekaiser",
+   "icon": "assets/icons/tft/legends/mordekaiser.webp"
+  },
+  {
+   "id": "morgana",
+   "name": "Morgana",
+   "icon": "assets/icons/tft/legends/morgana.webp"
+  },
+  {
+   "id": "neeko",
+   "name": "Neeko",
+   "icon": "assets/icons/tft/legends/neeko.webp"
+  },
+  {
+   "id": "nimblefoot",
+   "name": "Nimblefoot",
+   "icon": "assets/icons/tft/legends/nimblefoot.webp"
+  },
+  {
+   "id": "nixie",
+   "name": "Nixie",
+   "icon": "assets/icons/tft/legends/nixie.webp"
+  },
+  {
+   "id": "noctero",
+   "name": "Noctero",
+   "icon": "assets/icons/tft/legends/noctero.webp"
+  },
+  {
+   "id": "orianna",
+   "name": "Orianna",
+   "icon": "assets/icons/tft/legends/orianna.webp"
+  },
+  {
+   "id": "ossia",
+   "name": "Ossia",
+   "icon": "assets/icons/tft/legends/ossia.webp"
+  },
+  {
+   "id": "paddlemar",
+   "name": "Paddlemar",
+   "icon": "assets/icons/tft/legends/paddlemar.webp"
+  },
+  {
+   "id": "pantheon",
+   "name": "Pantheon",
+   "icon": "assets/icons/tft/legends/pantheon.webp"
+  },
+  {
+   "id": "petalpy",
+   "name": "Petalpy",
+   "icon": "assets/icons/tft/legends/petalpy.webp"
+  },
+  {
+   "id": "piximander",
+   "name": "Piximander",
+   "icon": "assets/icons/tft/legends/piximander.webp"
+  },
+  {
+   "id": "poggles",
+   "name": "Poggles",
+   "icon": "assets/icons/tft/legends/poggles.webp"
+  },
+  {
+   "id": "poptail",
+   "name": "Poptail",
+   "icon": "assets/icons/tft/legends/poptail.webp"
+  },
+  {
+   "id": "poro",
+   "name": "Poro",
+   "icon": "assets/icons/tft/legends/poro.webp"
+  },
+  {
+   "id": "powder-monkey",
+   "name": "Powder Monkey",
+   "icon": "assets/icons/tft/legends/powder-monkey.webp"
+  },
+  {
+   "id": "prancie",
+   "name": "Prancie",
+   "icon": "assets/icons/tft/legends/prancie.webp"
+  },
+  {
+   "id": "protector",
+   "name": "Protector",
+   "icon": "assets/icons/tft/legends/protector.webp"
+  },
+  {
+   "id": "pufferfin",
+   "name": "Pufferfin",
+   "icon": "assets/icons/tft/legends/pufferfin.webp"
+  },
+  {
+   "id": "pufflet",
+   "name": "Pufflet",
+   "icon": "assets/icons/tft/legends/pufflet.webp"
+  },
+  {
+   "id": "qiqi",
+   "name": "QiQi",
+   "icon": "assets/icons/tft/legends/qiqi.webp"
+  },
+  {
+   "id": "raptors",
+   "name": "Raptors",
+   "icon": "assets/icons/tft/legends/raptors.webp"
+  },
+  {
+   "id": "riven",
+   "name": "Riven",
+   "icon": "assets/icons/tft/legends/riven.webp"
+  },
+  {
+   "id": "river-sprite",
+   "name": "River Sprite",
+   "icon": "assets/icons/tft/legends/river-sprite.webp"
+  },
+  {
+   "id": "runespirit",
+   "name": "Runespirit",
+   "icon": "assets/icons/tft/legends/runespirit.webp"
+  },
+  {
+   "id": "scratch",
+   "name": "Scratch",
+   "icon": "assets/icons/tft/legends/scratch.webp"
+  },
+  {
+   "id": "scribble",
+   "name": "Scribble",
+   "icon": "assets/icons/tft/legends/scribble.webp"
+  },
+  {
+   "id": "scuttle",
+   "name": "Scuttle",
+   "icon": "assets/icons/tft/legends/scuttle.webp"
+  },
+  {
+   "id": "scuttle-crab",
+   "name": "Scuttle Crab",
+   "icon": "assets/icons/tft/legends/scuttle-crab.webp"
+  },
+  {
+   "id": "senna",
+   "name": "Senna",
+   "icon": "assets/icons/tft/legends/senna.webp"
+  },
+  {
+   "id": "seraphine",
+   "name": "Seraphine",
+   "icon": "assets/icons/tft/legends/seraphine.webp"
+  },
+  {
+   "id": "sett",
+   "name": "Sett",
+   "icon": "assets/icons/tft/legends/sett.webp"
+  },
+  {
+   "id": "shiro-kuro",
+   "name": "Shiro & Kuro",
+   "icon": "assets/icons/tft/legends/shiro-kuro.webp"
+  },
+  {
+   "id": "shisa",
+   "name": "Shisa",
+   "icon": "assets/icons/tft/legends/shisa.webp"
+  },
+  {
+   "id": "shork",
+   "name": "Shork",
+   "icon": "assets/icons/tft/legends/shork.webp"
+  },
+  {
+   "id": "shyvana",
+   "name": "Shyvana",
+   "icon": "assets/icons/tft/legends/shyvana.webp"
+  },
+  {
+   "id": "silkee",
+   "name": "Silkee",
+   "icon": "assets/icons/tft/legends/silkee.webp"
+  },
+  {
+   "id": "silverwing",
+   "name": "Silverwing",
+   "icon": "assets/icons/tft/legends/silverwing.webp"
+  },
+  {
+   "id": "snek",
+   "name": "Snek",
+   "icon": "assets/icons/tft/legends/snek.webp"
+  },
+  {
+   "id": "sona",
+   "name": "Sona",
+   "icon": "assets/icons/tft/legends/sona.webp"
+  },
+  {
+   "id": "soraka",
+   "name": "Soraka",
+   "icon": "assets/icons/tft/legends/soraka.webp"
+  },
+  {
+   "id": "squink",
+   "name": "Squink",
+   "icon": "assets/icons/tft/legends/squink.webp"
+  },
+  {
+   "id": "starmaw",
+   "name": "Starmaw",
+   "icon": "assets/icons/tft/legends/starmaw.webp"
+  },
+  {
+   "id": "syndra",
+   "name": "Syndra",
+   "icon": "assets/icons/tft/legends/syndra.webp"
+  },
+  {
+   "id": "thresh",
+   "name": "Thresh",
+   "icon": "assets/icons/tft/legends/thresh.webp"
+  },
+  {
+   "id": "tocker",
+   "name": "Tocker",
+   "icon": "assets/icons/tft/legends/tocker.webp"
+  },
+  {
+   "id": "tristana",
+   "name": "Tristana",
+   "icon": "assets/icons/tft/legends/tristana.webp"
+  },
+  {
+   "id": "umbra",
+   "name": "Umbra",
+   "icon": "assets/icons/tft/legends/umbra.webp"
+  },
+  {
+   "id": "vayne",
+   "name": "Vayne",
+   "icon": "assets/icons/tft/legends/vayne.webp"
+  },
+  {
+   "id": "vex",
+   "name": "Vex",
+   "icon": "assets/icons/tft/legends/vex.webp"
+  },
+  {
+   "id": "vi",
+   "name": "Vi",
+   "icon": "assets/icons/tft/legends/vi.webp"
+  },
+  {
+   "id": "whisker",
+   "name": "Whisker",
+   "icon": "assets/icons/tft/legends/whisker.webp"
+  },
+  {
+   "id": "woolibell",
+   "name": "Woolibell",
+   "icon": "assets/icons/tft/legends/woolibell.webp"
+  },
+  {
+   "id": "xayah",
+   "name": "Xayah",
+   "icon": "assets/icons/tft/legends/xayah.webp"
+  },
+  {
+   "id": "yasuo",
+   "name": "Yasuo",
+   "icon": "assets/icons/tft/legends/yasuo.webp"
+  },
+  {
+   "id": "yone",
+   "name": "Yone",
+   "icon": "assets/icons/tft/legends/yone.webp"
+  },
+  {
+   "id": "zed",
+   "name": "Zed",
+   "icon": "assets/icons/tft/legends/zed.webp"
+  },
+  {
+   "id": "zoe",
+   "name": "Zoe",
+   "icon": "assets/icons/tft/legends/zoe.webp"
+  }
+ ]
+}

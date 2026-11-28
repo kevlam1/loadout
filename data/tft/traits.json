@@ -1,0 +1,184 @@
+{
+ "source": "https://raw.communitydragon.org/latest/cdragon/tft/en_us.json",
+ "note": "Set 17; traits used by its champions",
+ "checked": "2026-11-28",
+ "count": 35,
+ "items": [
+  {
+   "id": "anima",
+   "name": "Anima",
+   "icon": "assets/icons/tft/traits/anima.webp"
+  },
+  {
+   "id": "arbiter",
+   "name": "Arbiter",
+   "icon": "assets/icons/tft/traits/arbiter.webp"
+  },
+  {
+   "id": "bastion",
+   "name": "Bastion",
+   "icon": "assets/icons/tft/traits/bastion.webp"
+  },
+  {
+   "id": "brawler",
+   "name": "Brawler",
+   "icon": "assets/icons/tft/traits/brawler.webp"
+  },
+  {
+   "id": "bulwark",
+   "name": "Bulwark",
+   "icon": "assets/icons/tft/traits/bulwark.webp"
+  },
+  {
+   "id": "challenger",
+   "name": "Challenger",
+   "icon": "assets/icons/tft/traits/challenger.webp"
+  },
+  {
+   "id": "commander",
+   "name": "Commander",
+   "icon": "assets/icons/tft/traits/commander.webp"
+  },
+  {
+   "id": "conduit",
+   "name": "Conduit",
+   "icon": "assets/icons/tft/traits/conduit.webp"
+  },
+  {
+   "id": "dark-lady",
+   "name": "Dark Lady",
+   "icon": "assets/icons/tft/traits/dark-lady.webp"
+  },
+  {
+   "id": "dark-star",
+   "name": "Dark Star",
+   "icon": "assets/icons/tft/traits/dark-star.webp"
+  },
+  {
+   "id": "divine-duelist",
+   "name": "Divine Duelist",
+   "icon": "assets/icons/tft/traits/divine-duelist.webp"
+  },
+  {
+   "id": "doomer",
+   "name": "Doomer",
+   "icon": "assets/icons/tft/traits/doomer.webp"
+  },
+  {
+   "id": "eradicator",
+   "name": "Eradicator",
+   "icon": "assets/icons/tft/traits/eradicator.webp"
+  },
+  {
+   "id": "factory-new",
+   "name": "Factory New",
+   "icon": "assets/icons/tft/traits/factory-new.webp"
+  },
+  {
+   "id": "fateweaver",
+   "name": "Fateweaver",
+   "icon": "assets/icons/tft/traits/fateweaver.webp"
+  },
+  {
+   "id": "galaxy-hunter",
+   "name": "Galaxy Hunter",
+   "icon": "assets/icons/tft/traits/galaxy-hunter.webp"
+  },
+  {
+   "id": "gun-goddess",
+   "name": "Gun Goddess",
+   "icon": "assets/icons/tft/traits/gun-goddess.webp"
+  },
+  {
+   "id": "marauder",
+   "name": "Marauder",
+   "icon": "assets/icons/tft/traits/marauder.webp"
+  },
+  {
+   "id": "mecha",
+   "name": "Mecha",
+   "icon": "assets/icons/tft/traits/mecha.webp"
+  },
+  {
+   "id": "meeple",
+   "name": "Meeple",
+   "icon": "assets/icons/tft/traits/meeple.webp"
+  },
+  {
+   "id": "nova",
+   "name": "N.O.V.A.",
+   "icon": "assets/icons/tft/traits/nova.webp"
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle",
+   "icon": "assets/icons/tft/traits/oracle.webp"
+  },
+  {
+   "id": "party-animal",
+   "name": "Party Animal",
+   "icon": "assets/icons/tft/traits/party-animal.webp"
+  },
+  {
+   "id": "primordian",
+   "name": "Primordian",
+   "icon": "assets/icons/tft/traits/primordian.webp"
+  },
+  {
+   "id": "psionic",
+   "name": "Psionic",
+   "icon": "assets/icons/tft/traits/psionic.webp"
+  },
+  {
+   "id": "redeemer",
+   "name": "Redeemer",
+   "icon": "assets/icons/tft/traits/redeemer.webp"
+  },
+  {
+   "id": "replicator",
+   "name": "Replicator",
+   "icon": "assets/icons/tft/traits/replicator.webp"
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "icon": "assets/icons/tft/traits/rogue.webp"
+  },
+  {
+   "id": "shepherd",
+   "name": "Shepherd",
+   "icon": "assets/icons/tft/traits/shepherd.webp"
+  },
+  {
+   "id": "sniper",
+   "name": "Sniper",
+   "icon": "assets/icons/tft/traits/sniper.webp"
+  },
+  {
+   "id": "space-groove",
+   "name": "Space Groove",
+   "icon": "assets/icons/tft/traits/space-groove.webp"
+  },
+  {
+   "id": "stargazer",
+   "name": "Stargazer",
+   "icon": "assets/icons/tft/traits/stargazer.webp"
+  },
+  {
+   "id": "timebreaker",
+   "name": "Timebreaker",
+   "icon": "assets/icons/tft/traits/timebreaker.webp"
+  },
+  {
+   "id": "vanguard",
+   "name": "Vanguard",
+   "icon": "assets/icons/tft/traits/vanguard.webp"
+  },
+  {
+   "id": "voyager",
+   "name": "Voyager",
+   "icon": "assets/icons/tft/traits/voyager.webp"
+  }
+ ],
+ "iconStyle": "mono"
+}

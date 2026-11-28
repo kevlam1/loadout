@@ -138,7 +138,65 @@ async function valorant() {
   }
 }
 
-const FETCHERS = { lol, valorant }
+// ---------- TFT: CommunityDragon ----------
+// cdragon/tft/en_us.json holds many sets and modes. Set 17 is the current regular set (its champions are tft17_...,
+// checked 2026-11-28). Real champions have traits and cost 1 to 5; "TraitClone" entries are internal copies. Traits are
+// the ones those champions use ("Choose Trait" is a placeholder). Game textures (.tex) are served as PNG by
+// CommunityDragon under /latest/game/<lowercased path>.png. Little Legends: companions.json has 2040 entries in 141
+// species; one icon per species (the lowest level, not work in progress). Augments (1604 entries across modes) wait for
+// TFT's second pass.
+const TFT_SET = '17'
+async function tft() {
+  const cd = 'https://raw.communitydragon.org/latest'
+  const tex = (path) => `${cd}/game/${path.toLowerCase().replace(/\.tex$/, '.png')}`
+  const icons = []
+  const raw = await getJson(`${cd}/cdragon/tft/en_us.json`)
+  const set = raw.sets[TFT_SET]
+  if (!set) throw new Error(`TFT set ${TFT_SET} not in the data`)
+  const champions = set.champions
+    .filter((c) => c.traits?.length && c.cost >= 1 && c.cost <= 5 && !/TraitClone/i.test(c.apiName))
+    .map((c) => ({ id: slug(c.name), name: c.name, cost: c.cost, traits: c.traits, icon: `assets/icons/tft/champions/${slug(c.name)}.webp`, iconUrl: tex(c.squareIcon) }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const c of champions) icons.push({ url: c.iconUrl, out: out(c.icon) })
+  const usedTraits = new Set(champions.flatMap((c) => c.traits))
+  // A trait can appear several times under one name (Set 17 has 8 internal "Stargazer" variants with one icon); to a
+  // player it is one trait, so each name is kept once.
+  const seenTrait = new Set()
+  const traits = set.traits
+    .filter((t) => usedTraits.has(t.name) && t.name !== 'Choose Trait')
+    .filter((t) => (seenTrait.has(t.name) ? false : (seenTrait.add(t.name), true)))
+    .map((t) => ({ id: slug(t.name), name: t.name, icon: `assets/icons/tft/traits/${slug(t.name)}.webp`, iconUrl: tex(t.icon) }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  for (const t of traits) icons.push({ url: t.iconUrl, out: out(t.icon), width: 64, height: 64 })
+
+  const plugin = `${cd}/plugins/rcp-be-lol-game-data/global/default/`
+  const companions = await getJson(`${plugin}v1/companions.json`)
+  const bySpecies = new Map()
+  for (const c of companions) {
+    if (c.IsWIP || !c.speciesName || !c.loadoutsIcon) continue
+    const have = bySpecies.get(c.speciesName)
+    if (!have || c.level < have.level || (c.level === have.level && c.itemId < have.itemId)) bySpecies.set(c.speciesName, c)
+  }
+  const legends = [...bySpecies.values()]
+    .map((c) => ({ id: slug(c.speciesName), name: c.speciesName, icon: `assets/icons/tft/legends/${slug(c.speciesName)}.webp`, iconUrl: plugin + c.loadoutsIcon.replace(/^\/lol-game-data\/assets\//, '').toLowerCase() }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  // The art is a wide tooltip picture: crop the middle to a square (cover) so the creature fills the tile.
+  for (const l of legends) icons.push({ url: l.iconUrl, out: out(l.icon), cover: true })
+
+  const strip = (list) => list.map(({ iconUrl, ...rest }) => rest)
+  return {
+    files: {
+      'data/tft/champions.json': dataFile(`${cd}/cdragon/tft/en_us.json`, strip(champions), `Set ${TFT_SET}; champions with traits and cost 1-5, no TraitClone copies`),
+      // Trait icons are white glyphs: drawn as a mask in the text color.
+      'data/tft/traits.json': { ...dataFile(`${cd}/cdragon/tft/en_us.json`, strip(traits), `Set ${TFT_SET}; traits used by its champions`), iconStyle: 'mono' },
+      'data/tft/legends.json': dataFile(`${plugin}v1/companions.json`, strip(legends), 'one per species, lowest level, not work in progress'),
+    },
+    icons,
+    iconDirs: ['assets/icons/tft'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
