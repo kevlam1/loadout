@@ -36,6 +36,7 @@ export const SUMMARIES = {
   31: 'Claude made Apex Legends ready with everything typed in, because EA reserves its content against scraping, and moved typed names like a main legend from quotes into Favorites in every game.',
   32: 'Claude made Marvel Rivals ready with all 54 heroes, their roles and portraits from the official home page, after checking it had no rules against that.',
   33: 'Claude made Overwatch 2 ready with 54 heroes, a rank picker for each role from Bronze to Champion, and main-mode maps, all from the open OverFast API.',
+  34: 'In a polish round Claude put game stats two to a row on phones and tightened their labels, so a card shows more before you scroll.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

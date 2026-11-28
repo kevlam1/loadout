@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 33 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 34 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">32</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">33</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -648,6 +648,7 @@
     <li><a href="#entry-31"><span class="n">31</span><span>Apex Legends, typed in, and names that look like favorites</span></a></li>
     <li><a href="#entry-32"><span class="n">32</span><span>Marvel Rivals, from the official hero list</span></a></li>
     <li><a href="#entry-33"><span class="n">33</span><span>Overwatch 2, with a rank for every role</span></a></li>
+    <li><a href="#entry-34"><span class="n">34</span><span>Stats two to a row on phones</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1224,6 +1225,23 @@
 <ul><li>All 6 test files pass. New data checks: Lúcio, Soldier: 76 and King's Row are spelled right, D.Va is a Tank, there are only the three roles, and only main-mode maps.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of the editor's rank pickers and of a card with Ana, Kiriko and Zenyatta, Damage Diamond 4, Support Master 2 and Lijiang Tower, at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>All three role ranks stay open in the editor even though it makes the form tall, because the role ranks are how Overwatch players describe themselves. The ranks have no icons yet; that's on the to-do for this game's second pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-34">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-34-body">
+    <span class="num">34</span>
+    <span><span class="title">Stats two to a row on phones</span><span class="sum">In a polish round Claude put game stats two to a row on phones and tightened their labels, so a card shows more before you scroll.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-34-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop's third polish round (to-do E6, written down in entry 31). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>On phones, a game's stats (rank, peak, records) used to stack one per row, so on Apex three stats took about 280 px before anything else showed. Below 600 px they now sit two to a row, with a little less padding and slightly smaller numbers. A game with a single stat still gets the full width.</li><li>Long typed ranks (&quot;Grandmaster II&quot;) wrap instead of spilling out of their box.</li><li>A stat's label is now its own block with a tighter line height. Before, a label that wrapped in a narrow box (&quot;Kill record (one / match)&quot;) had big gaps between its lines because it took the line height of the number below it.</li><li>Desktop is unchanged.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Screenshots at 1280 and 390 px, light and dark, of four cards built with the site's own code: League (two ranks with LP and peaks, plus a number), Apex (two typed ranks and two records), Overwatch (a single stat) and Clash Royale (two stats). On a phone, Apex's four stats now take about 165 px.</li><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass, including the overflow check at phone width.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>On desktop, four stats leave one alone on a second row (Apex). That's the existing 3-across layout, and it reads fine, so it stays.</li></ul>
   </div></div></div>
 </article>
       </section>

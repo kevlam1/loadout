@@ -885,6 +885,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 34. Stats two to a row on phones (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop's third polish round (to-do E6, written down in entry 31). Claude did it on its own while I was away.
+
+**What changed**
+- On phones, a game's stats (rank, peak, records) used to stack one per row, so on Apex three stats took about 280 px before anything else showed. Below 600 px they now sit two to a row, with a little less padding and slightly smaller numbers. A game with a single stat still gets the full width.
+- Long typed ranks ("Grandmaster II") wrap instead of spilling out of their box.
+- A stat's label is now its own block with a tighter line height. Before, a label that wrapped in a narrow box ("Kill record (one / match)") had big gaps between its lines because it took the line height of the number below it.
+- Desktop is unchanged.
+
+**What I checked**
+- Screenshots at 1280 and 390 px, light and dark, of four cards built with the site's own code: League (two ranks with LP and peaks, plus a number), Apex (two typed ranks and two records), Overwatch (a single stat) and Clash Royale (two stats). On a phone, Apex's four stats now take about 165 px.
+- All 6 test files pass. All 7 browser scenarios, the home page and `/logs/` pass, including the overflow check at phone width.
+
+**Decisions**
+- On desktop, four stats leave one alone on a second row (Apex). That's the existing 3-across layout, and it reads fine, so it stays.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
