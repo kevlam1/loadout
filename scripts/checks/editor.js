@@ -93,6 +93,24 @@
   expect(location.hash.startsWith('#card=') && !$('#profile').hidden, 'View my card opens the card')
   expect($('#profile .side h3').textContent === 'Kev', 'the opened card is mine')
   expect($$('#profile .mains .m').length === 3, 'with my three champions')
+
+  // A full card (12 games) says so instead of showing add buttons that would do nothing; the draft is put back after.
+  const saved = localStorage.getItem('loadout.draft.v1')
+  const { readyGames } = await import('/src/games/index.mjs')
+  const ready = readyGames()
+  if (ready.length > 12) {
+    localStorage.setItem('loadout.draft.v1', JSON.stringify({ name: 'Full', games: ready.slice(0, 12).map((g) => ({ id: g.id, ign: '', values: {} })) }))
+    location.hash = ''
+    await wait(300)
+    location.hash = '#edit/' + ready[12].id
+    await wait(1200)
+    expect($$('.ed-game').length === 12, `the full draft opened with 12 games (${$$('.ed-game').length})`)
+    expect(/up to 12 games/.test($('.add-game .full-note')?.textContent ?? ''), 'a full card says it holds 12 games')
+    expect($$('.add-game .add-btn').length === 0, 'and shows no add buttons')
+    localStorage.setItem('loadout.draft.v1', saved)
+    location.hash = ''
+    await wait(300)
+  }
   location.hash = '#edit'
   await wait(900)
   window.scrollTo(0, $('.ed-game').getBoundingClientRect().top + scrollY - 10)

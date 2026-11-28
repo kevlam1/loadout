@@ -228,6 +228,8 @@ a.btn{display:inline-block;text-decoration:none}
 .pk[aria-pressed=true]{border-color:var(--acc);background:var(--accs)}
 .pk:disabled{opacity:.35;cursor:not-allowed}
 .pk span{overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}
+/* Tiles scrolled out of the picker skip layout and paint until they come near (log entry 29). */
+.pk-grid .pk{content-visibility:auto;contain-intrinsic-size:auto 78px auto 67px}
 .pk-roles{margin-top:8px}
 .pk-grid.text{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .pk-grid.text .pk{flex-direction:row;justify-content:flex-start;text-align:left;font-size:13px;padding:8px 10px;min-height:40px}

@@ -11,7 +11,8 @@ import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
 import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
 
 const STORE_KEY = 'loadout.draft.v1'
-const FIRST_PART = 48 // picker icons drawn at once; the rest follow a frame later
+const FIRST_PART = 48 // picker icons drawn at once; the rest follow in idle time
+const later = (fn) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: 200 }) : setTimeout(fn, 50))
 const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
 
 // ---------- the draft in this browser ----------
@@ -166,6 +167,11 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   }
   function drawAddRow() {
     const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
+    // A full card says so instead of showing buttons that would do nothing (checkCard refuses a 13th game).
+    if (draft.games.length >= LIMITS.games && available.length) {
+      replace(addRow, h('p', { class: 'note full-note' }, `A card holds up to ${LIMITS.games} games. Remove one to add another.`))
+      return
+    }
     replace(addRow, available.length
       ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id), pointerenter: () => prefetch([g.id]), focus: () => prefetch([g.id]) } }, h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)))]
       : [h('p', { class: 'note' }, 'More games are on the way.')])
@@ -340,12 +346,13 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
         return h('button', { type: 'button', class: 'pk', 'aria-pressed': on ? 'true' : 'false', disabled: !on && isFull() ? true : null, title: it.name, on: { click: () => onPick(it.id) } },
           icon(it.icon, { mono, wide: /weapons|maps/.test(slot.source) }), h('span', null, it.name))
       }
-      // Big lists draw in two parts: what fits on screen now, the rest on the next frame, so a click or keystroke never
-      // waits for 100+ icons (log entry 21). drawn counts redraws so a stale second part is dropped.
+      // Big lists draw in two parts: what fits on screen now, the rest when the browser is idle (at most 200 ms later), so
+      // a click or keystroke never waits for 100+ icons (log entry 21). The second part used to come on the next frame,
+      // which still put it inside the click's own paint (log entry 29). drawn counts redraws so a stale part is dropped.
       const run = ++drawn
       if (!shown.length) return replace(grid, h('p', { class: 'note' }, `No match for “${q}”.`))
       replace(grid, shown.slice(0, FIRST_PART).map(tile))
-      if (shown.length > FIRST_PART) requestAnimationFrame(() => { if (run === drawn) grid.append(...shown.slice(FIRST_PART).map(tile)) })
+      if (shown.length > FIRST_PART) later(() => { if (run === drawn) grid.append(...shown.slice(FIRST_PART).map(tile)) })
     }
     search.addEventListener('input', () => { q = search.value; drawGrid() })
     search.addEventListener('keydown', (e) => {
@@ -419,5 +426,6 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     else await addGame(addOnOpen)
     const opened = container.querySelector(`.ed-game[data-game="${addOnOpen}"]`)
     if (opened) { opened.open = true; opened.scrollIntoView({ block: 'start' }) }
+    else addRow.scrollIntoView({ block: 'center' }) // the card was full: show why nothing was added
   }
 }
