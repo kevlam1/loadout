@@ -225,7 +225,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
         field('In-game name', ign, counted(ign, LIMITS.ign)),
         required.map((s) => slotEditor(s, game.values[s.id], set(s))),
         optional.length ? h('details', { class: 'more', open: filledOptional > 0 },
-          h('summary', null, 'More about you',h('span', { class: 'count-pill' }, filledOptional ? `${filledOptional} of ${optional.length}` : `${optional.length} more`)),
+          h('summary', null, 'More about you', h('span', { class: 'count-pill' }, filledOptional ? `${filledOptional} of ${optional.length}` : `${optional.length} more`)),
           optional.map((s) => slotEditor(s, game.values[s.id], set(s)))) : null,
         h('div', { class: 'ed-game-foot' }, remove)))
   }
@@ -294,11 +294,14 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     let v = value ? { ...value } : {}
     const divisions = slot.divisions ?? DEFAULT_DIVISIONS
     const commit = () => { set(v.tier ? { ...v } : undefined); draw() }
+    // Tiers without emblems (Overwatch, Halo, Wild Rift, 2XKO) use the plain buttons a choice uses, not small
+    // emblem tiles with only a name in them (entry 58).
+    const plain = !slot.tiers.some((t) => t.icon)
     function tierRow(current, onPick, label) {
-      return h('div', { class: 'tier-row', role: 'radiogroup', 'aria-label': label }, slot.tiers.map((t) => h('button', {
-        type: 'button', class: 'tier-btn', role: 'radio', 'aria-checked': current === t.id ? 'true' : 'false', title: t.name,
+      return h('div', { class: plain ? 'tog-row tiers-plain' : 'tier-row', role: 'radiogroup', 'aria-label': label }, slot.tiers.map((t) => h('button', {
+        type: 'button', class: plain ? 'tog' : 'tier-btn', role: 'radio', 'aria-checked': current === t.id ? 'true' : 'false', title: t.name,
         on: { click: () => onPick(current === t.id ? undefined : t.id) },
-      }, icon(t.icon, { cls: 'tier' }), h('span', null, t.name))))
+      }, plain ? null : icon(t.icon, { cls: 'tier' }), h('span', null, t.name))))
     }
     function divRow(tierId, current, onPick, label) {
       const tier = slot.tiers.find((t) => t.id === tierId)
