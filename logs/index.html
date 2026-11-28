@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 23 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 24 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">22</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">23</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -638,6 +638,7 @@
     <li><a href="#entry-21"><span class="n">21</span><span>Making the editor snappy</span></a></li>
     <li><a href="#entry-22"><span class="n">22</span><span>Clash Royale is ready, with Supercell's disclaimer</span></a></li>
     <li><a href="#entry-23"><span class="n">23</span><span>Brawl Stars is ready</span></a></li>
+    <li><a href="#entry-24"><span class="n">24</span><span>Chess is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1044,6 +1045,23 @@
 <ul><li>Brawlify's own API refused automated requests (403), and Claude didn't try to get around that. BrawlAPI, the source Brawlify's README names, answered normally, and its brawler ids match the picture file names. One unreleased collaboration brawler (Buzz Lightyear) is left out.</li><li>The ranked order wasn't written anywhere Claude could read. The repo has 22 numbered ranked icons, so Claude put them next to the 8 named ones and matched them by eye: Bronze I-III, Silver, Gold, Diamond, Mythic, Legendary, Masters (I-III each), then Pro on its own.</li><li>In headless Chrome, a card with Shelly, Spike and Mortis, 38,000 trophies, Legendary II and Gem Grab showed with 0 broken pictures.</li><li>All 6 test files and all 6 scenarios pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Favorite gadget, star power and skin wait for the second pass. The repo has the pictures, but they need a reliable source for their names.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-24">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-24-body">
+    <span class="num">24</span>
+    <span><span class="title">Chess is ready</span><span class="sum">Claude made Chess ready with favorite openings as White and Black, ratings, FIDE titles from FIDE's handbook and an MIT piece set, and made text-only pickers show full names.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-24-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B8). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Chess has 12 slots:<ul><li>favorite openings labelled As White, As Black and Surprise weapon;</li><li>Chess.com rapid, blitz and bullet, and Lichess rapid and blitz ratings;</li><li>favorite time control;</li><li>favorite piece, with piece pictures;</li><li>FIDE title;</li><li>style tags (attacker, positional, gambiteer, endgame grinder, tactician, speed demon, puzzle addict, theory nerd);</li><li>favorite player and a hot take.</li></ul></li><li>New data: 149 opening families from Lichess's opening database (CC0, public domain), grouped from its 3,865 named lines, so it's &quot;Sicilian Defense&quot; and not one of its 400 sub-lines. Piece pictures are Lichess's &quot;fantasy&quot; set by Maurizio Monge (MIT), copied as SVG files (35 KB for all six). The data script can copy small SVGs as they are now, instead of turning them into WebP.</li><li>A list with no pictures, like chess openings, shows in wider cells with the full name. At first the names were cut off (&quot;Alekhine Defe...&quot;).</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>The FIDE titles come from FIDE's own handbook (chapter B01, 2024 regulations): GM, IM, FM, CM and the four women's titles WGM, WIM, WFM, WCM.</li><li>Claude read the piece-set licenses in Lichess's own license file and picked one that's clearly MIT. Many of the others are &quot;non-commercial share-alike&quot; or AGPL. The six SVGs contain no scripts.</li><li>In headless Chrome, a chess card with the Italian Game (As White), 1,650 rapid, Blitz and the Knight showed correctly in both themes. After the fix, 0 of the 149 opening names are cut off in the picker.</li><li>All 6 test files and all 6 scenarios pass. The card scenario had used chess as its example of a game that isn't ready, which broke once chess was ready, so it uses an id that will never be a real game now. Claude's first fix for that put a comment in the middle of a line and broke the file, which the scenario caught right away.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Ratings are typed in, with no Chess.com or Lichess lookup, like every other game.</li></ul>
   </div></div></div>
 </article>
       </section>

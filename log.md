@@ -622,6 +622,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 24. Chess is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B8). Claude built it on its own while I was away.
+
+**What changed**
+- Chess has 12 slots:
+  - favorite openings labelled As White, As Black and Surprise weapon;
+  - Chess.com rapid, blitz and bullet, and Lichess rapid and blitz ratings;
+  - favorite time control;
+  - favorite piece, with piece pictures;
+  - FIDE title;
+  - style tags (attacker, positional, gambiteer, endgame grinder, tactician, speed demon, puzzle addict, theory nerd);
+  - favorite player and a hot take.
+- New data: 149 opening families from Lichess's opening database (CC0, public domain), grouped from its 3,865 named lines, so it's "Sicilian Defense" and not one of its 400 sub-lines. Piece pictures are Lichess's "fantasy" set by Maurizio Monge (MIT), copied as SVG files (35 KB for all six). The data script can copy small SVGs as they are now, instead of turning them into WebP.
+- A list with no pictures, like chess openings, shows in wider cells with the full name. At first the names were cut off ("Alekhine Defe...").
+
+**What I checked**
+- The FIDE titles come from FIDE's own handbook (chapter B01, 2024 regulations): GM, IM, FM, CM and the four women's titles WGM, WIM, WFM, WCM.
+- Claude read the piece-set licenses in Lichess's own license file and picked one that's clearly MIT. Many of the others are "non-commercial share-alike" or AGPL. The six SVGs contain no scripts.
+- In headless Chrome, a chess card with the Italian Game (As White), 1,650 rapid, Blitz and the Knight showed correctly in both themes. After the fix, 0 of the 149 opening names are cut off in the picker.
+- All 6 test files and all 6 scenarios pass. The card scenario had used chess as its example of a game that isn't ready, which broke once chess was ready, so it uses an id that will never be a real game now. Claude's first fix for that put a comment in the middle of a line and broke the file, which the scenario caught right away.
+
+**Decisions**
+- Ratings are typed in, with no Chess.com or Lichess lookup, like every other game.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
