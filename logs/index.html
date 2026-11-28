@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 22 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 23 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">21</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">22</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -637,6 +637,7 @@
     <li><a href="#entry-20"><span class="n">20</span><span>Smite 2 is blocked, Pokémon Unite is ready</span></a></li>
     <li><a href="#entry-21"><span class="n">21</span><span>Making the editor snappy</span></a></li>
     <li><a href="#entry-22"><span class="n">22</span><span>Clash Royale is ready, with Supercell's disclaimer</span></a></li>
+    <li><a href="#entry-23"><span class="n">23</span><span>Brawl Stars is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1026,6 +1027,23 @@
 <ul><li>The asset repo's LICENSE file is Supercell's fan content text, and its README asks people to copy the files rather than link to them, which the data script does. The disclaimer's first sentence is copied from that file.</li><li>The card data repo hasn't changed since 2023, so newer cards had to come from the image list. Claude's first run also kept an evolution of a &quot;hero&quot; version, so evolutions are filtered the same way as cards now.</li><li>Path of Legends league names weren't checked, so that slot is typed in and shows as a stat.</li><li>In headless Chrome, a card with Hog Rider (Win condition), Musketeer (Support), The Log (Spell), a full 8-card deck and 7,400 trophies showed with 0 broken pictures. The compact deck grid was checked on a phone in dark mode.</li><li>All 6 test files and all 6 scenarios pass. Claude's own test script picked the wrong search box twice (once the first picker filled up and folded away, the boxes shifted), so it finds pickers by their label now.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Tower troops and Path of Legends league names wait for Clash's second pass, once a source confirms them.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-23">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-23-body">
+    <span class="num">23</span>
+    <span><span class="title">Brawl Stars is ready</span><span class="sum">Claude made Brawl Stars ready with brawlers, classes, trophies, ranked leagues and modes, confirming the rank order by lining up the game's own numbered icons.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-23-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B7). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Brawl Stars has 10 slots:<ul><li>top 3 brawlers and favorite class (Damage Dealer, Tank, Assassin, Marksman, Controller, Support, Artillery);</li><li>trophies;</li><li>Ranked from Bronze to Pro with the league icons;</li><li>favorite mode with its icon;</li><li>the brawler I'm learning and the one I can't stand;</li><li>playstyle tags (bush camper, thrower main, trophy pusher, showdown only...);</li><li>club and a hot take.</li></ul></li><li>New data: 108 released brawlers and 61 modes from BrawlAPI, with pictures from Brawlify's CDN repository on GitHub (MIT, &quot;free to use for everyone&quot;), plus the 8 league icons. That's 177 icons, 644 KB. Supercell's disclaimer was already in the footer from Clash Royale.</li><li>With eight games ready, the home page's sentence names the first four and counts the rest (&quot;8 games are ready, including League of Legends, Valorant, TFT and Dota 2. 62 more...&quot;).</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Brawlify's own API refused automated requests (403), and Claude didn't try to get around that. BrawlAPI, the source Brawlify's README names, answered normally, and its brawler ids match the picture file names. One unreleased collaboration brawler (Buzz Lightyear) is left out.</li><li>The ranked order wasn't written anywhere Claude could read. The repo has 22 numbered ranked icons, so Claude put them next to the 8 named ones and matched them by eye: Bronze I-III, Silver, Gold, Diamond, Mythic, Legendary, Masters (I-III each), then Pro on its own.</li><li>In headless Chrome, a card with Shelly, Spike and Mortis, 38,000 trophies, Legendary II and Gem Grab showed with 0 broken pictures.</li><li>All 6 test files and all 6 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Favorite gadget, star power and skin wait for the second pass. The repo has the pictures, but they need a reliable source for their names.</li></ul>
   </div></div></div>
 </article>
       </section>

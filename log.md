@@ -594,6 +594,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 23. Brawl Stars is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B7). Claude built it on its own while I was away.
+
+**What changed**
+- Brawl Stars has 10 slots:
+  - top 3 brawlers and favorite class (Damage Dealer, Tank, Assassin, Marksman, Controller, Support, Artillery);
+  - trophies;
+  - Ranked from Bronze to Pro with the league icons;
+  - favorite mode with its icon;
+  - the brawler I'm learning and the one I can't stand;
+  - playstyle tags (bush camper, thrower main, trophy pusher, showdown only...);
+  - club and a hot take.
+- New data: 108 released brawlers and 61 modes from BrawlAPI, with pictures from Brawlify's CDN repository on GitHub (MIT, "free to use for everyone"), plus the 8 league icons. That's 177 icons, 644 KB. Supercell's disclaimer was already in the footer from Clash Royale.
+- With eight games ready, the home page's sentence names the first four and counts the rest ("8 games are ready, including League of Legends, Valorant, TFT and Dota 2. 62 more...").
+
+**What I checked**
+- Brawlify's own API refused automated requests (403), and Claude didn't try to get around that. BrawlAPI, the source Brawlify's README names, answered normally, and its brawler ids match the picture file names. One unreleased collaboration brawler (Buzz Lightyear) is left out.
+- The ranked order wasn't written anywhere Claude could read. The repo has 22 numbered ranked icons, so Claude put them next to the 8 named ones and matched them by eye: Bronze I-III, Silver, Gold, Diamond, Mythic, Legendary, Masters (I-III each), then Pro on its own.
+- In headless Chrome, a card with Shelly, Spike and Mortis, 38,000 trophies, Legendary II and Gem Grab showed with 0 broken pictures.
+- All 6 test files and all 6 scenarios pass.
+
+**Decisions**
+- Favorite gadget, star power and skin wait for the second pass. The repo has the pictures, but they need a reliable source for their names.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
