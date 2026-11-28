@@ -65,7 +65,7 @@ MOBA and strategy
 - [x] B13 (log entry 30; 11 slots. Left for its second pass: forms like Alolan Ninetales, Urshifu's styles and Calyrex's riders (PokéAPI's pokemon_forms.csv), held items and Tera types per team member, a checked list of in-game ranks). Pokémon (VGC and Showdown): favorite team of 6 (PokéAPI sprites), format, Showdown ladder rating, favorite Pokémon of all time, regionals/worlds results.
 
 Shooters and hero
-- [ ] B14. Apex Legends: top 3 legends with class icons, rank + peak, favorite weapon, badge flex, kill record, favorite map.
+- [x] B14 (log entry 31; 12 slots, all typed in: EA reserves its content against scraping, see Needs Kevin). Apex Legends: top 3 legends with class icons, rank + peak, favorite weapon, badge flex, kill record, favorite map.
 - [ ] B15. Marvel Rivals: top 3 heroes, role (Vanguard/Duelist/Strategist), rank, favorite team-up. Check a community API for portraits.
 - [ ] B16. Overwatch 2: top 3 heroes per role, role queue ranks (Tank/Damage/Support), favorite skin, endorsement level. `TeKrop/overfast-api` (portraits, roles).
 - [ ] B17. Deadlock: top 3 heroes, favorite item, rank (note the date: the game is still changing).
@@ -163,11 +163,13 @@ Racing and sports
 - [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
+- [ ] E6. Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.
 
 ## Part F: keep this list full
 - [ ] F1. **Whenever fewer than 20 items are open, spend one round brainstorming at least 15 new ideas** (new slots, new games beyond the catalog, card features, UI ideas, fun extras) and add them to the right part. Never finish a night with an empty list.
 
 ## Needs Kevin (do not start alone)
+- EA games (Apex Legends B14, and later Battlefield, EA Sports FC, Madden, The Sims...): EA's robots.txt reserves all its content, "on any other platforms" too, against web scraping and data mining without written permission. So their legends, weapons, maps and art are typed in, not copied. Options: keep them typed in, or Kevin decides a short hand-checked list of names (no art) is fine.
 - Marvel Snap card and location lists (B12): Marvel Snap Zone's robots.txt disallows its card endpoint (`/getinfo/`) for all robots and blocks AI crawlers, so it is out. snap.fan's terms say "Automated scraping is discouraged; contact us if you'd like bulk access to card data." Options: Kevin emails snap.fan for bulk access, or OK to keep Marvel Snap typed-in only.
 - Smite 2 (B4): a source for the god list. The official page builds it with scripts and its data API is internal. Options: a wiki that allows reading, or OK to type the gods from the in-game list.
 - Accounts, username search, Supabase, Next.js, any npm package, anything paid, a custom domain.

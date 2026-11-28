@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 30 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 31 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">29</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">30</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -645,6 +645,7 @@
     <li><a href="#entry-28"><span class="n">28</span><span>A card with every game, and a bug my checker missed</span></a></li>
     <li><a href="#entry-29"><span class="n">29</span><span>Marvel Snap, typed in, and a source we had no right to use</span></a></li>
     <li><a href="#entry-30"><span class="n">30</span><span>Pokémon: a team of 6 from all 1,025</span></a></li>
+    <li><a href="#entry-31"><span class="n">31</span><span>Apex Legends, typed in, and names that look like favorites</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1170,6 +1171,23 @@
 <ul><li>All 6 test files pass. The data test checks names that are easy to get wrong (Nidoran♀, Flabébé, Type: Null, Mr. Mime) and that the numbers run 1 to 1,025 with no gaps.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a team of six (Bulbasaur to Pecharunt) with two types and a team style, in the editor and on the card, at 1280 and 390 px in light and dark: no names cut off, and the type symbols show.</li><li>During the review, only one of the two types I clicked got saved. That was Claude's test script clicking a button that had already been redrawn; with fresh clicks both save, so it isn't a bug a person can hit.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Species only for now. Forms like Alolan Ninetales or Urshifu's two styles matter in VGC, so they're the first thing on this game's second pass, along with held items and Tera types.</li><li>The in-game rank is typed in, because Claude didn't check the ranked tier names against a source.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-31">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-31-body">
+    <span class="num">31</span>
+    <span><span class="title">Apex Legends, typed in, and names that look like favorites</span><span class="sum">Claude made Apex Legends ready with everything typed in, because EA reserves its content against scraping, and moved typed names like a main legend from quotes into Favorites in every game.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-31-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B14). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Apex Legends is the 15th ready game, with 12 slots:<ul><li>role in the squad as the headline (Fragger, In-game leader, Support, Scout, Anchor, Flex);</li><li>main legend, rank, and, folded away, &quot;also plays&quot;, peak rank, kill and damage records, the badge I flex, favorite weapon, modes, favorite map and a hot take.</li></ul></li><li>Everything about the game itself is typed in. Before downloading anything, Claude read EA's robots.txt. It reserves all of EA's content (characters, art, images and data), &quot;on any other platforms&quot; too, against &quot;web scraping ... or any form of text or data mining&quot; without EA's written permission. Respawn is EA's studio, so Claude copied no legend list or art from EA or from wikis that host EA's pictures. That rule is now in CLAUDE.md for every EA game, and my &quot;Needs Kevin&quot; list asks whether a short hand-checked list of names would be fine.</li><li>Claude read Wikipedia's article once (its robots.txt allows article pages) to check the modes it lists. That's why &quot;What I play&quot; has only Battle Royale, Ranked, Mixtape and Team Deathmatch. The article doesn't list legend classes or rank tiers, so neither became a list.</li><li>A display fix for every game, found in the design review: a typed name like &quot;Main legend: Bloodhound&quot; showed as a big serif quote, the style meant for hot takes. Text slots can now say <code>display: 'fav'</code>, which shows them in the Favorites column like a picked favorite. Claude marked 21 such slots across 10 games (TFT comps, clubs and clans, favorite maps, units, cards, decks, the Pokémon tournament result, Apex's legend, weapon and map). Hot takes and Valorant's crosshair code stay quotes. The slot checker now refuses any other <code>display</code>, or a <code>display</code> on a slot that isn't text.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass, including 4 new slot checks: <code>fav</code> and <code>stat</code> are accepted, a made-up display and a display on a number are refused.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a filled-in Apex card at 1280 and 390 px, light and dark: stats on top, the main legend under Favorites, and only the hot take as a quote.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>On phones, a game's stats stack one per row and take a lot of height. That's true for every game, so it waits for a polish round.</li></ul>
   </div></div></div>
 </article>
       </section>
