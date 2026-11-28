@@ -38,6 +38,7 @@ export const SUMMARIES = {
   33: 'Claude made Overwatch 2 ready with 54 heroes, a rank picker for each role from Bronze to Champion, and main-mode maps, all from the open OverFast API.',
   34: 'In a polish round Claude put game stats two to a row on phones and tightened their labels, so a card shows more before you scroll.',
   35: 'Claude made Deadlock ready with everything typed in, because every hero list source said no to it, and made a card with only favorites use two columns.',
+  36: 'Claude made Rainbow Six Siege ready with top attackers and defenders from an MIT icon set, after finding Ubisoft\'s terms forbid scraping its own site.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

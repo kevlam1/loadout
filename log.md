@@ -929,6 +929,28 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 36. Rainbow Six Siege, attackers and defenders (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B18). Claude did it on its own while I was away.
+
+**What changed**
+- Rainbow Six Siege is the 19th ready game, with 9 slots: top 3 attackers as the headline, top 3 defenders, my role (Entry fragger, Support, Anchor, Roamer, In-game leader, Flex), rank, and, folded away, peak rank, favorite map, favorite gun, style and a hot take.
+- Sources, checked first this time: Ubisoft's robots.txt has no rules against this, but its Terms of Use forbid "Data scraping or mining our Services". So nothing comes from Ubisoft's site. The operators come from marcopixel/r6operators, an MIT community set whose icons were remade by hand. It has 76 operators (38 per side) up to Denari, its last update on 2025-09-14, so any newer operators are missing. Its five generic "recruit" entries are left out.
+- The operators are split into an attackers file and a defenders file, so the "Top attackers" picker only offers attackers.
+- The icons are SVGs of 40 to 70 KB each, too big for the 16 KB icon limit, so the script turns them into 96 px pictures. That took three tries: drawing an SVG onto a canvas on Chrome's blank page counts as "cross-origin" and gets blocked. In the end the script shows each SVG on a transparent page and takes a screenshot of it. Scripts inside an SVG loaded as a picture never run, so an odd file can't do anything there.
+- New rule in CLAUDE.md: Ubisoft sites are off limits for copying; independent community sets are fine.
+
+**What I checked**
+- All 6 test files pass. New data checks: Nøkk and Jäger are spelled right, Ash is an attacker, no operator is on both sides, and no recruits.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots of a card with Ash, Thermite and Nøkk, then Jäger, Mira and Valkyrie, at 1280 and 390 px, in light and dark: the icons read clearly on both themes.
+
+**Decisions**
+- The rank tiers and the map list weren't checked against a source, so both are typed in for now.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

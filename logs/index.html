@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 35 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 36 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">34</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">35</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -650,6 +650,7 @@
     <li><a href="#entry-33"><span class="n">33</span><span>Overwatch 2, with a rank for every role</span></a></li>
     <li><a href="#entry-34"><span class="n">34</span><span>Stats two to a row on phones</span></a></li>
     <li><a href="#entry-35"><span class="n">35</span><span>Deadlock, typed in, and favorites that share the width</span></a></li>
+    <li><a href="#entry-36"><span class="n">36</span><span>Rainbow Six Siege, attackers and defenders</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1260,6 +1261,23 @@
 <ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a filled Deadlock card at 1280 and 390 px, light and dark: two columns of favorites on desktop (334 px each), one on phones. The 12-game card scenario still looks the same.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The order this round went wrong: Claude fetched the API's hero list, then read the robots.txt of that host. It had read robots.txt on the project's main site, but not on the separate data host. Lesson for the rule: read robots.txt on the exact host that serves the data, before the first request to it.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-36">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-36-body">
+    <span class="num">36</span>
+    <span><span class="title">Rainbow Six Siege, attackers and defenders</span><span class="sum">Claude made Rainbow Six Siege ready with top attackers and defenders from an MIT icon set, after finding Ubisoft's terms forbid scraping its own site.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-36-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B18). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Rainbow Six Siege is the 19th ready game, with 9 slots: top 3 attackers as the headline, top 3 defenders, my role (Entry fragger, Support, Anchor, Roamer, In-game leader, Flex), rank, and, folded away, peak rank, favorite map, favorite gun, style and a hot take.</li><li>Sources, checked first this time: Ubisoft's robots.txt has no rules against this, but its Terms of Use forbid &quot;Data scraping or mining our Services&quot;. So nothing comes from Ubisoft's site. The operators come from marcopixel/r6operators, an MIT community set whose icons were remade by hand. It has 76 operators (38 per side) up to Denari, its last update on 2025-09-14, so any newer operators are missing. Its five generic &quot;recruit&quot; entries are left out.</li><li>The operators are split into an attackers file and a defenders file, so the &quot;Top attackers&quot; picker only offers attackers.</li><li>The icons are SVGs of 40 to 70 KB each, too big for the 16 KB icon limit, so the script turns them into 96 px pictures. That took three tries: drawing an SVG onto a canvas on Chrome's blank page counts as &quot;cross-origin&quot; and gets blocked. In the end the script shows each SVG on a transparent page and takes a screenshot of it. Scripts inside an SVG loaded as a picture never run, so an odd file can't do anything there.</li><li>New rule in CLAUDE.md: Ubisoft sites are off limits for copying; independent community sets are fine.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: Nøkk and Jäger are spelled right, Ash is an attacker, no operator is on both sides, and no recruits.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a card with Ash, Thermite and Nøkk, then Jäger, Mira and Valkyrie, at 1280 and 390 px, in light and dark: the icons read clearly on both themes.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The rank tiers and the map list weren't checked against a source, so both are typed in for now.</li></ul>
   </div></div></div>
 </article>
       </section>
