@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 6 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 7 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,13 +614,14 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">5</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">6</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
     <li><a href="#entry-4"><span class="n">4</span><span>Filling the to-do list for overnight work</span></a></li>
     <li><a href="#entry-5"><span class="n">5</span><span>Thinking bigger: more ways to express yourself, and free icons</span></a></li>
     <li><a href="#entry-6"><span class="n">6</span><span>The game catalog moves into its own file</span></a></li>
+    <li><a href="#entry-7"><span class="n">7</span><span>Champion and agent lists with their icons</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -738,6 +739,23 @@
 <ul><li>Claude compared the new catalog with the old array entry by entry: all 70 games, same order, same fields, 0 differences.</li><li>The screenshots before and after are byte-for-byte identical at 1280 and 390 px, light and dark. In the browser, searching &quot;tek&quot; finds Tekken 8 and Tekken 7, the Smash Bros chip shows 5 games, and looking up Bob opens his profile with 4 games. No page errors.</li><li>Claude's first run of the checker failed with 404s because the folder path has a space (<code>TCSS 490</code>) that came through as <code>%20</code>; fixed with Node's <code>fileURLToPath</code>. Its first try at swapping the array also missed because <code>index.html</code> has Windows line endings, but it stopped before changing anything.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>A pure move with no visual change, so later rounds start from a known-good page. The page now has to be served (modules don't load from <code>file://</code>), which Vercel does anyway.</li><li>Design notes from the review, left for their own rounds: Bob's profile still says &quot;Live · Riot API&quot; even though there are no live stats any more (fixed when Bob becomes a sample card in A5), and &quot;SSBU&quot; is too wide for its badge (to-do E4).</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-7">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-7-body">
+    <span class="num">7</span>
+    <span><span class="title">Champion and agent lists with their icons</span><span class="sum">Claude copied all 173 League champions and 30 Valorant agents into the repo with icons shrunk to about 3 KB each, after checking the champion list against Riot's own.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-7-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A2). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Added <code>scripts/fetch-data.mjs</code>, which copies game data into <code>data/</code> and icons into <code>assets/icons/</code>. It wrote <code>data/lol/champions.json</code> (173 champions with their title and roles) and <code>data/valorant/agents.json</code> (30 agents with their role), plus an icon for each.</li><li>Icons are shrunk to 96 px WebP by headless Chrome (<code>scripts/lib/icons.mjs</code>), with no image packages. League's 128 px PNGs went from about 25 KB to about 3 KB each (544 KB for all 173), and Valorant's 1024 px icons from 568 KB to about 4 KB each (121 KB for all 30).</li><li>Moved the code that starts Chrome into <code>scripts/lib/chrome.mjs</code>, shared by the icon shrinker and the page checker.</li><li>Added <code>scripts/test-data.mjs</code> (834 checks) and started <code>assets/credits.md</code> with every source and Riot's disclaimer.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>CommunityDragon's list has 262 entries. Claude printed them: ids 1 to 999 are 173 real champions, id -1 is a &quot;None&quot; placeholder, and ids 60001 and up are copies of champions for a game mode. Riot's own Data Dragon list (version 16.23.1) has exactly the same 173 ids, with nothing missing on either side.</li><li>Tricky names came out right: Wukong (<code>wukong</code>), Nunu &amp; Willump (<code>nunu-willump</code>), Kai'Sa (<code>kaisa</code>), KAY/O (<code>kayo</code>). Valorant's roles are 9 Duelists and 7 each of Controller, Initiator and Sentinel.</li><li>Claude put 90 of the shrunk icons on a page in headless Chrome: 0 broken, all 96 px, and sharp in the screenshot. The home page and <code>/logs/</code> still load with no errors.</li><li>The data test really fails: a copy expecting 172 champions failed with the right message.</li><li>Claude's mistakes: its first icon-size check wrote to <code>/tmp</code>, which is a different folder for the shell and for Node on Windows, so it crashed; it measured in memory instead. The small Valorant icon address it guessed was a 404, so the script takes the real address from the API's own field.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Icons are copied into the repo instead of linked, as planned: small, fast, and they'll work in &quot;save as image&quot;.</li><li>Item ids come from the display name, so links stay short and readable.</li><li>The test pins the exact counts. When a game adds a character, the test fails until the new count is written in, so a half-downloaded list can't slip through.</li><li>Design note for the editor: Valorant icons are cut-out busts and League's are square portraits, so each icon will sit on a soft tinted tile to look consistent.</li></ul>
   </div></div></div>
 </article>
       </section>

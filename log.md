@@ -146,6 +146,32 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 7. Champion and agent lists with their icons (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A2). Claude built it on its own while I was away.
+
+**What changed**
+- Added `scripts/fetch-data.mjs`, which copies game data into `data/` and icons into `assets/icons/`. It wrote `data/lol/champions.json` (173 champions with their title and roles) and `data/valorant/agents.json` (30 agents with their role), plus an icon for each.
+- Icons are shrunk to 96 px WebP by headless Chrome (`scripts/lib/icons.mjs`), with no image packages. League's 128 px PNGs went from about 25 KB to about 3 KB each (544 KB for all 173), and Valorant's 1024 px icons from 568 KB to about 4 KB each (121 KB for all 30).
+- Moved the code that starts Chrome into `scripts/lib/chrome.mjs`, shared by the icon shrinker and the page checker.
+- Added `scripts/test-data.mjs` (834 checks) and started `assets/credits.md` with every source and Riot's disclaimer.
+
+**What I checked**
+- CommunityDragon's list has 262 entries. Claude printed them: ids 1 to 999 are 173 real champions, id -1 is a "None" placeholder, and ids 60001 and up are copies of champions for a game mode. Riot's own Data Dragon list (version 16.23.1) has exactly the same 173 ids, with nothing missing on either side.
+- Tricky names came out right: Wukong (`wukong`), Nunu & Willump (`nunu-willump`), Kai'Sa (`kaisa`), KAY/O (`kayo`). Valorant's roles are 9 Duelists and 7 each of Controller, Initiator and Sentinel.
+- Claude put 90 of the shrunk icons on a page in headless Chrome: 0 broken, all 96 px, and sharp in the screenshot. The home page and `/logs/` still load with no errors.
+- The data test really fails: a copy expecting 172 champions failed with the right message.
+- Claude's mistakes: its first icon-size check wrote to `/tmp`, which is a different folder for the shell and for Node on Windows, so it crashed; it measured in memory instead. The small Valorant icon address it guessed was a 404, so the script takes the real address from the API's own field.
+
+**Decisions**
+- Icons are copied into the repo instead of linked, as planned: small, fast, and they'll work in "save as image".
+- Item ids come from the display name, so links stay short and readable.
+- The test pins the exact counts. When a game adds a character, the test fails until the new count is written in, so a half-downloaded list can't slip through.
+- Design note for the editor: Valorant icons are cut-out busts and League's are square portraits, so each icon will sit on a soft tinted tile to look consistent.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
