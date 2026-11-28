@@ -199,7 +199,19 @@ a.btn{display:inline-block;text-decoration:none}
 .ed-status:empty{display:none}
 .ed-preview .pg{grid-template-columns:1fr}
 .ed-preview .side{position:static}
-.ed-actions{display:flex;gap:8px}
+/* ---------- sharing (src/ui/share.mjs) ---------- */
+.share-btns{display:flex;gap:8px;flex-wrap:wrap}
+.share-btns .btn{flex:1 1 auto}
+.share-status{font-size:13px;color:var(--acc);font-weight:600;margin:8px 0 0}
+.share-status:empty{display:none}
+.share-info{font-size:12px;color:var(--mute);margin:8px 0 0}
+.share-info:empty{display:none}
+.share-info.long{color:var(--warm)}
+.share-manual{margin-top:10px}
+.share-manual label{display:block;font-size:13px;margin-bottom:6px}
+.share-manual input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--acc);background:var(--bg);color:var(--ink);font:inherit;font-size:13px}
+.ed-preview .share{margin-bottom:12px}
+.bad-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px !important}
 /* A picked row wraps instead of squeezing the name: name on its own line, role menu and buttons below. */
 .picked-list li{flex-wrap:wrap}
 .picked-list b{flex:1 1 120px}
@@ -247,7 +259,7 @@ body.editing #make-nav{visibility:hidden}
 
 <script type="module">
 // The game list lives in src/catalog.mjs. The drawing code below still uses the prototype array shape
-// [name, short, color, live, category label], so it is rebuilt here.
+// [name, short, color, ready, category label], so it is rebuilt here. (Was "live stats"; there are no live stats.)
 import { GAMES as CATALOG, categoryLabel } from "./src/catalog.mjs";
 import { decodeCard, encodeCard, checkCard, cardFromHash, peekGameIds } from "./src/card.mjs";
 import { envFor } from "./src/ui/data.mjs";
@@ -256,14 +268,14 @@ import { h, replace } from "./src/ui/dom.mjs";
 import { SAMPLES } from "./src/samples.mjs";
 import { renderEditor } from "./src/ui/editor.mjs";
 var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
-var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.prototypeLive?1:0,categoryLabel(g.category)]});
+var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.status==="ready"?1:0,categoryLabel(g.category)]});
 var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function gm(n){return GAMES.filter(function(g){return g[0]===n})[0]||[n,n.slice(0,2),"#777",0]}
 function drawGrid(){
 $("chips").innerHTML=CATS.map(function(c){return '<button class="chip'+(c===cat?" on":"")+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("");
-$("games").innerHTML=GAMES.filter(function(g){return (cat==="All"||g[4]===cat)&&g[0].toLowerCase().indexOf(gq)>-1}).map(function(g){return '<div class="g"><div class="dot" style="background:'+g[2]+'">'+g[1]+'</div><b>'+g[0]+'</b><br><small class="'+(g[3]?"live":"")+'">'+(g[3]?"Live stats":"Manual")+'</small></div>'}).join("")||'<p class="lead">No games match that search.</p>';
+$("games").innerHTML=GAMES.filter(function(g){return (cat==="All"||g[4]===cat)&&g[0].toLowerCase().indexOf(gq)>-1}).map(function(g){return '<div class="g"><div class="dot" style="background:'+g[2]+'">'+g[1]+'</div><b>'+g[0]+'</b><br><small class="'+(g[3]?"live":"")+'">'+(g[3]?"Ready":"Coming soon")+'</small></div>'}).join("")||'<p class="lead">No games match that search.</p>';
 Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.getAttribute("data-c");drawGrid()}});
 }
 // A module's variables aren't global, so the search box is wired here instead of with an inline oninput.
@@ -292,7 +304,7 @@ async function showCardFromHash(scroll){
   var result=env?decodeCard(text,env):{ok:false};
   $("profile").hidden=false;
   if(!result.ok){
-    replace($("profile"),h("div",{class:"panel bad-link",role:"alert"},h("h3",null,"This card link doesn't work"),h("p",null,"It may have been cut off when it was copied. Ask for the link again, or look someone up below.")));
+    replace($("profile"),h("div",{class:"panel bad-link",role:"alert"},h("h3",null,"This card link doesn't work"),h("p",null,"Part of it may have been cut off when it was copied or pasted. Ask for the link again, or make a card of your own."),h("p",{class:"bad-actions"},h("a",{class:"btn",href:"#edit"},"Make your own card"),h("a",{class:"btn ghost",href:"#"},"Back to home"))));
   }else{
     current={text:text,card:result.card,env:env,warnings:result.warnings,active:current.text===text?current.active:null};
     drawCard();
@@ -300,12 +312,7 @@ async function showCardFromHash(scroll){
   if(scroll)$("profile").scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"});
 }
 function drawCard(){
-  renderCard($("profile"),current.card,current.env,{active:current.active,warnings:current.warnings,onCopy:copyCardLink,onSelect:function(id){current.active=id;drawCard();var t=document.querySelector("#profile .tile.on");if(t)t.focus()}});
-}
-function copyCardLink(){
-  var btn=$("cp"),done=function(msg){btn.textContent=msg;setTimeout(function(){if(btn.isConnected)btn.textContent="Copy card link"},1800)};
-  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(function(){done("Link copied")},function(){done("Copy it from the address bar")});
-  else done("Copy it from the address bar");
+  renderCard($("profile"),current.card,current.env,{active:current.active,warnings:current.warnings,link:location.origin+location.pathname+"#card="+current.text,onSelect:function(id){current.active=id;drawCard();var t=document.querySelector("#profile .tile.on");if(t)t.focus()}});
 }
 window.addEventListener("hashchange",function(){showCardFromHash(true)});
 showCardFromHash(true);
