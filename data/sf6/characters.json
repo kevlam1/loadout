@@ -1,0 +1,181 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Street_Fighter_6#Characters",
+ "note": "role is the roster group (Base roster, Season 1...); guest = from another series",
+ "checked": "2026-11-28",
+ "count": 34,
+ "items": [
+  {
+   "id": "blanka",
+   "name": "Blanka",
+   "role": "Base roster"
+  },
+  {
+   "id": "cammy",
+   "name": "Cammy",
+   "role": "Base roster"
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun-Li",
+   "role": "Base roster"
+  },
+  {
+   "id": "dee-jay",
+   "name": "Dee Jay",
+   "role": "Base roster"
+  },
+  {
+   "id": "dhalsim",
+   "name": "Dhalsim",
+   "role": "Base roster"
+  },
+  {
+   "id": "e-honda",
+   "name": "E. Honda",
+   "role": "Base roster"
+  },
+  {
+   "id": "guile",
+   "name": "Guile",
+   "role": "Base roster"
+  },
+  {
+   "id": "jamie",
+   "name": "Jamie",
+   "role": "Base roster"
+  },
+  {
+   "id": "jp",
+   "name": "JP",
+   "role": "Base roster"
+  },
+  {
+   "id": "juri",
+   "name": "Juri",
+   "role": "Base roster"
+  },
+  {
+   "id": "ken",
+   "name": "Ken",
+   "role": "Base roster"
+  },
+  {
+   "id": "kimberly",
+   "name": "Kimberly",
+   "role": "Base roster"
+  },
+  {
+   "id": "lily",
+   "name": "Lily",
+   "role": "Base roster"
+  },
+  {
+   "id": "luke",
+   "name": "Luke",
+   "role": "Base roster"
+  },
+  {
+   "id": "manon",
+   "name": "Manon",
+   "role": "Base roster"
+  },
+  {
+   "id": "marisa",
+   "name": "Marisa",
+   "role": "Base roster"
+  },
+  {
+   "id": "ryu",
+   "name": "Ryu",
+   "role": "Base roster"
+  },
+  {
+   "id": "zangief",
+   "name": "Zangief",
+   "role": "Base roster"
+  },
+  {
+   "id": "rashid",
+   "name": "Rashid",
+   "role": "Season 1"
+  },
+  {
+   "id": "aki",
+   "name": "A.K.I.",
+   "role": "Season 1"
+  },
+  {
+   "id": "ed",
+   "name": "Ed",
+   "role": "Season 1"
+  },
+  {
+   "id": "akuma",
+   "name": "Akuma",
+   "role": "Season 1"
+  },
+  {
+   "id": "m-bison",
+   "name": "M. Bison",
+   "role": "Season 2"
+  },
+  {
+   "id": "terry",
+   "name": "Terry",
+   "role": "Season 2",
+   "guest": true
+  },
+  {
+   "id": "mai",
+   "name": "Mai",
+   "role": "Season 2",
+   "guest": true
+  },
+  {
+   "id": "elena",
+   "name": "Elena",
+   "role": "Season 2"
+  },
+  {
+   "id": "sagat",
+   "name": "Sagat",
+   "role": "Season 3"
+  },
+  {
+   "id": "c-viper",
+   "name": "C. Viper",
+   "role": "Season 3"
+  },
+  {
+   "id": "alex",
+   "name": "Alex",
+   "role": "Season 3"
+  },
+  {
+   "id": "ingrid",
+   "name": "Ingrid",
+   "role": "Season 3"
+  },
+  {
+   "id": "yasmine",
+   "name": "Yasmine",
+   "role": "Season 4"
+  },
+  {
+   "id": "arjun",
+   "name": "Arjun",
+   "role": "Season 4"
+  },
+  {
+   "id": "tifa",
+   "name": "Tifa",
+   "role": "Season 4",
+   "guest": true
+  },
+  {
+   "id": "bosch",
+   "name": "Bosch",
+   "role": "Season 4"
+  }
+ ]
+}

@@ -700,7 +700,42 @@ async function fortnite() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite }
+// ---------- Rosters from a Wikipedia article (fighting games) ----------
+// Wikipedia's robots.txt allows /wiki/ article pages (not /w/ or /api/), and a roster is a list of facts. wikiRoster
+// reads the bulleted lists inside one section (from its heading id to the next <h2>) and returns each item with the
+// sub-heading it sits under ("Base roster", "Season 1"...), whether it is bold (new to the series) or italic (a guest).
+// It stops if the section is missing or has too few names, so a changed page can't quietly empty a game.
+async function wikiRoster(title, sectionId, min) {
+  const url = `https://en.wikipedia.org/wiki/${title}`
+  const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+  if (!res.ok) throw new Error(`${res.status} for ${url}`)
+  const html = await res.text()
+  const start = html.indexOf(`id="${sectionId}"`)
+  if (start < 0) throw new Error(`no section "${sectionId}" on ${url}`)
+  const section = html.slice(start, html.indexOf('<h2', start + 10)).replace(/<style.*?<\/style>/gs, '').replace(/<sup.*?<\/sup>/gs, '')
+  const text = (s) => s.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#39;/g, '\'').replace(/&nbsp;/g, ' ').trim()
+  const items = []
+  let group = ''
+  for (const m of section.matchAll(/<(p|dt|h3|h4)[^>]*>(.*?)<\/\1>|<li>(.*?)<\/li>/gs)) {
+    if (m[2] !== undefined) { const t = text(m[2]); if (t && t.length < 40) group = t.replace(/\[edit\]$/, ''); continue }
+    const name = text(m[3])
+    if (!name || name.length > 40 || /[<>]/.test(name)) continue
+    items.push({ name, group, bold: /^\s*<b>/.test(m[3]), italic: /^\s*<i>/.test(m[3]) })
+  }
+  if (items.length < min) throw new Error(`only ${items.length} names in "${sectionId}" on ${url}`)
+  return { url: `${url}#${sectionId}`, items }
+}
+
+// Street Fighter 6: the roster from Wikipedia's article (checked 2026-11-28, log entry 45): the base roster of 18 and
+// the season passes, 34 names (Season 4 included as the article lists it). Capcom's streetfighter.com answers automated
+// requests with 403, even for robots.txt, so nothing comes from it. No pictures.
+async function sf6() {
+  const { url, items } = await wikiRoster('Street_Fighter_6', 'Characters', 30)
+  const characters = items.map((c) => ({ id: shortId(c.name), name: c.name, role: c.group, ...(c.italic ? { guest: true } : {}) }))
+  return { files: { 'data/sf6/characters.json': dataFile(url, characters, 'role is the roster group (Base roster, Season 1...); guest = from another series') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

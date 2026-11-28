@@ -37,6 +37,7 @@ const EXPECTED = {
   'data/cs2/agents.json': 63, // 2026-11-28
   'data/cs2/skins.json': 2126, // 2026-11-28, phases apart, exact repeats once
   'data/fortnite/outfits.json': 2898, // 2026-11-28, no NPCs or placeholders, each name once
+  'data/sf6/characters.json': 34, // 2026-11-28, base roster and Seasons 1-4 from Wikipedia
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -135,6 +136,11 @@ const csSkins = read('data/cs2/skins.json')
 check(() => assert.ok(csSkins.some((s) => s.name === '★ Karambit | Doppler (Ruby)') && csSkins.some((s) => s.name === '★ Karambit | Doppler (Phase 2)')))
 check(() => assert.equal(csSkins.filter((s) => s.name.startsWith('Desert Eagle | Sunset Storm')).length, 2))
 check(() => assert.ok([...csSkins, ...read('data/cs2/agents.json'), ...read('data/cs2/weapons.json')].every((x) => x.id.length <= 40), 'ids fit the card limit'))
+// Street Fighter 6: punctuation in names, the base roster of 18, the guests flagged.
+const sf = read('data/sf6/characters.json')
+check(() => assert.ok(['A.K.I.', 'M. Bison', 'E. Honda', 'Chun-Li', 'C. Viper'].every((n) => sf.some((c) => c.name === n))))
+check(() => assert.equal(sf.filter((c) => c.role === 'Base roster').length, 18, 'the base roster has 18'))
+check(() => assert.deepEqual(sf.filter((c) => c.guest).map((c) => c.name).sort(), ['Mai', 'Terry', 'Tifa']))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
