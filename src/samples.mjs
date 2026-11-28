@@ -1,6 +1,7 @@
 // Sample cards: made-up players (not real people) that show what a card looks like. The home page's "See an example" buttons open them.
-// They use only ready games. The prototype also gave Bob Smash Ultimate, and Mika Smash Melee, Tekken 8 and Genshin
-// Impact; those come back as each game becomes ready (to-do B44, B45, B27, B49). Bob's Street Fighter 6 is back (log entry 45).
+// They use only ready games. The prototype also gave Bob Smash Ultimate, and Mika Smash Melee and Genshin Impact; those
+// come back as each game becomes ready (to-do B44, B45, B49). Bob's Street Fighter 6 (log entry 45) and Mika's Tekken 8
+// (entry 47) are back.
 // scripts/test-samples.mjs checks every sample is a valid card with no warnings.
 export const SAMPLES = {
   bob: {
@@ -71,6 +72,14 @@ export const SAMPLES = {
           learning: 'yoru',
           'team-role': ['entry', 'op-main'],
           'hot-take': 'Duelists should entry. Every round.',
+        },
+      },
+      {
+        id: 'tekken-8',
+        values: {
+          mains: [{ id: 'jin-kazama', role: 'Main' }, { id: 'marshall-law', role: 'Secondary' }, { id: 'reina', role: 'Pocket' }],
+          rank: 'Emperor',
+          style: ['aggressive', 'mix-up'],
         },
       },
     ],
