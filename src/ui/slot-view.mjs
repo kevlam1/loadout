@@ -45,7 +45,8 @@ const textStat = (slot, value) => h('div', { class: 'stat' }, h('span', null, sl
 function mainsList(slot, value, env) {
   return h('div', { class: 'block' },
     h('h4', null, slot.label),
-    h('div', { class: slot.max > 3 ? 'mains compact' : 'mains' }, value.map((e) => h('div', { class: 'm' },
+    // title: a compact tile may cut a long name short ("Charmand…"), so hovering shows all of it.
+    h('div', { class: slot.max > 3 ? 'mains compact' : 'mains' }, value.map((e) => h('div', { class: 'm', title: slot.max > 3 ? env.name(slot.source, e.id) : null },
       itemIcon(slot, e.id, env),
       h('div', null, h('b', null, env.name(slot.source, e.id)), e.role ? h('span', null, e.role) : null)))))
 }
@@ -58,7 +59,11 @@ function favRow(slot, value, env) {
   return h('div', { class: 'fav' + (pic?.classList?.contains('wide') ? ' has-wide' : '') }, pic, h('div', null, h('span', null, slot.label), h('b', null, name)))
 }
 
-const chipsBlock = (slot, value, env) => h('div', { class: 'block' }, h('h4', null, slot.label), h('div', { class: 'tags' }, value.map((id) => h('span', null, optionOf(slot, id)?.name ?? id))))
+// A chip whose option has an icon (a Pokémon type) shows it before the name.
+const chipsBlock = (slot, value, env) => h('div', { class: 'block' }, h('h4', null, slot.label), h('div', { class: 'tags' }, value.map((id) => {
+  const o = optionOf(slot, id)
+  return h('span', { class: o?.icon ? 'with-ic' : null }, o?.icon ? icon(o.icon, { mono: o.mono, cls: 'xs' }) : null, o?.name ?? id)
+})))
 const quoteBlock = (slot, value) => h('figure', { class: 'quote' }, h('figcaption', null, slot.label), h('blockquote', null, value))
 
 // ---------- a whole game ----------

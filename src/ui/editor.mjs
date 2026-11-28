@@ -235,10 +235,10 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
           const chosen = value ?? []
           replace(box, head(h('span', { class: 'help' }, `Up to ${slot.max}`)), h('div', { class: 'tog-row', role: 'group', 'aria-label': slot.label }, slot.options.map((o) => {
             const on = chosen.includes(o.id)
-            return toggle(o.name, on, () => {
+            return toggle(o.icon ? [icon(o.icon, { mono: o.mono, cls: 'sm' }), o.name] : o.name, on, () => {
               const next = on ? chosen.filter((x) => x !== o.id) : [...chosen, o.id]
               value = next.length ? next : undefined; set(value); draw()
-            }, { disabled: !on && chosen.length >= slot.max ? true : null })
+            }, { disabled: !on && chosen.length >= slot.max ? true : null, class: 'tog' + (o.icon ? ' with-ic' : '') })
           })))
           break
         }
