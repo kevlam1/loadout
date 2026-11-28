@@ -1,0 +1,89 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Virtua_Fighter_5#Characters",
+ "note": "the 17, Dural (DLC in R.E.V.O.) and the 2 added in R",
+ "checked": "2026-11-28",
+ "count": 20,
+ "items": [
+  {
+   "id": "akira-yuki",
+   "name": "Akira Yuki"
+  },
+  {
+   "id": "aoi-umenokoji",
+   "name": "Aoi Umenokoji"
+  },
+  {
+   "id": "brad-burns",
+   "name": "Brad Burns"
+  },
+  {
+   "id": "dural",
+   "name": "Dural",
+   "role": "DLC"
+  },
+  {
+   "id": "eileen",
+   "name": "Eileen"
+  },
+  {
+   "id": "el-blaze",
+   "name": "El Blaze"
+  },
+  {
+   "id": "goh-hinogami",
+   "name": "Goh Hinogami"
+  },
+  {
+   "id": "jacky-bryant",
+   "name": "Jacky Bryant"
+  },
+  {
+   "id": "jean-kujo",
+   "name": "Jean Kujo"
+  },
+  {
+   "id": "jeffry-mcwild",
+   "name": "Jeffry McWild"
+  },
+  {
+   "id": "kage-maru",
+   "name": "Kage-Maru"
+  },
+  {
+   "id": "lau-chan",
+   "name": "Lau Chan"
+  },
+  {
+   "id": "lei-fei",
+   "name": "Lei-Fei"
+  },
+  {
+   "id": "lion-rafale",
+   "name": "Lion Rafale"
+  },
+  {
+   "id": "pai-chan",
+   "name": "Pai Chan"
+  },
+  {
+   "id": "sarah-bryant",
+   "name": "Sarah Bryant"
+  },
+  {
+   "id": "shun-di",
+   "name": "Shun Di"
+  },
+  {
+   "id": "taka-arashi",
+   "name": "Taka-Arashi"
+  },
+  {
+   "id": "vanessa-lewis",
+   "name": "Vanessa Lewis"
+  },
+  {
+   "id": "wolf-hawkfield",
+   "name": "Wolf Hawkfield"
+  }
+ ]
+}

@@ -855,7 +855,18 @@ async function fatalFury() {
   return { files: { 'data/fatal-fury-cotw/characters.json': dataFile(url, characters, 'role is Base roster or DLC; guest = from another series or real life') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury }
+// Virtua Fighter 5 R.E.V.O.: Wikipedia's "Virtua_Fighter_5" article (checked 2026-11-28, log entry 55): "17 playable
+// characters plus the boss character Dural, with two additional characters being added in its R revision", 20 names;
+// R.E.V.O. adds no characters. Dural's footnote: "DLC in Ultimate Showdown and R.E.V.O.", so Dural is kept as DLC.
+// Footnote lines ("↑ DLC in...", "1 2 Added in Virtua Fighter 5 R") are dropped.
+async function vf5() {
+  const { url, items } = await wikiRoster('Virtua_Fighter_5', 'Characters', 15)
+  const characters = items.filter((c) => !/^[↑\d]/.test(c.name)).map((c) => ({ id: shortId(c.name), name: c.name, ...(c.name === 'Dural' ? { role: 'DLC' } : {}) }))
+  if (characters.length !== 20) throw new Error(`expected 17 + Dural + 2 = 20 characters, got ${characters.length}`)
+  return { files: { 'data/vf5-revo/characters.json': dataFile(url, characters, 'the 17, Dural (DLC in R.E.V.O.) and the 2 added in R') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

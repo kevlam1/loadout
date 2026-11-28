@@ -46,6 +46,7 @@ const EXPECTED = {
   'data/kof-xv/characters.json': 61, // 2026-11-28, 39 + 12 + 6 + 2 + 2 playable bosses
   'data/gbvsr/characters.json': 41, // 2026-11-28, 25 from the first game + 4 new + 12 DLC
   'data/fatal-fury-cotw/characters.json': 35, // 2026-11-28, 17 base + 18 DLC
+  'data/vf5-revo/characters.json': 20, // 2026-11-28, 17 + Dural + 2 from R
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -183,6 +184,9 @@ const ff = read('data/fatal-fury-cotw/characters.json')
 check(() => assert.equal(ff.filter((c) => c.role === 'Base roster').length, 17))
 check(() => assert.ok(ff.find((c) => c.name === 'Cristiano Ronaldo')?.guest && !ff.find((c) => c.name === 'Terry Bogard')?.guest))
 check(() => assert.ok(['Ken Ryūgūji', 'Manjirō Sano', 'B. Jenet'].every((n) => ff.some((c) => c.name === n))))
+// Virtua Fighter 5 R.E.V.O.: no footnote lines; Dural is there as DLC.
+const vf = read('data/vf5-revo/characters.json')
+check(() => assert.ok(!vf.some((c) => /^[↑\d]/.test(c.name)) && vf.find((c) => c.name === 'Dural')?.role === 'DLC'))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
