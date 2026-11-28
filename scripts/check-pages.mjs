@@ -73,12 +73,21 @@ try {
           try { jsResult = await evaluate(beforeShot) } catch (e) { problems.push('--js threw: ' + e.message) }
           await sleep(500)
         }
-        const parsed = JSON.parse((await evaluate(`JSON.stringify({ title: document.title, sideways: document.documentElement.scrollWidth > innerWidth, height: document.documentElement.scrollHeight })`)) || '{}')
+        // "sideways": the page scrolls sideways, OR a visible element sticks out past the right edge of the window and is not
+        // inside something that scrolls sideways on purpose (a swipe row). The second catches content pushed off-screen
+        // even when the page itself doesn't scroll (a grid column that would not shrink, log entry 28). It compares with the
+        // device width set here, not innerWidth: with phone emulation Chrome widens the layout to fit overflow, so innerWidth
+        // grew along with the page and the old check never fired.
+        const parsed = JSON.parse((await evaluate(`JSON.stringify((() => {
+          const inScroller = (el) => { for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) { const o = getComputedStyle(p).overflowX; if (o === 'auto' || o === 'scroll' || o === 'hidden') return true } return false }
+          const off = [...document.querySelectorAll('body *')].filter((el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.right > ${w} + 1 || r.left < -1) && getComputedStyle(el).visibility !== 'hidden' && !inScroller(el) })
+          return { title: document.title, sideways: document.documentElement.scrollWidth > ${w} || scrollX > 0 || off.length > 0, offscreen: off.slice(0, 3).map((el) => el.tagName.toLowerCase() + (el.className ? '.' + String(el.className).split(' ')[0] : '')), height: document.documentElement.scrollHeight }
+        })())`)) || '{}')
         const shot = await send('Page.captureScreenshot', { format: 'png' })
         await writeFile(join(outDir, `${prefix}-${pageName}-${w}-${theme}.png`), Buffer.from(shot.result.data, 'base64'))
         const bad = problems.length > 0 || parsed.sideways
         if (bad) failed = true
-        console.log(`${bad ? 'FAIL' : 'ok  '} ${path} ${w}px ${theme}: "${parsed.title}", height ${parsed.height}px${parsed.sideways ? ', SCROLLS SIDEWAYS' : ''}`)
+        console.log(`${bad ? 'FAIL' : 'ok  '} ${path} ${w}px ${theme}: "${parsed.title}", height ${parsed.height}px${parsed.sideways ? `, SIDEWAYS OVERFLOW (${(parsed.offscreen ?? []).join(', ') || 'page'})` : ''}`)
         if (jsResult !== undefined) console.log('       --js returned: ' + (typeof jsResult === 'string' ? jsResult : JSON.stringify(jsResult)))
         for (const p of problems) console.log('       ' + p)
       }
