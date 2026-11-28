@@ -14,8 +14,9 @@ import aoe2 from './aoe2.mjs'
 import sc2 from './sc2.mjs'
 import hearthstone from './hearthstone.mjs'
 import marvelSnap from './marvel-snap.mjs'
+import pokemonVgc from './pokemon-vgc.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
