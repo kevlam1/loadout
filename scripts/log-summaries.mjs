@@ -41,6 +41,7 @@ export const SUMMARIES = {
   36: 'Claude made Rainbow Six Siege ready with top attackers and defenders from an MIT icon set, after finding Ubisoft\'s terms forbid scraping its own site.',
   37: 'Claude made Destiny 2 ready with classes and subclasses checked without Bungie\'s API key, and gave typed-in games a fuller favorites layout.',
   38: 'Claude made Team Fortress 2 ready with the nine classes and their emblems from the official wiki, and competitive formats quoted from it.',
+  39: 'Claude made Counter-Strike 2 ready with role, Premier rating, 55 weapons, all 2,126 skins and 63 agents from an MIT data set, and gave its dark gun pictures a light backdrop in dark mode.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

@@ -994,6 +994,36 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 39. Counter-Strike 2, with every skin (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B21). Claude did it on its own while I was away.
+
+**What changed**
+- Counter-Strike 2 is the 22nd ready game, with 10 slots:
+  - my role as the headline (Entry fragger, AWPer, In-game leader, Support, Lurker, Rifler);
+  - Premier rating and favorite weapon (55 guns and knives, with pictures);
+  - folded away: FACEIT level (1 to 10) and Elo, favorite skin (all 2,126, searchable, names only), favorite agent (63, with pictures), favorite map, favorite pro team and a hot take.
+- Sources, checked before downloading: ByMykel's CSGO-API (MIT) is a set of JSON files on GitHub, and its pictures are on Steam's CDN, which robots.txt doesn't block. Its old web address now gives a 404, and the README pointed to the current one. FACEIT's support pages confirm the levels run 1 to 10. Its level icons aren't from an open source, so the level is a plain number.
+- Data clean-up:
+  - Doppler knives come in phases, so each keeps its own name ("★ Karambit | Doppler (Ruby)").
+  - Exact repeats (the same finish under two paint numbers) are kept once.
+  - The default knife comes twice (one per side), so it's kept once.
+  - Card ids can be at most 40 characters, so long names (agents like "Bloody Darryl The Strapped | The Professionals") get a shortened id with a short code made from the full name.
+  - "Sunset Storm 壱" and "Sunset Storm 弐" differ only in a character the id drops, so the second one gets that code too.
+- Searching all 2,126 skins takes 7 to 9 ms in Chrome.
+- A design fix: the gun pictures are dark grey and almost disappeared on dark chips in dark mode. A data file can now ask for a light backdrop (`iconStyle: 'backdrop'`), and only the CS2 weapons do. Claude's first try put the backdrop behind every wide picture, which gave Valorant's map photos a thin light frame. That's why it became an opt-in flag.
+
+**What I checked**
+- All 6 test files pass. New data checks: Doppler phases stay apart, both Sunset Storms are there, every id fits the 40-character limit, and the weapons are guns and knives only.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots at 1280 and 390 px, light and dark: the weapon picker, the skin picker, a card (AWPer, Premier 18,450, the AWP, a Ruby Karambit, an agent), and a Valorant card to make sure its maps look as before.
+
+**Decisions**
+- Skins have no pictures: 2,126 of them would blow the 3 MB icon budget. Maps are typed in until there's a checked list.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

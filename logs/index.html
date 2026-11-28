@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 38 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 39 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">37</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">38</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -653,6 +653,7 @@
     <li><a href="#entry-36"><span class="n">36</span><span>Rainbow Six Siege, attackers and defenders</span></a></li>
     <li><a href="#entry-37"><span class="n">37</span><span>Destiny 2, and a better layout for typed-in games</span></a></li>
     <li><a href="#entry-38"><span class="n">38</span><span>Team Fortress 2, nine classes</span></a></li>
+    <li><a href="#entry-39"><span class="n">39</span><span>Counter-Strike 2, with every skin</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1314,6 +1315,23 @@
 <ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card with Medic, Soldier and Spy, Highlander, the Crusader's Crossbow and Badwater Basin, at 1280 and 390 px, in light and dark: the emblems read clearly on both themes.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Weapons and maps are typed in for now. A favorite weapon per main is noted for this game's second pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-39">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-39-body">
+    <span class="num">39</span>
+    <span><span class="title">Counter-Strike 2, with every skin</span><span class="sum">Claude made Counter-Strike 2 ready with role, Premier rating, 55 weapons, all 2,126 skins and 63 agents from an MIT data set, and gave its dark gun pictures a light backdrop in dark mode.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-39-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B21). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Counter-Strike 2 is the 22nd ready game, with 10 slots:<ul><li>my role as the headline (Entry fragger, AWPer, In-game leader, Support, Lurker, Rifler);</li><li>Premier rating and favorite weapon (55 guns and knives, with pictures);</li><li>folded away: FACEIT level (1 to 10) and Elo, favorite skin (all 2,126, searchable, names only), favorite agent (63, with pictures), favorite map, favorite pro team and a hot take.</li></ul></li><li>Sources, checked before downloading: ByMykel's CSGO-API (MIT) is a set of JSON files on GitHub, and its pictures are on Steam's CDN, which robots.txt doesn't block. Its old web address now gives a 404, and the README pointed to the current one. FACEIT's support pages confirm the levels run 1 to 10. Its level icons aren't from an open source, so the level is a plain number.</li><li>Data clean-up:<ul><li>Doppler knives come in phases, so each keeps its own name (&quot;★ Karambit | Doppler (Ruby)&quot;).</li><li>Exact repeats (the same finish under two paint numbers) are kept once.</li><li>The default knife comes twice (one per side), so it's kept once.</li><li>Card ids can be at most 40 characters, so long names (agents like &quot;Bloody Darryl The Strapped | The Professionals&quot;) get a shortened id with a short code made from the full name.</li><li>&quot;Sunset Storm 壱&quot; and &quot;Sunset Storm 弐&quot; differ only in a character the id drops, so the second one gets that code too.</li></ul></li><li>Searching all 2,126 skins takes 7 to 9 ms in Chrome.</li><li>A design fix: the gun pictures are dark grey and almost disappeared on dark chips in dark mode. A data file can now ask for a light backdrop (<code>iconStyle: 'backdrop'</code>), and only the CS2 weapons do. Claude's first try put the backdrop behind every wide picture, which gave Valorant's map photos a thin light frame. That's why it became an opt-in flag.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: Doppler phases stay apart, both Sunset Storms are there, every id fits the 40-character limit, and the weapons are guns and knives only.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots at 1280 and 390 px, light and dark: the weapon picker, the skin picker, a card (AWPer, Premier 18,450, the AWP, a Ruby Karambit, an agent), and a Valorant card to make sure its maps look as before.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Skins have no pictures: 2,126 of them would blow the 3 MB icon budget. Maps are typed in until there's a checked list.</li></ul>
   </div></div></div>
 </article>
       </section>
