@@ -1,6 +1,14 @@
-// Tests the game catalog in src/catalog.mjs. Run: node scripts/test-catalog.mjs
+// Tests the game catalog in src/catalog.mjs and every ready game in src/games/. Run: node scripts/test-catalog.mjs
 import assert from 'node:assert/strict'
+import { existsSync, statSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { CATEGORIES, GAMES, gameById, gameByName, categoryLabel } from '../src/catalog.mjs'
+import { READY_IDS, gameDef, sourcesFor } from '../src/games/index.mjs'
+import { checkSlotDef, checkValue } from '../src/slots.mjs'
+import { checkCard, encodeCard, decodeCard } from '../src/card.mjs'
+import { loadEnv } from './lib/env.mjs'
+
+const root = fileURLToPath(new URL('..', import.meta.url))
 
 let checks = 0
 const check = (fn) => { fn(); checks++ }
@@ -30,5 +38,64 @@ check(() => assert.equal(gameById('lol').name, 'League of Legends'))
 check(() => assert.equal(gameByName('Valorant').id, 'valorant'))
 check(() => assert.equal(gameById('nope'), undefined))
 check(() => assert.equal(categoryLabel('smash'), 'Smash Bros'))
+
+// ---------- ready games ----------
+const env = loadEnv()
+check(() => assert.deepEqual(GAMES.filter((g) => g.status === 'ready').map((g) => g.id).sort(), [...READY_IDS].sort(), 'catalog "ready" matches the files in src/games/'))
+for (const source of sourcesFor()) check(() => assert.ok(Array.isArray(env.lists[source]) && env.lists[source].length > 0, `data/${source}.json exists and has items`))
+const knownSources = new Set(sourcesFor())
+
+// A value for every slot, made from the slot itself, so a full card exercises everything a game offers.
+function fullValue(slot) {
+  const first = (source, n) => env.lists[source].slice(0, n).map((i) => i.id)
+  switch (slot.type) {
+    case 'rank': {
+      const withDiv = slot.tiers.find((t) => t.divisions)
+      const apex = slot.tiers.find((t) => !t.divisions)
+      return { tier: withDiv.id, division: 0, points: slot.points ? 50 : undefined, peak: apex ? { tier: apex.id } : undefined }
+    }
+    case 'pick': return first(slot.source, 1)[0]
+    case 'multi-pick': return first(slot.source, slot.max).map((id, i) => (slot.roles?.[i] ? { id, role: slot.roles[i] } : { id }))
+    case 'choice': return slot.options[slot.options.length - 1].id
+    case 'chips': return slot.options.slice(0, slot.max).map((o) => o.id)
+    case 'text': return 'x'.repeat(slot.max)
+    case 'number': return slot.max
+  }
+}
+const strip = (v) => JSON.parse(JSON.stringify(v)) // drops the undefined fields above
+
+for (const id of READY_IDS) {
+  const def = gameDef(id)
+  check(() => assert.equal(def.name, gameById(id).name, `${id} is joined with its catalog entry`))
+  check(() => assert.ok(def.slots.length >= 5, `${id} has a rich set of slots (${def.slots.length})`))
+  check(() => assert.equal(new Set(def.slots.map((s) => s.id)).size, def.slots.length, `${id} slot ids are unique`))
+  check(() => assert.ok(def.slots.some((s) => s.headline && s.type === 'multi-pick'), `${id} has a headline mains slot`))
+  for (const slot of def.slots) {
+    check(() => assert.deepEqual(checkSlotDef(slot, knownSources), [], `${id}/${slot.id} is a valid slot`))
+    for (const o of [...(slot.options ?? []), ...(slot.tiers ?? [])]) {
+      if (o.icon) check(() => assert.ok(existsSync(root + o.icon) && statSync(root + o.icon).size > 200, `${id}/${slot.id}: icon ${o.icon} exists`))
+    }
+    check(() => assert.equal(checkValue(slot, strip(fullValue(slot)), env).ok, true, `${id}/${slot.id}: a full value is accepted`))
+  }
+  // A card with every slot of this game filled survives a link exactly.
+  const values = Object.fromEntries(def.slots.map((s) => [s.id, strip(fullValue(s))]))
+  const card = { name: 'Tester', games: [{ id, values }] }
+  const checked = checkCard(card, env)
+  check(() => assert.equal(checked.ok, true, `${id}: full card is valid`))
+  check(() => assert.deepEqual(checked.warnings, [], `${id}: no warnings`))
+  const link = encodeCard(checked.card, env)
+  check(() => assert.deepEqual(decodeCard(link, env), { ok: true, card: checked.card, warnings: [] }, `${id}: full card round-trips`))
+  console.log(`  ${id}: ${def.slots.length} slots; a card with every slot filled is ${link.length} characters after #card=`)
+}
+
+// The white Valorant role icons are flagged mono, so the page tints them (they vanish on the light theme otherwise).
+check(() => assert.ok(gameDef('valorant').slots.find((s) => s.id === 'role').options.filter((o) => o.icon).every((o) => o.mono === true)))
+
+// Both ready games on one card, everything filled.
+const both = checkCard({ name: 'Tester', games: READY_IDS.map((id) => ({ id, values: Object.fromEntries(gameDef(id).slots.map((s) => [s.id, strip(fullValue(s))])) })) }, env)
+check(() => assert.equal(both.ok, true))
+const bothLink = encodeCard(both.card, env)
+check(() => assert.deepEqual(decodeCard(bothLink, env).card, both.card))
+console.log(`  every ready game, every slot filled: ${bothLink.length} characters`)
 
 console.log(`All catalog checks passed (${checks} checks).`)

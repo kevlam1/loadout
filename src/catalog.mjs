@@ -16,8 +16,8 @@ export const CATEGORIES = [
 const game = (id, name, short, color, category, prototypeLive) => ({ id, name, short, color, category, status: 'soon', prototypeLive })
 
 export const GAMES = [
-  game('lol', 'League of Legends', 'LoL', '#8a7240', 'moba-strategy', true),
-  game('valorant', 'Valorant', 'VA', '#b5474f', 'shooters', true),
+  { ...game('lol', 'League of Legends', 'LoL', '#8a7240', 'moba-strategy', true), status: 'ready' },
+  { ...game('valorant', 'Valorant', 'VA', '#b5474f', 'shooters', true), status: 'ready' },
   game('tft', 'TFT', 'TFT', '#4a6a9a', 'moba-strategy', true),
   game('chess', 'Chess', '♞', '#6f8a58', 'moba-strategy', true),
   game('apex', 'Apex Legends', 'AP', '#a84545', 'shooters', true),

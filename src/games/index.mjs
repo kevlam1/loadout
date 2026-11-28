@@ -1,0 +1,15 @@
+// The ready games: each has a file in this folder and status 'ready' in src/catalog.mjs (scripts/test-catalog.mjs checks
+// the two agree). gameDef(id) joins a game's slots with its catalog entry (name, color, short label).
+import { gameById } from '../catalog.mjs'
+import lol from './lol.mjs'
+import valorant from './valorant.mjs'
+
+const DEFS = [lol, valorant]
+
+export const READY_IDS = DEFS.map((d) => d.id)
+const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
+export const gameDef = (id) => merged.get(id)
+export const readyGames = () => [...merged.values()]
+
+// Every data list a ready game's slots use, like 'lol/champions' (the page loads data/<source>.json).
+export const sourcesFor = (ids = READY_IDS) => [...new Set(ids.flatMap((id) => (merged.get(id)?.slots ?? []).map((s) => s.source).filter(Boolean)))]

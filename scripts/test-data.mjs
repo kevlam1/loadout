@@ -9,7 +9,12 @@ import { fileURLToPath } from 'node:url'
 const root = fileURLToPath(new URL('..', import.meta.url))
 const EXPECTED = {
   'data/lol/champions.json': 173, // 2026-11-28, same as Riot's Data Dragon 16.23.1
+  'data/lol/items.json': 111, // 2026-11-28, Data Dragon 16.23.1, finished-item rule in scripts/fetch-data.mjs
+  'data/lol/keystones.json': 17, // 2026-11-28, 5 rune trees
+  'data/lol/spells.json': 9, // 2026-11-28, CLASSIC mode
   'data/valorant/agents.json': 30, // 2026-11-28
+  'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
+  'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
 }
 const MAX_ICON_BYTES = 16 * 1024
 const MAX_GAME_ICON_BYTES = 3 * 1024 * 1024
@@ -55,5 +60,16 @@ check(() => assert.equal(byId(lol, 'annie')?.riotId, 1))
 check(() => assert.ok(!lol.some((c) => c.name === 'None'), 'no "None" placeholder'))
 check(() => assert.equal(byId(val, 'kayo')?.name, 'KAY/O'))
 check(() => assert.deepEqual([...new Set(val.map((a) => a.role))].sort(), ['Controller', 'Duelist', 'Initiator', 'Sentinel']))
+const items = JSON.parse(readFileSync(join(root, 'data/lol/items.json'), 'utf8')).items
+const read = (p) => JSON.parse(readFileSync(join(root, p), 'utf8')).items
+check(() => assert.ok(items.some((i) => i.name === 'Infinity Edge') && items.some((i) => i.name === "Rabadon's Deathcap"), 'the big items are in (depth is not used)'))
+check(() => assert.ok(!items.some((i) => /Potion|Ward|Doran/.test(i.name)), 'no consumables, wards or starter items'))
+check(() => assert.ok(items.every((i) => i.riotId < 10000), 'no game-mode copies'))
+check(() => assert.deepEqual([...new Set(read('data/lol/keystones.json').map((k) => k.tree))].sort(), ['Domination', 'Inspiration', 'Precision', 'Resolve', 'Sorcery']))
+check(() => assert.ok(read('data/lol/spells.json').some((s) => s.name === 'Flash')))
+check(() => assert.ok(read('data/valorant/weapons.json').some((w) => w.name === 'Vandal') && read('data/valorant/weapons.json').some((w) => w.name === 'Melee')))
+check(() => assert.ok(read('data/valorant/maps.json').every((m) => /Sites/.test(m.sites)), 'only maps with bomb sites'))
+check(() => assert.equal(JSON.parse(readFileSync(join(root, 'data/valorant/weapons.json'), 'utf8')).iconStyle, 'mono', 'weapon art is drawn as a mask'))
+check(() => assert.ok(!read('data/valorant/maps.json').some((m) => /Range|Skirmish|District/.test(m.name))))
 
 console.log(`All data checks passed (${checks} checks).`)
