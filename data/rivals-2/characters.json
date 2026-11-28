@@ -1,0 +1,98 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Rivals_of_Aether_II#Characters",
+ "note": "the article's list without characters not yet released; role: New in II (bold) or From the first game",
+ "checked": "2026-11-28",
+ "count": 18,
+ "items": [
+  {
+   "id": "absa",
+   "name": "Absa",
+   "role": "From the first game"
+  },
+  {
+   "id": "clairen",
+   "name": "Clairen",
+   "role": "From the first game"
+  },
+  {
+   "id": "etalus",
+   "name": "Etalus",
+   "role": "From the first game"
+  },
+  {
+   "id": "fleet",
+   "name": "Fleet",
+   "role": "New in II"
+  },
+  {
+   "id": "forsburn",
+   "name": "Forsburn",
+   "role": "From the first game"
+  },
+  {
+   "id": "galvan",
+   "name": "Galvan",
+   "role": "New in II"
+  },
+  {
+   "id": "gouie",
+   "name": "Gouie",
+   "role": "New in II"
+  },
+  {
+   "id": "kragg",
+   "name": "Kragg",
+   "role": "From the first game"
+  },
+  {
+   "id": "la-reina",
+   "name": "La Reina",
+   "role": "New in II"
+  },
+  {
+   "id": "loxodont",
+   "name": "Loxodont",
+   "role": "New in II"
+  },
+  {
+   "id": "maypul",
+   "name": "Maypul",
+   "role": "From the first game"
+  },
+  {
+   "id": "olympia",
+   "name": "Olympia",
+   "role": "From the first game"
+  },
+  {
+   "id": "orcane",
+   "name": "Orcane",
+   "role": "From the first game"
+  },
+  {
+   "id": "ranno",
+   "name": "Ranno",
+   "role": "From the first game"
+  },
+  {
+   "id": "slade",
+   "name": "Slade",
+   "role": "New in II"
+  },
+  {
+   "id": "swiftwing",
+   "name": "Swiftwing",
+   "role": "New in II"
+  },
+  {
+   "id": "wrastor",
+   "name": "Wrastor",
+   "role": "From the first game"
+  },
+  {
+   "id": "zetterburn",
+   "name": "Zetterburn",
+   "role": "From the first game"
+  }
+ ]
+}

@@ -893,6 +893,23 @@ async function vf5() {
   return { files: { 'data/vf5-revo/characters.json': dataFile(url, characters, 'the 17, Dural (DLC in R.E.V.O.) and the 2 added in R') }, icons: [], iconDirs: [] }
 }
 
+// Rivals of Aether II: the roster from Wikipedia's article (checked 2026-11-28, log entry 59). On that day a broken
+// citation left raw wiki markup inside the first list item, so its text ends in '"> Absa'; the cleanup keeps what comes
+// after the last '">'. Bold names are new to II; footnote b marks a guest. Two listed characters were not out yet:
+// Burnette (December 1, 2026, per the article's Gematsu source) and the guest Mina (2027). A character is kept only
+// once its release date has passed, and Mina stays out until a date is known.
+const RIVALS_UPCOMING = { Burnette: '2026-12-01', Mina: '9999-12-31' }
+async function rivals2() {
+  const { url, items } = await wikiRoster('Rivals_of_Aether_II', 'Characters', 18, (s) => s.split('">').pop().trim())
+  const today = new Date().toISOString().slice(0, 10)
+  for (const name of Object.keys(RIVALS_UPCOMING)) if (!items.some((c) => c.name === name)) throw new Error(`${name} is no longer listed; recheck RIVALS_UPCOMING`)
+  const characters = items.filter((c) => !(RIVALS_UPCOMING[c.name] > today)).map((c) => ({
+    id: shortId(c.name), name: c.name, role: c.bold ? 'New in II' : 'From the first game', ...(c.notes.includes('b') ? { guest: true } : {}),
+  }))
+  if (characters.length < 18) throw new Error(`only ${characters.length} characters`)
+  return { files: { 'data/rivals-2/characters.json': dataFile(url, characters, 'the article\'s list without characters not yet released; role: New in II (bold) or From the first game') }, icons: [], iconDirs: [] }
+}
+
 // Under Night In-Birth II Sys:Celes: Wikipedia has no article of its own for II, so the roster comes from the series
 // article "Under_Night_In-Birth" (checked 2026-11-28, log entry 56). Each character is a list item "Name ( Japanese ...",
 // split around its Japanese name, so the name is the text before " (", and the description fragments (starting with ","
@@ -909,7 +926,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
