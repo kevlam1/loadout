@@ -1406,6 +1406,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 **Decisions**
 - Design review: the fix removes a style instead of adding one. The emblem tiles stay for games that have emblems, because the picture is what people recognize there.
 
+## 59. Rivals of Aether II, only the characters already out (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B37). Claude did it on its own while I was away.
+
+**What changed**
+- Rivals of Aether 2 is the 38th ready game, with 8 slots: top 3 characters as the headline, rank, and, folded away, what I play on (controller, GameCube controller, keyboard or box), style (including "Parry fiend", since the article says parries return), go-to combo, favorite stage, playing since, and a hot take.
+- The roster is 18 characters from Wikipedia's article: 11 from the first game and 7 new in II (the article marks new ones in bold). On the day Claude read it, a broken citation had left raw wiki markup inside the first list item, so that item's text ended in `"> Absa`. The script keeps only what comes after the last `">`, and a data check makes sure the name came through as just "Absa".
+- The list also has two characters who aren't out yet: Burnette (out December 1, 2026, per the article's source) and the guest Mina (2027). The script leaves a character out until their release date has passed, so a refetch after December 1 adds Burnette, and Mina stays out until there's a date. It stops if either name disappears from the article, so the dates get rechecked.
+- Claude looked at the official sites first. rivalsofaether.com allows everything but its characters page is the first game's, and rivals2.com has no character list. So Wikipedia it was.
+
+**What I checked**
+- All 6 test files pass. The first run failed because Claude reused a variable name already in the data test file; it was renamed. New data checks: Absa's name is clean, Mina isn't in the list, and 7 characters are new in II.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (Zetterburn and La Reina, Platinum, GameCube controller, two style chips) at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- The article's text says "16 characters, 5 of which are newcomers" as of April 7, 2026, but its own list is newer than that. The list is used, and the gap is noted in the game file.
+- The rank is typed in until the tiers can be checked against a source.
+
 ---
 
 ## Where AI misread me, or I had to correct course

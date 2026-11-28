@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 58 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 59 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">57</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">58</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -673,6 +673,7 @@
     <li><a href="#entry-56"><span class="n">56</span><span>Under Night In-Birth II, from the series article</span></a></li>
     <li><a href="#entry-57"><span class="n">57</span><span>2XKO, from Riot's own site</span></a></li>
     <li><a href="#entry-58"><span class="n">58</span><span>Polish: rank tiers without emblems</span></a></li>
+    <li><a href="#entry-59"><span class="n">59</span><span>Rivals of Aether II, only the characters already out</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1674,6 +1675,23 @@
 <ul><li>All 6 test files, all 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of the 2XKO editor with Diamond picked and the Overwatch 2 editor with Emerald 5 picked, at 1280 and 390 px, in light and dark. Tiers and divisions now look like one set of buttons.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Design review: the fix removes a style instead of adding one. The emblem tiles stay for games that have emblems, because the picture is what people recognize there.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-59">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-59-body">
+    <span class="num">59</span>
+    <span><span class="title">Rivals of Aether II, only the characters already out</span><span class="sum">Claude made Rivals of Aether II ready with the 18 characters already out, reading past a broken list item on Wikipedia and holding back two that aren't released yet.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-59-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B37). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Rivals of Aether 2 is the 38th ready game, with 8 slots: top 3 characters as the headline, rank, and, folded away, what I play on (controller, GameCube controller, keyboard or box), style (including &quot;Parry fiend&quot;, since the article says parries return), go-to combo, favorite stage, playing since, and a hot take.</li><li>The roster is 18 characters from Wikipedia's article: 11 from the first game and 7 new in II (the article marks new ones in bold). On the day Claude read it, a broken citation had left raw wiki markup inside the first list item, so that item's text ended in <code>&quot;&gt; Absa</code>. The script keeps only what comes after the last <code>&quot;&gt;</code>, and a data check makes sure the name came through as just &quot;Absa&quot;.</li><li>The list also has two characters who aren't out yet: Burnette (out December 1, 2026, per the article's source) and the guest Mina (2027). The script leaves a character out until their release date has passed, so a refetch after December 1 adds Burnette, and Mina stays out until there's a date. It stops if either name disappears from the article, so the dates get rechecked.</li><li>Claude looked at the official sites first. rivalsofaether.com allows everything but its characters page is the first game's, and rivals2.com has no character list. So Wikipedia it was.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. The first run failed because Claude reused a variable name already in the data test file; it was renamed. New data checks: Absa's name is clean, Mina isn't in the list, and 7 characters are new in II.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Zetterburn and La Reina, Platinum, GameCube controller, two style chips) at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The article's text says &quot;16 characters, 5 of which are newcomers&quot; as of April 7, 2026, but its own list is newer than that. The list is used, and the gap is noted in the game file.</li><li>The rank is typed in until the tiers can be checked against a source.</li></ul>
   </div></div></div>
 </article>
       </section>

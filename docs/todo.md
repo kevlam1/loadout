@@ -92,7 +92,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B34 (log entry 55; 7 slots, 20 characters from Wikipedia with Dural as DLC. Left for its second pass: the dan/rank ladder from a checked source). Virtua Fighter 5 R.E.V.O.
 - [x] B35. Under Night In-Birth II. (entry 56: 27 characters from the series article, whose text says 28)
 - [x] B36 (log entry 57; 8 slots, 18 champions from Riot's 2XKO site with League's icons, 6 Fuses and 10 tiers from Riot's patch notes. Left for its second pass: rank divisions and emblems from a checked source). 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
-- [ ] B37. Rivals of Aether 2.
+- [x] B37 (log entry 59; 8 slots, 18 released characters from Wikipedia, Burnette joins on a refetch after December 1, Mina when she has a date. Left for its second pass: rank tiers and stage list from a checked source). Rivals of Aether 2.
 - [ ] B38. Brawlhalla: legends, weapons pair, rank + elo, favorite skin.
 - [ ] B39. Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
 - [ ] B40. Skullgirls: team of one to three, assists.
