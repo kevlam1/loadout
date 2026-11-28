@@ -25,7 +25,7 @@ export const GAMES = [
   { ...game('deadlock', 'Deadlock', 'DL', '#9a7a3a', 'shooters', false), status: 'ready' },
   { ...game('r6-siege', 'Rainbow Six Siege', 'R6', '#7a7050', 'shooters', false), status: 'ready' },
   { ...game('destiny-2', 'Destiny 2', 'D2', '#6a6f85', 'shooters', true), status: 'ready' },
-  game('tf2', 'Team Fortress 2', 'TF2', '#b8693a', 'shooters', true),
+  { ...game('tf2', 'Team Fortress 2', 'TF2', '#b8693a', 'shooters', true), status: 'ready' },
   game('sf6', 'Street Fighter 6', 'SF6', '#b0503a', 'fighting', false),
   game('kof-xv', 'KOF XV', 'KOF', '#4a4f7a', 'fighting', false),
   game('tekken-8', 'Tekken 8', 'T8', '#8a3f3f', 'fighting', false),
