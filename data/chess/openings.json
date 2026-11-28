@@ -1,0 +1,902 @@
+{
+ "source": "https://raw.githubusercontent.com/lichess-org/chess-openings/master/",
+ "note": "one entry per family (the name before \":\"); lines = how many named lines it has",
+ "checked": "2026-11-28",
+ "count": 149,
+ "items": [
+  {
+   "id": "alekhine-defense",
+   "name": "Alekhine Defense",
+   "lines": 56,
+   "eco": "B02"
+  },
+  {
+   "id": "amar-opening",
+   "name": "Amar Opening",
+   "lines": 3,
+   "eco": "A00"
+  },
+  {
+   "id": "amazon-attack",
+   "name": "Amazon Attack",
+   "lines": 2,
+   "eco": "A45"
+  },
+  {
+   "id": "amsterdam-attack",
+   "name": "Amsterdam Attack",
+   "lines": 1,
+   "eco": "A00"
+  },
+  {
+   "id": "anderssens-opening",
+   "name": "Anderssen's Opening",
+   "lines": 2,
+   "eco": "A00"
+  },
+  {
+   "id": "australian-defense",
+   "name": "Australian Defense",
+   "lines": 1,
+   "eco": "A40"
+  },
+  {
+   "id": "barnes-defense",
+   "name": "Barnes Defense",
+   "lines": 1,
+   "eco": "B00"
+  },
+  {
+   "id": "barnes-opening",
+   "name": "Barnes Opening",
+   "lines": 6,
+   "eco": "A00"
+  },
+  {
+   "id": "basque-opening",
+   "name": "Basque Opening",
+   "lines": 1,
+   "eco": "A45"
+  },
+  {
+   "id": "benko-gambit",
+   "name": "Benko Gambit",
+   "lines": 8,
+   "eco": "A57"
+  },
+  {
+   "id": "benko-gambit-accepted",
+   "name": "Benko Gambit Accepted",
+   "lines": 10,
+   "eco": "A57"
+  },
+  {
+   "id": "benko-gambit-declined",
+   "name": "Benko Gambit Declined",
+   "lines": 6,
+   "eco": "A57"
+  },
+  {
+   "id": "benoni-defense",
+   "name": "Benoni Defense",
+   "lines": 66,
+   "eco": "A40"
+  },
+  {
+   "id": "bird-opening",
+   "name": "Bird Opening",
+   "lines": 28,
+   "eco": "A02"
+  },
+  {
+   "id": "bishops-opening",
+   "name": "Bishop's Opening",
+   "lines": 41,
+   "eco": "C23"
+  },
+  {
+   "id": "blackmar-diemer-gambit",
+   "name": "Blackmar-Diemer Gambit",
+   "lines": 18,
+   "eco": "D00"
+  },
+  {
+   "id": "blackmar-diemer-gambit-accepted",
+   "name": "Blackmar-Diemer Gambit Accepted",
+   "lines": 22,
+   "eco": "D00"
+  },
+  {
+   "id": "blackmar-diemer-gambit-declined",
+   "name": "Blackmar-Diemer Gambit Declined",
+   "lines": 9,
+   "eco": "D00"
+  },
+  {
+   "id": "blumenfeld-countergambit",
+   "name": "Blumenfeld Countergambit",
+   "lines": 3,
+   "eco": "E10"
+  },
+  {
+   "id": "blumenfeld-countergambit-accepted",
+   "name": "Blumenfeld Countergambit Accepted",
+   "lines": 1,
+   "eco": "E10"
+  },
+  {
+   "id": "bogo-indian-defense",
+   "name": "Bogo-Indian Defense",
+   "lines": 21,
+   "eco": "E11"
+  },
+  {
+   "id": "bongcloud-attack",
+   "name": "Bongcloud Attack",
+   "lines": 1,
+   "eco": "C20"
+  },
+  {
+   "id": "borg-defense",
+   "name": "Borg Defense",
+   "lines": 5,
+   "eco": "A40"
+  },
+  {
+   "id": "canard-opening",
+   "name": "Canard Opening",
+   "lines": 1,
+   "eco": "A45"
+  },
+  {
+   "id": "caro-kann-defense",
+   "name": "Caro-Kann Defense",
+   "lines": 110,
+   "eco": "B10"
+  },
+  {
+   "id": "carr-defense",
+   "name": "Carr Defense",
+   "lines": 2,
+   "eco": "B00"
+  },
+  {
+   "id": "catalan-opening",
+   "name": "Catalan Opening",
+   "lines": 32,
+   "eco": "E00"
+  },
+  {
+   "id": "center-game",
+   "name": "Center Game",
+   "lines": 18,
+   "eco": "C20"
+  },
+  {
+   "id": "center-game-accepted",
+   "name": "Center Game Accepted",
+   "lines": 1,
+   "eco": "C21"
+  },
+  {
+   "id": "clemenz-opening",
+   "name": "Clemenz Opening",
+   "lines": 2,
+   "eco": "A00"
+  },
+  {
+   "id": "colle-system",
+   "name": "Colle System",
+   "lines": 3,
+   "eco": "A04"
+  },
+  {
+   "id": "creepy-crawly-formation",
+   "name": "Creepy Crawly Formation",
+   "lines": 1,
+   "eco": "A00"
+  },
+  {
+   "id": "czech-defense",
+   "name": "Czech Defense",
+   "lines": 1,
+   "eco": "B07"
+  },
+  {
+   "id": "danish-gambit",
+   "name": "Danish Gambit",
+   "lines": 1,
+   "eco": "C21"
+  },
+  {
+   "id": "danish-gambit-accepted",
+   "name": "Danish Gambit Accepted",
+   "lines": 6,
+   "eco": "C21"
+  },
+  {
+   "id": "danish-gambit-declined",
+   "name": "Danish Gambit Declined",
+   "lines": 1,
+   "eco": "C21"
+  },
+  {
+   "id": "dory-defense",
+   "name": "Döry Defense",
+   "lines": 1,
+   "eco": "A46"
+  },
+  {
+   "id": "dresden-opening",
+   "name": "Dresden Opening",
+   "lines": 1,
+   "eco": "C44"
+  },
+  {
+   "id": "duras-gambit",
+   "name": "Duras Gambit",
+   "lines": 1,
+   "eco": "B00"
+  },
+  {
+   "id": "dutch-defense",
+   "name": "Dutch Defense",
+   "lines": 69,
+   "eco": "A80"
+  },
+  {
+   "id": "east-indian-defense",
+   "name": "East Indian Defense",
+   "lines": 1,
+   "eco": "A48"
+  },
+  {
+   "id": "elephant-gambit",
+   "name": "Elephant Gambit",
+   "lines": 4,
+   "eco": "C40"
+  },
+  {
+   "id": "english-defense",
+   "name": "English Defense",
+   "lines": 7,
+   "eco": "A40"
+  },
+  {
+   "id": "english-opening",
+   "name": "English Opening",
+   "lines": 176,
+   "eco": "A10"
+  },
+  {
+   "id": "english-orangutan",
+   "name": "English Orangutan",
+   "lines": 2,
+   "eco": "A15"
+  },
+  {
+   "id": "englund-gambit",
+   "name": "Englund Gambit",
+   "lines": 9,
+   "eco": "A40"
+  },
+  {
+   "id": "englund-gambit-declined",
+   "name": "Englund Gambit Declined",
+   "lines": 7,
+   "eco": "A40"
+  },
+  {
+   "id": "formation",
+   "name": "Formation",
+   "lines": 2,
+   "eco": "A00"
+  },
+  {
+   "id": "four-knights-game",
+   "name": "Four Knights Game",
+   "lines": 49,
+   "eco": "C47"
+  },
+  {
+   "id": "french-defense",
+   "name": "French Defense",
+   "lines": 212,
+   "eco": "C00"
+  },
+  {
+   "id": "fried-fox-defense",
+   "name": "Fried Fox Defense",
+   "lines": 1,
+   "eco": "B00"
+  },
+  {
+   "id": "global-opening",
+   "name": "Global Opening",
+   "lines": 1,
+   "eco": "A00"
+  },
+  {
+   "id": "goldsmith-defense",
+   "name": "Goldsmith Defense",
+   "lines": 2,
+   "eco": "B00"
+  },
+  {
+   "id": "grob-opening",
+   "name": "Grob Opening",
+   "lines": 20,
+   "eco": "A00"
+  },
+  {
+   "id": "grunfeld-defense",
+   "name": "Grünfeld Defense",
+   "lines": 59,
+   "eco": "A56"
+  },
+  {
+   "id": "gunderam-defense",
+   "name": "Gunderam Defense",
+   "lines": 1,
+   "eco": "C40"
+  },
+  {
+   "id": "hippopotamus-defense",
+   "name": "Hippopotamus Defense",
+   "lines": 2,
+   "eco": "B00"
+  },
+  {
+   "id": "horwitz-defense",
+   "name": "Horwitz Defense",
+   "lines": 2,
+   "eco": "A40"
+  },
+  {
+   "id": "hungarian-opening",
+   "name": "Hungarian Opening",
+   "lines": 20,
+   "eco": "A00"
+  },
+  {
+   "id": "indian-defense",
+   "name": "Indian Defense",
+   "lines": 53,
+   "eco": "A43"
+  },
+  {
+   "id": "irish-gambit",
+   "name": "Irish Gambit",
+   "lines": 1,
+   "eco": "C44"
+  },
+  {
+   "id": "italian-game",
+   "name": "Italian Game",
+   "lines": 187,
+   "eco": "C50"
+  },
+  {
+   "id": "kadas-opening",
+   "name": "Kádas Opening",
+   "lines": 9,
+   "eco": "A00"
+  },
+  {
+   "id": "kangaroo-defense",
+   "name": "Kangaroo Defense",
+   "lines": 2,
+   "eco": "A40"
+  },
+  {
+   "id": "kings-gambit",
+   "name": "King's Gambit",
+   "lines": 1,
+   "eco": "C30"
+  },
+  {
+   "id": "kings-gambit-accepted",
+   "name": "King's Gambit Accepted",
+   "lines": 137,
+   "eco": "C33"
+  },
+  {
+   "id": "kings-gambit-declined",
+   "name": "King's Gambit Declined",
+   "lines": 53,
+   "eco": "C30"
+  },
+  {
+   "id": "kings-indian-attack",
+   "name": "King's Indian Attack",
+   "lines": 20,
+   "eco": "A05"
+  },
+  {
+   "id": "kings-indian-attack-with-bf5",
+   "name": "King's Indian Attack, with Bf5",
+   "lines": 5,
+   "eco": "A07"
+  },
+  {
+   "id": "kings-indian-attack-with-e6",
+   "name": "King's Indian Attack, with e6",
+   "lines": 2,
+   "eco": "A07"
+  },
+  {
+   "id": "kings-indian-defense",
+   "name": "King's Indian Defense",
+   "lines": 119,
+   "eco": "E60"
+  },
+  {
+   "id": "kings-knight-opening",
+   "name": "King's Knight Opening",
+   "lines": 3,
+   "eco": "C40"
+  },
+  {
+   "id": "kings-pawn-game",
+   "name": "King's Pawn Game",
+   "lines": 38,
+   "eco": "B00"
+  },
+  {
+   "id": "kings-pawn-opening",
+   "name": "King's Pawn Opening",
+   "lines": 3,
+   "eco": "C20"
+  },
+  {
+   "id": "lasker-simul-special",
+   "name": "Lasker Simul Special",
+   "lines": 1,
+   "eco": "A00"
+  },
+  {
+   "id": "latvian-gambit",
+   "name": "Latvian Gambit",
+   "lines": 17,
+   "eco": "C40"
+  },
+  {
+   "id": "latvian-gambit-accepted",
+   "name": "Latvian Gambit Accepted",
+   "lines": 9,
+   "eco": "C40"
+  },
+  {
+   "id": "lemming-defense",
+   "name": "Lemming Defense",
+   "lines": 1,
+   "eco": "B00"
+  },
+  {
+   "id": "lion-defense",
+   "name": "Lion Defense",
+   "lines": 6,
+   "eco": "B00"
+  },
+  {
+   "id": "london-system",
+   "name": "London System",
+   "lines": 4,
+   "eco": "A48"
+  },
+  {
+   "id": "london-system-with-bd3",
+   "name": "London System, with Bd3",
+   "lines": 1,
+   "eco": "A48"
+  },
+  {
+   "id": "london-system-with-be2",
+   "name": "London System, with Be2",
+   "lines": 3,
+   "eco": "A48"
+  },
+  {
+   "id": "marienbad-system",
+   "name": "Marienbad System",
+   "lines": 2,
+   "eco": "A47"
+  },
+  {
+   "id": "mexican-defense",
+   "name": "Mexican Defense",
+   "lines": 2,
+   "eco": "A50"
+  },
+  {
+   "id": "mieses-opening",
+   "name": "Mieses Opening",
+   "lines": 4,
+   "eco": "A00"
+  },
+  {
+   "id": "mikenas-defense",
+   "name": "Mikenas Defense",
+   "lines": 4,
+   "eco": "A40"
+  },
+  {
+   "id": "modern-defense",
+   "name": "Modern Defense",
+   "lines": 39,
+   "eco": "A04"
+  },
+  {
+   "id": "montevideo-defense",
+   "name": "Montevideo Defense",
+   "lines": 1,
+   "eco": "A40"
+  },
+  {
+   "id": "neo-grunfeld-defense",
+   "name": "Neo-Grünfeld Defense",
+   "lines": 25,
+   "eco": "D70"
+  },
+  {
+   "id": "nimzo-indian-defense",
+   "name": "Nimzo-Indian Defense",
+   "lines": 104,
+   "eco": "E20"
+  },
+  {
+   "id": "nimzo-larsen-attack",
+   "name": "Nimzo-Larsen Attack",
+   "lines": 18,
+   "eco": "A01"
+  },
+  {
+   "id": "nimzowitsch-defense",
+   "name": "Nimzowitsch Defense",
+   "lines": 43,
+   "eco": "B00"
+  },
+  {
+   "id": "old-indian-defense",
+   "name": "Old Indian Defense",
+   "lines": 14,
+   "eco": "A41"
+  },
+  {
+   "id": "owen-defense",
+   "name": "Owen Defense",
+   "lines": 8,
+   "eco": "B00"
+  },
+  {
+   "id": "paleface-attack",
+   "name": "Paleface Attack",
+   "lines": 1,
+   "eco": "A45"
+  },
+  {
+   "id": "petrovs-defense",
+   "name": "Petrov's Defense",
+   "lines": 50,
+   "eco": "C42"
+  },
+  {
+   "id": "philidor-defense",
+   "name": "Philidor Defense",
+   "lines": 44,
+   "eco": "C41"
+  },
+  {
+   "id": "pirc-defense",
+   "name": "Pirc Defense",
+   "lines": 28,
+   "eco": "B00"
+  },
+  {
+   "id": "polish-defense",
+   "name": "Polish Defense",
+   "lines": 2,
+   "eco": "A40"
+  },
+  {
+   "id": "polish-opening",
+   "name": "Polish Opening",
+   "lines": 25,
+   "eco": "A00"
+  },
+  {
+   "id": "polish-opening-with-d5",
+   "name": "Polish Opening, with d5",
+   "lines": 2,
+   "eco": "A00"
+  },
+  {
+   "id": "ponziani-opening",
+   "name": "Ponziani Opening",
+   "lines": 16,
+   "eco": "C44"
+  },
+  {
+   "id": "portuguese-opening",
+   "name": "Portuguese Opening",
+   "lines": 3,
+   "eco": "C20"
+  },
+  {
+   "id": "pseudo-queens-indian-defense",
+   "name": "Pseudo Queen's Indian Defense",
+   "lines": 2,
+   "eco": "A47"
+  },
+  {
+   "id": "pterodactyl-defense",
+   "name": "Pterodactyl Defense",
+   "lines": 33,
+   "eco": "A40"
+  },
+  {
+   "id": "queens-gambit",
+   "name": "Queen's Gambit",
+   "lines": 1,
+   "eco": "D06"
+  },
+  {
+   "id": "queens-gambit-accepted",
+   "name": "Queen's Gambit Accepted",
+   "lines": 63,
+   "eco": "D20"
+  },
+  {
+   "id": "queens-gambit-declined",
+   "name": "Queen's Gambit Declined",
+   "lines": 211,
+   "eco": "D02"
+  },
+  {
+   "id": "queens-indian-accelerated",
+   "name": "Queen's Indian Accelerated",
+   "lines": 1,
+   "eco": "A50"
+  },
+  {
+   "id": "queens-indian-defense",
+   "name": "Queen's Indian Defense",
+   "lines": 58,
+   "eco": "E12"
+  },
+  {
+   "id": "queens-indian-defense-with-e3",
+   "name": "Queen's Indian Defense, with e3",
+   "lines": 14,
+   "eco": "E14"
+  },
+  {
+   "id": "queens-indian-defense-with-e3-bb4-line",
+   "name": "Queen's Indian Defense, with e3, Bb4+ Line",
+   "lines": 1,
+   "eco": "E14"
+  },
+  {
+   "id": "queens-pawn-game",
+   "name": "Queen's Pawn Game",
+   "lines": 82,
+   "eco": "A40"
+  },
+  {
+   "id": "queens-pawn-mengarini-attack",
+   "name": "Queen's Pawn, Mengarini Attack",
+   "lines": 1,
+   "eco": "E60"
+  },
+  {
+   "id": "rapport-jobava-system",
+   "name": "Rapport-Jobava System",
+   "lines": 3,
+   "eco": "D01"
+  },
+  {
+   "id": "rapport-jobava-system-with-e6",
+   "name": "Rapport-Jobava System, with e6",
+   "lines": 1,
+   "eco": "D01"
+  },
+  {
+   "id": "rat-defense",
+   "name": "Rat Defense",
+   "lines": 11,
+   "eco": "A41"
+  },
+  {
+   "id": "reti-opening",
+   "name": "Réti Opening",
+   "lines": 43,
+   "eco": "A09"
+  },
+  {
+   "id": "richter-veresov-attack",
+   "name": "Richter-Veresov Attack",
+   "lines": 8,
+   "eco": "D01"
+  },
+  {
+   "id": "robatsch-defense",
+   "name": "Robatsch Defense",
+   "lines": 1,
+   "eco": "A41"
+  },
+  {
+   "id": "rubinstein-opening",
+   "name": "Rubinstein Opening",
+   "lines": 6,
+   "eco": "D05"
+  },
+  {
+   "id": "ruy-lopez",
+   "name": "Ruy Lopez",
+   "lines": 235,
+   "eco": "C60"
+  },
+  {
+   "id": "saragossa-opening",
+   "name": "Saragossa Opening",
+   "lines": 1,
+   "eco": "A00"
+  },
+  {
+   "id": "scandinavian-defense",
+   "name": "Scandinavian Defense",
+   "lines": 45,
+   "eco": "B01"
+  },
+  {
+   "id": "scotch-game",
+   "name": "Scotch Game",
+   "lines": 53,
+   "eco": "C44"
+  },
+  {
+   "id": "semi-slav-defense",
+   "name": "Semi-Slav Defense",
+   "lines": 72,
+   "eco": "D30"
+  },
+  {
+   "id": "semi-slav-defense-accepted",
+   "name": "Semi-Slav Defense Accepted",
+   "lines": 1,
+   "eco": "D44"
+  },
+  {
+   "id": "sicilian-defense",
+   "name": "Sicilian Defense",
+   "lines": 400,
+   "eco": "B20"
+  },
+  {
+   "id": "slav-defense",
+   "name": "Slav Defense",
+   "lines": 52,
+   "eco": "D10"
+  },
+  {
+   "id": "slav-indian",
+   "name": "Slav Indian",
+   "lines": 2,
+   "eco": "A40"
+  },
+  {
+   "id": "sodium-attack",
+   "name": "Sodium Attack",
+   "lines": 4,
+   "eco": "A00"
+  },
+  {
+   "id": "st-george-defense",
+   "name": "St. George Defense",
+   "lines": 4,
+   "eco": "B00"
+  },
+  {
+   "id": "tarrasch-defense",
+   "name": "Tarrasch Defense",
+   "lines": 27,
+   "eco": "D32"
+  },
+  {
+   "id": "three-knights-opening",
+   "name": "Three Knights Opening",
+   "lines": 6,
+   "eco": "C46"
+  },
+  {
+   "id": "torre-attack",
+   "name": "Torre Attack",
+   "lines": 6,
+   "eco": "A46"
+  },
+  {
+   "id": "trompowsky-attack",
+   "name": "Trompowsky Attack",
+   "lines": 10,
+   "eco": "A45"
+  },
+  {
+   "id": "valencia-opening",
+   "name": "Valencia Opening",
+   "lines": 1,
+   "eco": "A00"
+  },
+  {
+   "id": "van-geet-opening",
+   "name": "Van Geet Opening",
+   "lines": 33,
+   "eco": "A00"
+  },
+  {
+   "id": "vant-kruijs-opening",
+   "name": "Van't Kruijs Opening",
+   "lines": 5,
+   "eco": "A00"
+  },
+  {
+   "id": "vienna-gambit-with-max-lange-defense",
+   "name": "Vienna Gambit, with Max Lange Defense",
+   "lines": 15,
+   "eco": "C25"
+  },
+  {
+   "id": "vienna-game",
+   "name": "Vienna Game",
+   "lines": 41,
+   "eco": "C25"
+  },
+  {
+   "id": "vulture-defense",
+   "name": "Vulture Defense",
+   "lines": 1,
+   "eco": "A56"
+  },
+  {
+   "id": "wade-defense",
+   "name": "Wade Defense",
+   "lines": 1,
+   "eco": "A41"
+  },
+  {
+   "id": "ware-defense",
+   "name": "Ware Defense",
+   "lines": 2,
+   "eco": "B00"
+  },
+  {
+   "id": "ware-opening",
+   "name": "Ware Opening",
+   "lines": 7,
+   "eco": "A00"
+  },
+  {
+   "id": "yusupov-rubinstein-system",
+   "name": "Yusupov-Rubinstein System",
+   "lines": 1,
+   "eco": "A46"
+  },
+  {
+   "id": "zaire-defense",
+   "name": "Zaire Defense",
+   "lines": 1,
+   "eco": "A40"
+  },
+  {
+   "id": "zukertort-defense",
+   "name": "Zukertort Defense",
+   "lines": 2,
+   "eco": "A04"
+  },
+  {
+   "id": "zukertort-opening",
+   "name": "Zukertort Opening",
+   "lines": 47,
+   "eco": "A04"
+  }
+ ]
+}

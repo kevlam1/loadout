@@ -22,5 +22,7 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Pokémon Unite | Roster, battle types and roster art (`data/pokemon-unite/pokemon.json`, `assets/icons/pokemon-unite/`) | The official site, `unite.pokemon.com` (roster page) | No fan terms found; the art belongs to The Pokémon Company | 2026-11-28 |
 | Clash Royale | Card and evolution images (`data/clash-royale/`, `assets/icons/clash-royale/`) | RoyaleAPI, `raw.githubusercontent.com/RoyaleAPI/cr-api-assets`; card names from `cr-api-data` | Supercell's Fan Content Policy (the repo's LICENSE) | 2026-11-28 |
 | Brawl Stars | Brawler, mode and ranked icons (`data/brawl-stars/`, `assets/icons/brawl-stars/`) | Brawlify's CDN repo, `github.com/Brawlify/CDN`; names and classes from BrawlAPI, `api.brawlapi.com` | MIT (the CDN repo, "free to use for everyone"); Supercell's Fan Content Policy for the art | 2026-11-28 |
+| Chess | Opening families (`data/chess/openings.json`) | Lichess, `raw.githubusercontent.com/lichess-org/chess-openings` | CC0 1.0 (public domain) | 2026-11-28 |
+| Chess | Piece pictures, the "fantasy" set by Maurizio Monge (`assets/icons/chess/`) | Lichess, `github.com/lichess-org/lila` (`public/piece/fantasy`) | MIT | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |

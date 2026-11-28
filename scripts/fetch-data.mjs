@@ -360,7 +360,40 @@ async function brawlStars() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars }
+// ---------- Chess: Lichess's chess-openings (CC0) and the "fantasy" piece set (MIT) ----------
+// chess-openings has a.tsv .. e.tsv (eco, name, pgn): 3865 openings in 149 families on 2026-11-28 (the part of the name
+// before ":"). Families are what people name as their favorite ("Sicilian Defense"). Pieces: lichess-org/lila
+// public/piece/fantasy/*.svg by Maurizio Monge, MIT (lila's COPYING.md); copied as they are (raw), not shrunk.
+async function chess() {
+  const repo = 'https://raw.githubusercontent.com/lichess-org/chess-openings/master'
+  const families = new Map()
+  for (const file of ['a', 'b', 'c', 'd', 'e']) {
+    const res = await fetch(`${repo}/${file}.tsv`, { signal: AbortSignal.timeout(30000) })
+    if (!res.ok) throw new Error(`${res.status} for ${file}.tsv`)
+    const rows = (await res.text()).trim().split('\n')
+    if (rows[0] !== 'eco\tname\tpgn') throw new Error(`${file}.tsv has an unexpected header: ${rows[0]}`)
+    for (const row of rows.slice(1)) {
+      const [eco, name] = row.split('\t')
+      const family = name.split(':')[0].trim()
+      const f = families.get(family) ?? { name: family, lines: 0, eco: new Set() }
+      f.lines++
+      f.eco.add(eco)
+      families.set(family, f)
+    }
+  }
+  const openings = [...families.values()]
+    .map((f) => ({ id: slug(f.name), name: f.name, lines: f.lines, eco: [...f.eco].sort()[0] }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  const pieces = 'https://raw.githubusercontent.com/lichess-org/lila/master/public/piece/fantasy'
+  const icons = ['K', 'Q', 'R', 'B', 'N', 'P'].map((p) => ({ url: `${pieces}/w${p}.svg`, out: out(`assets/icons/chess/pieces/${p.toLowerCase()}.svg`), raw: true }))
+  return {
+    files: { 'data/chess/openings.json': dataFile(`${repo}/`, openings, 'one entry per family (the name before ":"); lines = how many named lines it has') },
+    icons,
+    iconDirs: ['assets/icons/chess'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
@@ -376,7 +409,19 @@ for (const name of wanted.length ? wanted : Object.keys(FETCHERS)) {
   }
   // Start the icon folders clean, so a removed character's icon doesn't linger.
   for (const dir of iconDirs) await rm(out(dir), { recursive: true, force: true })
-  const shrunk = await shrinkIcons(icons)
+  // raw icons (small SVGs, like chess pieces) are copied byte for byte; the rest are shrunk to WebP.
+  const copied = []
+  for (const icon of icons.filter((i) => i.raw)) {
+    const res = await fetch(icon.url, { signal: AbortSignal.timeout(30000) })
+    if (!res.ok) throw new Error(`${res.status} for ${icon.url}`)
+    const bytes = Buffer.from(await res.arrayBuffer())
+    if (/\.svg$/.test(icon.out) && !/<svg[\s>]/.test(bytes.toString('utf8'))) throw new Error(`${icon.url} is not an SVG`)
+    await mkdir(dirname(icon.out), { recursive: true })
+    await writeFile(icon.out, bytes)
+    copied.push({ out: icon.out, bytes: bytes.length })
+  }
+  const toShrink = icons.filter((i) => !i.raw)
+  const shrunk = [...copied, ...(toShrink.length ? await shrinkIcons(toShrink) : [])]
   const total = shrunk.reduce((s, r) => s + r.bytes, 0)
   console.log(`${name}: ${shrunk.length} icons, ${(total / 1024).toFixed(0)} KB in all (${((Date.now() - started) / 1000).toFixed(0)} s)`)
 }
