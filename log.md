@@ -1389,6 +1389,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 **Decisions**
 - Design review: the rank tiers without pictures show as small text buttons, under the 44 px touch target and smaller than the Fuse buttons above them. That's the first item for the next round, which is a polish round (E7).
 
+## 58. Polish: rank tiers without emblems (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the polish round I asked for about every five games, taking the item the last round found (E7). Claude did it on its own while I was away.
+
+**What changed**
+- The rank picker was built for emblem tiles: a small picture with the tier's name under it in 11 px text. Five games have no emblems: Wild Rift, Overwatch 2 (four rank slots), Halo Infinite and 2XKO. Their tiers were tiles with only a tiny name in them, shorter than a touch target and smaller than every other button around them.
+- Now, when no tier in a rank has a picture, the tiers use the same buttons as a choice or a division: 14 px text, 38 px tall, 44 px on touch screens. Ranks with emblems (League, Valorant, TFT, Dota 2, Brawl Stars) are unchanged.
+- Fixed a missing space in the editor code from the last round. It changed nothing on the page.
+
+**What I checked**
+- All 6 test files, all 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of the 2XKO editor with Diamond picked and the Overwatch 2 editor with Emerald 5 picked, at 1280 and 390 px, in light and dark. Tiers and divisions now look like one set of buttons.
+
+**Decisions**
+- Design review: the fix removes a style instead of adding one. The emblem tiles stay for games that have emblems, because the picture is what people recognize there.
+
 ---
 
 ## Where AI misread me, or I had to correct course

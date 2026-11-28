@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 57 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 58 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">56</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">57</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -672,6 +672,7 @@
     <li><a href="#entry-55"><span class="n">55</span><span>Virtua Fighter 5 R.E.V.O.</span></a></li>
     <li><a href="#entry-56"><span class="n">56</span><span>Under Night In-Birth II, from the series article</span></a></li>
     <li><a href="#entry-57"><span class="n">57</span><span>2XKO, from Riot's own site</span></a></li>
+    <li><a href="#entry-58"><span class="n">58</span><span>Polish: rank tiers without emblems</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1656,6 +1657,23 @@
 <ul><li>All 6 test files pass. The catalog test builds a full value for every slot, and it assumed some rank tier has divisions, so it crashed on 2XKO; it now handles a rank with none. New data check: every 2XKO champion matches League's name and icon.</li><li>All 7 browser scenarios and the home page pass. One extra editor screenshot run failed once with a local network error loading a script and passed when run again.</li><li>Screenshots of a card (Ahri and Braum, Juggernaut, Diamond with a Master peak) and of the editor at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Design review: the rank tiers without pictures show as small text buttons, under the 44 px touch target and smaller than the Fuse buttons above them. That's the first item for the next round, which is a polish round (E7).</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-58">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-58-body">
+    <span class="num">58</span>
+    <span><span class="title">Polish: rank tiers without emblems</span><span class="sum">In a polish round, Claude gave rank tiers without emblems the same buttons as every other choice, so they are no longer tiny tiles.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-58-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the polish round I asked for about every five games, taking the item the last round found (E7). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The rank picker was built for emblem tiles: a small picture with the tier's name under it in 11 px text. Five games have no emblems: Wild Rift, Overwatch 2 (four rank slots), Halo Infinite and 2XKO. Their tiers were tiles with only a tiny name in them, shorter than a touch target and smaller than every other button around them.</li><li>Now, when no tier in a rank has a picture, the tiers use the same buttons as a choice or a division: 14 px text, 38 px tall, 44 px on touch screens. Ranks with emblems (League, Valorant, TFT, Dota 2, Brawl Stars) are unchanged.</li><li>Fixed a missing space in the editor code from the last round. It changed nothing on the page.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files, all 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of the 2XKO editor with Diamond picked and the Overwatch 2 editor with Emerald 5 picked, at 1280 and 390 px, in light and dark. Tiers and divisions now look like one set of buttons.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Design review: the fix removes a style instead of adding one. The emblem tiles stay for games that have emblems, because the picture is what people recognize there.</li></ul>
   </div></div></div>
 </article>
       </section>
