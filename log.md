@@ -650,6 +650,35 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 25. Age of Empires II is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B9). Claude built it on its own while I was away.
+
+**What changed**
+- Age of Empires II has 10 slots:
+  - top 3 civilizations;
+  - 1v1 and team ratings;
+  - go-to strategy (scout rush, archer play, drush, fast castle, boom, tower rush, turtle, trash wars);
+  - favorite mode and favorite map;
+  - which edition I play;
+  - the civ I'm learning and the one I can't stand;
+  - a hot take.
+- New data: the main game's 56 civilizations with their crests, from SiegeEngineers' aoe2techtree (MIT, updated last month), 262 KB of icons. The spin-off "Chronicles" civs in the same repo are left out.
+- With ten games ready, the home page says "10 games are ready".
+
+**What I checked**
+- Every one of the 56 civs has an icon in the repo.
+- Unit names aren't reliably linked in this data (only 10 of 255 units have an English name), so a favorite-unit slot waits for the second pass instead of showing wrong names.
+- Map names weren't checked, so the favorite map is typed in.
+- In headless Chrome, a card with Franks, Mongols and Britons, a 1,340 rating and Scout rush showed with 0 broken pictures.
+- All 6 test files and all 6 scenarios pass.
+
+**Decisions**
+- Favorite unit waits for a source that links unit names to pictures.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

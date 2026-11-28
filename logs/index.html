@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 24 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 25 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">23</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">24</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -639,6 +639,7 @@
     <li><a href="#entry-22"><span class="n">22</span><span>Clash Royale is ready, with Supercell's disclaimer</span></a></li>
     <li><a href="#entry-23"><span class="n">23</span><span>Brawl Stars is ready</span></a></li>
     <li><a href="#entry-24"><span class="n">24</span><span>Chess is ready</span></a></li>
+    <li><a href="#entry-25"><span class="n">25</span><span>Age of Empires II is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1062,6 +1063,23 @@
 <ul><li>The FIDE titles come from FIDE's own handbook (chapter B01, 2024 regulations): GM, IM, FM, CM and the four women's titles WGM, WIM, WFM, WCM.</li><li>Claude read the piece-set licenses in Lichess's own license file and picked one that's clearly MIT. Many of the others are &quot;non-commercial share-alike&quot; or AGPL. The six SVGs contain no scripts.</li><li>In headless Chrome, a chess card with the Italian Game (As White), 1,650 rapid, Blitz and the Knight showed correctly in both themes. After the fix, 0 of the 149 opening names are cut off in the picker.</li><li>All 6 test files and all 6 scenarios pass. The card scenario had used chess as its example of a game that isn't ready, which broke once chess was ready, so it uses an id that will never be a real game now. Claude's first fix for that put a comment in the middle of a line and broke the file, which the scenario caught right away.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Ratings are typed in, with no Chess.com or Lichess lookup, like every other game.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-25">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-25-body">
+    <span class="num">25</span>
+    <span><span class="title">Age of Empires II is ready</span><span class="sum">Claude made Age of Empires II ready with all 56 civilizations and their crests, ratings and strategies, leaving out a favorite unit until its names can be trusted.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-25-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B9). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Age of Empires II has 10 slots:<ul><li>top 3 civilizations;</li><li>1v1 and team ratings;</li><li>go-to strategy (scout rush, archer play, drush, fast castle, boom, tower rush, turtle, trash wars);</li><li>favorite mode and favorite map;</li><li>which edition I play;</li><li>the civ I'm learning and the one I can't stand;</li><li>a hot take.</li></ul></li><li>New data: the main game's 56 civilizations with their crests, from SiegeEngineers' aoe2techtree (MIT, updated last month), 262 KB of icons. The spin-off &quot;Chronicles&quot; civs in the same repo are left out.</li><li>With ten games ready, the home page says &quot;10 games are ready&quot;.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Every one of the 56 civs has an icon in the repo.</li><li>Unit names aren't reliably linked in this data (only 10 of 255 units have an English name), so a favorite-unit slot waits for the second pass instead of showing wrong names.</li><li>Map names weren't checked, so the favorite map is typed in.</li><li>In headless Chrome, a card with Franks, Mongols and Britons, a 1,340 rating and Scout rush showed with 0 broken pictures.</li><li>All 6 test files and all 6 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Favorite unit waits for a source that links unit names to pictures.</li></ul>
   </div></div></div>
 </article>
       </section>

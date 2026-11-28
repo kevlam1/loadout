@@ -58,7 +58,7 @@ MOBA and strategy
 - [x] B6 (log entry 22; 9 slots. Left for its second pass: tower troops and Path of Legends league names, once checked; the card data names stop at 2023, newer cards are named from file names). Clash Royale: current deck of 8 (card picks), favorite card, trophies/arena, best season finish, clan. RoyaleAPI's `cr-api-assets` / `cr-api-data`.
 - [x] B7 (log entry 23; 10 slots. Left for its second pass: favorite gadget and star power, which the CDN and BrawlAPI also have, and favorite skin). Brawl Stars: top 3 brawlers, trophies, favorite mode, favorite skin, club. Brawlify / BrawlAPI assets.
 - [x] B8 (log entry 24; 12 slots). Chess: Chess.com and Lichess ratings per time control (typed), favorite opening as White and as Black (`lichess-org/chess-openings`, CC0), favorite piece, favorite player, title (FM/IM/GM...), piece-set icons from Lichess (check each set's license).
-- [ ] B9. Age of Empires II: top 3 civilizations, favorite unit, ELO 1v1 and team, map preference. `SiegeEngineers/aoe2techtree` icons.
+- [x] B9 (log entry 25; 10 slots. Left for its second pass: favorite unit, once unit names are linked; favorite map from a checked list). Age of Empires II: top 3 civilizations, favorite unit, ELO 1v1 and team, map preference. `SiegeEngineers/aoe2techtree` icons.
 - [ ] B10. StarCraft II: race (with icons), league + MMR, favorite unit, favorite pro, favorite build (text).
 - [ ] B11. Hearthstone: top classes, favorite archetype, favorite card, rank + legend number, Battlegrounds rating and favorite hero. HearthstoneJSON (cards and art).
 - [ ] B12. Marvel Snap: favorite deck (12 cards), favorite card, favorite location, rank / Infinite, collection level. Check a community card API.
