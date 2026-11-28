@@ -15,6 +15,7 @@ const EXPECTED = {
   'data/tft/champions.json': 63, // 2026-11-28, Set 17
   'data/tft/traits.json': 35, // 2026-11-28, Set 17, one per name
   'data/tft/legends.json': 123, // 2026-11-28, one per species
+  'data/wild-rift/champions.json': 143, // 2026-11-28, official page; Norra is Wild Rift only
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
