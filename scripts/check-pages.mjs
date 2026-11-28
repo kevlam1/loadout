@@ -4,10 +4,13 @@
 // For each path it loads the page at 1280x900 and 390x844, in light and in dark, and prints the title, whether the page
 // scrolls sideways, and every page error or failed request. Screenshots go to <out-dir>/<prefix>-<page>-<width>-<theme>.png.
 // --js runs an expression (promises awaited) before each screenshot and prints what it returns.
+// --js-file=scripts/checks/<name>.js runs a saved scenario the same way; a scenario throws on any failed expectation,
+// which makes that page FAIL (see scripts/checks/).
 // It serves this folder itself on a free port and uses scripts/lib/chrome.mjs, which gives Chrome its own temporary
 // profile, stops only that Chrome and deletes the profile. Exits with code 1 if any page had an error or scrolled sideways.
 import { createServer } from 'node:http'
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readFileSync } from 'node:fs'
 import { join, extname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { startChrome, sleep } from './lib/chrome.mjs'
@@ -21,7 +24,8 @@ if (!outDir) {
 const paths = args.filter((a) => a.startsWith('/'))
 if (paths.length === 0) paths.push('/')
 const prefix = (args.find((a) => a.startsWith('--name=')) || '--name=shot').slice(7)
-const beforeShot = (args.find((a) => a.startsWith('--js=')) || '--js=').slice(5)
+const jsFile = (args.find((a) => a.startsWith('--js-file=')) || '').slice(10)
+const beforeShot = jsFile ? readFileSync(jsFile, 'utf8') : (args.find((a) => a.startsWith('--js=')) || '--js=').slice(5)
 
 const root = fileURLToPath(new URL('..', import.meta.url)).replace(/[\\/]$/, '')
 const types = { '.html': 'text/html; charset=utf-8', '.mjs': 'text/javascript', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp', '.jpg': 'image/jpeg' }

@@ -1,0 +1,73 @@
+// Scenario for scripts/check-pages.mjs: drives the card editor from a clean draft and throws on any failed expectation.
+// Run: node scripts/check-pages.mjs <out-dir> / --js-file=scripts/checks/editor.js --name=editor
+(async () => {
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms))
+  const expect = (ok, what) => { if (!ok) throw new Error('editor check failed: ' + what) }
+  const $ = (s) => document.querySelector(s)
+  const $$ = (s) => [...document.querySelectorAll(s)]
+  const type = (el, text) => { el.value = text; el.dispatchEvent(new Event('input')) }
+  try { localStorage.clear() } catch {}
+  location.hash = '#edit'
+  await wait(1000)
+  expect(!$('#editor').hidden && $('#home').hidden, 'the editor replaces the home page')
+  expect(getComputedStyle($('#make-nav')).visibility === 'hidden', 'the nav button hides while editing')
+  expect($('.ed-actions .btn:not(.ghost)').disabled, '"View my card" waits for a name')
+
+  type($('.ed input[type=text]'), 'Kev')
+  await wait(200)
+  expect(!$('.ed-actions .btn:not(.ghost)').disabled, 'a name enables "View my card"')
+  expect($('.ed-preview .side h3').textContent === 'Kev', 'the preview shows the name')
+  expect(!$('.ed-preview #cp'), 'the preview has no copy button of its own')
+
+  $('.add-btn').click() // the first ready game (League)
+  await wait(900)
+  expect($$('.ed-game').length === 1, 'a game was added')
+  expect($$('.pk-grid .pk').length >= 100, 'the champion grid lists the roster')
+  for (const q of ['thre', 'nautilus', 'leona']) {
+    type($('.picker input[type=search]'), q)
+    expect($$('.pk-grid .pk').length >= 1, `search finds "${q}"`)
+    $('.pk-grid .pk').click()
+    await wait(200)
+  }
+  const picked = $$('.picked-list li').map((li) => li.querySelector('b').textContent + ':' + li.querySelector('select').value)
+  expect(picked.join(',') === 'Thresh:Main,Nautilus:Secondary,Leona:Pocket', 'three picks get Main, Secondary, Pocket: ' + picked)
+  expect($$('.pk-grid .pk:disabled').length > 0, 'the grid is full at three')
+
+  $$('.picked-list li')[2].querySelector('[aria-label^="Move Leona up"]').click()
+  await wait(200)
+  expect($$('.picked-list b').map((b) => b.textContent).join(',') === 'Thresh,Leona,Nautilus', 'move up reorders')
+
+  $('[role=radiogroup][aria-label="Main role"] [role=radio]:nth-child(5)').click()
+  $$('.slot-ed .tier-row')[0].children[6].click()
+  await wait(250)
+  $$('.slot-ed .tier-row')[0].parentElement.querySelectorAll('.rank-extra .tog')[2].click()
+  await wait(250)
+  expect($('.ed-preview .stat.rank b')?.textContent === 'Diamond II', 'the rank shows in the preview')
+  expect($('.ed-preview .fav b')?.textContent === 'Support', 'the role shows in the preview')
+
+  // Hostile text in the editor stays text in the preview.
+  type($$('.ed input[type=text]')[0], '<img src=x onerror=alert(1)>')
+  await wait(200)
+  expect($('.ed-preview .side h3').textContent === '<img src=x onerror=alert(1)>', 'a name with markup is shown as text')
+  expect(!$('.ed-preview img[src="x"]'), 'no image was injected')
+  type($$('.ed input[type=text]')[0], 'Kev')
+  await wait(200)
+
+  // The draft survives leaving the editor.
+  location.hash = ''
+  await wait(400)
+  location.hash = '#edit'
+  await wait(900)
+  expect($$('.picked-list b').map((b) => b.textContent).join(',') === 'Thresh,Leona,Nautilus', 'the draft came back')
+
+  // "View my card" opens the card's link.
+  $('.ed-actions .btn:not(.ghost)').click()
+  await wait(1000)
+  expect(location.hash.startsWith('#card=') && !$('#profile').hidden, 'View my card opens the card')
+  expect($('#profile .side h3').textContent === 'Kev', 'the opened card is mine')
+  expect($$('#profile .mains .m').length === 3, 'with my three champions')
+  location.hash = '#edit'
+  await wait(900)
+  window.scrollTo(0, $('.ed-game').getBoundingClientRect().top + scrollY - 10)
+  return 'editor scenario passed'
+})()
