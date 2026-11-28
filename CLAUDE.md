@@ -139,7 +139,8 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 ## Working alone (decided 2026-11-28)
 - Kevin can start me with `/loop` to build features unattended. Each round: take the next open item in `docs/todo.md`, build it, run the tests and check it in headless Chrome (1280 and 390 px), add a log entry and summary, rebuild `/logs/`, commit, and push to `main` (Kevin chose `main`, live at once). Then mark the item done.
 - Phase: **card-by-link** (see `docs/todo.md`): no accounts, no server, no packages. Stop and leave a note in `docs/todo.md` and the reply instead of building anything under "Needs Kevin".
-- Log entries written while Kevin is away say so ("Claude built this on its own while I was away"), in his voice, with no claims that he tested anything. He reviews them later.
+- Log entries written while Kevin is away say so ("Claude built this on its own while I was away"), in his voice, with no claims that he tested anything. **Kevin does not review log entries (2026-11-28): never ask him to.** Nobody checks them, so they must be true as written.
+- Scope for now (Kevin, 2026-11-28): site features and functionality only, nothing with databases or accounts.
 - If a check fails and can't be fixed in the round, do not push; write down what broke.
 
 ## The log protocol (auto logs)

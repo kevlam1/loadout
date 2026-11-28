@@ -84,6 +84,24 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 4. Filling the to-do list for overnight work (2026-11-28)
+
+**What I asked for**
+- Said we're working only on the site's features for now, nothing with databases.
+- Asked Claude to go through every game while I'm asleep, and to make sure `docs/todo.md` has enough in it for the loop.
+- Told Claude to stop asking me to review log entries.
+
+**What changed**
+- Rewrote `docs/todo.md` with 90 items: Part A (10 foundation steps: the catalog in code, roster data, the card model and link, card view, editor, share, footer, theme toggle), Part B (one item per game, 68 games, so all 70 in my catalog with League and Valorant in Part A), and Part C (12 site features such as friends on the card, themes and saving the card as an image).
+- Added a recipe for adding a game: verify ranks and rosters from official sources, use a community data source only if it has terms, otherwise names typed from the official roster page with no icons, otherwise free text. A round never waits on a slow or unclear source.
+- `CLAUDE.md` now says I don't review log entries and that the scope is site features only.
+
+**Decisions**
+- One game per loop round, so each game gets its own log entry and commit.
+- Names without icons when a source has no clear terms, to stay on the safe side of each publisher's rules.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
