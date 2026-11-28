@@ -1,0 +1,191 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Fatal_Fury:_City_of_the_Wolves#Characters",
+ "note": "role is Base roster or DLC; guest = from another series or real life",
+ "checked": "2026-11-28",
+ "count": 35,
+ "items": [
+  {
+   "id": "b-jenet",
+   "name": "B. Jenet",
+   "role": "Base roster"
+  },
+  {
+   "id": "billy-kane",
+   "name": "Billy Kane",
+   "role": "Base roster"
+  },
+  {
+   "id": "cristiano-ronaldo",
+   "name": "Cristiano Ronaldo",
+   "role": "Base roster",
+   "guest": true
+  },
+  {
+   "id": "gato",
+   "name": "Gato",
+   "role": "Base roster"
+  },
+  {
+   "id": "hokutomaru",
+   "name": "Hokutomaru",
+   "role": "Base roster"
+  },
+  {
+   "id": "hotaru-futaba",
+   "name": "Hotaru Futaba",
+   "role": "Base roster"
+  },
+  {
+   "id": "kain-r-heinlein",
+   "name": "Kain R. Heinlein",
+   "role": "Base roster"
+  },
+  {
+   "id": "kevin-rian",
+   "name": "Kevin Rian",
+   "role": "Base roster"
+  },
+  {
+   "id": "kim-dong-hwan",
+   "name": "Kim Dong Hwan",
+   "role": "Base roster"
+  },
+  {
+   "id": "mai-shiranui",
+   "name": "Mai Shiranui",
+   "role": "Base roster"
+  },
+  {
+   "id": "marco-rodrigues",
+   "name": "Marco Rodrigues",
+   "role": "Base roster"
+  },
+  {
+   "id": "preecha",
+   "name": "Preecha",
+   "role": "Base roster"
+  },
+  {
+   "id": "rock-howard",
+   "name": "Rock Howard",
+   "role": "Base roster"
+  },
+  {
+   "id": "salvatore-ganacci",
+   "name": "Salvatore Ganacci",
+   "role": "Base roster",
+   "guest": true
+  },
+  {
+   "id": "terry-bogard",
+   "name": "Terry Bogard",
+   "role": "Base roster"
+  },
+  {
+   "id": "tizoc",
+   "name": "Tizoc",
+   "role": "Base roster"
+  },
+  {
+   "id": "vox-reaper",
+   "name": "Vox Reaper",
+   "role": "Base roster"
+  },
+  {
+   "id": "andy-bogard",
+   "name": "Andy Bogard",
+   "role": "DLC"
+  },
+  {
+   "id": "blue-mary",
+   "name": "Blue Mary",
+   "role": "DLC"
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun-Li",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "duck-king",
+   "name": "Duck King",
+   "role": "DLC"
+  },
+  {
+   "id": "joe-higashi",
+   "name": "Joe Higashi",
+   "role": "DLC"
+  },
+  {
+   "id": "ken-masters",
+   "name": "Ken Masters",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "ken-ryuguji",
+   "name": "Ken Ryūgūji",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "kenshiro",
+   "name": "Kenshiro",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "kim-jae-hoon",
+   "name": "Kim Jae Hoon",
+   "role": "DLC"
+  },
+  {
+   "id": "kim-kaphwan",
+   "name": "Kim Kaphwan",
+   "role": "DLC"
+  },
+  {
+   "id": "laocorn",
+   "name": "Laocorn",
+   "role": "DLC"
+  },
+  {
+   "id": "manjiro-sano",
+   "name": "Manjirō Sano",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "mr-big",
+   "name": "Mr. Big",
+   "role": "DLC"
+  },
+  {
+   "id": "mr-karate",
+   "name": "Mr. Karate",
+   "role": "DLC"
+  },
+  {
+   "id": "reina",
+   "name": "Reina",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "rick-strowd",
+   "name": "Rick Strowd",
+   "role": "DLC"
+  },
+  {
+   "id": "nightmare-geese",
+   "name": "Nightmare Geese",
+   "role": "DLC"
+  },
+  {
+   "id": "wolfgang-krauser",
+   "name": "Wolfgang Krauser",
+   "role": "DLC"
+  }
+ ]
+}

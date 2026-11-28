@@ -844,7 +844,18 @@ async function gbvsr() {
   return { files: { 'data/gbvsr/characters.json': dataFile(`${first.url} and ${rising.url}`, characters, 'role: From the first game, New in Rising or Rising DLC') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr }
+// Fatal Fury: City of the Wolves: Wikipedia's article (checked 2026-11-28, log entry 54): "17 characters in its base
+// roster, with an additional 18 as downloadable content", which matches the two lists. Guests (Cristiano Ronaldo,
+// Salvatore Ganacci, and characters from Street Fighter, Fist of the North Star, Tokyo Revengers and Tekken) are in
+// italics. DLC release dates were not checked; the list is as the article gives it.
+async function fatalFury() {
+  const { url, items } = await wikiRoster('Fatal_Fury:_City_of_the_Wolves', 'Characters', 30)
+  const characters = items.map((c) => ({ id: shortId(c.name), name: c.name, role: /DLC/i.test(c.group) ? 'DLC' : 'Base roster', ...(c.italic ? { guest: true } : {}) }))
+  if (characters.filter((c) => c.role === 'Base roster').length !== 17) throw new Error('expected 17 base characters')
+  return { files: { 'data/fatal-fury-cotw/characters.json': dataFile(url, characters, 'role is Base roster or DLC; guest = from another series or real life') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

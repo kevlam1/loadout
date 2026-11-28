@@ -45,6 +45,7 @@ const EXPECTED = {
   'data/dbfz/characters.json': 45, // 2026-11-28, "for a total of 45"
   'data/kof-xv/characters.json': 61, // 2026-11-28, 39 + 12 + 6 + 2 + 2 playable bosses
   'data/gbvsr/characters.json': 41, // 2026-11-28, 25 from the first game + 4 new + 12 DLC
+  'data/fatal-fury-cotw/characters.json': 35, // 2026-11-28, 17 base + 18 DLC
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -177,6 +178,11 @@ check(() => assert.equal(kof.filter((c) => c.role === 'Team Fatal Fury').length,
 const gb = read('data/gbvsr/characters.json')
 check(() => assert.deepEqual(['From the first game', 'New in Rising', 'Rising DLC'].map((r) => gb.filter((c) => c.role === r).length), [25, 4, 12]))
 check(() => assert.ok(!gb.some((c) => c.name.startsWith('↑')) && gb.some((c) => c.name === 'Margaret "Meg" Bluemarine')))
+// Fatal Fury: City of the Wolves: 17 + 18, guests flagged, long vowels intact.
+const ff = read('data/fatal-fury-cotw/characters.json')
+check(() => assert.equal(ff.filter((c) => c.role === 'Base roster').length, 17))
+check(() => assert.ok(ff.find((c) => c.name === 'Cristiano Ronaldo')?.guest && !ff.find((c) => c.name === 'Terry Bogard')?.guest))
+check(() => assert.ok(['Ken Ryūgūji', 'Manjirō Sano', 'B. Jenet'].every((n) => ff.some((c) => c.name === n))))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
