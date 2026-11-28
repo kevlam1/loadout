@@ -230,6 +230,33 @@ async function wildRift() {
   }
 }
 
+// ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
+// 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
+// page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
+// so the roster comes from Riot. Every 2XKO champion is a League champion, so the icon is League's square one already in
+// assets/icons/lol/champions/; nothing new is downloaded. Names are spelled as in League.
+async function twoXko() {
+  const page = 'https://2xko.riotgames.com/en-us/champions/'
+  const res = await fetch(page, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'Mozilla/5.0 (loadout-data-script)' } })
+  if (!res.ok) throw new Error(`${res.status} for ${page}`)
+  const m = (await res.text()).match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)
+  if (!m) throw new Error('2XKO page has no __NEXT_DATA__ any more')
+  const ids = new Set()
+  ;(function walk(o) {
+    if (!o || typeof o !== 'object') return
+    if (Array.isArray(o)) return o.forEach(walk)
+    const url = o.action?.payload?.url
+    if (o.title && typeof url === 'string' && /^\/en-us\/champions\/[a-z0-9-]+\/$/.test(url)) ids.add(url.split('/')[3])
+    for (const k of Object.keys(o)) walk(o[k])
+  })(JSON.parse(m[1]))
+  const lol = new Map(JSON.parse(await readFile(out('data/lol/champions.json'), 'utf8')).items.map((c) => [c.id, c]))
+  const missing = [...ids].filter((id) => !lol.has(id))
+  if (missing.length) throw new Error(`not League champions (refetch League first?): ${missing.join(', ')}`)
+  if (ids.size < 18) throw new Error(`only ${ids.size} champions`)
+  const champions = [...ids].map((id) => ({ id, name: lol.get(id).name, icon: lol.get(id).icon })).sort((a, b) => a.name.localeCompare(b.name))
+  return { files: { 'data/2xko/champions.json': dataFile(page, champions, 'the champion grid; names and icons are League\'s (assets/icons/lol/champions/)') }, icons: [], iconDirs: [] }
+}
+
 // ---------- Dota 2: OpenDota's dotaconstants (MIT) and odota/web (MIT) ----------
 // dotaconstants/build/heroes.json (127 heroes on 2026-11-28) and items.json; pictures on Valve's CDN. Favorite items:
 // quality rare, epic, artifact or common, or a component of 2000+ gold (the Blink Daggers), costing 1000+ (no Aegis).
@@ -882,7 +909,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2 }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

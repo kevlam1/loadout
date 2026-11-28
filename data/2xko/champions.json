@@ -1,0 +1,98 @@
+{
+ "source": "https://2xko.riotgames.com/en-us/champions/",
+ "note": "the champion grid; names and icons are League's (assets/icons/lol/champions/)",
+ "checked": "2026-11-28",
+ "count": 18,
+ "items": [
+  {
+   "id": "ahri",
+   "name": "Ahri",
+   "icon": "assets/icons/lol/champions/ahri.webp"
+  },
+  {
+   "id": "akali",
+   "name": "Akali",
+   "icon": "assets/icons/lol/champions/akali.webp"
+  },
+  {
+   "id": "blitzcrank",
+   "name": "Blitzcrank",
+   "icon": "assets/icons/lol/champions/blitzcrank.webp"
+  },
+  {
+   "id": "braum",
+   "name": "Braum",
+   "icon": "assets/icons/lol/champions/braum.webp"
+  },
+  {
+   "id": "caitlyn",
+   "name": "Caitlyn",
+   "icon": "assets/icons/lol/champions/caitlyn.webp"
+  },
+  {
+   "id": "darius",
+   "name": "Darius",
+   "icon": "assets/icons/lol/champions/darius.webp"
+  },
+  {
+   "id": "ekko",
+   "name": "Ekko",
+   "icon": "assets/icons/lol/champions/ekko.webp"
+  },
+  {
+   "id": "illaoi",
+   "name": "Illaoi",
+   "icon": "assets/icons/lol/champions/illaoi.webp"
+  },
+  {
+   "id": "jinx",
+   "name": "Jinx",
+   "icon": "assets/icons/lol/champions/jinx.webp"
+  },
+  {
+   "id": "lux",
+   "name": "Lux",
+   "icon": "assets/icons/lol/champions/lux.webp"
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "icon": "assets/icons/lol/champions/samira.webp"
+  },
+  {
+   "id": "senna",
+   "name": "Senna",
+   "icon": "assets/icons/lol/champions/senna.webp"
+  },
+  {
+   "id": "sett",
+   "name": "Sett",
+   "icon": "assets/icons/lol/champions/sett.webp"
+  },
+  {
+   "id": "teemo",
+   "name": "Teemo",
+   "icon": "assets/icons/lol/champions/teemo.webp"
+  },
+  {
+   "id": "thresh",
+   "name": "Thresh",
+   "icon": "assets/icons/lol/champions/thresh.webp"
+  },
+  {
+   "id": "vi",
+   "name": "Vi",
+   "icon": "assets/icons/lol/champions/vi.webp"
+  },
+  {
+   "id": "warwick",
+   "name": "Warwick",
+   "icon": "assets/icons/lol/champions/warwick.webp"
+  },
+  {
+   "id": "yasuo",
+   "name": "Yasuo",
+   "icon": "assets/icons/lol/champions/yasuo.webp"
+  }
+ ]
+}
