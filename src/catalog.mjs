@@ -68,7 +68,7 @@ export const GAMES = [
   { ...game('wild-rift', 'Wild Rift', 'WR', '#4a7a9a', 'moba-strategy', false), status: 'ready' },
   { ...game('clash-royale', 'Clash Royale', 'CR', '#4a68a8', 'moba-strategy', true), status: 'ready' },
   { ...game('brawl-stars', 'Brawl Stars', 'BS', '#c09a3a', 'moba-strategy', true), status: 'ready' },
-  game('aoe2', 'Age of Empires II', 'AoE', '#8a7a4a', 'moba-strategy', true),
+  { ...game('aoe2', 'Age of Empires II', 'AoE', '#8a7a4a', 'moba-strategy', true), status: 'ready' },
   game('sc2', 'StarCraft II', 'SC2', '#4a6a8a', 'moba-strategy', true),
   game('hearthstone', 'Hearthstone', 'HS', '#9a6a3a', 'moba-strategy', false),
   game('marvel-snap', 'Marvel Snap', 'SNP', '#7a4a8a', 'moba-strategy', false),
