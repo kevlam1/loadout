@@ -478,7 +478,41 @@ async function pokemonVgc() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc }
+// ---------- Marvel Rivals: the official site's hero list ----------
+// Checked 2026-11-28 before use (log entry 32): marvelrivals.com and its picture host r.res.easebar.com have no
+// robots.txt (both 404), and no site terms about reuse were found (its links go to the game's user agreement only).
+// The home page has one <div class="heroNewsList"> per hero (54 on 2026-11-28) with data-name, data-tag (the role, or
+// "VANGUARD DUELIST STRATEGIST" for Deadpool) and four pictures; the first is the hero's head portrait (head_<n>.png on
+// marvelrivals.com for older heroes, a dated file on r.res.easebar.com for newer ones). Names are mostly in capitals,
+// so they are title-cased here ("SPIDER-MAN" -> "Spider-Man", "CLOAK&DAGGER" -> "Cloak & Dagger").
+export const rivalsName = (raw) => {
+  const name = raw.trim().replace(/\s*&\s*/g, ' & ')
+  if (name !== name.toUpperCase()) return name // already written by hand ("Gorr the God Butcher", "Emma Frost")
+  return name.toLowerCase().split(' ').map((w, i) => (w === 'the' && i > 0 ? w : w.split('-').map((p) => p && p[0].toUpperCase() + p.slice(1)).join('-'))).join(' ')
+}
+async function marvelRivals() {
+  const page = 'https://www.marvelrivals.com/'
+  const res = await fetch(page, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+  if (!res.ok) throw new Error(`${res.status} for ${page}`)
+  const html = await res.text()
+  const ROLES = { VANGUARD: 'Vanguard', DUELIST: 'Duelist', STRATEGIST: 'Strategist' }
+  const heroes = [...html.matchAll(/<div class="heroNewsList">\s*<a [^>]*data-tag="([^"]+)" data-name="([^"]+)"[^>]*>\s*<img src="([^"]+)"/g)].map(([, tag, raw, img]) => {
+    const roles = tag.trim().split(/\s+/).map((t) => ROLES[t])
+    if (!roles.length || roles.some((r) => !r)) throw new Error(`unknown role "${tag}" for ${raw}`)
+    if (!/^https:\/\/(www\.marvelrivals\.com|r\.res\.easebar\.com)\//.test(img)) throw new Error(`picture from an unexpected host: ${img}`)
+    const name = rivalsName(raw)
+    if (/[<>]/.test(name)) throw new Error(`markup in a name: ${name}`)
+    return { id: slug(name), name, ...(roles.length === 1 ? { role: roles[0] } : { roles }), icon: `assets/icons/marvel-rivals/heroes/${slug(name)}.webp`, img }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  if (heroes.length < 40) throw new Error(`only ${heroes.length} heroes found; the page layout may have changed`)
+  return {
+    files: { 'data/marvel-rivals/heroes.json': dataFile(page, heroes.map(({ img, ...rest }) => rest), 'the hero list on the official home page; roles from its tags') },
+    icons: heroes.map((h) => ({ url: h.img, out: out(h.icon) })),
+    iconDirs: ['assets/icons/marvel-rivals'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

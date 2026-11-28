@@ -27,6 +27,7 @@ const EXPECTED = {
   'data/aoe2/civs.json': 56, // 2026-11-28, main game civs
   'data/hearthstone/classes.json': 11, // 2026-11-28
   'data/pokemon-vgc/pokemon.json': 1025, // 2026-11-28, every species to Pecharunt, no forms yet
+  'data/marvel-rivals/heroes.json': 54, // 2026-11-28, the official home page's hero list
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -94,5 +95,14 @@ check(() => assert.equal(byId(mons, 'type-null')?.name, 'Type: Null'))
 check(() => assert.equal(byId(mons, 'mr-mime')?.name, 'Mr. Mime'))
 check(() => assert.equal(byId(mons, 'pikachu')?.num, 25))
 check(() => assert.ok(mons.every((p, i) => p.num === i + 1), 'numbers run 1, 2, 3... with no gaps'))
+// Marvel Rivals: names come in capitals and are title-cased by scripts/fetch-data.mjs.
+const rivals = read('data/marvel-rivals/heroes.json')
+check(() => assert.equal(byId(rivals, 'cloak-dagger')?.name, 'Cloak & Dagger'))
+check(() => assert.equal(byId(rivals, 'spider-man')?.name, 'Spider-Man'))
+check(() => assert.equal(byId(rivals, 'jeff-the-land-shark')?.name, 'Jeff the Land Shark'))
+check(() => assert.equal(byId(rivals, 'the-punisher')?.name, 'The Punisher'))
+check(() => assert.deepEqual(byId(rivals, 'deadpool')?.roles, ['Vanguard', 'Duelist', 'Strategist']))
+check(() => assert.ok(rivals.every((h) => (h.roles ?? [h.role]).every((r) => ['Vanguard', 'Duelist', 'Strategist'].includes(r))), 'only the three roles'))
+check(() => assert.ok(!rivals.some((h) => h.name === h.name.toUpperCase()), 'no names left in capitals'))
 
 console.log(`All data checks passed (${checks} checks).`)
