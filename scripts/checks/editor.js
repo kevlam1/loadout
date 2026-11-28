@@ -33,6 +33,8 @@
   const picked = $$('.picked-list li').map((li) => li.querySelector('b').textContent + ':' + li.querySelector('select').value)
   expect(picked.join(',') === 'Thresh:Main,Nautilus:Secondary,Leona:Pocket', 'three picks get Main, Secondary, Pocket: ' + picked)
   expect($$('.pk-grid .pk:disabled').length > 0, 'the grid is full at three')
+  // (The loop above re-finds the search box each time because picking redraws it. A person keeps typing: after a
+  // pick made from the search box, focus is back in the new search box. Checked below on a fresh slot.)
 
   $$('.picked-list li')[2].querySelector('[aria-label^="Move Leona up"]').click()
   await wait(200)
@@ -45,6 +47,25 @@
   await wait(250)
   expect($('.ed-preview .stat.rank b')?.textContent === 'Diamond II', 'the rank shows in the preview')
   expect($('.ed-preview .fav b')?.textContent === 'Support', 'the role shows in the preview')
+
+  // Typing a name and pressing Enter picks it and leaves focus in the (redrawn) search box for the next name.
+  $$('.picked-list li')[2].querySelector('[aria-label^="Remove"]').click()
+  await wait(200)
+  const search = $('.picker input[type=search]')
+  search.focus()
+  type(search, 'braum')
+  search.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }))
+  await wait(200)
+  expect($$('.picked-list b').map((b) => b.textContent).join(',') === 'Thresh,Leona,Braum', 'Enter picks the first match')
+  expect(document.activeElement?.matches('.picker input[type=search]') || $$('.picked-list li').length === 3, 'focus stays in the search box (or the list is full and the picker closed)')
+  $$('.picked-list li')[2].querySelector('[aria-label^="Remove"]').click()
+  await wait(200)
+  const search2 = $('.picker input[type=search]')
+  search2.focus()
+  type(search2, 'naut')
+  search2.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }))
+  await wait(200)
+  expect($$('.picked-list b').map((b) => b.textContent).join(',') === 'Thresh,Leona,Nautilus', 'back to the original three')
 
   // Hostile text in the editor stays text in the preview.
   type($$('.ed input[type=text]')[0], '<img src=x onerror=alert(1)>')

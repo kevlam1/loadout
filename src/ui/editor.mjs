@@ -201,6 +201,13 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const head = (extra) => h('div', { class: 'field-head' }, h('span', { class: 'label' }, slot.label), slot.help ? h('span', { class: 'help' }, slot.help) : null, extra)
     const clear = (redraw) => h('button', { type: 'button', class: 'link-btn', on: { click: () => { value = undefined; set(undefined); redraw() } } }, 'Clear')
     const draw = () => {
+      // Picking redraws the slot, which replaces the picker. If the person was in the picker (typing in its search or
+      // clicking a result), focus goes back to the new search box, so they can type the next name straight away.
+      const wasPicking = !!document.activeElement?.closest?.('.picker') && box.contains(document.activeElement)
+      drawSlot()
+      if (wasPicking) box.querySelector('.picker input[type=search]')?.focus()
+    }
+    const drawSlot = () => {
       switch (slot.type) {
         case 'choice': {
           replace(box, head(), h('div', { class: 'tog-row', role: 'radiogroup', 'aria-label': slot.label }, slot.options.map((o) => h('button', {
