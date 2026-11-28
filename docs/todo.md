@@ -88,7 +88,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B30 (log entry 50; 7 slots, 45 characters from Wikipedia, the team as Point/Mid/Anchor. Left for its second pass: assist types per character and rank tiers from a checked source). Dragon Ball FighterZ: team of three as point/mid/anchor, assists, rank.
 - [x] B31 (log entry 51; 7 slots, 61 playable fighters by team from Wikipedia, the team as First/Second/Anchor; picker search also matches a team name. Left for its second pass: rank tiers from a checked source). KOF XV: team of three in order, rank.
 - [x] B32 (log entry 53; 7 slots, 41 characters from two Wikipedia articles, grouped by where they came from. Left for its second pass: rank tiers from a checked source). Granblue Fantasy Versus: Rising.
-- [ ] B33. Fatal Fury: City of the Wolves.
+- [x] B33 (log entry 54; 7 slots, 35 characters from Wikipedia with guests flagged, Arcade/Smart Style controls. Left for its second pass: rank tiers, DLC release dates). Fatal Fury: City of the Wolves.
 - [ ] B34. Virtua Fighter 5 R.E.V.O.
 - [ ] B35. Under Night In-Birth II.
 - [ ] B36. 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
