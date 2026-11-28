@@ -80,10 +80,16 @@ export function renderGameDetail(def, game, env) {
   const parts = []
   if (stats.length) parts.push(h('div', { class: 'stats' }, stats.map((s) => (s.type === 'rank' ? rankStat(s, value(s)) : s.type === 'text' ? textStat(s, value(s)) : numberStat(s, value(s), env)))))
   // Two columns: who they play (top-N lists, then tags) on the left, favorites on the right, so the columns balance.
-  if (lists.length || favs.length || chips.length) {
+  const favBlock = () => h('div', { class: 'block' }, h('h4', null, 'Favorites'), h('div', { class: 'favs' }, favs.map((s) => favRow(s, value(s), env))))
+  if (lists.length) {
     parts.push(h('div', { class: 'two' },
-      lists.length || chips.length ? h('div', null, lists.map((s) => mainsList(s, value(s), env)), chips.map((s) => chipsBlock(s, value(s), env))) : null,
-      favs.length ? h('div', { class: 'block' }, h('h4', null, 'Favorites'), h('div', { class: 'favs' }, favs.map((s) => favRow(s, value(s), env)))) : null))
+      h('div', null, lists.map((s) => mainsList(s, value(s), env)), chips.map((s) => chipsBlock(s, value(s), env))),
+      favs.length ? favBlock() : null))
+  } else {
+    // No top-N list (a typed-in game like Destiny 2): a column of two chips next to six favorites left a big hole, so
+    // favorites take the full width (two to a row, see .two>.block:only-child in index.html) and the tags follow (log entry 37).
+    if (favs.length) parts.push(h('div', { class: 'two' }, favBlock()))
+    if (chips.length) parts.push(h('div', { class: 'chip-blocks' }, chips.map((s) => chipsBlock(s, value(s), env))))
   }
   for (const s of texts) parts.push(quoteBlock(s, value(s)))
   if (!parts.length) parts.push(h('p', { class: 'note' }, 'Nothing filled in for this game yet.'))
