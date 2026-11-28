@@ -1,0 +1,724 @@
+{
+ "source": "https://wildrift.leagueoflegends.com/en-us/champions/",
+ "note": "from the page data; names spelled as in League",
+ "checked": "2026-11-28",
+ "count": 143,
+ "items": [
+  {
+   "id": "aatrox",
+   "name": "Aatrox",
+   "icon": "assets/icons/wild-rift/champions/aatrox.webp"
+  },
+  {
+   "id": "ahri",
+   "name": "Ahri",
+   "icon": "assets/icons/wild-rift/champions/ahri.webp"
+  },
+  {
+   "id": "akali",
+   "name": "Akali",
+   "icon": "assets/icons/wild-rift/champions/akali.webp"
+  },
+  {
+   "id": "akshan",
+   "name": "Akshan",
+   "icon": "assets/icons/wild-rift/champions/akshan.webp"
+  },
+  {
+   "id": "alistar",
+   "name": "Alistar",
+   "icon": "assets/icons/wild-rift/champions/alistar.webp"
+  },
+  {
+   "id": "ambessa",
+   "name": "Ambessa",
+   "icon": "assets/icons/wild-rift/champions/ambessa.webp"
+  },
+  {
+   "id": "amumu",
+   "name": "Amumu",
+   "icon": "assets/icons/wild-rift/champions/amumu.webp"
+  },
+  {
+   "id": "annie",
+   "name": "Annie",
+   "icon": "assets/icons/wild-rift/champions/annie.webp"
+  },
+  {
+   "id": "ashe",
+   "name": "Ashe",
+   "icon": "assets/icons/wild-rift/champions/ashe.webp"
+  },
+  {
+   "id": "aurelion-sol",
+   "name": "Aurelion Sol",
+   "icon": "assets/icons/wild-rift/champions/aurelion-sol.webp"
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "icon": "assets/icons/wild-rift/champions/aurora.webp"
+  },
+  {
+   "id": "bard",
+   "name": "Bard",
+   "icon": "assets/icons/wild-rift/champions/bard.webp"
+  },
+  {
+   "id": "blitzcrank",
+   "name": "Blitzcrank",
+   "icon": "assets/icons/wild-rift/champions/blitzcrank.webp"
+  },
+  {
+   "id": "brand",
+   "name": "Brand",
+   "icon": "assets/icons/wild-rift/champions/brand.webp"
+  },
+  {
+   "id": "braum",
+   "name": "Braum",
+   "icon": "assets/icons/wild-rift/champions/braum.webp"
+  },
+  {
+   "id": "caitlyn",
+   "name": "Caitlyn",
+   "icon": "assets/icons/wild-rift/champions/caitlyn.webp"
+  },
+  {
+   "id": "camille",
+   "name": "Camille",
+   "icon": "assets/icons/wild-rift/champions/camille.webp"
+  },
+  {
+   "id": "chogath",
+   "name": "Cho'Gath",
+   "icon": "assets/icons/wild-rift/champions/chogath.webp"
+  },
+  {
+   "id": "corki",
+   "name": "Corki",
+   "icon": "assets/icons/wild-rift/champions/corki.webp"
+  },
+  {
+   "id": "darius",
+   "name": "Darius",
+   "icon": "assets/icons/wild-rift/champions/darius.webp"
+  },
+  {
+   "id": "diana",
+   "name": "Diana",
+   "icon": "assets/icons/wild-rift/champions/diana.webp"
+  },
+  {
+   "id": "dr-mundo",
+   "name": "Dr. Mundo",
+   "icon": "assets/icons/wild-rift/champions/dr-mundo.webp"
+  },
+  {
+   "id": "draven",
+   "name": "Draven",
+   "icon": "assets/icons/wild-rift/champions/draven.webp"
+  },
+  {
+   "id": "ekko",
+   "name": "Ekko",
+   "icon": "assets/icons/wild-rift/champions/ekko.webp"
+  },
+  {
+   "id": "evelynn",
+   "name": "Evelynn",
+   "icon": "assets/icons/wild-rift/champions/evelynn.webp"
+  },
+  {
+   "id": "ezreal",
+   "name": "Ezreal",
+   "icon": "assets/icons/wild-rift/champions/ezreal.webp"
+  },
+  {
+   "id": "fiddlesticks",
+   "name": "Fiddlesticks",
+   "icon": "assets/icons/wild-rift/champions/fiddlesticks.webp"
+  },
+  {
+   "id": "fiora",
+   "name": "Fiora",
+   "icon": "assets/icons/wild-rift/champions/fiora.webp"
+  },
+  {
+   "id": "fizz",
+   "name": "Fizz",
+   "icon": "assets/icons/wild-rift/champions/fizz.webp"
+  },
+  {
+   "id": "galio",
+   "name": "Galio",
+   "icon": "assets/icons/wild-rift/champions/galio.webp"
+  },
+  {
+   "id": "garen",
+   "name": "Garen",
+   "icon": "assets/icons/wild-rift/champions/garen.webp"
+  },
+  {
+   "id": "gnar",
+   "name": "Gnar",
+   "icon": "assets/icons/wild-rift/champions/gnar.webp"
+  },
+  {
+   "id": "gragas",
+   "name": "Gragas",
+   "icon": "assets/icons/wild-rift/champions/gragas.webp"
+  },
+  {
+   "id": "graves",
+   "name": "Graves",
+   "icon": "assets/icons/wild-rift/champions/graves.webp"
+  },
+  {
+   "id": "gwen",
+   "name": "Gwen",
+   "icon": "assets/icons/wild-rift/champions/gwen.webp"
+  },
+  {
+   "id": "hecarim",
+   "name": "Hecarim",
+   "icon": "assets/icons/wild-rift/champions/hecarim.webp"
+  },
+  {
+   "id": "heimerdinger",
+   "name": "Heimerdinger",
+   "icon": "assets/icons/wild-rift/champions/heimerdinger.webp"
+  },
+  {
+   "id": "hwei",
+   "name": "Hwei",
+   "icon": "assets/icons/wild-rift/champions/hwei.webp"
+  },
+  {
+   "id": "irelia",
+   "name": "Irelia",
+   "icon": "assets/icons/wild-rift/champions/irelia.webp"
+  },
+  {
+   "id": "janna",
+   "name": "Janna",
+   "icon": "assets/icons/wild-rift/champions/janna.webp"
+  },
+  {
+   "id": "jarvan-iv",
+   "name": "Jarvan IV",
+   "icon": "assets/icons/wild-rift/champions/jarvan-iv.webp"
+  },
+  {
+   "id": "jax",
+   "name": "Jax",
+   "icon": "assets/icons/wild-rift/champions/jax.webp"
+  },
+  {
+   "id": "jayce",
+   "name": "Jayce",
+   "icon": "assets/icons/wild-rift/champions/jayce.webp"
+  },
+  {
+   "id": "jhin",
+   "name": "Jhin",
+   "icon": "assets/icons/wild-rift/champions/jhin.webp"
+  },
+  {
+   "id": "jinx",
+   "name": "Jinx",
+   "icon": "assets/icons/wild-rift/champions/jinx.webp"
+  },
+  {
+   "id": "ksante",
+   "name": "K'Sante",
+   "icon": "assets/icons/wild-rift/champions/ksante.webp"
+  },
+  {
+   "id": "kaisa",
+   "name": "Kai'Sa",
+   "icon": "assets/icons/wild-rift/champions/kaisa.webp"
+  },
+  {
+   "id": "kalista",
+   "name": "Kalista",
+   "icon": "assets/icons/wild-rift/champions/kalista.webp"
+  },
+  {
+   "id": "karma",
+   "name": "Karma",
+   "icon": "assets/icons/wild-rift/champions/karma.webp"
+  },
+  {
+   "id": "kassadin",
+   "name": "Kassadin",
+   "icon": "assets/icons/wild-rift/champions/kassadin.webp"
+  },
+  {
+   "id": "katarina",
+   "name": "Katarina",
+   "icon": "assets/icons/wild-rift/champions/katarina.webp"
+  },
+  {
+   "id": "kayle",
+   "name": "Kayle",
+   "icon": "assets/icons/wild-rift/champions/kayle.webp"
+  },
+  {
+   "id": "kayn",
+   "name": "Kayn",
+   "icon": "assets/icons/wild-rift/champions/kayn.webp"
+  },
+  {
+   "id": "kennen",
+   "name": "Kennen",
+   "icon": "assets/icons/wild-rift/champions/kennen.webp"
+  },
+  {
+   "id": "khazix",
+   "name": "Kha'Zix",
+   "icon": "assets/icons/wild-rift/champions/khazix.webp"
+  },
+  {
+   "id": "kindred",
+   "name": "Kindred",
+   "icon": "assets/icons/wild-rift/champions/kindred.webp"
+  },
+  {
+   "id": "kogmaw",
+   "name": "Kog'Maw",
+   "icon": "assets/icons/wild-rift/champions/kogmaw.webp"
+  },
+  {
+   "id": "lee-sin",
+   "name": "Lee Sin",
+   "icon": "assets/icons/wild-rift/champions/lee-sin.webp"
+  },
+  {
+   "id": "leona",
+   "name": "Leona",
+   "icon": "assets/icons/wild-rift/champions/leona.webp"
+  },
+  {
+   "id": "lillia",
+   "name": "Lillia",
+   "icon": "assets/icons/wild-rift/champions/lillia.webp"
+  },
+  {
+   "id": "lissandra",
+   "name": "Lissandra",
+   "icon": "assets/icons/wild-rift/champions/lissandra.webp"
+  },
+  {
+   "id": "lucian",
+   "name": "Lucian",
+   "icon": "assets/icons/wild-rift/champions/lucian.webp"
+  },
+  {
+   "id": "lulu",
+   "name": "Lulu",
+   "icon": "assets/icons/wild-rift/champions/lulu.webp"
+  },
+  {
+   "id": "lux",
+   "name": "Lux",
+   "icon": "assets/icons/wild-rift/champions/lux.webp"
+  },
+  {
+   "id": "malphite",
+   "name": "Malphite",
+   "icon": "assets/icons/wild-rift/champions/malphite.webp"
+  },
+  {
+   "id": "maokai",
+   "name": "Maokai",
+   "icon": "assets/icons/wild-rift/champions/maokai.webp"
+  },
+  {
+   "id": "master-yi",
+   "name": "Master Yi",
+   "icon": "assets/icons/wild-rift/champions/master-yi.webp"
+  },
+  {
+   "id": "mel",
+   "name": "Mel",
+   "icon": "assets/icons/wild-rift/champions/mel.webp"
+  },
+  {
+   "id": "milio",
+   "name": "Milio",
+   "icon": "assets/icons/wild-rift/champions/milio.webp"
+  },
+  {
+   "id": "miss-fortune",
+   "name": "Miss Fortune",
+   "icon": "assets/icons/wild-rift/champions/miss-fortune.webp"
+  },
+  {
+   "id": "mordekaiser",
+   "name": "Mordekaiser",
+   "icon": "assets/icons/wild-rift/champions/mordekaiser.webp"
+  },
+  {
+   "id": "morgana",
+   "name": "Morgana",
+   "icon": "assets/icons/wild-rift/champions/morgana.webp"
+  },
+  {
+   "id": "nami",
+   "name": "Nami",
+   "icon": "assets/icons/wild-rift/champions/nami.webp"
+  },
+  {
+   "id": "nasus",
+   "name": "Nasus",
+   "icon": "assets/icons/wild-rift/champions/nasus.webp"
+  },
+  {
+   "id": "nautilus",
+   "name": "Nautilus",
+   "icon": "assets/icons/wild-rift/champions/nautilus.webp"
+  },
+  {
+   "id": "nidalee",
+   "name": "Nidalee",
+   "icon": "assets/icons/wild-rift/champions/nidalee.webp"
+  },
+  {
+   "id": "nilah",
+   "name": "Nilah",
+   "icon": "assets/icons/wild-rift/champions/nilah.webp"
+  },
+  {
+   "id": "nocturne",
+   "name": "Nocturne",
+   "icon": "assets/icons/wild-rift/champions/nocturne.webp"
+  },
+  {
+   "id": "norra",
+   "name": "Norra",
+   "wildRiftOnly": true,
+   "icon": "assets/icons/wild-rift/champions/norra.webp"
+  },
+  {
+   "id": "nunu-willump",
+   "name": "Nunu & Willump",
+   "icon": "assets/icons/wild-rift/champions/nunu-willump.webp"
+  },
+  {
+   "id": "olaf",
+   "name": "Olaf",
+   "icon": "assets/icons/wild-rift/champions/olaf.webp"
+  },
+  {
+   "id": "orianna",
+   "name": "Orianna",
+   "icon": "assets/icons/wild-rift/champions/orianna.webp"
+  },
+  {
+   "id": "ornn",
+   "name": "Ornn",
+   "icon": "assets/icons/wild-rift/champions/ornn.webp"
+  },
+  {
+   "id": "pantheon",
+   "name": "Pantheon",
+   "icon": "assets/icons/wild-rift/champions/pantheon.webp"
+  },
+  {
+   "id": "poppy",
+   "name": "Poppy",
+   "icon": "assets/icons/wild-rift/champions/poppy.webp"
+  },
+  {
+   "id": "pyke",
+   "name": "Pyke",
+   "icon": "assets/icons/wild-rift/champions/pyke.webp"
+  },
+  {
+   "id": "rakan",
+   "name": "Rakan",
+   "icon": "assets/icons/wild-rift/champions/rakan.webp"
+  },
+  {
+   "id": "rammus",
+   "name": "Rammus",
+   "icon": "assets/icons/wild-rift/champions/rammus.webp"
+  },
+  {
+   "id": "rell",
+   "name": "Rell",
+   "icon": "assets/icons/wild-rift/champions/rell.webp"
+  },
+  {
+   "id": "renekton",
+   "name": "Renekton",
+   "icon": "assets/icons/wild-rift/champions/renekton.webp"
+  },
+  {
+   "id": "rengar",
+   "name": "Rengar",
+   "icon": "assets/icons/wild-rift/champions/rengar.webp"
+  },
+  {
+   "id": "riven",
+   "name": "Riven",
+   "icon": "assets/icons/wild-rift/champions/riven.webp"
+  },
+  {
+   "id": "rumble",
+   "name": "Rumble",
+   "icon": "assets/icons/wild-rift/champions/rumble.webp"
+  },
+  {
+   "id": "ryze",
+   "name": "Ryze",
+   "icon": "assets/icons/wild-rift/champions/ryze.webp"
+  },
+  {
+   "id": "samira",
+   "name": "Samira",
+   "icon": "assets/icons/wild-rift/champions/samira.webp"
+  },
+  {
+   "id": "senna",
+   "name": "Senna",
+   "icon": "assets/icons/wild-rift/champions/senna.webp"
+  },
+  {
+   "id": "seraphine",
+   "name": "Seraphine",
+   "icon": "assets/icons/wild-rift/champions/seraphine.webp"
+  },
+  {
+   "id": "sett",
+   "name": "Sett",
+   "icon": "assets/icons/wild-rift/champions/sett.webp"
+  },
+  {
+   "id": "shen",
+   "name": "Shen",
+   "icon": "assets/icons/wild-rift/champions/shen.webp"
+  },
+  {
+   "id": "shyvana",
+   "name": "Shyvana",
+   "icon": "assets/icons/wild-rift/champions/shyvana.webp"
+  },
+  {
+   "id": "singed",
+   "name": "Singed",
+   "icon": "assets/icons/wild-rift/champions/singed.webp"
+  },
+  {
+   "id": "sion",
+   "name": "Sion",
+   "icon": "assets/icons/wild-rift/champions/sion.webp"
+  },
+  {
+   "id": "sivir",
+   "name": "Sivir",
+   "icon": "assets/icons/wild-rift/champions/sivir.webp"
+  },
+  {
+   "id": "skarner",
+   "name": "Skarner",
+   "icon": "assets/icons/wild-rift/champions/skarner.webp"
+  },
+  {
+   "id": "smolder",
+   "name": "Smolder",
+   "icon": "assets/icons/wild-rift/champions/smolder.webp"
+  },
+  {
+   "id": "sona",
+   "name": "Sona",
+   "icon": "assets/icons/wild-rift/champions/sona.webp"
+  },
+  {
+   "id": "soraka",
+   "name": "Soraka",
+   "icon": "assets/icons/wild-rift/champions/soraka.webp"
+  },
+  {
+   "id": "swain",
+   "name": "Swain",
+   "icon": "assets/icons/wild-rift/champions/swain.webp"
+  },
+  {
+   "id": "sylas",
+   "name": "Sylas",
+   "icon": "assets/icons/wild-rift/champions/sylas.webp"
+  },
+  {
+   "id": "syndra",
+   "name": "Syndra",
+   "icon": "assets/icons/wild-rift/champions/syndra.webp"
+  },
+  {
+   "id": "taliyah",
+   "name": "Taliyah",
+   "icon": "assets/icons/wild-rift/champions/taliyah.webp"
+  },
+  {
+   "id": "talon",
+   "name": "Talon",
+   "icon": "assets/icons/wild-rift/champions/talon.webp"
+  },
+  {
+   "id": "teemo",
+   "name": "Teemo",
+   "icon": "assets/icons/wild-rift/champions/teemo.webp"
+  },
+  {
+   "id": "thresh",
+   "name": "Thresh",
+   "icon": "assets/icons/wild-rift/champions/thresh.webp"
+  },
+  {
+   "id": "tristana",
+   "name": "Tristana",
+   "icon": "assets/icons/wild-rift/champions/tristana.webp"
+  },
+  {
+   "id": "tryndamere",
+   "name": "Tryndamere",
+   "icon": "assets/icons/wild-rift/champions/tryndamere.webp"
+  },
+  {
+   "id": "twisted-fate",
+   "name": "Twisted Fate",
+   "icon": "assets/icons/wild-rift/champions/twisted-fate.webp"
+  },
+  {
+   "id": "twitch",
+   "name": "Twitch",
+   "icon": "assets/icons/wild-rift/champions/twitch.webp"
+  },
+  {
+   "id": "urgot",
+   "name": "Urgot",
+   "icon": "assets/icons/wild-rift/champions/urgot.webp"
+  },
+  {
+   "id": "varus",
+   "name": "Varus",
+   "icon": "assets/icons/wild-rift/champions/varus.webp"
+  },
+  {
+   "id": "vayne",
+   "name": "Vayne",
+   "icon": "assets/icons/wild-rift/champions/vayne.webp"
+  },
+  {
+   "id": "veigar",
+   "name": "Veigar",
+   "icon": "assets/icons/wild-rift/champions/veigar.webp"
+  },
+  {
+   "id": "velkoz",
+   "name": "Vel'Koz",
+   "icon": "assets/icons/wild-rift/champions/velkoz.webp"
+  },
+  {
+   "id": "vex",
+   "name": "Vex",
+   "icon": "assets/icons/wild-rift/champions/vex.webp"
+  },
+  {
+   "id": "vi",
+   "name": "Vi",
+   "icon": "assets/icons/wild-rift/champions/vi.webp"
+  },
+  {
+   "id": "viego",
+   "name": "Viego",
+   "icon": "assets/icons/wild-rift/champions/viego.webp"
+  },
+  {
+   "id": "viktor",
+   "name": "Viktor",
+   "icon": "assets/icons/wild-rift/champions/viktor.webp"
+  },
+  {
+   "id": "vladimir",
+   "name": "Vladimir",
+   "icon": "assets/icons/wild-rift/champions/vladimir.webp"
+  },
+  {
+   "id": "volibear",
+   "name": "Volibear",
+   "icon": "assets/icons/wild-rift/champions/volibear.webp"
+  },
+  {
+   "id": "warwick",
+   "name": "Warwick",
+   "icon": "assets/icons/wild-rift/champions/warwick.webp"
+  },
+  {
+   "id": "wukong",
+   "name": "Wukong",
+   "icon": "assets/icons/wild-rift/champions/wukong.webp"
+  },
+  {
+   "id": "xayah",
+   "name": "Xayah",
+   "icon": "assets/icons/wild-rift/champions/xayah.webp"
+  },
+  {
+   "id": "xin-zhao",
+   "name": "Xin Zhao",
+   "icon": "assets/icons/wild-rift/champions/xin-zhao.webp"
+  },
+  {
+   "id": "yasuo",
+   "name": "Yasuo",
+   "icon": "assets/icons/wild-rift/champions/yasuo.webp"
+  },
+  {
+   "id": "yone",
+   "name": "Yone",
+   "icon": "assets/icons/wild-rift/champions/yone.webp"
+  },
+  {
+   "id": "yunara",
+   "name": "Yunara",
+   "icon": "assets/icons/wild-rift/champions/yunara.webp"
+  },
+  {
+   "id": "yuumi",
+   "name": "Yuumi",
+   "icon": "assets/icons/wild-rift/champions/yuumi.webp"
+  },
+  {
+   "id": "zed",
+   "name": "Zed",
+   "icon": "assets/icons/wild-rift/champions/zed.webp"
+  },
+  {
+   "id": "zeri",
+   "name": "Zeri",
+   "icon": "assets/icons/wild-rift/champions/zeri.webp"
+  },
+  {
+   "id": "ziggs",
+   "name": "Ziggs",
+   "icon": "assets/icons/wild-rift/champions/ziggs.webp"
+  },
+  {
+   "id": "zilean",
+   "name": "Zilean",
+   "icon": "assets/icons/wild-rift/champions/zilean.webp"
+  },
+  {
+   "id": "zoe",
+   "name": "Zoe",
+   "icon": "assets/icons/wild-rift/champions/zoe.webp"
+  },
+  {
+   "id": "zyra",
+   "name": "Zyra",
+   "icon": "assets/icons/wild-rift/champions/zyra.webp"
+  }
+ ]
+}

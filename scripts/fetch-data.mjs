@@ -6,7 +6,7 @@
 // Add a game: write one async function below that returns { files: { path: content }, icons: [{ url, out }], iconDirs }
 // and add it to FETCHERS. Icons for slot options written by hand in src/games/<id>.mjs (rank tiers, positions, roles)
 // are downloaded here too, so every icon comes from one script.
-import { writeFile, mkdir, rm } from 'node:fs/promises'
+import { writeFile, mkdir, rm, readFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { shrinkIcons } from './lib/icons.mjs'
@@ -196,7 +196,41 @@ async function tft() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft }
+// ---------- Wild Rift: the official champions page ----------
+// wildrift.leagueoflegends.com/en-us/champions/ carries its champion list in the page data (__NEXT_DATA__): 143 cards on
+// 2026-11-28, each with an upper-case title, a link /en-us/champions/<id>/ and a 285x323 portrait. Names are written the
+// way League spells them (data/lol/champions.json, matched by id). Wild Rift also has its own champions that League
+// doesn't (Norra, found 2026-11-28): those keep the page's title, in title case, and are marked wildRiftOnly.
+// Portraits are cropped to a square (cover).
+async function wildRift() {
+  const page = 'https://wildrift.leagueoflegends.com/en-us/champions/'
+  const res = await fetch(page, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'Mozilla/5.0 (loadout-data-script)' } })
+  if (!res.ok) throw new Error(`${res.status} for ${page}`)
+  const html = await res.text()
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)
+  if (!m) throw new Error('Wild Rift page has no __NEXT_DATA__ any more')
+  const cards = []
+  ;(function walk(o) {
+    if (!o || typeof o !== 'object') return
+    if (Array.isArray(o)) return o.forEach(walk)
+    const url = o.action?.payload?.url
+    if (o.title && typeof url === 'string' && /^\/en-us\/champions\/[a-z0-9-]+\/$/.test(url) && o.media?.url) cards.push(o)
+    for (const k of Object.keys(o)) walk(o[k])
+  })(JSON.parse(m[1]))
+  const lolNames = new Map(JSON.parse(await readFile(out('data/lol/champions.json'), 'utf8')).items.map((c) => [c.id, c.name]))
+  const champions = [...new Map(cards.map((c) => [c.action.payload.url.split('/')[3], c])).entries()].map(([pageId, c]) => {
+    const known = lolNames.get(pageId) ?? lolNames.get(slug(c.title))
+    const name = known ?? c.title.toLowerCase().replace(/(^|[\s'-])([a-z])/g, (_, sep, ch) => sep + ch.toUpperCase())
+    return { id: slug(name), name, ...(known ? {} : { wildRiftOnly: true }), icon: `assets/icons/wild-rift/champions/${slug(name)}.webp`, iconUrl: c.media.url }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  return {
+    files: { 'data/wild-rift/champions.json': dataFile(page, champions.map(({ iconUrl, ...rest }) => rest), 'from the page data; names spelled as in League') },
+    icons: champions.map((c) => ({ url: c.iconUrl, out: out(c.icon), cover: true })),
+    iconDirs: ['assets/icons/wild-rift/champions'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
