@@ -49,6 +49,7 @@ export const SUMMARIES = {
   44: 'Claude found Splitgate 2 is now called Splitgate: Arena Reloaded, renamed it while keeping its id, and made it ready with typed-in favorites.',
   45: 'Claude made Street Fighter 6 ready with 34 characters from Wikipedia grouped by season and the three control types, and gave Bob his Ken main back.',
   46: 'In a polish round Claude replaced the name lookup, which could only ever find the two samples, with "See an example" buttons under the one main button.',
+  47: 'Claude made Tekken 8 ready with 43 playable characters, using Wikipedia\'s own footnotes to leave out bosses and an unreleased guest, and gave Mika her Jin main back.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

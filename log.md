@@ -1171,6 +1171,28 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 47. Tekken 8, playable characters only (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B27). Claude did it on its own while I was away.
+
+**What changed**
+- Tekken 8 is the 28th ready game, with 7 slots: top 3 characters as the headline, rank, favorite move, and, folded away, what I play (online matches, Arcade Quest, Tekken Ball, Story Mode, Super Ghost Battle), style, go-to combo and a hot take.
+- The roster comes from Wikipedia's article, but it was trickier than Street Fighter's. The article's footnotes mark who isn't really playable (a story-only boss, an unplayable boss, an unplayable enemy), and one guest "will be released in early 2027". So the roster helper now keeps those footnote letters, splits "Name: description" items, and returns the section's paragraphs. The Tekken fetcher leaves out Angel Jin, Azazel, JACK-7 and Yujiro Hanma, and turns "Kazuya Mishima / Devil Kazuya" into Kazuya Mishima, since the Devil form is his Heat transformation. That leaves 43 playable characters, Clive Rosfield as the guest and DLC fighters marked.
+- The article's own intro says "a total of 44 playable characters". It seems to count Yujiro, who isn't out yet, which is why the list has 43.
+- Rank tiers and Prowess weren't in the article, so the rank is typed in and Prowess waits for a source.
+- Mika's sample card gets Tekken 8 back as the prototype had it: Jin (Main), Law, Reina, Emperor. Her bio already said "Tekken enjoyer".
+
+**What I checked**
+- The upgraded roster helper still produces Street Fighter 6's 34 characters exactly as before (Claude compared the two files).
+- All 6 test files pass. New data checks: no bosses, story-only or unreleased fighters, Kazuya appears once under his own name, and Clive is the one guest. The sample test passes with Mika's new game.
+- All 7 browser scenarios, the home page and `/logs/` pass. Screenshots of Mika's card on her Tekken tile at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- Trust the article's footnotes over its headline count, because the footnotes say who you can actually pick today.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
