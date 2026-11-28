@@ -76,11 +76,6 @@ h2{font-size:30px;margin:52px 0 6px}
 .how em{font-style:normal;font-weight:700;color:var(--warm);font-family:Georgia,serif;font-size:24px}
 .how h4{margin:4px 0 6px}
 footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;place-items:center;padding:20px;z-index:20}
-.modal.on{display:grid}
-.mbox{background:var(--card);border-radius:24px;padding:26px;width:100%;max-width:380px}
-.mbox input{width:100%;margin:6px 0 14px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
-.mbox label{font-size:13px;color:var(--mute)}
 /* ---------- card view (src/ui/card-view.mjs, slot-view.mjs) ---------- */
 .ic{width:36px;height:36px;border-radius:11px;background:var(--chip);object-fit:contain;flex:none;display:block}
 .ic.wide{width:80px;height:32px;border-radius:9px;padding:2px 4px}
@@ -122,44 +117,133 @@ footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
 .tiles{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
 .tile{padding:10px}
 }
+/* ---------- links as buttons, focus, the hero button ---------- */
+a.btn{display:inline-block;text-decoration:none}
+.logo{color:var(--ink);text-decoration:none}
+.btn.big{padding:14px 26px;font-size:17px;border-radius:16px}
+.cta{margin:0 0 22px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+/* ---------- the editor (src/ui/editor.mjs) ---------- */
+.ed-head h2{margin:20px 0 4px}
+.ed-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:start}
+.ed-section{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;margin-bottom:18px}
+.ed-section h3{margin:0 0 16px;font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:22px}
+.ed .field{margin-bottom:14px}
+.field-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.field-head label,.ed .label{font-size:13px;font-weight:600}
+.ed input[type=text],.ed input[type=number],.ed input[type=search],.ed textarea,.ed select{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.ed textarea{resize:vertical}
+.ed input:focus,.ed textarea:focus,.ed select:focus{outline:2px solid var(--acc);outline-offset:0;border-color:transparent}
+.narrow{max-width:180px}
+.count,.help{font-size:12px;color:var(--mute);font-weight:400}
+.count.over{color:var(--warm);font-weight:600}
+.tog-row{display:flex;flex-wrap:wrap;gap:6px}
+.tog{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:6px 12px;font-size:14px;min-height:38px;display:inline-flex;align-items:center;gap:6px}
+.tog:hover{border-color:var(--mute)}
+.tog[aria-pressed=true],.tog[aria-checked=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tog:disabled{opacity:.4;cursor:not-allowed}
+.tog.with-ic{padding-left:6px}
+.ic.sm{width:24px;height:24px;border-radius:7px;background:transparent}
+.tog[aria-checked=true] .ic.mono i{background:var(--bg)}
+.tag-edit{display:flex;flex-wrap:wrap;gap:6px;margin:-6px 0 14px}
+.tag-edit:empty{display:none}
+.tag-chip{display:inline-flex;align-items:center;gap:2px;background:var(--chip);border-radius:9px;padding:3px 3px 3px 10px;font-size:13px}
+.tag-chip button{border:0;background:none;color:var(--mute);width:26px;height:26px;border-radius:7px;font-size:16px;line-height:1}
+.tag-chip button:hover{background:var(--line);color:var(--ink)}
+.ed-game{border:1px solid var(--line);border-radius:18px;margin-bottom:12px;background:var(--bg)}
+.ed-game>summary{display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;font-size:16px}
+.ed-game .dot,.add-btn .dot{width:30px;height:30px;font-size:10px;margin:0;flex:none}
+.ed-game-body{padding:0 14px 12px}
+.slot-ed{padding:12px 0;border-top:1px solid var(--line)}
+.more{border-top:1px solid var(--line)}
+.more>summary,.pick-more>summary,.peak-ed>summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:14px;padding:10px 0}
+.more[open]>summary{padding-bottom:4px}
+.count-pill{margin-left:8px;font-size:12px;background:var(--chip);color:var(--mute);border-radius:8px;padding:2px 8px;font-weight:500}
+.tier-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px}
+.tier-btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:11px}
+.tier-btn .ic.tier{width:34px;height:34px}
+.tier-btn:hover{border-color:var(--mute)}
+.tier-btn[aria-checked=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);background:var(--accs)}
+.rank-extra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.pts{display:flex;align-items:center;gap:6px}
+.ed .pts input{width:104px}
+.pts span{font-size:13px;color:var(--mute)}
+.pk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:4px;max-height:300px;overflow:auto;padding:2px;margin-top:8px}
+.pk-grid.wide{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.pk{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 4px;border-radius:12px;border:1px solid transparent;background:var(--card);color:var(--ink);font-size:11px;line-height:1.2;text-align:center;min-width:0}
+.pk:hover{border-color:var(--line)}
+.pk[aria-pressed=true]{border-color:var(--acc);background:var(--accs)}
+.pk:disabled{opacity:.35;cursor:not-allowed}
+.pk span{overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}
+.pk-roles{margin-top:8px}
+.picked{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:6px 12px 6px 6px}
+.picked b{flex:1;min-width:0}
+.picked-list{list-style:none;padding:0;margin:0 0 4px;display:grid;gap:6px}
+.picked-list li{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:6px}
+.picked-list b{flex:1;min-width:0;overflow-wrap:anywhere}
+.ed .picked-list select{width:auto;padding:6px 8px}
+.row-btns{display:flex;gap:2px}
+.icon-btn{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:15px}
+.icon-btn:hover:not(:disabled){border-color:var(--mute)}
+.icon-btn:disabled{opacity:.3;cursor:not-allowed}
+.link-btn{background:none;border:0;color:var(--acc);font-weight:600;padding:4px 0;font-size:13px}
+.link-btn.danger{color:var(--warm)}
+.ed-game-foot{display:flex;justify-content:flex-end;padding-top:10px;border-top:1px solid var(--line)}
+.add-game .label{display:block;margin-bottom:8px}
+.add-btn{display:inline-flex;align-items:center;gap:10px;border:1px dashed var(--mute);background:var(--card);color:var(--ink);border-radius:14px;padding:8px 14px 8px 8px;font-weight:600}
+.add-btn:hover{border-style:solid}
+.ed-preview{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border-radius:24px}
+.ed-preview-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:10px}
+.ed-status{font-size:13px;color:var(--warm);margin:0 0 8px}
+.ed-status:empty{display:none}
+.ed-preview .pg{grid-template-columns:1fr}
+.ed-preview .side{position:static}
+.ed-actions{display:flex;gap:8px}
+/* A picked row wraps instead of squeezing the name: name on its own line, role menu and buttons below. */
+.picked-list li{flex-wrap:wrap}
+.picked-list b{flex:1 1 120px}
+.picked-list .row-btns{margin-left:auto}
+body.editing #make-nav{visibility:hidden}
+@media(max-width:980px){.ed-grid{grid-template-columns:1fr}.ed-preview{position:static;max-height:none}}
+@media(max-width:600px){.ed-section{padding:16px 12px;border-radius:20px}.ed-game-body{padding:0 10px 10px}.ed-game>summary{padding:12px 10px}}
+@media(pointer:coarse){.tog,.pk,.tier-btn{min-height:44px}.icon-btn{width:44px;height:44px}.link-btn{min-height:44px}.tag-chip button{width:36px;height:36px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><div class="logo">Load<i>out</i></div><div><button class="btn ghost" id="open">Log in</button> <button class="btn" id="open2">Sign up</button></div></nav>
+<nav><a class="logo" href="#" aria-label="Loadout home">Load<i>out</i></a><a class="btn" href="#edit" id="make-nav">Make your card</a></nav>
 
+<div id="home">
 <section class="hero">
 <h1>Your games.<br><em>One profile.</em></h1>
-<p class="sub">Link your accounts, list your mains, and show friends how you play. A resume for your gaming personality.</p>
-<form class="search" id="sf"><input id="q" placeholder="Search a Loadout username…" aria-label="Search username" autocomplete="off"><button class="btn">Look up</button></form>
+<p class="sub">List your games, your mains and how you play, then share it all with one link. A resume for your gaming personality.</p>
+<p class="cta"><a class="btn big" href="#edit">Make your card</a></p>
+<form class="search" id="sf"><input id="q" placeholder="Look up a card by name…" aria-label="Look up a card by name" autocomplete="off"><button class="btn ghost">Look up</button></form>
 <div class="err" id="err"></div>
-<div class="hint">Try <a class="tu">Bob</a> or <a class="tu">Mika</a></div>
+<div class="hint">Try <a class="tu" href="#">Bob</a> or <a class="tu" href="#">Mika</a></div>
 </section>
 
 <section id="profile" hidden></section>
 
 <h2>Supported games</h2>
-<p class="lead">Launching with League and Valorant. Fighting games and every popular Smash are on the roadmap so you can list your mains.</p>
+<p class="lead">League of Legends and Valorant are ready. Fighting games, every popular Smash and many more are on the way.</p>
 <input class="gs" id="gs" type="search" placeholder="Search games…" aria-label="Search games">
 <div class="chips" id="chips"></div>
 <div class="grid" id="games"></div>
 
 <h2>How it works</h2>
-<p class="lead">You search for people by their Loadout name, never their in-game name.</p>
+<p class="lead">No account needed. Your card lives in its link.</p>
 <div class="how">
-<div><em>01</em><h4>Sign up</h4>Create a Loadout username. That is your public identity.</div>
-<div><em>02</em><h4>Link your games</h4>Add your in-game name per game. Stats load from the game’s API, or you fill them in by hand.</div>
-<div><em>03</em><h4>Get found</h4>Anyone can look you up and see ranks, top picks, and the mains you chose yourself.</div>
+<div><em>01</em><h4>Make your card</h4>Add your name, a short bio and the platforms you play on.</div>
+<div><em>02</em><h4>Add your games</h4>Pick your mains from the real rosters, type in your rank, and show off your favorites.</div>
+<div><em>03</em><h4>Share the link</h4>Anyone with the link sees your card. Nothing is stored on a server.</div>
 </div>
-<footer>Loadout is a prototype. Not affiliated with any game publisher.</footer>
 </div>
 
-<div class="modal" id="m"><div class="mbox">
-<h3 style="margin:0 0 14px;font-family:Georgia,serif">Welcome to Loadout</h3>
-<label>Username</label><input placeholder="Bob"><label>Password</label><input type="password" placeholder="••••••••">
-<button class="btn" style="width:100%" id="go">Continue</button>
-<p class="hint" style="text-align:center">Mock form. Real auth comes next.</p>
-</div></div>
+<section id="editor" hidden></section>
+<footer>Loadout is a prototype. Not affiliated with any game publisher.</footer>
+</div>
 
 <script type="module">
 // The game list lives in src/catalog.mjs. The drawing code below still uses the prototype array shape
@@ -170,6 +254,7 @@ import { envFor } from "./src/ui/data.mjs";
 import { renderCard } from "./src/ui/card-view.mjs";
 import { h, replace } from "./src/ui/dom.mjs";
 import { SAMPLES } from "./src/samples.mjs";
+import { renderEditor } from "./src/ui/editor.mjs";
 var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
 var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.prototypeLive?1:0,categoryLabel(g.category)]});
 var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
@@ -187,7 +272,19 @@ drawGrid();
 // ---------- cards: #card=... in the address shows that card (src/card.mjs, src/ui/card-view.mjs) ----------
 var reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var current={text:null,card:null,env:null,warnings:[],active:null};
+var HOME_TITLE=document.title;
+// #edit shows the editor (src/ui/editor.mjs) instead of the home page; anything else shows home, and a card if the
+// address has #card=.
 async function showCardFromHash(scroll){
+  var editing=location.hash==="#edit";
+  $("home").hidden=editing;$("editor").hidden=!editing;document.body.classList.toggle("editing",editing);
+  if(editing){
+    document.title="Make your card · Loadout";
+    await renderEditor($("editor"),{onView:function(hash){location.hash=hash}});
+    window.scrollTo(0,0);
+    return;
+  }
+  document.title=HOME_TITLE;
   var text=cardFromHash(location.hash);
   if(text===null){$("profile").hidden=true;current.text=null;return}
   var env;
@@ -222,10 +319,7 @@ $("sf").onsubmit=async function(e){
   var hash="#card="+encodeCard(checkCard(card,env).card,env);
   if(location.hash===hash)showCardFromHash(true);else location.hash=hash;
 };
-Array.prototype.forEach.call(document.querySelectorAll(".tu"),function(a){a.onclick=function(){$("q").value=a.textContent;$("sf").requestSubmit()}});
-["open","open2"].forEach(function(i){$(i).onclick=function(){$("m").classList.add("on")}});
-$("go").onclick=function(){$("m").classList.remove("on")};
-$("m").onclick=function(e){if(e.target===$("m"))$("m").classList.remove("on")};
+Array.prototype.forEach.call(document.querySelectorAll(".tu"),function(a){a.onclick=function(e){e.preventDefault();$("q").value=a.textContent;$("sf").requestSubmit()}});
 </script>
 </body>
 </html>

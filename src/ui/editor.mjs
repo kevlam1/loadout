@@ -1,0 +1,385 @@
+// The card editor (#edit): a form on the left, a live preview of the real card on the right (below it on phones).
+// The draft is kept in this browser (localStorage, in try/catch: the editor works without it). Half-filled values stay
+// in the draft; the preview and the link use checkCard, which leaves out anything not complete or not valid.
+import { h, replace } from './dom.mjs'
+import { icon } from './slot-view.mjs'
+import { renderCard } from './card-view.mjs'
+import { envFor } from './data.mjs'
+import { checkCard, encodeCard, LIMITS, PLATFORMS } from '../card.mjs'
+import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
+import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
+
+const STORE_KEY = 'loadout.draft.v1'
+const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
+
+// ---------- the draft in this browser ----------
+function loadDraft() {
+  try {
+    const d = JSON.parse(localStorage.getItem(STORE_KEY) || 'null')
+    if (d && typeof d === 'object' && !Array.isArray(d)) {
+      return {
+        name: typeof d.name === 'string' ? d.name : '',
+        bio: typeof d.bio === 'string' ? d.bio : '',
+        tags: Array.isArray(d.tags) ? d.tags.filter((t) => typeof t === 'string').slice(0, LIMITS.tags) : [],
+        platforms: Array.isArray(d.platforms) ? d.platforms.filter((p) => PLATFORMS.some((x) => x.id === p)) : [],
+        years: Number.isInteger(d.years) ? d.years : undefined,
+        games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values } })) : [],
+      }
+    }
+  } catch { /* storage blocked or damaged: start fresh */ }
+  return { name: '', bio: '', tags: [], platforms: [], years: undefined, games: [] }
+}
+function saveDraft(draft) {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(draft)) } catch { /* storage blocked: the editor still works */ }
+}
+
+// The draft as a card for checkCard: empty fields left out.
+function draftToCard(d) {
+  const card = { name: d.name, games: d.games.map((g) => ({ id: g.id, ...(g.ign.trim() ? { ign: g.ign } : {}), values: g.values })) }
+  if (d.bio.trim()) card.bio = d.bio
+  if (d.tags.length) card.tags = d.tags
+  if (d.platforms.length) card.platforms = d.platforms
+  if (d.years !== undefined) card.years = d.years
+  return card
+}
+
+// ---------- small building blocks ----------
+let uid = 0
+const nextId = (p) => `${p}-${++uid}`
+
+function counted(input, max) {
+  const counter = h('span', { class: 'count', 'aria-live': 'polite' })
+  const update = () => {
+    const left = max - textLength(input.value)
+    counter.textContent = left <= Math.min(20, Math.ceil(max * 0.25)) ? `${left} left` : ''
+    counter.classList.toggle('over', left < 0)
+  }
+  input.addEventListener('input', update)
+  update()
+  return counter
+}
+
+function field(label, control, extra) {
+  const id = control.id || (control.id = nextId('f'))
+  return h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('label', { for: id }, label), extra), control)
+}
+
+const toggle = (label, pressed, onClick, attrs = {}) => h('button', { type: 'button', class: 'tog', 'aria-pressed': pressed ? 'true' : 'false', on: { click: onClick }, ...attrs }, label)
+
+// ---------- the editor ----------
+export async function renderEditor(container, { onView } = {}) {
+  const draft = loadDraft()
+  let env = await envFor(draft.games.map((g) => g.id))
+  let activePreview = null
+  const previewBox = h('div', { class: 'ed-preview-card' })
+  const viewBtn = h('button', { type: 'button', class: 'btn' }, 'View my card')
+  const copyBtn = h('button', { type: 'button', class: 'btn ghost', on: { click: () => copyLink(copyBtn) } }, 'Copy link')
+  const status = h('p', { class: 'ed-status', 'aria-live': 'polite' })
+
+  function currentLink() {
+    const result = checkCard(draftToCard(draft), env)
+    return result.ok ? `${location.origin}${location.pathname}#card=${encodeCard(result.card, env)}` : null
+  }
+
+  let pending = 0
+  function changed() {
+    saveDraft(draft)
+    cancelAnimationFrame(pending)
+    pending = requestAnimationFrame(drawPreview)
+  }
+
+  function drawPreview() {
+    const result = checkCard(draftToCard({ ...draft, name: draft.name.trim() ? draft.name : 'Your name' }), env)
+    if (!result.ok) { replace(previewBox, h('p', { class: 'note' }, result.problems.join(', '))); return }
+    renderCard(previewBox, result.card, env, { active: activePreview, showCopy: false, onSelect: (id) => { activePreview = id; drawPreview() } })
+    const ready = !!draft.name.trim()
+    viewBtn.disabled = !ready
+    copyBtn.disabled = !ready
+    status.textContent = ready ? '' : 'Add your name to share your card.'
+  }
+
+  function copyLink(btn) {
+    const link = currentLink()
+    if (!btn) return
+    const label = btn.textContent
+    const done = (msg) => { btn.textContent = msg; setTimeout(() => { if (btn.isConnected) btn.textContent = label }, 1800) }
+    if (!link) return done('Add your name first')
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(link).then(() => done('Link copied'), () => done('Open "View my card" to share'))
+    else done('Open "View my card" to share')
+  }
+
+  viewBtn.addEventListener('click', () => { const link = currentLink(); if (link) onView?.(link.slice(link.indexOf('#'))) })
+
+  // ----- profile -----
+  const nameInput = h('input', { type: 'text', value: draft.name, maxlength: LIMITS.name * 2, autocomplete: 'nickname', placeholder: 'What friends call you', required: true })
+  nameInput.addEventListener('input', () => { draft.name = nameInput.value; changed() })
+  const bioInput = h('textarea', { rows: 3, maxlength: LIMITS.bio * 2, placeholder: 'Support main on the ladder, Ken main in the arcade…' })
+  bioInput.value = draft.bio
+  bioInput.addEventListener('input', () => { draft.bio = bioInput.value; changed() })
+
+  const tagList = h('div', { class: 'tag-edit' })
+  const tagInput = h('input', { type: 'text', maxlength: LIMITS.tag, placeholder: 'Type a tag and press Enter' })
+  function drawTags() {
+    replace(tagList, draft.tags.map((t, i) => h('span', { class: 'tag-chip' }, t, h('button', { type: 'button', 'aria-label': `Remove tag ${t}`, on: { click: () => { draft.tags.splice(i, 1); drawTags(); changed() } } }, '×'))))
+    tagInput.disabled = draft.tags.length >= LIMITS.tags
+    tagInput.placeholder = tagInput.disabled ? `Up to ${LIMITS.tags} tags` : 'Type a tag and press Enter'
+  }
+  tagInput.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ',') return
+    e.preventDefault()
+    const t = tagInput.value.trim().replace(/\s+/g, ' ')
+    if (t && textLength(t) <= LIMITS.tag && !draft.tags.some((x) => x.toLowerCase() === t.toLowerCase()) && draft.tags.length < LIMITS.tags) { draft.tags.push(t); drawTags(); changed() }
+    tagInput.value = ''
+  })
+  drawTags()
+
+  const platformRow = h('div', { class: 'tog-row', role: 'group', 'aria-label': 'Platforms' })
+  function drawPlatforms() {
+    replace(platformRow, PLATFORMS.map((p) => toggle(p.name, draft.platforms.includes(p.id), () => {
+      draft.platforms = draft.platforms.includes(p.id) ? draft.platforms.filter((x) => x !== p.id) : [...draft.platforms, p.id]
+      drawPlatforms(); changed()
+    })))
+  }
+  drawPlatforms()
+
+  const yearsInput = h('input', { type: 'number', min: 0, max: LIMITS.years, inputmode: 'numeric', value: draft.years ?? '', placeholder: '0' })
+  yearsInput.addEventListener('input', () => {
+    const n = Number(yearsInput.value)
+    draft.years = yearsInput.value === '' || !Number.isInteger(n) || n < 0 || n > LIMITS.years ? undefined : n
+    changed()
+  })
+
+  const profile = h('section', { class: 'ed-section' },
+    h('h3', null, 'About you'),
+    field('Display name', nameInput, counted(nameInput, LIMITS.name)),
+    field('Bio', bioInput, counted(bioInput, LIMITS.bio)),
+    field('Tags', tagInput), tagList,
+    h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Plays on')), platformRow),
+    h('div', { class: 'field narrow' }, field('Years gaming', yearsInput)))
+
+  // ----- games -----
+  const gamesBox = h('div', { class: 'ed-games' })
+  const addRow = h('div', { class: 'add-game' })
+  async function addGame(id) {
+    if (draft.games.some((g) => g.id === id) || draft.games.length >= LIMITS.games) return
+    draft.games.push({ id, ign: '', values: {} })
+    env = await envFor(draft.games.map((g) => g.id))
+    drawGames(id); changed()
+  }
+  function drawAddRow() {
+    const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
+    replace(addRow, available.length
+      ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id) } }, h('span', { class: 'dot', style: { background: g.color } }, g.short), g.name)))]
+      : [h('p', { class: 'note' }, 'More games are on the way.')])
+  }
+  function drawGames(openId) {
+    replace(gamesBox, draft.games.map((g, i) => gameEditor(g, i, g.id === openId || draft.games.length === 1)))
+    drawAddRow()
+  }
+
+  function gameEditor(game, index, open) {
+    const def = gameDef(game.id)
+    const ign = h('input', { type: 'text', value: game.ign, maxlength: LIMITS.ign * 2, placeholder: 'Name#TAG', autocomplete: 'off' })
+    ign.addEventListener('input', () => { game.ign = ign.value; changed() })
+    const required = def.slots.filter((s) => !s.optional)
+    const optional = def.slots.filter((s) => s.optional)
+    const filledOptional = optional.filter((s) => game.values[s.id] !== undefined).length
+    const remove = h('button', { type: 'button', class: 'link-btn danger', on: { click: () => {
+      draft.games.splice(index, 1); activePreview = null; drawGames(); changed()
+    } } }, `Remove ${def.short}`)
+    const set = (slot) => (value) => {
+      if (value === undefined) delete game.values[slot.id]
+      else game.values[slot.id] = value
+      changed()
+    }
+    return h('details', { class: 'ed-game', open },
+      h('summary', null, h('span', { class: 'dot', style: { background: def.color } }, def.short), h('b', null, def.name)),
+      h('div', { class: 'ed-game-body' },
+        field('In-game name', ign, counted(ign, LIMITS.ign)),
+        required.map((s) => slotEditor(s, game.values[s.id], set(s))),
+        optional.length ? h('details', { class: 'more', open: filledOptional > 0 },
+          h('summary', null, `More about you in ${def.short}`, h('span', { class: 'count-pill' }, filledOptional ? `${filledOptional} of ${optional.length}` : `${optional.length} more`)),
+          optional.map((s) => slotEditor(s, game.values[s.id], set(s)))) : null,
+        h('div', { class: 'ed-game-foot' }, remove)))
+  }
+
+  // ----- one slot -----
+  function slotEditor(slot, value, set) {
+    const box = h('div', { class: 'slot-ed' })
+    const head = (extra) => h('div', { class: 'field-head' }, h('span', { class: 'label' }, slot.label), slot.help ? h('span', { class: 'help' }, slot.help) : null, extra)
+    const clear = (redraw) => h('button', { type: 'button', class: 'link-btn', on: { click: () => { value = undefined; set(undefined); redraw() } } }, 'Clear')
+    const draw = () => {
+      switch (slot.type) {
+        case 'choice': {
+          replace(box, head(), h('div', { class: 'tog-row', role: 'radiogroup', 'aria-label': slot.label }, slot.options.map((o) => h('button', {
+            type: 'button', class: 'tog' + (o.icon ? ' with-ic' : ''), role: 'radio', 'aria-checked': value === o.id ? 'true' : 'false',
+            on: { click: () => { value = value === o.id ? undefined : o.id; set(value); draw() } },
+          }, icon(o.icon, { mono: o.mono, cls: 'sm' }), o.name))))
+          break
+        }
+        case 'chips': {
+          const chosen = value ?? []
+          replace(box, head(h('span', { class: 'help' }, `Up to ${slot.max}`)), h('div', { class: 'tog-row', role: 'group', 'aria-label': slot.label }, slot.options.map((o) => {
+            const on = chosen.includes(o.id)
+            return toggle(o.name, on, () => {
+              const next = on ? chosen.filter((x) => x !== o.id) : [...chosen, o.id]
+              value = next.length ? next : undefined; set(value); draw()
+            }, { disabled: !on && chosen.length >= slot.max ? true : null })
+          })))
+          break
+        }
+        case 'text': {
+          const input = h('input', { type: 'text', value: value ?? '', maxlength: slot.max * 2, placeholder: slot.placeholder ?? '' })
+          input.addEventListener('input', () => { set(input.value.trim() ? input.value : undefined) })
+          input.id = nextId('t')
+          replace(box, h('div', { class: 'field-head' }, h('label', { for: input.id }, slot.label), counted(input, slot.max)), input)
+          break
+        }
+        case 'number': {
+          const input = h('input', { type: 'number', min: slot.min, max: slot.max, step: slot.integer ? 1 : 'any', inputmode: slot.integer ? 'numeric' : 'decimal', value: value ?? '' })
+          input.addEventListener('input', () => { const n = Number(input.value); set(input.value === '' || !Number.isFinite(n) ? undefined : n) })
+          input.id = nextId('n')
+          replace(box, h('div', { class: 'field-head' }, h('label', { for: input.id }, slot.label), slot.unit ? h('span', { class: 'help' }, slot.unit) : null), h('div', { class: 'narrow' }, input))
+          break
+        }
+        case 'rank': replace(box, rankEditor(slot, value, (v) => { value = v; set(v) }, head)); break
+        case 'pick': replace(box, pickEditor(slot, value, (v) => { value = v; set(v); draw() }, head, clear(draw))); break
+        case 'multi-pick': replace(box, multiEditor(slot, value ?? [], (v) => { value = v.length ? v : undefined; set(value); draw() }, head)); break
+      }
+    }
+    draw()
+    return box
+  }
+
+  // Rank: tier buttons with emblems, then divisions, points and a peak.
+  function rankEditor(slot, value, set, head) {
+    const box = h('div')
+    let v = value ? { ...value } : {}
+    const divisions = slot.divisions ?? DEFAULT_DIVISIONS
+    const commit = () => { set(v.tier ? { ...v } : undefined); draw() }
+    function tierRow(current, onPick, label) {
+      return h('div', { class: 'tier-row', role: 'radiogroup', 'aria-label': label }, slot.tiers.map((t) => h('button', {
+        type: 'button', class: 'tier-btn', role: 'radio', 'aria-checked': current === t.id ? 'true' : 'false', title: t.name,
+        on: { click: () => onPick(current === t.id ? undefined : t.id) },
+      }, icon(t.icon, { cls: 'tier' }), h('span', null, t.name))))
+    }
+    function divRow(tierId, current, onPick, label) {
+      const tier = slot.tiers.find((t) => t.id === tierId)
+      if (!tier?.divisions) return null
+      return h('div', { class: 'tog-row', role: 'radiogroup', 'aria-label': label }, divisions.map((d, i) => h('button', { type: 'button', class: 'tog', role: 'radio', 'aria-checked': current === i ? 'true' : 'false', on: { click: () => onPick(i) } }, d)))
+    }
+    function draw() {
+      const points = slot.points && v.tier ? h('input', { type: 'number', min: 0, max: slot.points.max, inputmode: 'numeric', value: v.points ?? '', 'aria-label': `${slot.label} ${slot.points.label}` }) : null
+      points?.addEventListener('input', () => {
+        const n = Number(points.value)
+        if (points.value === '' || !Number.isInteger(n) || n < 0 || n > slot.points.max) delete v.points
+        else v.points = n
+        set(v.tier ? { ...v } : undefined)
+      })
+      const peakOpen = !!v.peak
+      replace(box,
+        head(v.tier ? h('button', { type: 'button', class: 'link-btn', on: { click: () => { v = {}; commit() } } }, 'Clear') : null),
+        tierRow(v.tier, (t) => {
+          if (!t) { v = {}; return commit() }
+          const tier = slot.tiers.find((x) => x.id === t)
+          v.tier = t
+          if (tier.divisions) { if (v.division === undefined) v.division = 0 } else delete v.division
+          commit()
+        }, slot.label),
+        v.tier ? h('div', { class: 'rank-extra' },
+          divRow(v.tier, v.division, (i) => { v.division = i; commit() }, `${slot.label} division`),
+          points ? h('label', { class: 'pts' }, points, h('span', null, slot.points.label)) : null) : null,
+        v.tier ? h('details', { class: 'peak-ed', open: peakOpen },
+          h('summary', null, v.peak ? 'Peak rank' : 'Add your peak rank'),
+          tierRow(v.peak?.tier, (t) => {
+            if (!t) delete v.peak
+            else {
+              const tier = slot.tiers.find((x) => x.id === t)
+              v.peak = tier.divisions ? { tier: t, division: v.peak?.division ?? 0 } : { tier: t }
+            }
+            commit()
+            box.querySelector('.peak-ed')?.setAttribute('open', '')
+          }, `${slot.label} peak`),
+          v.peak ? divRow(v.peak.tier, v.peak.division, (i) => { v.peak.division = i; commit(); box.querySelector('.peak-ed')?.setAttribute('open', '') }, `${slot.label} peak division`) : null) : null)
+    }
+    draw()
+    return box
+  }
+
+  // A searchable icon grid over a data list. Role chips appear when the items have a role.
+  function pickerGrid(slot, { isOn, isFull, onPick }) {
+    const items = env.list(slot.source)
+    const roleOf = (it) => it.role ?? it.category ?? it.tree ?? (it.roles ? it.roles[0] : null)
+    const roles = [...new Set(items.map(roleOf).filter(Boolean))]
+    let q = ''
+    let role = null
+    const search = h('input', { type: 'search', placeholder: `Search ${items.length}…`, 'aria-label': `Search for ${slot.label}`, autocomplete: 'off' })
+    const grid = h('div', { class: 'pk-grid' + (/weapons|maps/.test(slot.source) ? ' wide' : '') })
+    const chipRow = roles.length > 1 && roles.length <= 12 ? h('div', { class: 'tog-row pk-roles' }) : null
+    const mono = env.iconStyle(slot.source) === 'mono'
+    function drawChips() {
+      if (!chipRow) return
+      replace(chipRow, roles.map((r) => toggle(r[0].toUpperCase() + r.slice(1), role === r, () => { role = role === r ? null : r; drawChips(); drawGrid() })))
+    }
+    function drawGrid() {
+      const f = fold(q)
+      const shown = items.filter((it) => (!f || fold(it.name).includes(f)) && (!role || roleOf(it) === role || it.roles?.includes(role)))
+      replace(grid, shown.length ? shown.map((it) => {
+        const on = isOn(it.id)
+        return h('button', { type: 'button', class: 'pk', 'aria-pressed': on ? 'true' : 'false', disabled: !on && isFull() ? true : null, title: it.name, on: { click: () => onPick(it.id) } },
+          icon(it.icon, { mono, wide: /weapons|maps/.test(slot.source) }), h('span', null, it.name))
+      }) : h('p', { class: 'note' }, `No match for “${q}”.`))
+    }
+    search.addEventListener('input', () => { q = search.value; drawGrid() })
+    search.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return
+      e.preventDefault()
+      const first = grid.querySelector('.pk:not([disabled])')
+      first?.click()
+    })
+    drawChips(); drawGrid()
+    return h('div', { class: 'picker' }, search, chipRow, grid)
+  }
+
+  function pickEditor(slot, value, set, head, clearBtn) {
+    const chosen = value ? h('div', { class: 'picked' }, icon(env.item(slot.source, value)?.icon, { mono: env.iconStyle(slot.source) === 'mono', wide: /weapons|maps/.test(slot.source) }), h('b', null, env.name(slot.source, value)), clearBtn) : null
+    const open = !value
+    return h('div', null, head(), chosen,
+      h('details', { class: 'pick-more', open }, h('summary', null, value ? 'Change' : 'Choose'),
+        pickerGrid(slot, { isOn: (id) => id === value, isFull: () => false, onPick: (id) => set(id === value ? undefined : id) })))
+  }
+
+  function multiEditor(slot, value, set, head) {
+    const list = value.map((e) => ({ ...e }))
+    const rows = list.length ? h('ol', { class: 'picked-list' }, list.map((e, i) => h('li', null,
+      icon(env.item(slot.source, e.id)?.icon, { mono: env.iconStyle(slot.source) === 'mono' }),
+      h('b', null, env.name(slot.source, e.id)),
+      slot.roles ? h('select', { 'aria-label': `Role for ${env.name(slot.source, e.id)}`, on: { change: (ev) => { if (ev.target.value) list[i].role = ev.target.value; else delete list[i].role; set(list) } } },
+        h('option', { value: '' }, 'No label'), slot.roles.map((r) => { const o = h('option', { value: r }, r); if (e.role === r) o.selected = true; return o })) : null,
+      h('span', { class: 'row-btns' },
+        h('button', { type: 'button', class: 'icon-btn', 'aria-label': `Move ${env.name(slot.source, e.id)} up`, disabled: i === 0 ? true : null, on: { click: () => { [list[i - 1], list[i]] = [list[i], list[i - 1]]; set(list) } } }, '↑'),
+        h('button', { type: 'button', class: 'icon-btn', 'aria-label': `Move ${env.name(slot.source, e.id)} down`, disabled: i === list.length - 1 ? true : null, on: { click: () => { [list[i + 1], list[i]] = [list[i], list[i + 1]]; set(list) } } }, '↓'),
+        h('button', { type: 'button', class: 'icon-btn', 'aria-label': `Remove ${env.name(slot.source, e.id)}`, on: { click: () => { list.splice(i, 1); set(list) } } }, '×'))))) : null
+    const full = list.length >= slot.max
+    return h('div', null, head(h('span', { class: 'help' }, `${list.length} of ${slot.max}`)), rows,
+      h('details', { class: 'pick-more', open: !full }, h('summary', null, full ? 'Swap someone in' : list.length ? 'Add another' : 'Choose'),
+        pickerGrid(slot, {
+          isOn: (id) => list.some((e) => e.id === id),
+          isFull: () => full,
+          onPick: (id) => {
+            const at = list.findIndex((e) => e.id === id)
+            if (at >= 0) list.splice(at, 1)
+            else if (list.length < slot.max) list.push(slot.roles?.[list.length] ? { id, role: slot.roles[list.length] } : { id })
+            set(list)
+          },
+        })))
+  }
+
+  drawGames()
+  replace(container, h('div', { class: 'ed' },
+    h('div', { class: 'ed-head' }, h('h2', null, 'Make your card'), h('p', { class: 'lead' }, 'Fill in what you like. Your card updates as you go, and it stays in this browser.')),
+    h('div', { class: 'ed-grid' },
+      h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), gamesBox, addRow)),
+      h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), h('span', { class: 'ed-actions' }, copyBtn, viewBtn)), status, previewBox))))
+  drawPreview()
+}

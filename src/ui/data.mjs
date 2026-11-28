@@ -26,5 +26,6 @@ export async function envFor(gameIds) {
     name: (source, id) => lists[source]?.byId.get(id)?.name ?? id,
     item: (source, id) => lists[source]?.byId.get(id),
     iconStyle: (source) => lists[source]?.iconStyle ?? null,
+    list: (source) => lists[source]?.items ?? [],
   }
 }
