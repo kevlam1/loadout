@@ -32,7 +32,12 @@
   }
   const picked = $$('.picked-list li').map((li) => li.querySelector('b').textContent + ':' + li.querySelector('select').value)
   expect(picked.join(',') === 'Thresh:Main,Nautilus:Secondary,Leona:Pocket', 'three picks get Main, Secondary, Pocket: ' + picked)
-  expect($$('.pk-grid .pk:disabled').length > 0, 'the grid is full at three')
+  // At three the picker folds away ("Swap someone in"); its grid is only built once that is opened.
+  expect(!$('.pick-more[open]') || !$('.pick-more[open] .pk-grid'), 'the full list folds its picker away')
+  $('.pick-more').open = true
+  await wait(300)
+  expect($$('.pk-grid .pk:disabled').length > 0, 'opened, the grid shows the rest as unavailable (full at three)')
+  $('.pick-more').open = false
   // (The loop above re-finds the search box each time because picking redraws it. A person keeps typing: after a
   // pick made from the search box, focus is back in the new search box. Checked below on a fresh slot.)
 

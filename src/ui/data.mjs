@@ -15,6 +15,12 @@ function loadSource(source) {
   return loaded.get(source)
 }
 
+// Starts downloading a game's lists without waiting for them, so a later envFor() is instant (the editor calls this
+// when the pointer reaches an "Add a game" button and in idle time after it opens). Errors are left for envFor.
+export function prefetch(gameIds) {
+  for (const s of sourcesFor(gameIds.filter((id) => READY_IDS.includes(id)))) loadSource(s).catch(() => loaded.delete(s))
+}
+
 // Returns an env for the given game ids (only ready ones are loaded; others are simply unknown to the env).
 export async function envFor(gameIds) {
   const ids = gameIds.filter((id) => READY_IDS.includes(id))

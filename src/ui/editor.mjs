@@ -5,12 +5,13 @@ import { h, replace } from './dom.mjs'
 import { icon } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
-import { envFor } from './data.mjs'
+import { envFor, prefetch } from './data.mjs'
 import { checkCard, encodeCard, LIMITS, PLATFORMS } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
 import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
 
 const STORE_KEY = 'loadout.draft.v1'
+const FIRST_PART = 48 // picker icons drawn at once; the rest follow a frame later
 const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
 
 // ---------- the draft in this browser ----------
@@ -157,11 +158,16 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     draft.games.push({ id, ign: '', values: {} })
     env = await envFor(draft.games.map((g) => g.id))
     drawGames(id); changed()
+    // On a phone the new game lands below the screen; bring it into view so the tap visibly did something.
+    const added = container.querySelector(`.ed-game[data-game="${id}"]`)
+    // Its main pickers are about to be used, so build them now (the folded "More about you" ones still wait).
+    added?.querySelectorAll('.lazy').forEach((l) => { if (!l.closest('details:not([open])')) l.build() })
+    if (added && added.getBoundingClientRect().top > innerHeight * 0.6) added.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   }
   function drawAddRow() {
     const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
     replace(addRow, available.length
-      ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id) } }, h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)))]
+      ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id), pointerenter: () => prefetch([g.id]), focus: () => prefetch([g.id]) } }, h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)))]
       : [h('p', { class: 'note' }, 'More games are on the way.')])
   }
   function drawGames(openId) {
@@ -204,7 +210,10 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       // Picking redraws the slot, which replaces the picker. If the person was in the picker (typing in its search or
       // clicking a result), focus goes back to the new search box, so they can type the next name straight away.
       const wasPicking = !!document.activeElement?.closest?.('.picker') && box.contains(document.activeElement)
+      // A picker that was already showing is rebuilt at once (not on the next frame), so it never blinks.
+      const hadPicker = !!box.querySelector('.picker')
       drawSlot()
+      if (hadPicker || wasPicking) box.querySelectorAll('.lazy').forEach((l) => { if (l.closest('details:not([open])') === null) l.build() })
       if (wasPicking) box.querySelector('.picker input[type=search]')?.focus()
     }
     const drawSlot = () => {
@@ -312,6 +321,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const roles = [...new Set(items.map(roleOf).filter(Boolean))]
     let q = ''
     let role = null
+    let drawn = 0
     const search = h('input', { type: 'search', placeholder: `Search ${items.length}…`, 'aria-label': `Search for ${slot.label}`, autocomplete: 'off' })
     const grid = h('div', { class: 'pk-grid' + (/weapons|maps/.test(slot.source) ? ' wide' : '') })
     const chipRow = roles.length > 1 && roles.length <= 12 ? h('div', { class: 'tog-row pk-roles' }) : null
@@ -323,11 +333,17 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     function drawGrid() {
       const f = fold(q)
       const shown = items.filter((it) => (!f || fold(it.name).includes(f)) && (!role || roleOf(it) === role || it.roles?.includes(role)))
-      replace(grid, shown.length ? shown.map((it) => {
+      const tile = (it) => {
         const on = isOn(it.id)
         return h('button', { type: 'button', class: 'pk', 'aria-pressed': on ? 'true' : 'false', disabled: !on && isFull() ? true : null, title: it.name, on: { click: () => onPick(it.id) } },
           icon(it.icon, { mono, wide: /weapons|maps/.test(slot.source) }), h('span', null, it.name))
-      }) : h('p', { class: 'note' }, `No match for “${q}”.`))
+      }
+      // Big lists draw in two parts: what fits on screen now, the rest on the next frame, so a click or keystroke never
+      // waits for 100+ icons (log entry 21). drawn counts redraws so a stale second part is dropped.
+      const run = ++drawn
+      if (!shown.length) return replace(grid, h('p', { class: 'note' }, `No match for “${q}”.`))
+      replace(grid, shown.slice(0, FIRST_PART).map(tile))
+      if (shown.length > FIRST_PART) requestAnimationFrame(() => { if (run === drawn) grid.append(...shown.slice(FIRST_PART).map(tile)) })
     }
     search.addEventListener('input', () => { q = search.value; drawGrid() })
     search.addEventListener('keydown', (e) => {
@@ -340,12 +356,24 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     return h('div', { class: 'picker' }, search, chipRow, grid)
   }
 
+  // A picker grid can hold 100+ icons, and a game has several (most folded away under "More about you"). Building them
+  // all when a game is added took ~100 ms (log entry 21), so each one is built the first time it shows on screen.
+  // el.build() builds it at once (used when focus has to go back into it after a pick).
+  function lazy(build) {
+    const el = h('div', { class: 'lazy' })
+    let built = false
+    el.build = () => { if (!built) { built = true; observer.disconnect(); replace(el, build()) } }
+    const observer = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) el.build() }, { rootMargin: '200px' })
+    observer.observe(el)
+    return el
+  }
+
   function pickEditor(slot, value, set, head, clearBtn) {
     const chosen = value ? h('div', { class: 'picked' }, icon(env.item(slot.source, value)?.icon, { mono: env.iconStyle(slot.source) === 'mono', wide: /weapons|maps/.test(slot.source) }), h('b', null, env.name(slot.source, value)), clearBtn) : null
     const open = !value
     return h('div', null, head(), chosen,
       h('details', { class: 'pick-more', open }, h('summary', null, value ? 'Change' : 'Choose'),
-        pickerGrid(slot, { isOn: (id) => id === value, isFull: () => false, onPick: (id) => set(id === value ? undefined : id) })))
+        lazy(() => pickerGrid(slot, { isOn: (id) => id === value, isFull: () => false, onPick: (id) => set(id === value ? undefined : id) }))))
   }
 
   function multiEditor(slot, value, set, head) {
@@ -362,7 +390,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const full = list.length >= slot.max
     return h('div', null, head(h('span', { class: 'help' }, `${list.length} of ${slot.max}`)), rows,
       h('details', { class: 'pick-more', open: !full }, h('summary', null, full ? 'Swap someone in' : list.length ? 'Add another' : 'Choose'),
-        pickerGrid(slot, {
+        lazy(() => pickerGrid(slot, {
           isOn: (id) => list.some((e) => e.id === id),
           isFull: () => full,
           onPick: (id) => {
@@ -371,7 +399,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
             else if (list.length < slot.max) list.push(slot.roles?.[list.length] ? { id, role: slot.roles[list.length] } : { id })
             set(list)
           },
-        })))
+        }))))
   }
 
   drawGames()
@@ -381,6 +409,9 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), gamesBox, addRow)),
       h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, share.el, previewBox))))
   drawPreview()
+  // Snappy adding: fetch the ready games' lists in idle time, so "Add a game" rarely waits on the network.
+  const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 400))
+  idle(() => prefetch(READY_IDS))
   if (addOnOpen && READY_IDS.includes(addOnOpen)) {
     if (draft.games.some((g) => g.id === addOnOpen)) drawGames(addOnOpen)
     else await addGame(addOnOpen)
