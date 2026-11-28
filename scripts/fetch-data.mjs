@@ -614,7 +614,63 @@ async function tf2() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2 }
+// ---------- Counter-Strike 2: ByMykel's CSGO-API (MIT) ----------
+// Checked 2026-11-28 before use (log entry 39): the API is JSON files in the ByMykel/CSGO-API GitHub repo (MIT; the old
+// bymykel.github.io address now 404s); its pictures are on Steam's community CDN, whose robots.txt (steamcommunity.com's)
+// does not block /economy/image. base_weapons.json (75) is narrowed to guns and knives (Pistols, Rifles, Heavy, SMGs,
+// Knives: 56), agents.json has 63 agents with their side. skins.json (2246) has no icons here (too many for the
+// budget): Doppler-style phases get their phase in the name ("★ Bayonet | Doppler (Ruby)"), and an exact repeat with
+// no phase (the same finish under a second paint index) is kept once.
+// Card ids are at most 40 characters (src/slots.mjs). A longer slug is cut at a word and given a short hash of the full
+// name, so it stays readable, the same on every run, and unique ("bloody-darryl-the-strapped-the-6q2kfh").
+const hash6 = (name) => { let h = 0x811c9dc5; for (const ch of name) { h ^= ch.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0 } return h.toString(36).padStart(7, '0').slice(-6) } // FNV-1a
+const hashedId = (name) => slug(name).slice(0, 33).replace(/-[^-]*$/, '') + '-' + hash6(name)
+export const shortId = (name) => (slug(name).length <= 40 ? slug(name) : hashedId(name))
+async function cs2() {
+  const api = 'https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en'
+  const GUNS = ['Pistols', 'Rifles', 'Heavy', 'SMGs', 'Knives']
+  const plain = (s) => s.replace(/^★\s*/, '')
+  // The default knife comes twice (one per side, both "Knife"); a favorite weapon is the same either way, so keep one.
+  const weapons = (await getJson(`${api}/base_weapons.json`)).filter((w) => GUNS.includes(w.category?.name) && w.image)
+    .filter((w, i, all) => all.findIndex((x) => x.name === w.name) === i)
+    .map((w) => ({ id: slug(w.name), name: w.name, category: w.category.name, icon: `assets/icons/cs2/weapons/${slug(w.name)}.webp`, url: w.image }))
+    .sort((a, b) => GUNS.indexOf(a.category) - GUNS.indexOf(b.category) || a.name.localeCompare(b.name))
+  const agents = (await getJson(`${api}/agents.json`)).filter((a) => a.image)
+    .map((a) => ({ id: shortId(a.name), name: a.name, role: a.team?.name, icon: `assets/icons/cs2/agents/${shortId(a.name)}.webp`, url: a.image }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  const seen = new Set()
+  const skins = []
+  for (const s of await getJson(`${api}/skins.json`)) {
+    const name = s.phase ? `${s.name} (${s.phase})` : s.name
+    if (seen.has(name)) continue
+    seen.add(name)
+    // Two names can slug alike when they differ only in letters slug drops ("Sunset Storm 壱" and "弐"): hash the second.
+    let id = shortId(plain(name))
+    if (skins.some((x) => x.id === id)) id = hashedId(plain(name))
+    skins.push({ id, name, category: s.category?.name })
+  }
+  skins.sort((a, b) => plain(a.name).localeCompare(plain(b.name)))
+  for (const x of [...weapons, ...agents, ...skins]) {
+    if (/[<>]/.test(x.name)) throw new Error(`markup in a name: ${x.name}`)
+    if (x.id.length > 40) throw new Error(`id over 40 characters: ${x.id}`)
+  }
+  const strip = (list) => list.map(({ url, ...rest }) => rest)
+  return {
+    files: {
+      // The gun renders are dark grey: iconStyle 'backdrop' gives them a light backdrop in dark mode.
+      'data/cs2/weapons.json': { ...dataFile(`${api}/base_weapons.json`, strip(weapons), 'guns and knives only'), iconStyle: 'backdrop' },
+      'data/cs2/agents.json': dataFile(`${api}/agents.json`, strip(agents), 'role is the side'),
+      'data/cs2/skins.json': dataFile(`${api}/skins.json`, skins, 'names only; phases kept apart, exact repeats kept once'),
+    },
+    icons: [
+      ...weapons.map((w) => ({ url: w.url, out: out(w.icon), width: 192, height: 56, trim: true })),
+      ...agents.map((a) => ({ url: a.url, out: out(a.icon), trim: true })),
+    ],
+    iconDirs: ['assets/icons/cs2'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

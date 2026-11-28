@@ -1,0 +1,386 @@
+{
+ "source": "https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/agents.json",
+ "note": "role is the side",
+ "checked": "2026-11-28",
+ "count": 63,
+ "items": [
+  {
+   "id": "blueberries-buckshot-nswc-seal",
+   "name": "'Blueberries' Buckshot | NSWC SEAL",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/blueberries-buckshot-nswc-seal.webp"
+  },
+  {
+   "id": "medium-rare-crasswater-guerrilla-warfare",
+   "name": "'Medium Rare' Crasswater | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/medium-rare-crasswater-guerrilla-warfare.webp"
+  },
+  {
+   "id": "the-doctor-romanov-sabre",
+   "name": "'The Doctor' Romanov | Sabre",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/the-doctor-romanov-sabre.webp"
+  },
+  {
+   "id": "two-times-mccoy-tacp-cavalry",
+   "name": "'Two Times' McCoy | TACP Cavalry",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/two-times-mccoy-tacp-cavalry.webp"
+  },
+  {
+   "id": "two-times-mccoy-usaf-tacp",
+   "name": "'Two Times' McCoy | USAF TACP",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/two-times-mccoy-usaf-tacp.webp"
+  },
+  {
+   "id": "1st-lieutenant-farlow-swat",
+   "name": "1st Lieutenant Farlow | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/1st-lieutenant-farlow-swat.webp"
+  },
+  {
+   "id": "3rd-commando-company-ksk",
+   "name": "3rd Commando Company | KSK",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/3rd-commando-company-ksk.webp"
+  },
+  {
+   "id": "arno-the-overgrown-guerrilla-warfare",
+   "name": "Arno The Overgrown | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/arno-the-overgrown-guerrilla-warfare.webp"
+  },
+  {
+   "id": "aspirant-gendarmerie-nationale",
+   "name": "Aspirant | Gendarmerie Nationale",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/aspirant-gendarmerie-nationale.webp"
+  },
+  {
+   "id": "b-squadron-officer-sas",
+   "name": "B Squadron Officer | SAS",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/b-squadron-officer-sas.webp"
+  },
+  {
+   "id": "bio-haz-specialist-swat",
+   "name": "Bio-Haz Specialist | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/bio-haz-specialist-swat.webp"
+  },
+  {
+   "id": "blackwolf-sabre",
+   "name": "Blackwolf | Sabre",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/blackwolf-sabre.webp"
+  },
+  {
+   "id": "bloody-darryl-the-strapped-the-yejfjd",
+   "name": "Bloody Darryl The Strapped | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/bloody-darryl-the-strapped-the-yejfjd.webp"
+  },
+  {
+   "id": "buckshot-nswc-seal",
+   "name": "Buckshot | NSWC SEAL",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/buckshot-nswc-seal.webp"
+  },
+  {
+   "id": "chef-descadron-rouchard-sld801",
+   "name": "Chef d'Escadron Rouchard | Gendarmerie Nationale",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/chef-descadron-rouchard-sld801.webp"
+  },
+  {
+   "id": "chem-haz-capitaine-gendarmerie-nationale",
+   "name": "Chem-Haz Capitaine | Gendarmerie Nationale",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/chem-haz-capitaine-gendarmerie-nationale.webp"
+  },
+  {
+   "id": "chem-haz-specialist-swat",
+   "name": "Chem-Haz Specialist | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/chem-haz-specialist-swat.webp"
+  },
+  {
+   "id": "cmdr-davida-goggles-fernandez-ski6ik",
+   "name": "Cmdr. Davida 'Goggles' Fernandez | SEAL Frogman",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/cmdr-davida-goggles-fernandez-ski6ik.webp"
+  },
+  {
+   "id": "cmdr-frank-wet-sox-baroud-seal-frogman",
+   "name": "Cmdr. Frank 'Wet Sox' Baroud | SEAL Frogman",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/cmdr-frank-wet-sox-baroud-seal-frogman.webp"
+  },
+  {
+   "id": "cmdr-mae-dead-cold-jamison-swat",
+   "name": "Cmdr. Mae 'Dead Cold' Jamison | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/cmdr-mae-dead-cold-jamison-swat.webp"
+  },
+  {
+   "id": "col-mangos-dabisi-guerrilla-warfare",
+   "name": "Col. Mangos Dabisi | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/col-mangos-dabisi-guerrilla-warfare.webp"
+  },
+  {
+   "id": "crasswater-the-forgotten-fwd4gi",
+   "name": "Crasswater The Forgotten | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/crasswater-the-forgotten-fwd4gi.webp"
+  },
+  {
+   "id": "d-squadron-officer-nzsas",
+   "name": "D Squadron Officer | NZSAS",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/d-squadron-officer-nzsas.webp"
+  },
+  {
+   "id": "dragomir-sabre",
+   "name": "Dragomir | Sabre",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/dragomir-sabre.webp"
+  },
+  {
+   "id": "dragomir-sabre-footsoldier",
+   "name": "Dragomir | Sabre Footsoldier",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/dragomir-sabre-footsoldier.webp"
+  },
+  {
+   "id": "elite-trapper-solman-guerrilla-warfare",
+   "name": "Elite Trapper Solman | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/elite-trapper-solman-guerrilla-warfare.webp"
+  },
+  {
+   "id": "enforcer-phoenix",
+   "name": "Enforcer | Phoenix",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/enforcer-phoenix.webp"
+  },
+  {
+   "id": "getaway-sally-the-professionals",
+   "name": "Getaway Sally | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/getaway-sally-the-professionals.webp"
+  },
+  {
+   "id": "ground-rebel-elite-crew",
+   "name": "Ground Rebel  | Elite Crew",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/ground-rebel-elite-crew.webp"
+  },
+  {
+   "id": "john-van-healen-kask-swat",
+   "name": "John 'Van Healen' Kask | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/john-van-healen-kask-swat.webp"
+  },
+  {
+   "id": "jungle-rebel-elite-crew",
+   "name": "Jungle Rebel | Elite Crew",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/jungle-rebel-elite-crew.webp"
+  },
+  {
+   "id": "lieutenant-tree-hugger-farlow-swat",
+   "name": "Lieutenant 'Tree Hugger' Farlow | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/lieutenant-tree-hugger-farlow-swat.webp"
+  },
+  {
+   "id": "lieutenant-rex-krikey-seal-frogman",
+   "name": "Lieutenant Rex Krikey | SEAL Frogman",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/lieutenant-rex-krikey-seal-frogman.webp"
+  },
+  {
+   "id": "little-kev-the-professionals",
+   "name": "Little Kev | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/little-kev-the-professionals.webp"
+  },
+  {
+   "id": "lt-commander-ricksaw-nswc-seal",
+   "name": "Lt. Commander Ricksaw | NSWC SEAL",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/lt-commander-ricksaw-nswc-seal.webp"
+  },
+  {
+   "id": "markus-delrow-fbi-hrt",
+   "name": "Markus Delrow | FBI HRT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/markus-delrow-fbi-hrt.webp"
+  },
+  {
+   "id": "maximus-sabre",
+   "name": "Maximus | Sabre",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/maximus-sabre.webp"
+  },
+  {
+   "id": "michael-syfers-fbi-sniper",
+   "name": "Michael Syfers  | FBI Sniper",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/michael-syfers-fbi-sniper.webp"
+  },
+  {
+   "id": "number-k-the-professionals",
+   "name": "Number K | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/number-k-the-professionals.webp"
+  },
+  {
+   "id": "officer-jacques-beltram-9oy0um",
+   "name": "Officer Jacques Beltram | Gendarmerie Nationale",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/officer-jacques-beltram-9oy0um.webp"
+  },
+  {
+   "id": "operator-fbi-swat",
+   "name": "Operator | FBI SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/operator-fbi-swat.webp"
+  },
+  {
+   "id": "osiris-elite-crew",
+   "name": "Osiris | Elite Crew",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/osiris-elite-crew.webp"
+  },
+  {
+   "id": "primeiro-tenente-brazilian-1st-battalion",
+   "name": "Primeiro Tenente | Brazilian 1st Battalion",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/primeiro-tenente-brazilian-1st-battalion.webp"
+  },
+  {
+   "id": "prof-shahmat-elite-crew",
+   "name": "Prof. Shahmat | Elite Crew",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/prof-shahmat-elite-crew.webp"
+  },
+  {
+   "id": "rezan-the-ready-sabre",
+   "name": "Rezan The Ready | Sabre",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/rezan-the-ready-sabre.webp"
+  },
+  {
+   "id": "rezan-the-redshirt-sabre",
+   "name": "Rezan the Redshirt | Sabre",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/rezan-the-redshirt-sabre.webp"
+  },
+  {
+   "id": "safecracker-voltzmann-the-professionals",
+   "name": "Safecracker Voltzmann | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/safecracker-voltzmann-the-professionals.webp"
+  },
+  {
+   "id": "seal-team-6-soldier-nswc-seal",
+   "name": "Seal Team 6 Soldier | NSWC SEAL",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/seal-team-6-soldier-nswc-seal.webp"
+  },
+  {
+   "id": "sergeant-bombson-swat",
+   "name": "Sergeant Bombson | SWAT",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/sergeant-bombson-swat.webp"
+  },
+  {
+   "id": "sir-bloody-darryl-royale-the-ji129j",
+   "name": "Sir Bloody Darryl Royale | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/sir-bloody-darryl-royale-the-ji129j.webp"
+  },
+  {
+   "id": "sir-bloody-loudmouth-darryl-the-d148ic",
+   "name": "Sir Bloody Loudmouth Darryl | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/sir-bloody-loudmouth-darryl-the-d148ic.webp"
+  },
+  {
+   "id": "sir-bloody-miami-darryl-the-rjxvo0",
+   "name": "Sir Bloody Miami Darryl | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/sir-bloody-miami-darryl-the-rjxvo0.webp"
+  },
+  {
+   "id": "sir-bloody-silent-darryl-the-6d3ihy",
+   "name": "Sir Bloody Silent Darryl | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/sir-bloody-silent-darryl-the-6d3ihy.webp"
+  },
+  {
+   "id": "sir-bloody-skullhead-darryl-the-2s8njs",
+   "name": "Sir Bloody Skullhead Darryl | The Professionals",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/sir-bloody-skullhead-darryl-the-2s8njs.webp"
+  },
+  {
+   "id": "slingshot-phoenix",
+   "name": "Slingshot | Phoenix",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/slingshot-phoenix.webp"
+  },
+  {
+   "id": "soldier-phoenix",
+   "name": "Soldier | Phoenix",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/soldier-phoenix.webp"
+  },
+  {
+   "id": "sous-lieutenant-medic-npdg2p",
+   "name": "Sous-Lieutenant Medic | Gendarmerie Nationale",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/sous-lieutenant-medic-npdg2p.webp"
+  },
+  {
+   "id": "special-agent-ava-fbi",
+   "name": "Special Agent Ava | FBI",
+   "role": "Counter-Terrorist",
+   "icon": "assets/icons/cs2/agents/special-agent-ava-fbi.webp"
+  },
+  {
+   "id": "street-soldier-phoenix",
+   "name": "Street Soldier | Phoenix",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/street-soldier-phoenix.webp"
+  },
+  {
+   "id": "the-elite-mr-muhlik-elite-crew",
+   "name": "The Elite Mr. Muhlik | Elite Crew",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/the-elite-mr-muhlik-elite-crew.webp"
+  },
+  {
+   "id": "trapper-guerrilla-warfare",
+   "name": "Trapper | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/trapper-guerrilla-warfare.webp"
+  },
+  {
+   "id": "trapper-aggressor-guerrilla-warfare",
+   "name": "Trapper Aggressor | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/trapper-aggressor-guerrilla-warfare.webp"
+  },
+  {
+   "id": "vypa-sista-of-the-revolution-816wmv",
+   "name": "Vypa Sista of the Revolution | Guerrilla Warfare",
+   "role": "Terrorist",
+   "icon": "assets/icons/cs2/agents/vypa-sista-of-the-revolution-816wmv.webp"
+  }
+ ]
+}

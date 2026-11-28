@@ -33,6 +33,9 @@ const EXPECTED = {
   'data/r6-siege/attackers.json': 38, // 2026-11-28, r6operators to Denari
   'data/r6-siege/defenders.json': 38, // 2026-11-28
   'data/tf2/classes.json': 9, // 2026-11-28, the nine classes
+  'data/cs2/weapons.json': 55, // 2026-11-28, guns and knives, one default knife
+  'data/cs2/agents.json': 63, // 2026-11-28
+  'data/cs2/skins.json': 2126, // 2026-11-28, phases apart, exact repeats once
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -126,5 +129,11 @@ check(() => assert.equal(byId(r6d, 'jager')?.name, 'Jäger'))
 check(() => assert.equal(byId(r6a, 'ash')?.name, 'Ash'))
 check(() => assert.ok(!r6a.some((o) => r6d.some((d) => d.id === o.id)), 'no operator on both sides'))
 check(() => assert.ok(![...r6a, ...r6d].some((o) => /recruit/i.test(o.id)), 'no recruits'))
+// Counter-Strike 2: phases stay apart, every id fits the 40-character limit, the two "Sunset Storm" skins stay apart.
+const csSkins = read('data/cs2/skins.json')
+check(() => assert.ok(csSkins.some((s) => s.name === '★ Karambit | Doppler (Ruby)') && csSkins.some((s) => s.name === '★ Karambit | Doppler (Phase 2)')))
+check(() => assert.equal(csSkins.filter((s) => s.name.startsWith('Desert Eagle | Sunset Storm')).length, 2))
+check(() => assert.ok([...csSkins, ...read('data/cs2/agents.json'), ...read('data/cs2/weapons.json')].every((x) => x.id.length <= 40), 'ids fit the card limit'))
+check(() => assert.ok(read('data/cs2/weapons.json').some((w) => w.name === 'AWP') && !read('data/cs2/weapons.json').some((w) => /Grenade|C4|Zeus/.test(w.name)), 'guns and knives only'))
 
 console.log(`All data checks passed (${checks} checks).`)

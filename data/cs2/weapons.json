@@ -1,0 +1,339 @@
+{
+ "source": "https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/base_weapons.json",
+ "note": "guns and knives only",
+ "checked": "2026-11-28",
+ "count": 55,
+ "items": [
+  {
+   "id": "cz75-auto",
+   "name": "CZ75-Auto",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/cz75-auto.webp"
+  },
+  {
+   "id": "desert-eagle",
+   "name": "Desert Eagle",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/desert-eagle.webp"
+  },
+  {
+   "id": "dual-berettas",
+   "name": "Dual Berettas",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/dual-berettas.webp"
+  },
+  {
+   "id": "five-seven",
+   "name": "Five-SeveN",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/five-seven.webp"
+  },
+  {
+   "id": "glock-18",
+   "name": "Glock-18",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/glock-18.webp"
+  },
+  {
+   "id": "p2000",
+   "name": "P2000",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/p2000.webp"
+  },
+  {
+   "id": "p250",
+   "name": "P250",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/p250.webp"
+  },
+  {
+   "id": "r8-revolver",
+   "name": "R8 Revolver",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/r8-revolver.webp"
+  },
+  {
+   "id": "tec-9",
+   "name": "Tec-9",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/tec-9.webp"
+  },
+  {
+   "id": "usp-s",
+   "name": "USP-S",
+   "category": "Pistols",
+   "icon": "assets/icons/cs2/weapons/usp-s.webp"
+  },
+  {
+   "id": "ak-47",
+   "name": "AK-47",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/ak-47.webp"
+  },
+  {
+   "id": "aug",
+   "name": "AUG",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/aug.webp"
+  },
+  {
+   "id": "awp",
+   "name": "AWP",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/awp.webp"
+  },
+  {
+   "id": "famas",
+   "name": "FAMAS",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/famas.webp"
+  },
+  {
+   "id": "g3sg1",
+   "name": "G3SG1",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/g3sg1.webp"
+  },
+  {
+   "id": "galil-ar",
+   "name": "Galil AR",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/galil-ar.webp"
+  },
+  {
+   "id": "m4a1-s",
+   "name": "M4A1-S",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/m4a1-s.webp"
+  },
+  {
+   "id": "m4a4",
+   "name": "M4A4",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/m4a4.webp"
+  },
+  {
+   "id": "scar-20",
+   "name": "SCAR-20",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/scar-20.webp"
+  },
+  {
+   "id": "sg-553",
+   "name": "SG 553",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/sg-553.webp"
+  },
+  {
+   "id": "ssg-08",
+   "name": "SSG 08",
+   "category": "Rifles",
+   "icon": "assets/icons/cs2/weapons/ssg-08.webp"
+  },
+  {
+   "id": "m249",
+   "name": "M249",
+   "category": "Heavy",
+   "icon": "assets/icons/cs2/weapons/m249.webp"
+  },
+  {
+   "id": "mag-7",
+   "name": "MAG-7",
+   "category": "Heavy",
+   "icon": "assets/icons/cs2/weapons/mag-7.webp"
+  },
+  {
+   "id": "negev",
+   "name": "Negev",
+   "category": "Heavy",
+   "icon": "assets/icons/cs2/weapons/negev.webp"
+  },
+  {
+   "id": "nova",
+   "name": "Nova",
+   "category": "Heavy",
+   "icon": "assets/icons/cs2/weapons/nova.webp"
+  },
+  {
+   "id": "sawed-off",
+   "name": "Sawed-Off",
+   "category": "Heavy",
+   "icon": "assets/icons/cs2/weapons/sawed-off.webp"
+  },
+  {
+   "id": "xm1014",
+   "name": "XM1014",
+   "category": "Heavy",
+   "icon": "assets/icons/cs2/weapons/xm1014.webp"
+  },
+  {
+   "id": "mac-10",
+   "name": "MAC-10",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/mac-10.webp"
+  },
+  {
+   "id": "mp5-sd",
+   "name": "MP5-SD",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/mp5-sd.webp"
+  },
+  {
+   "id": "mp7",
+   "name": "MP7",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/mp7.webp"
+  },
+  {
+   "id": "mp9",
+   "name": "MP9",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/mp9.webp"
+  },
+  {
+   "id": "p90",
+   "name": "P90",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/p90.webp"
+  },
+  {
+   "id": "pp-bizon",
+   "name": "PP-Bizon",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/pp-bizon.webp"
+  },
+  {
+   "id": "ump-45",
+   "name": "UMP-45",
+   "category": "SMGs",
+   "icon": "assets/icons/cs2/weapons/ump-45.webp"
+  },
+  {
+   "id": "bayonet",
+   "name": "Bayonet",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/bayonet.webp"
+  },
+  {
+   "id": "bowie-knife",
+   "name": "Bowie Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/bowie-knife.webp"
+  },
+  {
+   "id": "butterfly-knife",
+   "name": "Butterfly Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/butterfly-knife.webp"
+  },
+  {
+   "id": "classic-knife",
+   "name": "Classic Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/classic-knife.webp"
+  },
+  {
+   "id": "falchion-knife",
+   "name": "Falchion Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/falchion-knife.webp"
+  },
+  {
+   "id": "flip-knife",
+   "name": "Flip Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/flip-knife.webp"
+  },
+  {
+   "id": "gut-knife",
+   "name": "Gut Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/gut-knife.webp"
+  },
+  {
+   "id": "huntsman-knife",
+   "name": "Huntsman Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/huntsman-knife.webp"
+  },
+  {
+   "id": "karambit",
+   "name": "Karambit",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/karambit.webp"
+  },
+  {
+   "id": "knife",
+   "name": "Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/knife.webp"
+  },
+  {
+   "id": "kukri-knife",
+   "name": "Kukri Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/kukri-knife.webp"
+  },
+  {
+   "id": "m9-bayonet",
+   "name": "M9 Bayonet",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/m9-bayonet.webp"
+  },
+  {
+   "id": "navaja-knife",
+   "name": "Navaja Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/navaja-knife.webp"
+  },
+  {
+   "id": "nomad-knife",
+   "name": "Nomad Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/nomad-knife.webp"
+  },
+  {
+   "id": "paracord-knife",
+   "name": "Paracord Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/paracord-knife.webp"
+  },
+  {
+   "id": "shadow-daggers",
+   "name": "Shadow Daggers",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/shadow-daggers.webp"
+  },
+  {
+   "id": "skeleton-knife",
+   "name": "Skeleton Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/skeleton-knife.webp"
+  },
+  {
+   "id": "stiletto-knife",
+   "name": "Stiletto Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/stiletto-knife.webp"
+  },
+  {
+   "id": "survival-knife",
+   "name": "Survival Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/survival-knife.webp"
+  },
+  {
+   "id": "talon-knife",
+   "name": "Talon Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/talon-knife.webp"
+  },
+  {
+   "id": "ursus-knife",
+   "name": "Ursus Knife",
+   "category": "Knives",
+   "icon": "assets/icons/cs2/weapons/ursus-knife.webp"
+  }
+ ],
+ "iconStyle": "backdrop"
+}
