@@ -566,6 +566,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 22. Clash Royale is ready, with Supercell's disclaimer (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B6). Claude built it on its own while I was away.
+
+**What changed**
+- Clash Royale has 9 slots:
+  - favorite cards labelled Win condition, Support and Spell (how Clash players describe them);
+  - my deck of 8 and my favorite evolution;
+  - trophies and Path of Legends;
+  - an archetype (Beatdown, Control, Cycle, Siege, Bait, Bridge spam, Split lane);
+  - the card I can't stand, my clan and a hot take.
+- New data from RoyaleAPI: 137 cards and 39 evolutions with their card art (652 KB). Names come from RoyaleAPI's card data where it has them (120 cards, last updated December 2023). The 23 newer cards are named from their file names and marked that way in the data. Placeholders, "hero" versions and event cards are left out.
+- RoyaleAPI's images fall under Supercell's Fan Content Policy, so Supercell's disclaimer is in the footer and the credits now, with a link to the policy. `scripts/test-credits.mjs` checks for it, since Brawl Stars will need it too.
+- Lists of more than three, like a deck of 8, show as a compact grid on the card (icon above a small name) instead of big tiles.
+
+**What I checked**
+- The asset repo's LICENSE file is Supercell's fan content text, and its README asks people to copy the files rather than link to them, which the data script does. The disclaimer's first sentence is copied from that file.
+- The card data repo hasn't changed since 2023, so newer cards had to come from the image list. Claude's first run also kept an evolution of a "hero" version, so evolutions are filtered the same way as cards now.
+- Path of Legends league names weren't checked, so that slot is typed in and shows as a stat.
+- In headless Chrome, a card with Hog Rider (Win condition), Musketeer (Support), The Log (Spell), a full 8-card deck and 7,400 trophies showed with 0 broken pictures. The compact deck grid was checked on a phone in dark mode.
+- All 6 test files and all 6 scenarios pass. Claude's own test script picked the wrong search box twice (once the first picker filled up and folded away, the boxes shifted), so it finds pickers by their label now.
+
+**Decisions**
+- Tower troops and Path of Legends league names wait for Clash's second pass, once a source confirms them.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
