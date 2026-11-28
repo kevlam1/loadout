@@ -582,11 +582,11 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 1 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 2 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
-          <li>27 to 27 November 2026</li>
+          <li>27 to 28 November 2026</li>
           <li>Claude Code</li>
           <li>Hosted on Vercel</li>
         </ul>
@@ -614,6 +614,12 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">1</span></button>
+  <div class="toc-list-wrap"><ul class="toc-list">
+    <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
+  </ul></div>
+</div>
+<div class="toc-group is-open">
   <button class="toc-head" type="button" aria-expanded="true">Reflection <span class="count">2</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#reflection-misread"><span class="n">•</span><span>Where AI misread me, or I had to correct course</span></a></li>
@@ -625,7 +631,7 @@
 
       <section class="setout"><h2>What I set out to build</h2><p>A profile site that works like a resume for your gaming personality. It is mostly a personal &quot;card&quot; site, much less a win/loss tracker, and more about what a person is based on their games and who they play. People sign up, link their in-game accounts per game, pick their mains, and others look them up by their Loadout username, never their in-game name. This is an extra artifact, outside the five the class requires.</p>
 <p><strong>Planned features</strong> (checked off as they land, with the log entry; dropped items stay on the list, marked dropped)</p>
-<ul><li>[x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)</li><li>[ ] Port the prototype to Next.js: landing, search, profile at <code>/u/[username]</code>, game catalog with chips and search</li><li>[ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags</li><li>[ ] Recovery codes, CAPTCHA and rate limits before real people sign up</li><li>[ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)</li><li>[ ] Character rosters for the fighting and Smash games</li><li>[ ] League of Legends and Valorant stats from the Riot API, cached on the server</li><li>[ ] A &quot;verified&quot; badge for linked accounts</li><li>[ ] More API-backed games, one at a time</li><li>[ ] Light and dark mode with a manual toggle, on phone and desktop</li></ul></section>
+<ul><li>[x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)</li><li>[ ] Port the prototype to Next.js: landing, search, profile at <code>/u/[username]</code>, game catalog with chips and search</li><li>[ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags</li><li>[ ] Recovery codes, CAPTCHA and rate limits before real people sign up</li><li>[ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)</li><li>[ ] Character rosters for the fighting and Smash games</li><li>[ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data</li><li>[ ] A &quot;verified&quot; badge for linked accounts</li><li>[ ] More API-backed games, one at a time</li><li>[ ] Light and dark mode with a manual toggle, on phone and desktop</li></ul></section>
 
       <section aria-labelledby="build-title">
         <h2 class="group-title" id="build-title">The build</h2>
@@ -646,6 +652,24 @@
 <ul><li>Claude read Riot's developer portal, Valorant and general policy pages. My development key expires every 24 hours, and Riot says &quot;You may not maintain a public product with a development API key.&quot; Valorant data needs players to opt in through Riot Sign On, which needs a production key. So on the live site, League and Valorant start as manual entry, and the dev key is only for building locally.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Moved the page to the root so the main URL works. <code>/index/</code> stops working, which is fine because nothing linked to it.</li><li>Claude logs as we go, through a rule in <code>CLAUDE.md</code>, the same as MIDI Companion. I chose that over a git hook.</li><li>The stack in the plan (Next.js, Supabase, Tailwind, Zod, Vitest, Playwright) is a proposal. Each package still needs its license checked and my OK.</li></ul>
+  </div></div></div>
+</article>
+<h3 class="day">Saturday 28 November</h3>
+<article class="entry" id="entry-2">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-2-body">
+    <span class="num">2</span>
+    <span><span class="title">Dropping the Riot API for community data</span><span class="sum">I dropped the Riot API for typed-in ranks plus champion and agent lists from community data, after Claude checked those lists and Riot's fan policy, and let Claude push to main after each big prompt.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-2-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Told Claude to skip the Riot API and use CommunityDragon and similar community data for the manual features.</li><li>Gave Claude permission to commit and push to <code>main</code> after every big prompt, like in Artifact 5.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Committed and pushed the setup from entry 1 in two commits (<code>3096608..853522d</code>). The live site now loads at <code>/</code>, <code>/logs/</code> works, and <code>/index/</code> is gone.</li><li>Updated <code>CLAUDE.md</code>: no Riot API, every game is manual entry, the community data sources and their fields, Riot's fan policy, and the commit-and-push rule.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Claude downloaded the raw lists. CommunityDragon's champion list had 262 entries, and the first is a placeholder called &quot;None&quot;, so it still has to be filtered down to real champions. valorant-api.com listed 30 playable agents, each with a name, an icon link and a role. A champion icon loaded as a PNG that any site is allowed to load.</li><li>Claude read Riot's &quot;Legal Jibber Jabber&quot; fan policy. Fan projects have to be free and noncommercial and show Riot's disclaimer. One part bans Riot's art &quot;in games and apps&quot; with icons as an example, and it doesn't say anything about websites. That is a risk I'm accepting for now; the fallback is names without icons.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>No Riot API at all, so no key to manage. Ranks and stats are typed in by the user.</li><li>The champion and agent lists will be copied into the repo by a script, not fetched from the community sites on every page view, because CommunityDragon says its files get reorganized.</li></ul>
   </div></div></div>
 </article>
       </section>
@@ -670,7 +694,7 @@
     <span class="caret" aria-hidden="true"></span>
   </button></h3>
   <div class="body" id="reflection-decisions-body"><div class="body-in"><div class="body-pad">
-<ul><li>Kept the prototype as the visual reference. When the Next.js port starts it moves to <code>prototype/loadout.html</code>.</li><li>Didn't add a git hook for the logs page. The page is rebuilt by hand with <code>node scripts/make-logs-page.mjs</code> before each commit.</li></ul>
+<ul><li>Kept the prototype as the visual reference. When the Next.js port starts it moves to <code>prototype/loadout.html</code>.</li><li>Dropped the Riot API (entry 2). A development key can't run a public site and Valorant needs a production key, so typed-in ranks plus community rosters fit a &quot;card&quot; site better.</li><li>Didn't add a git hook for the logs page. The page is rebuilt by hand with <code>node scripts/make-logs-page.mjs</code> before each commit.</li></ul>
   </div></div></div>
 </article>
       </section>

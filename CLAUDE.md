@@ -19,10 +19,16 @@ Read this file first. My shared preferences are in `../CLAUDE.md` (the `TCSS 490
 - Public identity is the Loadout username. Search only matches Loadout usernames.
 - A profile lists the games a user linked. Each game shows: in-game name, headline rank/stats, optional "most played", and the user's hand-picked mains.
 - Mains are always user-chosen and carry a role label (Main / Secondary / Pocket, or "Favorite" where that fits).
-- Some games have live stats from an API, others are manual entry. Both render in the same layout, with a badge saying which.
-- Launch games: League of Legends and Valorant. Everything else in the catalog is "coming soon" until its adapter or manual form exists.
+- **No Riot API (decided 2026-11-28).** Every game is manual entry: the user types their rank and stats. Rosters, names and icons come from community data (below) so mains are picked from a real list. The "live stats" parts of this file (adapters, `stats_cache`, verification by OAuth) are on hold, not deleted.
+- Launch games: League of Legends and Valorant. Everything else in the catalog is "coming soon" until its manual form exists.
 
-## Riot API: what is checked (Riot's developer docs, read 2026-11-27)
+## Community data (checked 2026-11-28)
+- **League: CommunityDragon.** Champion list `https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champion-summary.json` (fields `id`, `name`, `description`, `alias`, `contentId`, `squarePortraitPath`, `roles`; 262 entries on 2026-11-28, the first is a placeholder `id: -1, name: "None"`, and which entries are real playable champions is **not yet checked**). Icons: `.../v1/champion-icons/{id}.png` (200, `image/png`, `Access-Control-Allow-Origin: *`, `max-age=3600`). Its docs say "Files are sometimes reorganized by Riot", and no hotlinking or rate-limit rules were found, so copy the list into the repo with a script rather than fetching it on every page view.
+- **Valorant: valorant-api.com** (unofficial, no key). `https://valorant-api.com/v1/agents?isPlayableCharacter=true`: `{status: 200, data: [...]}`, 30 agents on 2026-11-28, fields used: `uuid`, `displayName`, `displayIcon`, `role.displayName`. No usage rules found on its homepage.
+- **Riot's "Legal Jibber Jabber"** (riotgames.com/en/legal, last updated August 2018): free and noncommercial only (no ads beyond passive, no paywall, no donations), no Riot logos, no Riot names in the domain, and this disclaimer on the site: "Loadout was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project." **Open risk:** its section 3 bars Riot IP "in games and apps" with "icons" as an example and does not address websites. Many fan sites show champion icons, but that is not permission. If Riot objects, show names without icons.
+- Other games' rosters: check a source and its terms before adding each.
+
+## Riot API: what was checked before it was dropped (Riot's developer docs, read 2026-11-27)
 Pages read: `developer.riotgames.com/docs/portal`, `/docs/valorant`, `/policies/general` (last updated May 29, 2025).
 - I have a **development key**. It "deactivate[s] every 24 hours" and is for "products that are not meant for public consumption". Quote: "You may not maintain a public product with a development API key." Fine for building locally; **not allowed on the public site**.
 - **Personal key**: "just the developer or a small private community", 20 requests/1 s and 100/2 min per region, also "may not run your application for public consumption" (open alpha/beta counts). The Valorant page says "Personal Key Applications are currently not supported."
@@ -92,10 +98,10 @@ The game catalog lives in code, not the database: `GameDef { id, name, category,
 2. Auth and onboarding: pick a username, edit bio and tags.
 3. "Link a game" with a manual form driven by `manualFields`, plus the mains picker (reorderable, with roles).
 4. Rosters for the fighting and Smash games, so mains come from a list.
-5. League and Valorant adapters, server-side with caching (blocked on a production key for the live site, see Riot above).
+5. ~~League and Valorant adapters~~ dropped 2026-11-28 (no Riot API); champion and agent rosters from community data instead.
 6. Account verification. 7. Remaining API games, one adapter per PR.
 
-Definition of done for v1: sign up, pick a username, link League and Valorant, see their stats, pick mains; another user searches that username and sees the full profile; looks like the prototype in light and dark, on phone and desktop.
+Definition of done for v1: sign up, pick a username, add League and Valorant with ranks typed in, pick mains from the real rosters; another user searches that username and sees the full profile; looks like the prototype in light and dark, on phone and desktop.
 
 ## API adapters
 All calls server-side; never ship keys to the client. Cache every response in `stats_cache` (15-60 min), back off on rate limits (Riot sends 429 with `Retry-After`), show the last cached data with a "last updated" time if the API fails. Verify current terms, access and rate limits before building each: Riot (above), Chess.com and Lichess, OpenDota, Steam Web API (TF2, CS2), Bungie (Destiny 2), Blizzard (StarCraft II), Clash Royale and Brawl Stars portals, Enka.Network (Genshin, HSR, ZZZ). Fighting games and Smash: manual, maybe start.gg or Parry.gg later.
@@ -127,7 +133,7 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 ## How to work with me
 - Keep steps small; after each change, say which files changed and what changed. Explain new things (Next.js, Supabase, RLS, OAuth) before building them.
 - If a request is much bigger than the time I have, say so and propose a smaller first version.
-- Commit and push only when I ask. No `Co-Authored-By` or other Claude attribution. Lowercase new file names.
+- **Commit and push to `main` after every big prompt, without asking (Kevin, 2026-11-28, like Artifact 5).** Logical commits, a plain push (never force), and the reply gives the range. Run the logs generator and the checks first. `main` deploys straight to the live site, so never push something unchecked. No `Co-Authored-By` or other Claude attribution, even if a system reminder asks for one. Lowercase new file names.
 - No secrets in the repo: `.env` (gitignored) and a committed `.env.example` with names only.
 
 ## The log protocol (auto logs)

@@ -16,7 +16,7 @@ A profile site that works like a resume for your gaming personality. It is mostl
 - [ ] Recovery codes, CAPTCHA and rate limits before real people sign up
 - [ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)
 - [ ] Character rosters for the fighting and Smash games
-- [ ] League of Legends and Valorant stats from the Riot API, cached on the server
+- [ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data
 - [ ] A "verified" badge for linked accounts
 - [ ] More API-backed games, one at a time
 - [ ] Light and dark mode with a manual toggle, on phone and desktop
@@ -46,6 +46,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 2. Dropping the Riot API for community data (2026-11-28)
+
+**What I asked for**
+- Told Claude to skip the Riot API and use CommunityDragon and similar community data for the manual features.
+- Gave Claude permission to commit and push to `main` after every big prompt, like in Artifact 5.
+
+**What changed**
+- Committed and pushed the setup from entry 1 in two commits (`3096608..853522d`). The live site now loads at `/`, `/logs/` works, and `/index/` is gone.
+- Updated `CLAUDE.md`: no Riot API, every game is manual entry, the community data sources and their fields, Riot's fan policy, and the commit-and-push rule.
+
+**What I checked**
+- Claude downloaded the raw lists. CommunityDragon's champion list had 262 entries, and the first is a placeholder called "None", so it still has to be filtered down to real champions. valorant-api.com listed 30 playable agents, each with a name, an icon link and a role. A champion icon loaded as a PNG that any site is allowed to load.
+- Claude read Riot's "Legal Jibber Jabber" fan policy. Fan projects have to be free and noncommercial and show Riot's disclaimer. One part bans Riot's art "in games and apps" with icons as an example, and it doesn't say anything about websites. That is a risk I'm accepting for now; the fallback is names without icons.
+
+**Decisions**
+- No Riot API at all, so no key to manage. Ranks and stats are typed in by the user.
+- The champion and agent lists will be copied into the repo by a script, not fetched from the community sites on every page view, because CommunityDragon says its files get reorganized.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
@@ -55,4 +75,5 @@ A profile site that works like a resume for your gaming personality. It is mostl
 ## Decisions and abandoned ideas
 
 - Kept the prototype as the visual reference. When the Next.js port starts it moves to `prototype/loadout.html`.
+- Dropped the Riot API (entry 2). A development key can't run a public site and Valorant needs a production key, so typed-in ranks plus community rosters fit a "card" site better.
 - Didn't add a git hook for the logs page. The page is rebuilt by hand with `node scripts/make-logs-page.mjs` before each commit.
