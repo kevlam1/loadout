@@ -1368,6 +1368,27 @@ A profile site that works like a resume for your gaming personality. It is mostl
 **Decisions**
 - The rank is typed in; the ranks weren't checked against a source.
 
+## 57. 2XKO, from Riot's own site (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B36). Claude did it on its own while I was away.
+
+**What changed**
+- 2XKO is the 37th ready game, with 8 slots: my duo as the headline (two champions, Point and Assist), Fuse, Ranked, and, folded away, style, duo partner, go-to combo, the League champion I want added to 2XKO, and a hot take.
+- Wikipedia's character table stops at 15 and is missing Lux, Samira and Sett, so the roster comes from the champion gallery on Riot's 2XKO site (its robots.txt allows everything, and Riot's "Legal Jibber Jabber" policy covers it). That gives 18 champions. The page uses the same layout as Wild Rift's, so the fetcher reads it the same way.
+- Every 2XKO champion is also a League champion, so the list uses League's names and the League icons already in the repo. No new pictures were downloaded. Claude first tried to download a few of 2XKO's own champion pictures to see how they were framed, and the permission check refused it, so it went with League's icons instead.
+- The six Fuses (Freestyle, Juggernaut, 2X Assist, Double Down, Sidekick, Teamfight) and the ten ranked tiers (Iron to Challenger) come from Riot's patch notes. Divisions weren't checked, so a tier has none, and the rank has no pictures, because 2XKO's emblems aren't League's.
+- Riot announced in August that active development ends by the end of 2026, with servers staying up. That's in the game file's notes.
+- Two editor labels used a game's tile label, which reads badly for some games ("More about you in 2X", "Remove FZ"). The fold now just says "More about you" (it sits under the game's name already), and the button says "Remove 2XKO", or "Remove this game" for names over 24 characters.
+
+**What I checked**
+- All 6 test files pass. The catalog test builds a full value for every slot, and it assumed some rank tier has divisions, so it crashed on 2XKO; it now handles a rank with none. New data check: every 2XKO champion matches League's name and icon.
+- All 7 browser scenarios and the home page pass. One extra editor screenshot run failed once with a local network error loading a script and passed when run again.
+- Screenshots of a card (Ahri and Braum, Juggernaut, Diamond with a Master peak) and of the editor at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- Design review: the rank tiers without pictures show as small text buttons, under the 44 px touch target and smaller than the Fuse buttons above them. That's the first item for the next round, which is a polish round (E7).
+
 ---
 
 ## Where AI misread me, or I had to correct course

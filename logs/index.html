@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 56 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 57 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">55</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">56</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -671,6 +671,7 @@
     <li><a href="#entry-54"><span class="n">54</span><span>Fatal Fury: City of the Wolves</span></a></li>
     <li><a href="#entry-55"><span class="n">55</span><span>Virtua Fighter 5 R.E.V.O.</span></a></li>
     <li><a href="#entry-56"><span class="n">56</span><span>Under Night In-Birth II, from the series article</span></a></li>
+    <li><a href="#entry-57"><span class="n">57</span><span>2XKO, from Riot's own site</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1638,6 +1639,23 @@
 <ul><li>All 6 test files pass. New data checks: no brackets or Japanese text in names, and exactly the two guests flagged.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Hyde, Londrekia, Uzuki, Diamond, two style chips) at 1280 and 390 px, in light and dark. It lays out like the other fighting games.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The rank is typed in; the ranks weren't checked against a source.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-57">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-57-body">
+    <span class="num">57</span>
+    <span><span class="title">2XKO, from Riot's own site</span><span class="sum">Claude made 2XKO ready with the 18 champions on Riot's own site, reusing League's icons, plus the six Fuses and ten tiers from Riot's patch notes.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-57-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B36). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>2XKO is the 37th ready game, with 8 slots: my duo as the headline (two champions, Point and Assist), Fuse, Ranked, and, folded away, style, duo partner, go-to combo, the League champion I want added to 2XKO, and a hot take.</li><li>Wikipedia's character table stops at 15 and is missing Lux, Samira and Sett, so the roster comes from the champion gallery on Riot's 2XKO site (its robots.txt allows everything, and Riot's &quot;Legal Jibber Jabber&quot; policy covers it). That gives 18 champions. The page uses the same layout as Wild Rift's, so the fetcher reads it the same way.</li><li>Every 2XKO champion is also a League champion, so the list uses League's names and the League icons already in the repo. No new pictures were downloaded. Claude first tried to download a few of 2XKO's own champion pictures to see how they were framed, and the permission check refused it, so it went with League's icons instead.</li><li>The six Fuses (Freestyle, Juggernaut, 2X Assist, Double Down, Sidekick, Teamfight) and the ten ranked tiers (Iron to Challenger) come from Riot's patch notes. Divisions weren't checked, so a tier has none, and the rank has no pictures, because 2XKO's emblems aren't League's.</li><li>Riot announced in August that active development ends by the end of 2026, with servers staying up. That's in the game file's notes.</li><li>Two editor labels used a game's tile label, which reads badly for some games (&quot;More about you in 2X&quot;, &quot;Remove FZ&quot;). The fold now just says &quot;More about you&quot; (it sits under the game's name already), and the button says &quot;Remove 2XKO&quot;, or &quot;Remove this game&quot; for names over 24 characters.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. The catalog test builds a full value for every slot, and it assumed some rank tier has divisions, so it crashed on 2XKO; it now handles a rank with none. New data check: every 2XKO champion matches League's name and icon.</li><li>All 7 browser scenarios and the home page pass. One extra editor screenshot run failed once with a local network error loading a script and passed when run again.</li><li>Screenshots of a card (Ahri and Braum, Juggernaut, Diamond with a Master peak) and of the editor at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Design review: the rank tiers without pictures show as small text buttons, under the 44 px touch target and smaller than the Fuse buttons above them. That's the first item for the next round, which is a polish round (E7).</li></ul>
   </div></div></div>
 </article>
       </section>

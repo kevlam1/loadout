@@ -91,7 +91,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B33 (log entry 54; 7 slots, 35 characters from Wikipedia with guests flagged, Arcade/Smart Style controls. Left for its second pass: rank tiers, DLC release dates). Fatal Fury: City of the Wolves.
 - [x] B34 (log entry 55; 7 slots, 20 characters from Wikipedia with Dural as DLC. Left for its second pass: the dan/rank ladder from a checked source). Virtua Fighter 5 R.E.V.O.
 - [x] B35. Under Night In-Birth II. (entry 56: 27 characters from the series article, whose text says 28)
-- [ ] B36. 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
+- [x] B36 (log entry 57; 8 slots, 18 champions from Riot's 2XKO site with League's icons, 6 Fuses and 10 tiers from Riot's patch notes. Left for its second pass: rank divisions and emblems from a checked source). 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
 - [ ] B37. Rivals of Aether 2.
 - [ ] B38. Brawlhalla: legends, weapons pair, rank + elo, favorite skin.
 - [ ] B39. Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
@@ -161,6 +161,7 @@ Racing and sports
 - [x] E1 (log entry 21; `scripts/checks/speed.js` keeps measuring it). Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [x] E3 (log entry 46; the hero has one main button and two example cards; the name lookup that could only find the samples is gone until accounts). Empty states and first-time help: a new visitor knows what to do within 5 seconds.
+- [ ] E7. **Next polish round.** Rank tiers without pictures (2XKO, entry 57) show as small text buttons about 30 px tall: under the 44 px touch target, and smaller than the choice buttons right above them. Give icon-less tiers the choice button's size and type; check Halo and every rank slot after.
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
 - [x] E6 (log entry 34). Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.
