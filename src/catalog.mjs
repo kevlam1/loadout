@@ -27,7 +27,7 @@ export const GAMES = [
   { ...game('destiny-2', 'Destiny 2', 'D2', '#6a6f85', 'shooters', true), status: 'ready' },
   { ...game('tf2', 'Team Fortress 2', 'TF2', '#b8693a', 'shooters', true), status: 'ready' },
   { ...game('sf6', 'Street Fighter 6', 'SF6', '#b0503a', 'fighting', false), status: 'ready' },
-  game('kof-xv', 'KOF XV', 'KOF', '#4a4f7a', 'fighting', false),
+  { ...game('kof-xv', 'KOF XV', 'KOF', '#4a4f7a', 'fighting', false), status: 'ready' },
   { ...game('tekken-8', 'Tekken 8', 'T8', '#8a3f3f', 'fighting', false), status: 'ready' },
   { ...game('mk1', 'Mortal Kombat 1', 'MK1', '#8a6a30', 'fighting', false), status: 'ready' },
   { ...game('ggst', 'Guilty Gear Strive', 'GG', '#5a4a6a', 'fighting', false), status: 'ready' },
