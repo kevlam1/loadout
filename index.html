@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loadout — your games, your profile</title>
+<script>
+// Applies the theme chosen with the nav button (saved in this browser) before the page paints, so there is no flash of
+// the wrong theme. With nothing saved the site follows the system setting. src/ui/theme.mjs does the rest.
+window.__applyStoredTheme=function(){try{var t=localStorage.getItem("loadout.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);else document.documentElement.removeAttribute("data-theme")}catch(e){}};
+window.__applyStoredTheme();
+</script>
 <style>
 :root{--bg:#f3f0ea;--card:#fffdf9;--ink:#1f1d1a;--mute:#7a746a;--line:#e6e0d4;--acc:#2f6f5e;--accs:#e1eee9;--warm:#c0653b;--chip:#ece7dc;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
@@ -132,6 +138,11 @@ footer a{color:var(--ink);font-weight:600}
 .tiles{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
 .tile{padding:10px}
 }
+/* ---------- nav: theme button beside the main action ---------- */
+.nav-right{display:flex;align-items:center;gap:10px}
+.theme-btn{width:42px;height:42px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;padding:0}
+.theme-btn:hover{border-color:var(--mute)}
+@media(pointer:coarse){.theme-btn{width:44px;height:44px}}
 /* ---------- links as buttons, focus, the hero button ---------- */
 a.btn{display:inline-block;text-decoration:none}
 .logo{color:var(--ink);text-decoration:none}
@@ -239,7 +250,7 @@ body.editing #make-nav{visibility:hidden}
 </head>
 <body>
 <div class="wrap">
-<nav><a class="logo" href="#" aria-label="Loadout home">Load<i>out</i></a><a class="btn" href="#edit" id="make-nav">Make your card</a></nav>
+<nav><a class="logo" href="#" aria-label="Loadout home">Load<i>out</i></a><div class="nav-right"><button class="theme-btn" type="button" id="theme"></button><a class="btn" href="#edit" id="make-nav">Make your card</a></div></nav>
 
 <div id="home">
 <section class="hero">
@@ -288,6 +299,8 @@ import { h, replace } from "./src/ui/dom.mjs";
 import { SAMPLES } from "./src/samples.mjs";
 import { renderEditor } from "./src/ui/editor.mjs";
 import { renderCredits } from "./src/ui/credits.mjs";
+import { setupThemeButton } from "./src/ui/theme.mjs";
+setupThemeButton(document.getElementById("theme"));
 var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
 var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.status==="ready"?1:0,categoryLabel(g.category)]});
 var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
