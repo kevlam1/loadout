@@ -67,7 +67,7 @@ MOBA and strategy
 Shooters and hero
 - [x] B14 (log entry 31; 12 slots, all typed in: EA reserves its content against scraping, see Needs Kevin). Apex Legends: top 3 legends with class icons, rank + peak, favorite weapon, badge flex, kill record, favorite map.
 - [x] B15 (log entry 32; 9 slots, 54 heroes from the official home page. Left for its second pass: a checked rank list, Team-Ups as a list per season, role filter chips in game order Vanguard/Duelist/Strategist instead of first-seen order). Marvel Rivals: top 3 heroes, role (Vanguard/Duelist/Strategist), rank, favorite team-up. Check a community API for portraits.
-- [ ] B16. Overwatch 2: top 3 heroes per role, role queue ranks (Tank/Damage/Support), favorite skin, endorsement level. `TeKrop/overfast-api` (portraits, roles).
+- [x] B16 (log entry 33; 11 slots: three role-queue ranks plus Open Queue, 54 heroes, 38 maps. Left for its second pass: rank icons from a checked source, top heroes per role, Grímsvötn and Neon Junction map pictures, hero subroles as picker filters). Overwatch 2: top 3 heroes per role, role queue ranks (Tank/Damage/Support), favorite skin, endorsement level. `TeKrop/overfast-api` (portraits, roles).
 - [ ] B17. Deadlock: top 3 heroes, favorite item, rank (note the date: the game is still changing).
 - [ ] B18. Rainbow Six Siege: favorite attacker and defender (top 3 each), rank, favorite map, role (entry, support, anchor, roamer).
 - [ ] B19. Destiny 2: main class (Titan/Hunter/Warlock), subclass, favorite exotic weapon and armor, raid clears, triumph title, clan. Bungie's manifest needs a key: names typed, or a key-free community mirror.

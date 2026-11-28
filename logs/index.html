@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 32 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 33 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">31</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">32</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -647,6 +647,7 @@
     <li><a href="#entry-30"><span class="n">30</span><span>Pokémon: a team of 6 from all 1,025</span></a></li>
     <li><a href="#entry-31"><span class="n">31</span><span>Apex Legends, typed in, and names that look like favorites</span></a></li>
     <li><a href="#entry-32"><span class="n">32</span><span>Marvel Rivals, from the official hero list</span></a></li>
+    <li><a href="#entry-33"><span class="n">33</span><span>Overwatch 2, with a rank for every role</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1206,6 +1207,23 @@
 <ul><li>All 6 test files pass. New data checks: Cloak &amp; Dagger, Spider-Man, Jeff the Land Shark and The Punisher are spelled right, Deadpool has all three roles, there are only the three roles, and no name is left in capitals.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of the picker and of a card with Luna Snow, Mantis and Cloak &amp; Dagger at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The picker's role filters come out in first-seen order (Strategist, Vanguard, Duelist). The game's order would read better. It's noted for this game's second pass, along with a checked rank list.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-33">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-33-body">
+    <span class="num">33</span>
+    <span><span class="title">Overwatch 2, with a rank for every role</span><span class="sum">Claude made Overwatch 2 ready with 54 heroes, a rank picker for each role from Bronze to Champion, and main-mode maps, all from the open OverFast API.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-33-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B16). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Overwatch 2 is the 17th ready game, with 11 slots:<ul><li>top 3 heroes as the headline;</li><li>main role (Tank, Damage, Support or Flex, with the game's role icons);</li><li>a rank for each role (Tank, Damage, Support), each a real picker from Bronze to Champion with tiers 5 to 1;</li><li>folded away: favorite map (picked from a list, with a picture strip), Open Queue rank, endorsement level, favorite skin, team style and a hot take.</li></ul></li><li>Everything comes from OverFast API (MIT), which reads Blizzard's own site. Claude checked first: OverFast's robots.txt allows everything, Blizzard's only blocks login pages, and the picture hosts have none.</li><li>The rank list comes from OverFast's own schema: Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster, and a top division it calls &quot;ultimate&quot;. Its notes say Grandmaster &quot;includes champion&quot;, so the top one is shown as Champion. Each has tiers 5 to 1, lower is better.</li><li>Maps: only the 38 maps of the six main modes (Control, Escort, Hybrid, Push, Flashpoint, Clash), so no arena, deathmatch, practice or workshop maps. Two of them (Grímsvötn and Neon Junction) have no screenshot on OverFast. The first run stopped on that, so Claude changed the script to keep a map without a picture when its screenshot is missing.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: Lúcio, Soldier: 76 and King's Row are spelled right, D.Va is a Tank, there are only the three roles, and only main-mode maps.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of the editor's rank pickers and of a card with Ana, Kiriko and Zenyatta, Damage Diamond 4, Support Master 2 and Lijiang Tower, at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>All three role ranks stay open in the editor even though it makes the form tall, because the role ranks are how Overwatch players describe themselves. The ranks have no icons yet; that's on the to-do for this game's second pass.</li></ul>
   </div></div></div>
 </article>
       </section>

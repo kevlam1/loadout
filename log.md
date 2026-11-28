@@ -860,6 +860,31 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 33. Overwatch 2, with a rank for every role (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B16). Claude did it on its own while I was away.
+
+**What changed**
+- Overwatch 2 is the 17th ready game, with 11 slots:
+  - top 3 heroes as the headline;
+  - main role (Tank, Damage, Support or Flex, with the game's role icons);
+  - a rank for each role (Tank, Damage, Support), each a real picker from Bronze to Champion with tiers 5 to 1;
+  - folded away: favorite map (picked from a list, with a picture strip), Open Queue rank, endorsement level, favorite skin, team style and a hot take.
+- Everything comes from OverFast API (MIT), which reads Blizzard's own site. Claude checked first: OverFast's robots.txt allows everything, Blizzard's only blocks login pages, and the picture hosts have none.
+- The rank list comes from OverFast's own schema: Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster, and a top division it calls "ultimate". Its notes say Grandmaster "includes champion", so the top one is shown as Champion. Each has tiers 5 to 1, lower is better.
+- Maps: only the 38 maps of the six main modes (Control, Escort, Hybrid, Push, Flashpoint, Clash), so no arena, deathmatch, practice or workshop maps. Two of them (Grímsvötn and Neon Junction) have no screenshot on OverFast. The first run stopped on that, so Claude changed the script to keep a map without a picture when its screenshot is missing.
+
+**What I checked**
+- All 6 test files pass. New data checks: Lúcio, Soldier: 76 and King's Row are spelled right, D.Va is a Tank, there are only the three roles, and only main-mode maps.
+- All 7 browser scenarios pass, as do the home page and `/logs/`.
+- Screenshots of the editor's rank pickers and of a card with Ana, Kiriko and Zenyatta, Damage Diamond 4, Support Master 2 and Lijiang Tower, at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- All three role ranks stay open in the editor even though it makes the form tall, because the role ranks are how Overwatch players describe themselves. The ranks have no icons yet; that's on the to-do for this game's second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
