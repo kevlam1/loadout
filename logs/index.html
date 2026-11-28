@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 50 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 51 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">49</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">50</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -665,6 +665,7 @@
     <li><a href="#entry-48"><span class="n">48</span><span>Mortal Kombat 1, fighters and Kameos</span></a></li>
     <li><a href="#entry-49"><span class="n">49</span><span>Guilty Gear Strive, with a favorite song</span></a></li>
     <li><a href="#entry-50"><span class="n">50</span><span>Dragon Ball FighterZ, a team of three</span></a></li>
+    <li><a href="#entry-51"><span class="n">51</span><span>KOF XV, and searching by team</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1530,6 +1531,23 @@
 <ul><li>All 6 test files pass. New data checks: the forms are separate and there are no spaces just inside brackets.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Goku (Ultra Instinct) on point, Android 21 (Lab Coat) mid, Vegito (SSGSS) anchor) at 1280 and 390 px, in light and dark. The long names wrap cleanly with their roles.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The team uses the game's own words for the three spots instead of Main/Secondary/Pocket.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-51">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-51-body">
+    <span class="num">51</span>
+    <span><span class="title">KOF XV, and searching by team</span><span class="sum">Claude made KOF XV ready with 61 playable fighters grouped by team and a team of three in order, and let every picker's search match a group name like a team.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-51-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B31: team of three in order, rank). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The King of Fighters XV is the 32nd ready game, with 7 slots: my team as the headline (three fighters in order: First, Second, Anchor), rank, and, folded away, favorite official team, style, go-to combo, an all-time favorite fighter and a hot take.</li><li>The roster comes from Wikipedia's article, which lists the fighters by team. Its footnotes mark two bosses as non-playable (Re Verse, Otoma=Raga), so they're left out, and two as free playable bosses (Omega Rugal, Goenitz), so they're kept. That's 61 fighters: 39 at launch, 12 in Season 1, 6 in Season 2, 2 later and the 2 bosses, the same sum the article's text gives. Italics mean newcomers in this article, not guests, so nobody is flagged as a guest.</li><li>Search by team: the picker hides its filter chips when there are more than 12 groups (KOF has 19 teams). So the picker's search now matches an item's group too: typing &quot;fatal fury&quot; shows Terry, Andy and Joe. That works in every game (&quot;duelist&quot; in Marvel Rivals, &quot;season 2&quot; in Street Fighter 6).</li><li>The data folder was first written as <code>data/kof15/</code>. Claude renamed it to <code>data/kof-xv/</code> to match the game's id, as every other game does, and deleted the stray folder.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: no non-playable bosses, Omega Rugal kept, K', Ramón, Ángel and B. Jenet spelled right, and Team Fatal Fury has three.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass. In headless Chrome, searching &quot;fatal fury&quot; in the picker returned exactly Terry Bogard, Andy Bogard and Joe Higashi, and &quot;terry&quot; still returned only Terry. Screenshots at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Search by team rather than 19 filter chips, so the picker stays uncluttered.</li></ul>
   </div></div></div>
 </article>
       </section>

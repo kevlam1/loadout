@@ -1252,6 +1252,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 51. KOF XV, and searching by team (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B31: team of three in order, rank). Claude did it on its own while I was away.
+
+**What changed**
+- The King of Fighters XV is the 32nd ready game, with 7 slots: my team as the headline (three fighters in order: First, Second, Anchor), rank, and, folded away, favorite official team, style, go-to combo, an all-time favorite fighter and a hot take.
+- The roster comes from Wikipedia's article, which lists the fighters by team. Its footnotes mark two bosses as non-playable (Re Verse, Otoma=Raga), so they're left out, and two as free playable bosses (Omega Rugal, Goenitz), so they're kept. That's 61 fighters: 39 at launch, 12 in Season 1, 6 in Season 2, 2 later and the 2 bosses, the same sum the article's text gives. Italics mean newcomers in this article, not guests, so nobody is flagged as a guest.
+- Search by team: the picker hides its filter chips when there are more than 12 groups (KOF has 19 teams). So the picker's search now matches an item's group too: typing "fatal fury" shows Terry, Andy and Joe. That works in every game ("duelist" in Marvel Rivals, "season 2" in Street Fighter 6).
+- The data folder was first written as `data/kof15/`. Claude renamed it to `data/kof-xv/` to match the game's id, as every other game does, and deleted the stray folder.
+
+**What I checked**
+- All 6 test files pass. New data checks: no non-playable bosses, Omega Rugal kept, K', Ramón, Ángel and B. Jenet spelled right, and Team Fatal Fury has three.
+- All 7 browser scenarios, the home page and `/logs/` pass. In headless Chrome, searching "fatal fury" in the picker returned exactly Terry Bogard, Andy Bogard and Joe Higashi, and "terry" still returned only Terry. Screenshots at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- Search by team rather than 19 filter chips, so the picker stays uncluttered.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
