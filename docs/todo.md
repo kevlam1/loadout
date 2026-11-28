@@ -90,7 +90,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B32 (log entry 53; 7 slots, 41 characters from two Wikipedia articles, grouped by where they came from. Left for its second pass: rank tiers from a checked source). Granblue Fantasy Versus: Rising.
 - [x] B33 (log entry 54; 7 slots, 35 characters from Wikipedia with guests flagged, Arcade/Smart Style controls. Left for its second pass: rank tiers, DLC release dates). Fatal Fury: City of the Wolves.
 - [x] B34 (log entry 55; 7 slots, 20 characters from Wikipedia with Dural as DLC. Left for its second pass: the dan/rank ladder from a checked source). Virtua Fighter 5 R.E.V.O.
-- [ ] B35. Under Night In-Birth II.
+- [x] B35. Under Night In-Birth II. (entry 56: 27 characters from the series article, whose text says 28)
 - [ ] B36. 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
 - [ ] B37. Rivals of Aether 2.
 - [ ] B38. Brawlhalla: legends, weapons pair, rank + elo, favorite skin.

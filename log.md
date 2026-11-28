@@ -1349,6 +1349,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 **Decisions**
 - The rank is typed in until the dan ladder can be checked against a source.
 
+## 56. Under Night In-Birth II, from the series article (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B35). Claude did it on its own while I was away.
+
+**What changed**
+- Under Night In-Birth II is the 36th ready game, with 7 slots: top 3 characters as the headline, rank, and, folded away, style (including "GRD manager" and "Creeping Edge fan"), go-to combo, favorite character in the story, which version I've played since, and a hot take.
+- Wikipedia has no article for II, so the roster comes from the series article "Under Night In-Birth". It lists 27 characters: 19 from the original and Exe:Late, 6 new in II, and 2 guests (Sion Eltnum Altasia and Akatsuki). Its text says 28, but no 28th name appears anywhere in it, so the data says 27 and notes the mismatch. The script stops if it finds fewer than 25.
+- The article writes each name with its Japanese reading in brackets, which made some lines longer than the 40-character limit, so they were dropped before they could be cleaned. The roster reader now takes a cleanup step that runs before that limit. I refetched the other nine Wikipedia games and none of their data changed.
+- The style chips use the mechanics the article names: the Grind Grid (GRD), Vorpal, Veil Off, Creeping Edge and Infinite Worth.
+
+**What I checked**
+- All 6 test files pass. New data checks: no brackets or Japanese text in names, and exactly the two guests flagged.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (Hyde, Londrekia, Uzuki, Diamond, two style chips) at 1280 and 390 px, in light and dark. It lays out like the other fighting games.
+
+**Decisions**
+- The rank is typed in; the ranks weren't checked against a source.
+
 ---
 
 ## Where AI misread me, or I had to correct course

@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 55 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 56 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">54</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">55</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -670,6 +670,7 @@
     <li><a href="#entry-53"><span class="n">53</span><span>Granblue Fantasy Versus: Rising, from two articles</span></a></li>
     <li><a href="#entry-54"><span class="n">54</span><span>Fatal Fury: City of the Wolves</span></a></li>
     <li><a href="#entry-55"><span class="n">55</span><span>Virtua Fighter 5 R.E.V.O.</span></a></li>
+    <li><a href="#entry-56"><span class="n">56</span><span>Under Night In-Birth II, from the series article</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1620,6 +1621,23 @@
 <ul><li>All 6 test files pass. New data checks: no footnote lines, and Dural is there as DLC.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Akira, Pai, Wolf, 1st Dan, World Stage) at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The rank is typed in until the dan ladder can be checked against a source.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-56">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-56-body">
+    <span class="num">56</span>
+    <span><span class="title">Under Night In-Birth II, from the series article</span><span class="sum">Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-56-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B35). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Under Night In-Birth II is the 36th ready game, with 7 slots: top 3 characters as the headline, rank, and, folded away, style (including &quot;GRD manager&quot; and &quot;Creeping Edge fan&quot;), go-to combo, favorite character in the story, which version I've played since, and a hot take.</li><li>Wikipedia has no article for II, so the roster comes from the series article &quot;Under Night In-Birth&quot;. It lists 27 characters: 19 from the original and Exe:Late, 6 new in II, and 2 guests (Sion Eltnum Altasia and Akatsuki). Its text says 28, but no 28th name appears anywhere in it, so the data says 27 and notes the mismatch. The script stops if it finds fewer than 25.</li><li>The article writes each name with its Japanese reading in brackets, which made some lines longer than the 40-character limit, so they were dropped before they could be cleaned. The roster reader now takes a cleanup step that runs before that limit. I refetched the other nine Wikipedia games and none of their data changed.</li><li>The style chips use the mechanics the article names: the Grind Grid (GRD), Vorpal, Veil Off, Creeping Edge and Infinite Worth.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: no brackets or Japanese text in names, and exactly the two guests flagged.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Hyde, Londrekia, Uzuki, Diamond, two style chips) at 1280 and 390 px, in light and dark. It lays out like the other fighting games.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The rank is typed in; the ranks weren't checked against a source.</li></ul>
   </div></div></div>
 </article>
       </section>
