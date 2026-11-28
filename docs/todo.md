@@ -160,7 +160,7 @@ Racing and sports
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
-- [ ] E5. Card layout pass: the card looks great with 1 game and with 8.
+- [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
 
 ## Part F: keep this list full
 - [ ] F1. **Whenever fewer than 20 items are open, spend one round brainstorming at least 15 new ideas** (new slots, new games beyond the catalog, card features, UI ideas, fun extras) and add them to the right part. Never finish a night with an empty list.

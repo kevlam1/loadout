@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 27 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 28 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">26</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">27</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -642,6 +642,7 @@
     <li><a href="#entry-25"><span class="n">25</span><span>Age of Empires II is ready</span></a></li>
     <li><a href="#entry-26"><span class="n">26</span><span>StarCraft II is ready</span></a></li>
     <li><a href="#entry-27"><span class="n">27</span><span>Hearthstone is ready</span></a></li>
+    <li><a href="#entry-28"><span class="n">28</span><span>A card with every game, and a bug my checker missed</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1116,6 +1117,23 @@
 <ul><li>HearthstoneJSON's site says it &quot;is licensed CC0&quot; and that the card data is &quot;Copyright © Blizzard Entertainment&quot;; both are in the credits.</li><li>The script counts the classes in the card data and checks there's exactly one original hero for each (11 for 11).</li><li>The ranked tiers weren't checked, so the rank is typed in and shows as a stat (&quot;Legend 1200&quot;).</li><li>8,328 collectible cards are too many for a picker grid, and their pictures would blow past the per-game size limit, so the favorite card is typed in for now.</li><li>In headless Chrome, a card with Mage, Priest, Death Knight, Legend 1200 and Battlegrounds showed with 0 broken pictures. The home page says &quot;12 games are ready&quot;.</li><li>All 6 test files and all 6 scenarios pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>A searchable favorite card and Battlegrounds heroes wait for Hearthstone's second pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-28">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-28-body">
+    <span class="num">28</span>
+    <span><span class="title">A card with every game, and a bug my checker missed</span><span class="sum">Claude tested a card with all 12 games, fixed uneven tiles and a phone bug that pushed the card off screen, and made the page checker catch that kind of bug from now on.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-28-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop's second polish round (to-do E5: the card looks great with 1 game and with many). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>New scenario <code>scripts/checks/big-card.js</code>. It uses the site's own code to build a card with all 12 ready games, every slot filled, opens its link, and clicks through every game tile. The link came out at 6,244 characters, and the long-link warning shows as it should.</li><li>Three design fixes from looking at it:<ul><li>Game tiles had uneven heights because some tile lines wrapped (Chess listed three openings), so tile lines stay on one line and end with &quot;...&quot;.</li><li>Chess's short label is a chess-piece symbol, so &quot;Mains across games&quot; said &quot;♞ main&quot;. A symbol label falls back to the game's name now (&quot;Chess main&quot;).</li><li>On phones, &quot;Mains across games&quot; was a tall stack of 12 before any game showed, so it's one row you swipe sideways now.</li></ul></li><li>That swipe row caused a real bug on phones: the card's column couldn't shrink narrower than the row, so the whole card slid sideways off the screen (&quot;eague of Legends&quot;). Claude saw it in the screenshot and fixed it with one CSS rule that lets the columns shrink.</li><li><code>scripts/check-pages.mjs</code> had reported &quot;no sideways scrolling&quot; for that broken page. When Chrome pretends to be a phone, it quietly widens the page to fit anything too wide, so comparing the page with the window always matched. The checker now compares with the phone width it set (390 px) and also flags anything visible past either edge that isn't inside a swipe row.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Claude proved the stricter checker works both ways: with the fix taken out of <code>index.html</code> (from a backup, restored right after), both phone runs fail with &quot;SIDEWAYS OVERFLOW (aside.side, div.who, h3)&quot;, and with the fix in, they pass.</li><li>Then everything was re-run with the stricter checker: all 7 scenarios, the home page and <code>/logs/</code> pass, so nothing else had been hiding the same problem. All 6 test files pass.</li><li>Screenshots of the full card on a phone and on desktop look right, and every one of the 12 tiles opens its own game.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Links for very full cards are long (6,000+ characters with everything filled). That's within the 12,000 limit, and making links shorter is already on the to-do list (C18).</li></ul>
   </div></div></div>
 </article>
       </section>

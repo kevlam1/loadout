@@ -30,6 +30,7 @@ export const SUMMARIES = {
   25: 'Claude made Age of Empires II ready with all 56 civilizations and their crests, ratings and strategies, leaving out a favorite unit until its names can be trusted.',
   26: 'Claude made StarCraft II ready with races from Blizzard\'s own code, typed leagues and builds, and let a game\'s headline be a choice like a race, shown with the game\'s badge.',
   27: 'Claude made Hearthstone ready with all 11 classes shown by their original heroes, modes, archetypes and a typed rank, from HearthstoneJSON\'s public data.',
+  28: 'Claude tested a card with all 12 games, fixed uneven tiles and a phone bug that pushed the card off screen, and made the page checker catch that kind of bug from now on.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

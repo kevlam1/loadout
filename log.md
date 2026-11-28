@@ -735,6 +735,30 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 28. A card with every game, and a bug my checker missed (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop's second polish round (to-do E5: the card looks great with 1 game and with many). Claude did it on its own while I was away.
+
+**What changed**
+- New scenario `scripts/checks/big-card.js`. It uses the site's own code to build a card with all 12 ready games, every slot filled, opens its link, and clicks through every game tile. The link came out at 6,244 characters, and the long-link warning shows as it should.
+- Three design fixes from looking at it:
+  - Game tiles had uneven heights because some tile lines wrapped (Chess listed three openings), so tile lines stay on one line and end with "...".
+  - Chess's short label is a chess-piece symbol, so "Mains across games" said "♞ main". A symbol label falls back to the game's name now ("Chess main").
+  - On phones, "Mains across games" was a tall stack of 12 before any game showed, so it's one row you swipe sideways now.
+- That swipe row caused a real bug on phones: the card's column couldn't shrink narrower than the row, so the whole card slid sideways off the screen ("eague of Legends"). Claude saw it in the screenshot and fixed it with one CSS rule that lets the columns shrink.
+- `scripts/check-pages.mjs` had reported "no sideways scrolling" for that broken page. When Chrome pretends to be a phone, it quietly widens the page to fit anything too wide, so comparing the page with the window always matched. The checker now compares with the phone width it set (390 px) and also flags anything visible past either edge that isn't inside a swipe row.
+
+**What I checked**
+- Claude proved the stricter checker works both ways: with the fix taken out of `index.html` (from a backup, restored right after), both phone runs fail with "SIDEWAYS OVERFLOW (aside.side, div.who, h3)", and with the fix in, they pass.
+- Then everything was re-run with the stricter checker: all 7 scenarios, the home page and `/logs/` pass, so nothing else had been hiding the same problem. All 6 test files pass.
+- Screenshots of the full card on a phone and on desktop look right, and every one of the 12 tiles opens its own game.
+
+**Decisions**
+- Links for very full cards are long (6,000+ characters with everything filled). That's within the 12,000 limit, and making links shorter is already on the to-do list (C18).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
