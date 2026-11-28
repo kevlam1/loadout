@@ -1,7 +1,7 @@
 // Starts headless Chrome with its own temporary profile and talks to it over the DevTools protocol (Node's built-in
 // WebSocket and fetch, no packages). Used by scripts/check-pages.mjs and scripts/lib/icons.mjs.
 // close() stops only the Chrome this started and deletes its profile folder (cdp-loadout-... in Temp).
-import { mkdtemp, rm } from 'node:fs/promises'
+import { mkdtemp, rm, readdir, stat } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { spawn } from 'node:child_process'
 import { join } from 'node:path'
@@ -10,7 +10,21 @@ import { tmpdir } from 'node:os'
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
+// Removes this script's own old profile folders (cdp-loadout-*, older than 30 minutes, so never one in use: no run
+// lasts that long). Some were left behind when a data run crashed partway (2026-11-28); this cleans up after them.
+async function sweepOldProfiles() {
+  try {
+    const cutoff = Date.now() - 30 * 60 * 1000
+    for (const name of await readdir(tmpdir())) {
+      if (!name.startsWith('cdp-loadout-')) continue
+      const path = join(tmpdir(), name)
+      if ((await stat(path)).mtimeMs < cutoff) await rm(path, { recursive: true, force: true }).catch(() => {})
+    }
+  } catch { /* best effort */ }
+}
+
 export async function startChrome() {
+  await sweepOldProfiles()
   const profile = await mkdtemp(join(tmpdir(), 'cdp-loadout-'))
   const debugPort = 9300 + Math.floor(Math.random() * 600)
   const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${debugPort}`, `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'])
