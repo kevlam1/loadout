@@ -43,7 +43,7 @@ Use icons and images that exist online for free: open-source repos, community AP
 - [x] A7 (log entry 12; reordering is by buttons, mouse dragging moved to C12). **Card editor** (design note from entry 7: Valorant icons are cut-out busts on transparency and League's are square portraits, so every icon sits on a soft tinted rounded tile, `--chip`, to look consistent): profile; add a ready game; each slot's editor (searchable icon grids filtered by role, top-N with drag to reorder and role labels); live preview of the card beside the form (below it on phones); saved in the browser (localStorage in try/catch, works without it); remove a game; clear the card; optional slots collapsed until opened.
 - [x] A8 (log entry 13; also a "Share…" button where the browser has a share sheet). **Share**: "Copy link" (fallback when the clipboard is blocked), link length shown, a friendly message for a broken or tampered link.
 - [x] A9 (log entry 14). **Footer and credits**: Riot's disclaimer (exact text in `CLAUDE.md`), the not-affiliated line, and a Credits page or panel generated from `assets/credits.md`.
-- [ ] A10. **Light/dark toggle**: manual, remembered, on top of `prefers-color-scheme`.
+- [x] A10 (log entry 15). **Light/dark toggle**: manual, remembered, on top of `prefers-color-scheme`.
 - [ ] A11. (The "Ready" / "Coming soon" labels were done early in entry 13, because "Live stats" was false.) **Catalog polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added; the game search matches short names too ("lol", "val", "ssbu").
 
 ## Part B: one game per round (League and Valorant are in A6)

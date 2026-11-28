@@ -362,6 +362,29 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 15. Light and dark mode button (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A10). Claude built it on its own while I was away.
+
+**What changed**
+- A round button in the nav, beside "Make your card", switches between light and dark. It shows a moon in light mode and a sun in dark mode, so the icon is where a click takes you, and its label says "Switch to dark mode" or "Switch to light mode" for screen readers.
+- The choice is saved in the browser. Until I click it, the site follows my system setting, and if the system setting changes while the page is open, the button follows along.
+- A tiny script at the top of the page applies the saved theme before anything is drawn, so a dark-mode visit never flashes light first.
+- The icons are hand-made inline SVGs with their size and color set directly. No icon library.
+- New scenario `scripts/checks/theme.js`. It clears the saved choice when it's done, so it can't change the other checks' screenshots.
+
+**What I checked**
+- The theme scenario passes with the system set to light and to dark, at 1280 and 390 px. A click flips the theme and the page background, the choice is saved, the saved choice wins over the system setting on the next load, and a second click switches back.
+- Screenshots: system light switched to dark shows the sun, and system dark switched to light shows the moon. On a phone, the nav still fits on one line.
+- All 6 test files and the card, editor and credits scenarios still pass.
+
+**Decisions**
+- One button that flips the theme, instead of a three-way System/Light/Dark menu. It's simpler, and following the system is already the default.
+- The script in the page's head is the first inline script. When a Content-Security-Policy is added it has to be allowed by its hash; that's noted in `CLAUDE.md`.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

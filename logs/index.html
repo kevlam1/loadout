@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 14 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 15 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">13</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">14</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -629,6 +629,7 @@
     <li><a href="#entry-12"><span class="n">12</span><span>The card editor</span></a></li>
     <li><a href="#entry-13"><span class="n">13</span><span>Sharing that always works</span></a></li>
     <li><a href="#entry-14"><span class="n">14</span><span>Footer, Riot's disclaimer and a credits page</span></a></li>
+    <li><a href="#entry-15"><span class="n">15</span><span>Light and dark mode button</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -882,6 +883,23 @@
 <ul><li>The new credits scenario (<code>scripts/checks/credits.js</code>) passes at 1280 and 390 px, light and dark: the footer has the disclaimer, the Credits link opens the view, and all 8 rows of the file show.</li><li>Screenshots of the credits page and the footer on a phone look right. The first footer screenshot caught the page mid-scroll, because the site scrolls smoothly; Claude retook it with an instant scroll.</li><li>All 6 test files pass (43 new credits checks), and the card and editor scenarios still pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>No link to <code>/logs/</code> in the footer. The build log is for my portfolio, like MIDI Companion's.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-15">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-15-body">
+    <span class="num">15</span>
+    <span><span class="title">Light and dark mode button</span><span class="sum">Claude added a light and dark mode button that remembers my choice, follows my system setting until I click it, and never flashes the wrong theme on load.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-15-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A10). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A round button in the nav, beside &quot;Make your card&quot;, switches between light and dark. It shows a moon in light mode and a sun in dark mode, so the icon is where a click takes you, and its label says &quot;Switch to dark mode&quot; or &quot;Switch to light mode&quot; for screen readers.</li><li>The choice is saved in the browser. Until I click it, the site follows my system setting, and if the system setting changes while the page is open, the button follows along.</li><li>A tiny script at the top of the page applies the saved theme before anything is drawn, so a dark-mode visit never flashes light first.</li><li>The icons are hand-made inline SVGs with their size and color set directly. No icon library.</li><li>New scenario <code>scripts/checks/theme.js</code>. It clears the saved choice when it's done, so it can't change the other checks' screenshots.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>The theme scenario passes with the system set to light and to dark, at 1280 and 390 px. A click flips the theme and the page background, the choice is saved, the saved choice wins over the system setting on the next load, and a second click switches back.</li><li>Screenshots: system light switched to dark shows the sun, and system dark switched to light shows the moon. On a phone, the nav still fits on one line.</li><li>All 6 test files and the card, editor and credits scenarios still pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>One button that flips the theme, instead of a three-way System/Light/Dark menu. It's simpler, and following the system is already the default.</li><li>The script in the page's head is the first inline script. When a Content-Security-Policy is added it has to be allowed by its hash; that's noted in <code>CLAUDE.md</code>.</li></ul>
   </div></div></div>
 </article>
       </section>

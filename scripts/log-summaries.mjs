@@ -17,6 +17,7 @@ export const SUMMARIES = {
   12: 'Claude built the card editor with searchable icon pickers, a live preview and a saved draft, replaced the mock login, and fixed a squeezed name on phones before pushing.',
   13: 'Claude made copying a card link work even when the clipboard is blocked, added a phone share button and the link length, and replaced the false "Live stats" labels.',
   14: 'Claude added a footer with Riot\'s required disclaimer, a credits page built from the credits file, and a test that fails if a new icon source is not credited.',
+  15: 'Claude added a light and dark mode button that remembers my choice, follows my system setting until I click it, and never flashes the wrong theme on load.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
