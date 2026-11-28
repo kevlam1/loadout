@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 12 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 13 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">11</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">12</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -627,6 +627,7 @@
     <li><a href="#entry-10"><span class="n">10</span><span>League and Valorant get their full set of slots</span></a></li>
     <li><a href="#entry-11"><span class="n">11</span><span>Opening a card link shows the card</span></a></li>
     <li><a href="#entry-12"><span class="n">12</span><span>The card editor</span></a></li>
+    <li><a href="#entry-13"><span class="n">13</span><span>Sharing that always works</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -846,6 +847,23 @@
 <ul><li>The editor scenario passes at 1280 and 390 px, light and dark:<ul><li>name, then add League, then search and pick Thresh, Nautilus and Leona (labeled Main, Secondary, Pocket), with the grid full at three;</li><li>move Leona up, pick Support and Diamond II, and see both in the preview;</li><li>a name with HTML shows as text;</li><li>the draft comes back after leaving;</li><li>&quot;View my card&quot; opens a card with my three champions.</li></ul></li><li>The card scenario passes too, and all 5 test files pass.</li><li>The design review fixed four things before pushing:<ul><li>On a phone, a picked champion's name was squeezed into a column of single letters (&quot;T h r e s h&quot;), so rows wrap now with the name on its own line.</li><li>The preview had its own green copy button competing with &quot;View my card&quot;, so it's gone and there's a quiet &quot;Copy link&quot; beside it instead.</li><li>The nav's &quot;Make your card&quot; button showed inside the editor, so it hides there now.</li><li>Phone padding was doubled, so it's lighter.</li></ul></li><li>Claude's own testing mistake: its second editor test reused the first one's saved draft, because the screenshots share one browser, so it failed. That actually showed saving works. The saved scenario clears the draft first.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Reordering uses buttons for now. Dragging with a mouse, undo, and &quot;Start from a sample card&quot; went to to-do C12.</li><li>Removing a game has no &quot;are you sure&quot; yet. Undo will cover it (C12).</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-13">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-13-body">
+    <span class="num">13</span>
+    <span><span class="title">Sharing that always works</span><span class="sum">Claude made copying a card link work even when the clipboard is blocked, added a phone share button and the link length, and replaced the false &quot;Live stats&quot; labels.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-13-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A8). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Added <code>src/ui/share.mjs</code>, used by both the card and the editor. &quot;Copy card link&quot; tries the browser's clipboard, then the older copy command. If both are blocked, which some browsers and in-app browsers do, the link appears in a box that's already selected, with &quot;Press Ctrl+C (or long-press and Copy)&quot;. After a copy, the button says &quot;Link copied&quot; with a short line explaining it.</li><li>Where the browser has a share sheet, as most phones do, a &quot;Share…&quot; button opens it.</li><li>Under the buttons: &quot;Your link is 1,059 characters. Everything on your card is inside it.&quot; Over 2,000 characters it warns that some chat apps may cut the link off.</li><li>The broken-link message now has &quot;Make your own card&quot; and &quot;Back to home&quot; buttons.</li><li>Fixed early from to-do A11: the game grid said &quot;Live stats&quot; on TFT, Chess, Apex and others, which hasn't been true since I dropped the Riot API. It says &quot;Ready&quot; on League and Valorant and &quot;Coming soon&quot; on the other 68 now.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>The card scenario now copies with a working clipboard (the exact link is copied and the button says &quot;Link copied&quot;), then with every way of copying blocked (the box appears, focused, holding exactly the link). It also checks the broken-link buttons. The editor scenario checks the link length is shown. Both pass at 1280 and 390 px, light and dark.</li><li>Screenshots of the blocked-copy box on a phone and of the broken-link message look right. In the browser, the grid has 2 &quot;Ready&quot; and 68 &quot;Coming soon&quot; labels and nothing else.</li><li>All 5 test files pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The length note is a friendly heads-up, not a limit, because no exact cutoff is known for chat apps. The hard limit in the card format stays at 12,000 characters.</li></ul>
   </div></div></div>
 </article>
       </section>

@@ -318,6 +318,28 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 13. Sharing that always works (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A8). Claude built it on its own while I was away.
+
+**What changed**
+- Added `src/ui/share.mjs`, used by both the card and the editor. "Copy card link" tries the browser's clipboard, then the older copy command. If both are blocked, which some browsers and in-app browsers do, the link appears in a box that's already selected, with "Press Ctrl+C (or long-press and Copy)". After a copy, the button says "Link copied" with a short line explaining it.
+- Where the browser has a share sheet, as most phones do, a "Share…" button opens it.
+- Under the buttons: "Your link is 1,059 characters. Everything on your card is inside it." Over 2,000 characters it warns that some chat apps may cut the link off.
+- The broken-link message now has "Make your own card" and "Back to home" buttons.
+- Fixed early from to-do A11: the game grid said "Live stats" on TFT, Chess, Apex and others, which hasn't been true since I dropped the Riot API. It says "Ready" on League and Valorant and "Coming soon" on the other 68 now.
+
+**What I checked**
+- The card scenario now copies with a working clipboard (the exact link is copied and the button says "Link copied"), then with every way of copying blocked (the box appears, focused, holding exactly the link). It also checks the broken-link buttons. The editor scenario checks the link length is shown. Both pass at 1280 and 390 px, light and dark.
+- Screenshots of the blocked-copy box on a phone and of the broken-link message look right. In the browser, the grid has 2 "Ready" and 68 "Coming soon" labels and nothing else.
+- All 5 test files pass.
+
+**Decisions**
+- The length note is a friendly heads-up, not a limit, because no exact cutoff is known for chat apps. The hard limit in the card format stays at 12,000 characters.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

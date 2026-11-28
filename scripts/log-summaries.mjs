@@ -15,6 +15,7 @@ export const SUMMARIES = {
   10: 'Claude gave League 13 slots and Valorant 10 (ranks from official sources, items, keystones, weapons, maps and more, with 400 icons) and fixed three icon problems its own design review found.',
   11: 'Claude made card links open a real card on the page, turned Bob and Mika into sample cards, added in-game names, and fixed four layout problems its design review found.',
   12: 'Claude built the card editor with searchable icon pickers, a live preview and a saved draft, replaced the mock login, and fixed a squeezed name on phones before pushing.',
+  13: 'Claude made copying a card link work even when the clipboard is blocked, added a phone share button and the link length, and replaced the false "Live stats" labels.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
