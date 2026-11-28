@@ -44,5 +44,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Granblue Fantasy Versus: Rising | Character names (`data/gbvsr/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the Characters sections of Granblue Fantasy Versus and of Rising) | Text CC BY-SA 4.0; the names are facts about Cygames' game | 2026-11-28 |
 | Fatal Fury: City of the Wolves | Character names (`data/fatal-fury-cotw/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about SNK's game | 2026-11-28 |
 | Virtua Fighter 5 R.E.V.O. | Character names (`data/vf5-revo/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the Virtua Fighter 5 article's Characters section) | Text CC BY-SA 4.0; the names are facts about Sega's game | 2026-11-28 |
+| Under Night In-Birth II | Character names (`data/uni2/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the Under Night In-Birth series article's Characters section) | Text CC BY-SA 4.0; the names are facts about French-Bread's game | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |

@@ -47,6 +47,7 @@ const EXPECTED = {
   'data/gbvsr/characters.json': 41, // 2026-11-28, 25 from the first game + 4 new + 12 DLC
   'data/fatal-fury-cotw/characters.json': 35, // 2026-11-28, 17 base + 18 DLC
   'data/vf5-revo/characters.json': 20, // 2026-11-28, 17 + Dural + 2 from R
+  'data/uni2/characters.json': 27, // 2026-11-28, the series article's list (its text says 28)
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -187,6 +188,10 @@ check(() => assert.ok(['Ken Ryūgūji', 'Manjirō Sano', 'B. Jenet'].every((n) =
 // Virtua Fighter 5 R.E.V.O.: no footnote lines; Dural is there as DLC.
 const vf = read('data/vf5-revo/characters.json')
 check(() => assert.ok(!vf.some((c) => /^[↑\d]/.test(c.name)) && vf.find((c) => c.name === 'Dural')?.role === 'DLC'))
+// Under Night In-Birth II: names without their Japanese reading; the two guests flagged.
+const uni = read('data/uni2/characters.json')
+check(() => assert.ok(!uni.some((c) => /[(぀-ヿ一-鿿]/.test(c.name)), 'no brackets or Japanese text in names'))
+check(() => assert.deepEqual(uni.filter((c) => c.guest).map((c) => c.name).sort(), ['Akatsuki', 'Sion Eltnum Altasia']))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
