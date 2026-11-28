@@ -75,7 +75,22 @@ h2{font-size:30px;margin:52px 0 6px}
 .how div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
 .how em{font-style:normal;font-weight:700;color:var(--warm);font-family:Georgia,serif;font-size:24px}
 .how h4{margin:4px 0 6px}
-footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px}
+footer{color:var(--mute);text-align:center;padding:48px 0 32px;font-size:13px;max-width:680px;margin:0 auto}
+footer p{margin:0 0 8px}
+footer a{color:var(--ink);font-weight:600}
+.foot-links{display:flex;justify-content:center;gap:10px;margin-top:14px!important}
+/* ---------- credits (src/ui/credits.mjs) ---------- */
+.credits h2{margin:20px 0 8px}
+.credits .lead{max-width:720px}
+.credit-list{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.credit{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.credit-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.credit-date{font-size:12px;color:var(--mute)}
+.credit p{margin:6px 0 10px;font-size:14px}
+.credit dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px}
+.credit dt{color:var(--mute)}
+.credit dd{margin:0;overflow-wrap:anywhere}
+.credits code,.credit code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;background:var(--chip);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
 /* ---------- card view (src/ui/card-view.mjs, slot-view.mjs) ---------- */
 .ic{width:36px;height:36px;border-radius:11px;background:var(--chip);object-fit:contain;flex:none;display:block}
 .ic.wide{width:80px;height:32px;border-radius:9px;padding:2px 4px}
@@ -254,7 +269,12 @@ body.editing #make-nav{visibility:hidden}
 </div>
 
 <section id="editor" hidden></section>
-<footer>Loadout is a prototype. Not affiliated with any game publisher.</footer>
+<section id="credits" hidden></section>
+<footer>
+<p>Loadout is a free, noncommercial class project. It is not affiliated with or endorsed by any game publisher. Game names, characters and art belong to their owners.</p>
+<p>Loadout was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p>
+<p class="foot-links"><a href="#credits">Credits</a><span aria-hidden="true">·</span><a href="https://github.com/kevlam1/loadout">Source on GitHub</a></p>
+</footer>
 </div>
 
 <script type="module">
@@ -267,6 +287,7 @@ import { renderCard } from "./src/ui/card-view.mjs";
 import { h, replace } from "./src/ui/dom.mjs";
 import { SAMPLES } from "./src/samples.mjs";
 import { renderEditor } from "./src/ui/editor.mjs";
+import { renderCredits } from "./src/ui/credits.mjs";
 var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
 var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.status==="ready"?1:0,categoryLabel(g.category)]});
 var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
@@ -288,11 +309,17 @@ var HOME_TITLE=document.title;
 // #edit shows the editor (src/ui/editor.mjs) instead of the home page; anything else shows home, and a card if the
 // address has #card=.
 async function showCardFromHash(scroll){
-  var editing=location.hash==="#edit";
-  $("home").hidden=editing;$("editor").hidden=!editing;document.body.classList.toggle("editing",editing);
+  var editing=location.hash==="#edit",crediting=location.hash==="#credits";
+  $("home").hidden=editing||crediting;$("editor").hidden=!editing;$("credits").hidden=!crediting;document.body.classList.toggle("editing",editing);
   if(editing){
     document.title="Make your card · Loadout";
     await renderEditor($("editor"),{onView:function(hash){location.hash=hash}});
+    window.scrollTo(0,0);
+    return;
+  }
+  if(crediting){
+    document.title="Credits · Loadout";
+    await renderCredits($("credits"));
     window.scrollTo(0,0);
     return;
   }

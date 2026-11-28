@@ -10,7 +10,8 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 |---|---|---|---|---|
 | League of Legends | Champion list and icons (`data/lol/champions.json`, `assets/icons/lol/champions/`) | CommunityDragon, `raw.communitydragon.org` | Made under Riot's "Legal Jibber Jabber" policy; no other terms found | 2026-11-28 |
 | League of Legends | Items, keystone runes, summoner spells and their icons (`data/lol/items.json`, `keystones.json`, `spells.json`) | Riot's Data Dragon, `ddragon.leagueoflegends.com` (version 16.23.1) | Riot's "Legal Jibber Jabber" policy | 2026-11-28 |
-| League of Legends | Rank emblems and position icons (`assets/icons/lol/ranks/`, `positions/`) | CommunityDragon (the game client's files) | As above | 2026-11-28 |
+| League of Legends | Rank emblems and position icons (`assets/icons/lol/ranks/`, `positions/`) | CommunityDragon (the game client's files) | Made under Riot's "Legal Jibber Jabber" policy | 2026-11-28 |
 | Valorant | Agent list and icons (`data/valorant/agents.json`, `assets/icons/valorant/agents/`) | valorant-api.com (unofficial) | No terms found on its homepage | 2026-11-28 |
 | Valorant | Role icons, weapons, maps, rank icons (`assets/icons/valorant/roles/`, `ranks/`, `data/valorant/weapons.json`, `maps.json`) | valorant-api.com (unofficial) | No terms found on its homepage | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
+| Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |
