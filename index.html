@@ -122,6 +122,16 @@ footer a{color:var(--ink);font-weight:600}
 .stat small{display:block}
 .stat .peak{color:var(--acc);font-weight:600;margin-top:2px}
 .m .m-dot{width:36px;height:36px;margin:0;flex:none;font-size:11px}
+/* Grid columns may shrink below their content's width: without this the swipe row below made the card's column wider
+   than a phone screen and pushed the card sideways (caught in the big-card screenshot, log entry 28). */
+.pg>*{min-width:0}
+/* A game tile's line stays one line (cut with "…"), so tiles keep the same height however much is on the card. */
+.tile span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* On phones "Mains across games" is one row you swipe, instead of a tall stack before the first game. */
+@media(max-width:600px){
+.mains.rail{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;margin:0 -4px;padding-left:4px;padding-right:4px;scrollbar-width:thin}
+.mains.rail .m{flex:none;scroll-snap-align:start}
+}
 .mains.compact{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
 .mains.compact .m{flex-direction:column;gap:4px;padding:8px 4px;text-align:center}
 .mains.compact .m b{font-size:12px;line-height:1.2}
