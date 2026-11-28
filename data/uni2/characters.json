@@ -1,0 +1,145 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Under_Night_In-Birth#Characters",
+ "note": "the series article's list (27; its text says 28); role: Original and Exe:Late, New in II, Guest",
+ "checked": "2026-11-28",
+ "count": 27,
+ "items": [
+  {
+   "id": "hyde-kido",
+   "name": "Hyde Kido",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "linne",
+   "name": "Linne",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "waldstein",
+   "name": "Waldstein",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "carmine-prime",
+   "name": "Carmine Prime",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "orie-ballardiae",
+   "name": "Orie Ballardiae",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "gordeau-the-harvester",
+   "name": "Gordeau the Harvester",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "merkava",
+   "name": "Merkava",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "vatista",
+   "name": "Vatista",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "seth-the-assassin",
+   "name": "Seth the Assassin",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "yuzuriha",
+   "name": "Yuzuriha",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "hilda-the-paradox",
+   "name": "Hilda the Paradox",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "bloody-chaos",
+   "name": "Bloody Chaos",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "nanase",
+   "name": "Nanase",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "byakuya",
+   "name": "Byakuya",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "phonon-the-chemeti",
+   "name": "Phonon the Chemeti",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "mika-returna",
+   "name": "Mika Returna",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "gaien-enkidou",
+   "name": "Gaien Enkidou",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "miyashiro-erika-wagner",
+   "name": "Miyashiro Erika Wagner",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "londrekia-light",
+   "name": "Londrekia Light",
+   "role": "Original and Exe:Late"
+  },
+  {
+   "id": "kuon-the-aeon",
+   "name": "Kuon the Aeon",
+   "role": "New in II"
+  },
+  {
+   "id": "kaguya-jingu",
+   "name": "Kaguya Jingu",
+   "role": "New in II"
+  },
+  {
+   "id": "tsurugi",
+   "name": "Tsurugi",
+   "role": "New in II"
+  },
+  {
+   "id": "uzuki-the-black-monger",
+   "name": "Uzuki the Black Monger",
+   "role": "New in II"
+  },
+  {
+   "id": "ogre",
+   "name": "Ogre",
+   "role": "New in II"
+  },
+  {
+   "id": "izumi-shirogane",
+   "name": "Izumi Shirogane",
+   "role": "New in II"
+  },
+  {
+   "id": "sion-eltnum-altasia",
+   "name": "Sion Eltnum Altasia",
+   "role": "Guest",
+   "guest": true
+  },
+  {
+   "id": "akatsuki",
+   "name": "Akatsuki",
+   "role": "Guest",
+   "guest": true
+  }
+ ]
+}

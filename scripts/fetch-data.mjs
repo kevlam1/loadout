@@ -707,7 +707,7 @@ async function fortnite() {
 // its footnote letters (notes: "b" for Tekken 8's "Unplayable boss") and, for "Name: description" items, the
 // description (desc), so each game can leave out unplayable or unreleased entries.
 // It stops if the section is missing or has too few names, so a changed page can't quietly empty a game.
-async function wikiRoster(title, sectionId, min) {
+async function wikiRoster(title, sectionId, min, clean = (s) => s) { // clean: a per-game name cleanup run before the length check
   const url = `https://en.wikipedia.org/wiki/${title}`
   const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
   if (!res.ok) throw new Error(`${res.status} for ${url}`)
@@ -732,7 +732,7 @@ async function wikiRoster(title, sectionId, min) {
     const colon = full.indexOf(': ')
     const head = colon > 0 ? full.slice(0, colon) : full
     const notes = [...head.matchAll(/\u0001(.)/g)].map((x) => x[1]).join('')
-    const name = head.replace(/\u0001./g, '').trim()
+    const name = clean(head.replace(/\u0001./g, '').trim())
     if (!name || name.length > 40 || /[<>]/.test(name)) continue
     items.push({ name, group, heading, notes, desc: colon > 0 ? full.slice(colon + 2).replace(/\u0001./g, '') : '', bold: /^\s*<b[\s>]/.test(m[3]), italic: /^\s*<i[\s>]/.test(m[3]) }) // tags may carry an id (<i id="mw...">)
   }
@@ -866,7 +866,23 @@ async function vf5() {
   return { files: { 'data/vf5-revo/characters.json': dataFile(url, characters, 'the 17, Dural (DLC in R.E.V.O.) and the 2 added in R') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5 }
+// Under Night In-Birth II Sys:Celes: Wikipedia has no article of its own for II, so the roster comes from the series
+// article "Under_Night_In-Birth" (checked 2026-11-28, log entry 56). Each character is a list item "Name ( Japanese ...",
+// split around its Japanese name, so the name is the text before " (", and the description fragments (starting with ","
+// or "(") are dropped. Groups are its sub-headings: the original release and Exe:Late, II [Sys:Celes], and guests.
+// The article says "a total of twenty eight characters" but lists 27, and names no other; the list is used as given.
+async function uni2() {
+  const { url, items } = await wikiRoster('Under_Night_In-Birth', 'Characters', 20, (s) => (/^[,(]/.test(s) ? '' : s.split(/\s*\(/)[0].trim()))
+  const characters = items.map((c) => {
+    const name = c.name
+    const role = /guest/i.test(c.heading) ? 'Guest' : /Sys:Celes|II/.test(c.heading) ? 'New in II' : 'Original and Exe:Late'
+    return { id: shortId(name), name, role, ...(role === 'Guest' ? { guest: true } : {}) }
+  }).filter((c) => c.name)
+  if (characters.length < 25) throw new Error(`only ${characters.length} characters`)
+  return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
