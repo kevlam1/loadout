@@ -393,7 +393,23 @@ async function chess() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess }
+// ---------- Age of Empires II: SiegeEngineers' aoe2techtree (MIT) ----------
+// data/data.json "civs" has the 56 civilizations of the main game (2026-11-28; the "chronicles" folder holds the
+// spin-off civs, left out). Icons: img/Civs/<lowercase name>.png. Unit names are not reliably linked in this data
+// (10 of 255 have an English name), so units wait for AoE2's second pass.
+async function aoe2() {
+  const base = 'https://raw.githubusercontent.com/SiegeEngineers/aoe2techtree/master'
+  const civs = Object.keys((await getJson(`${base}/data/data.json`)).civs)
+    .map((name) => ({ id: slug(name), name, icon: `assets/icons/aoe2/civs/${slug(name)}.webp`, iconUrl: `${base}/img/Civs/${name.toLowerCase()}.png` }))
+    .sort((a, b) => a.name.localeCompare(b.name))
+  return {
+    files: { 'data/aoe2/civs.json': dataFile(`${base}/data/data.json`, civs.map(({ iconUrl, ...rest }) => rest), 'the main game\'s civs (not Chronicles)') },
+    icons: civs.map((c) => ({ url: c.iconUrl, out: out(c.icon), trim: true })),
+    iconDirs: ['assets/icons/aoe2'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

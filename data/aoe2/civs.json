@@ -1,0 +1,288 @@
+{
+ "source": "https://raw.githubusercontent.com/SiegeEngineers/aoe2techtree/master/data/data.json",
+ "note": "the main game's civs (not Chronicles)",
+ "checked": "2026-11-28",
+ "count": 56,
+ "items": [
+  {
+   "id": "armenians",
+   "name": "Armenians",
+   "icon": "assets/icons/aoe2/civs/armenians.webp"
+  },
+  {
+   "id": "aztecs",
+   "name": "Aztecs",
+   "icon": "assets/icons/aoe2/civs/aztecs.webp"
+  },
+  {
+   "id": "bengalis",
+   "name": "Bengalis",
+   "icon": "assets/icons/aoe2/civs/bengalis.webp"
+  },
+  {
+   "id": "berbers",
+   "name": "Berbers",
+   "icon": "assets/icons/aoe2/civs/berbers.webp"
+  },
+  {
+   "id": "bohemians",
+   "name": "Bohemians",
+   "icon": "assets/icons/aoe2/civs/bohemians.webp"
+  },
+  {
+   "id": "britons",
+   "name": "Britons",
+   "icon": "assets/icons/aoe2/civs/britons.webp"
+  },
+  {
+   "id": "bulgarians",
+   "name": "Bulgarians",
+   "icon": "assets/icons/aoe2/civs/bulgarians.webp"
+  },
+  {
+   "id": "burgundians",
+   "name": "Burgundians",
+   "icon": "assets/icons/aoe2/civs/burgundians.webp"
+  },
+  {
+   "id": "burmese",
+   "name": "Burmese",
+   "icon": "assets/icons/aoe2/civs/burmese.webp"
+  },
+  {
+   "id": "byzantines",
+   "name": "Byzantines",
+   "icon": "assets/icons/aoe2/civs/byzantines.webp"
+  },
+  {
+   "id": "celts",
+   "name": "Celts",
+   "icon": "assets/icons/aoe2/civs/celts.webp"
+  },
+  {
+   "id": "chinese",
+   "name": "Chinese",
+   "icon": "assets/icons/aoe2/civs/chinese.webp"
+  },
+  {
+   "id": "cumans",
+   "name": "Cumans",
+   "icon": "assets/icons/aoe2/civs/cumans.webp"
+  },
+  {
+   "id": "danes",
+   "name": "Danes",
+   "icon": "assets/icons/aoe2/civs/danes.webp"
+  },
+  {
+   "id": "dravidians",
+   "name": "Dravidians",
+   "icon": "assets/icons/aoe2/civs/dravidians.webp"
+  },
+  {
+   "id": "ethiopians",
+   "name": "Ethiopians",
+   "icon": "assets/icons/aoe2/civs/ethiopians.webp"
+  },
+  {
+   "id": "franks",
+   "name": "Franks",
+   "icon": "assets/icons/aoe2/civs/franks.webp"
+  },
+  {
+   "id": "georgians",
+   "name": "Georgians",
+   "icon": "assets/icons/aoe2/civs/georgians.webp"
+  },
+  {
+   "id": "goths",
+   "name": "Goths",
+   "icon": "assets/icons/aoe2/civs/goths.webp"
+  },
+  {
+   "id": "gurjaras",
+   "name": "Gurjaras",
+   "icon": "assets/icons/aoe2/civs/gurjaras.webp"
+  },
+  {
+   "id": "hindustanis",
+   "name": "Hindustanis",
+   "icon": "assets/icons/aoe2/civs/hindustanis.webp"
+  },
+  {
+   "id": "huns",
+   "name": "Huns",
+   "icon": "assets/icons/aoe2/civs/huns.webp"
+  },
+  {
+   "id": "incas",
+   "name": "Incas",
+   "icon": "assets/icons/aoe2/civs/incas.webp"
+  },
+  {
+   "id": "italians",
+   "name": "Italians",
+   "icon": "assets/icons/aoe2/civs/italians.webp"
+  },
+  {
+   "id": "japanese",
+   "name": "Japanese",
+   "icon": "assets/icons/aoe2/civs/japanese.webp"
+  },
+  {
+   "id": "jurchens",
+   "name": "Jurchens",
+   "icon": "assets/icons/aoe2/civs/jurchens.webp"
+  },
+  {
+   "id": "khitans",
+   "name": "Khitans",
+   "icon": "assets/icons/aoe2/civs/khitans.webp"
+  },
+  {
+   "id": "khmer",
+   "name": "Khmer",
+   "icon": "assets/icons/aoe2/civs/khmer.webp"
+  },
+  {
+   "id": "koreans",
+   "name": "Koreans",
+   "icon": "assets/icons/aoe2/civs/koreans.webp"
+  },
+  {
+   "id": "lithuanians",
+   "name": "Lithuanians",
+   "icon": "assets/icons/aoe2/civs/lithuanians.webp"
+  },
+  {
+   "id": "magyars",
+   "name": "Magyars",
+   "icon": "assets/icons/aoe2/civs/magyars.webp"
+  },
+  {
+   "id": "malay",
+   "name": "Malay",
+   "icon": "assets/icons/aoe2/civs/malay.webp"
+  },
+  {
+   "id": "malians",
+   "name": "Malians",
+   "icon": "assets/icons/aoe2/civs/malians.webp"
+  },
+  {
+   "id": "mapuche",
+   "name": "Mapuche",
+   "icon": "assets/icons/aoe2/civs/mapuche.webp"
+  },
+  {
+   "id": "mayans",
+   "name": "Mayans",
+   "icon": "assets/icons/aoe2/civs/mayans.webp"
+  },
+  {
+   "id": "mongols",
+   "name": "Mongols",
+   "icon": "assets/icons/aoe2/civs/mongols.webp"
+  },
+  {
+   "id": "muisca",
+   "name": "Muisca",
+   "icon": "assets/icons/aoe2/civs/muisca.webp"
+  },
+  {
+   "id": "persians",
+   "name": "Persians",
+   "icon": "assets/icons/aoe2/civs/persians.webp"
+  },
+  {
+   "id": "poles",
+   "name": "Poles",
+   "icon": "assets/icons/aoe2/civs/poles.webp"
+  },
+  {
+   "id": "portuguese",
+   "name": "Portuguese",
+   "icon": "assets/icons/aoe2/civs/portuguese.webp"
+  },
+  {
+   "id": "romans",
+   "name": "Romans",
+   "icon": "assets/icons/aoe2/civs/romans.webp"
+  },
+  {
+   "id": "saracens",
+   "name": "Saracens",
+   "icon": "assets/icons/aoe2/civs/saracens.webp"
+  },
+  {
+   "id": "saxons",
+   "name": "Saxons",
+   "icon": "assets/icons/aoe2/civs/saxons.webp"
+  },
+  {
+   "id": "shu",
+   "name": "Shu",
+   "icon": "assets/icons/aoe2/civs/shu.webp"
+  },
+  {
+   "id": "sicilians",
+   "name": "Sicilians",
+   "icon": "assets/icons/aoe2/civs/sicilians.webp"
+  },
+  {
+   "id": "slavs",
+   "name": "Slavs",
+   "icon": "assets/icons/aoe2/civs/slavs.webp"
+  },
+  {
+   "id": "spanish",
+   "name": "Spanish",
+   "icon": "assets/icons/aoe2/civs/spanish.webp"
+  },
+  {
+   "id": "tatars",
+   "name": "Tatars",
+   "icon": "assets/icons/aoe2/civs/tatars.webp"
+  },
+  {
+   "id": "teutons",
+   "name": "Teutons",
+   "icon": "assets/icons/aoe2/civs/teutons.webp"
+  },
+  {
+   "id": "tupi",
+   "name": "Tupi",
+   "icon": "assets/icons/aoe2/civs/tupi.webp"
+  },
+  {
+   "id": "turks",
+   "name": "Turks",
+   "icon": "assets/icons/aoe2/civs/turks.webp"
+  },
+  {
+   "id": "varangians",
+   "name": "Varangians",
+   "icon": "assets/icons/aoe2/civs/varangians.webp"
+  },
+  {
+   "id": "vietnamese",
+   "name": "Vietnamese",
+   "icon": "assets/icons/aoe2/civs/vietnamese.webp"
+  },
+  {
+   "id": "vikings",
+   "name": "Vikings",
+   "icon": "assets/icons/aoe2/civs/vikings.webp"
+  },
+  {
+   "id": "wei",
+   "name": "Wei",
+   "icon": "assets/icons/aoe2/civs/wei.webp"
+  },
+  {
+   "id": "wu",
+   "name": "Wu",
+   "icon": "assets/icons/aoe2/civs/wu.webp"
+  }
+ ]
+}
