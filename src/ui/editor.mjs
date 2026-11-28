@@ -9,6 +9,7 @@ import { envFor, prefetch } from './data.mjs'
 import { checkCard, encodeCard, LIMITS, PLATFORMS } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
 import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
+import { matches } from './catalog-view.mjs'
 
 const STORE_KEY = 'loadout.draft.v1'
 const FIRST_PART = 48 // picker icons drawn at once; the rest follow in idle time
@@ -157,6 +158,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   async function addGame(id) {
     if (draft.games.some((g) => g.id === id) || draft.games.length >= LIMITS.games) return
     draft.games.push({ id, ign: '', values: {} })
+    addQuery = ''; addAll = false; addSearch.value = '' // the add row goes back to its short list
     env = await envFor(draft.games.map((g) => g.id))
     drawGames(id); changed()
     // On a phone the new game lands below the screen; bring it into view so the tap visibly did something.
@@ -165,6 +167,27 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     added?.querySelectorAll('.lazy').forEach((l) => { if (!l.closest('details:not([open])')) l.build() })
     if (added && added.getBoundingClientRect().top > innerHeight * 0.6) added.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   }
+  // With 30+ ready games, a button for each became a wall (1,372 px on a phone), so the row shows the first few, a
+  // search box (names, short labels and nicknames, as on the home grid) and "Show all" (log entry 52).
+  const ADD_FIRST = 8
+  let addQuery = ''
+  let addAll = false
+  const addSearch = h('input', { type: 'search', class: 'add-search', autocomplete: 'off', 'aria-label': 'Search games to add' })
+  addSearch.addEventListener('input', () => { addQuery = addSearch.value; drawAddList() })
+  const addList = h('div', { class: 'tog-row' })
+  const addMore = h('button', { type: 'button', class: 'link-btn', on: { click: () => { addAll = true; drawAddList() } } })
+  const addButton = (g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id), pointerenter: () => prefetch([g.id]), focus: () => prefetch([g.id]) } },
+    h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)
+  function drawAddList() {
+    const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
+    const q = addQuery.trim()
+    const found = q ? available.filter((g) => matches(g, q)) : available
+    const shown = q || addAll ? found : found.slice(0, ADD_FIRST)
+    replace(addList, shown.length ? shown.map(addButton) : h('p', { class: 'note' }, `No ready game matches “${q}” yet.`))
+    addMore.hidden = Boolean(q) || addAll || found.length <= ADD_FIRST
+    addMore.textContent = `Show all ${found.length} games`
+    addSearch.placeholder = `Search ${available.length} games…`
+  }
   function drawAddRow() {
     const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
     // A full card says so instead of showing buttons that would do nothing (checkCard refuses a 13th game).
@@ -172,9 +195,9 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       replace(addRow, h('p', { class: 'note full-note' }, `A card holds up to ${LIMITS.games} games. Remove one to add another.`))
       return
     }
-    replace(addRow, available.length
-      ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id), pointerenter: () => prefetch([g.id]), focus: () => prefetch([g.id]) } }, h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)))]
-      : [h('p', { class: 'note' }, 'More games are on the way.')])
+    if (!available.length) { replace(addRow, h('p', { class: 'note' }, 'More games are on the way.')); return }
+    replace(addRow, h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), available.length > ADD_FIRST ? addSearch : null, addList, addMore)
+    drawAddList()
   }
   function drawGames(openId) {
     replace(gamesBox, draft.games.map((g, i) => gameEditor(g, i, g.id === openId || draft.games.length === 1)))

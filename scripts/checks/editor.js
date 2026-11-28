@@ -20,6 +20,19 @@
   expect(!$('.ed-preview #cp'), 'the preview has no copy button of its own')
   expect(/Your link is [\d,]+ characters/.test($('.ed-preview .share-info').textContent), 'the editor shows the link length')
 
+  // The add row shows a few games, a search and "Show all" instead of a button for every ready game (log entry 52).
+  expect($$('.add-game .add-btn').length <= 8, `the add row starts short (${$$('.add-game .add-btn').length} buttons)`)
+  const addSearch = $('.add-game .add-search')
+  if (addSearch) {
+    addSearch.value = 'street fighter'
+    addSearch.dispatchEvent(new Event('input'))
+    await wait(100)
+    expect($$('.add-game .add-btn').map((b) => b.textContent).join() .includes('Street Fighter 6'), 'searching the add row finds a game by name')
+    addSearch.value = ''
+    addSearch.dispatchEvent(new Event('input'))
+    await wait(100)
+  }
+
   $('.add-btn').click() // the first ready game (League)
   await wait(900)
   expect($$('.ed-game').length === 1, 'a game was added')
