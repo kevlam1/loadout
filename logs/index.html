@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 42 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 43 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">41</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">42</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -657,6 +657,7 @@
     <li><a href="#entry-40"><span class="n">40</span><span>The right name hint for every game</span></a></li>
     <li><a href="#entry-41"><span class="n">41</span><span>Fortnite, and Epic's disclaimer</span></a></li>
     <li><a href="#entry-42"><span class="n">42</span><span>Call of Duty: Warzone</span></a></li>
+    <li><a href="#entry-43"><span class="n">43</span><span>Halo Infinite, with the real CSR ranks</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1386,6 +1387,23 @@
 <ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (In-game leader, Resurgence, K/D 1.42, 87 wins, a long typed loadout, Rebirth Island) at 1280 and 390 px, in light and dark: the long loadout wraps cleanly and the decimal shows right.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>A small game for now. Its second pass needs a weapon list from a source that allows copying.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-43">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-43-body">
+    <span class="num">43</span>
+    <span><span class="title">Halo Infinite, with the real CSR ranks</span><span class="sum">Claude made Halo Infinite ready with a real rank picker, Bronze to Diamond with sub-ranks 1 to 6 and then Onyx, quoted from Halo Waypoint, plus playlists and typed favorites.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-43-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B24). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Halo Infinite is the 25th ready game, with 7 slots: the playlist I play most as the headline (Ranked Arena, Quick Play, Big Team Battle, Team Slayer, Fiesta, Firefight, Forge), a Ranked Arena rank with peak and CSR, favorite weapon, and, folded away, favorite map, armor core, style and a hot take. The name hint says &quot;Your Xbox gamertag&quot;.</li><li>The rank is a real picker, quoted from Halo Waypoint's own article &quot;Closer Look: Halo Infinite's Ranked Experience&quot;: Bronze, Silver, Gold, Platinum and Diamond each have sub-ranks 1 to 6, with 1 the base and 6 the highest. Onyx is the top rank with no sub-ranks; its players see a CSR number from 1500 up. Halo Waypoint has no robots.txt, and its support site only blocks account pages.</li><li>The playlist names come from Waypoint's &quot;Playlists &amp; Ranked Matchmaking&quot; article, plus &quot;Ranked Arena&quot; from its own article title. Weapons, maps and armor cores have no checked list, so they're typed in.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>A card with Diamond 4, a peak of Onyx, the BR75, Live Fire and Mark VII reads &quot;Diamond 4 / Peak Onyx&quot; in the stat. The editor's rank picker offers sub-ranks 1 to 6 under Diamond. Screenshots at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The CSR number box shows for every tier, though in the game the number only appears at Onyx. It's optional, so it stays for now; showing it only for Onyx is on the to-do for this game's second pass.</li></ul>
   </div></div></div>
 </article>
       </section>

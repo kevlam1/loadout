@@ -1090,6 +1090,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 43. Halo Infinite, with the real CSR ranks (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B24). Claude did it on its own while I was away.
+
+**What changed**
+- Halo Infinite is the 25th ready game, with 7 slots: the playlist I play most as the headline (Ranked Arena, Quick Play, Big Team Battle, Team Slayer, Fiesta, Firefight, Forge), a Ranked Arena rank with peak and CSR, favorite weapon, and, folded away, favorite map, armor core, style and a hot take. The name hint says "Your Xbox gamertag".
+- The rank is a real picker, quoted from Halo Waypoint's own article "Closer Look: Halo Infinite's Ranked Experience": Bronze, Silver, Gold, Platinum and Diamond each have sub-ranks 1 to 6, with 1 the base and 6 the highest. Onyx is the top rank with no sub-ranks; its players see a CSR number from 1500 up. Halo Waypoint has no robots.txt, and its support site only blocks account pages.
+- The playlist names come from Waypoint's "Playlists & Ranked Matchmaking" article, plus "Ranked Arena" from its own article title. Weapons, maps and armor cores have no checked list, so they're typed in.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios, the home page and `/logs/` pass.
+- A card with Diamond 4, a peak of Onyx, the BR75, Live Fire and Mark VII reads "Diamond 4 / Peak Onyx" in the stat. The editor's rank picker offers sub-ranks 1 to 6 under Diamond. Screenshots at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- The CSR number box shows for every tier, though in the game the number only appears at Onyx. It's optional, so it stays for now; showing it only for Onyx is on the to-do for this game's second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
