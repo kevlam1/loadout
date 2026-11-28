@@ -670,7 +670,37 @@ async function cs2() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2 }
+// ---------- Fortnite: Fortnite-API's outfit list ----------
+// Checked 2026-11-28 before use (log entry 41): fortnite-api.com's robots.txt allows everything and the cosmetics list
+// answers without an API key; Epic's robots.txt allows Claude's agents. Epic's Fan Content Policy allows free,
+// noncommercial sites and asks for its disclaimer (in the footer and assets/credits.md, tested). Outfits: 3073 on
+// 2026-11-28, names only (too many for the icon budget). Left out: NPC outfits (ids ending _NPC) and placeholder names
+// ("TBD", "null", "NPC"); names are trimmed and each kept once (style variants share a name).
+async function fortnite() {
+  const url = 'https://fortnite-api.com/v2/cosmetics/br/search/all?type=outfit'
+  const res = await getJson(url)
+  if (res.status !== 200 || !Array.isArray(res.data)) throw new Error(`unexpected answer from ${url}`)
+  const seen = new Set()
+  const outfits = []
+  for (const o of res.data) {
+    const name = (o.name ?? '').trim().replace(/\s+/g, ' ')
+    if (!name || /_NPC$/i.test(o.id) || /^(TBD|null|NPC)$/i.test(name) || seen.has(name.toLowerCase())) continue
+    if (/[<>]/.test(name)) throw new Error(`markup in a name: ${name}`)
+    seen.add(name.toLowerCase())
+    let id = shortId(name)
+    if (!id) id = 'outfit-' + hash6(name) // a name with no letters slug can keep
+    else if (outfits.some((x) => x.id === id)) id = hashedId(name) // two names that slug alike
+    outfits.push({ id, name, rarity: o.rarity?.displayValue })
+  }
+  outfits.sort((a, b) => a.name.localeCompare(b.name))
+  return {
+    files: { 'data/fortnite/outfits.json': dataFile(url, outfits, 'outfits, names only; NPCs and placeholders left out, each name once') },
+    icons: [],
+    iconDirs: [],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

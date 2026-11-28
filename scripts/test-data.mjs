@@ -36,6 +36,7 @@ const EXPECTED = {
   'data/cs2/weapons.json': 55, // 2026-11-28, guns and knives, one default knife
   'data/cs2/agents.json': 63, // 2026-11-28
   'data/cs2/skins.json': 2126, // 2026-11-28, phases apart, exact repeats once
+  'data/fortnite/outfits.json': 2898, // 2026-11-28, no NPCs or placeholders, each name once
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -134,6 +135,12 @@ const csSkins = read('data/cs2/skins.json')
 check(() => assert.ok(csSkins.some((s) => s.name === '★ Karambit | Doppler (Ruby)') && csSkins.some((s) => s.name === '★ Karambit | Doppler (Phase 2)')))
 check(() => assert.equal(csSkins.filter((s) => s.name.startsWith('Desert Eagle | Sunset Storm')).length, 2))
 check(() => assert.ok([...csSkins, ...read('data/cs2/agents.json'), ...read('data/cs2/weapons.json')].every((x) => x.id.length <= 40), 'ids fit the card limit'))
+// Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
+const outfits = read('data/fortnite/outfits.json')
+check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
+check(() => assert.equal(new Set(outfits.map((o) => o.name.toLowerCase())).size, outfits.length, 'each name once'))
+check(() => assert.ok(outfits.every((o) => o.name === o.name.trim()), 'names are trimmed'))
+check(() => assert.ok(outfits.some((o) => o.name === 'Peely'), 'Peely is there'))
 check(() => assert.ok(read('data/cs2/weapons.json').some((w) => w.name === 'AWP') && !read('data/cs2/weapons.json').some((w) => /Grenade|C4|Zeus/.test(w.name)), 'guns and knives only'))
 
 console.log(`All data checks passed (${checks} checks).`)
