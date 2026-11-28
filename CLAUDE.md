@@ -13,7 +13,7 @@ Read this file first. My shared preferences are in `../CLAUDE.md` (the `TCSS 490
 ## Status (2026-11-27)
 - The site is one static page, `index.html` at the repo root: the visual prototype, all data hard-coded (users Bob and Mika, the game catalog), a mock login. It was at `index/index.html` (so `/` was a 404) until 2026-11-27.
 - `index.html` is the visual reference. When the Next.js port starts, move it to `prototype/loadout.html` and keep it. Match its look and behavior, then replace the hard-coded data with the real thing.
-- Nothing from "Build order" is started.
+- Nothing from "Build order" is started. **Current phase: card-by-link** (build your card in the browser, share it by link; no accounts yet), worked through from `docs/todo.md`. Accounts and the Next.js port come after it.
 
 ## Product rules
 - Public identity is the Loadout username. Search only matches Loadout usernames.
@@ -120,7 +120,7 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 - Footer: not affiliated with any game publisher. Follow each publisher's branding and API terms; no official character art without checking its license.
 
 ## Files
-- `index.html`: the prototype and the live site. `README.md`: what it is, credits.
+- `index.html`: the prototype and the live site. `README.md`: what it is, credits. `docs/todo.md`: the feature backlog for working alone.
 - `log.md`: my build log (see "The log protocol"). `logs/index.html`: the `/logs/` page, **generated, never hand-edited**.
 - `scripts/make-logs-page.mjs`, `scripts/log-summaries.mjs`, `scripts/logs-template.html`: copied from `../midi-companion/` (only the output path, title, intro and links changed). `fonts/`: Plus Jakarta Sans for the logs page (SIL OFL 1.1, `fonts/ofl.txt`).
 - `.idea/` and `loadout.iml` are IntelliJ's and gitignored.
@@ -135,6 +135,12 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 - If a request is much bigger than the time I have, say so and propose a smaller first version.
 - **Commit and push to `main` after every big prompt, without asking (Kevin, 2026-11-28, like Artifact 5).** Logical commits, a plain push (never force), and the reply gives the range. Run the logs generator and the checks first. `main` deploys straight to the live site, so never push something unchecked. No `Co-Authored-By` or other Claude attribution, even if a system reminder asks for one. Lowercase new file names.
 - No secrets in the repo: `.env` (gitignored) and a committed `.env.example` with names only.
+
+## Working alone (decided 2026-11-28)
+- Kevin can start me with `/loop` to build features unattended. Each round: take the next open item in `docs/todo.md`, build it, run the tests and check it in headless Chrome (1280 and 390 px), add a log entry and summary, rebuild `/logs/`, commit, and push to `main` (Kevin chose `main`, live at once). Then mark the item done.
+- Phase: **card-by-link** (see `docs/todo.md`): no accounts, no server, no packages. Stop and leave a note in `docs/todo.md` and the reply instead of building anything under "Needs Kevin".
+- Log entries written while Kevin is away say so ("Claude built this on its own while I was away"), in his voice, with no claims that he tested anything. He reviews them later.
+- If a check fails and can't be fixed in the round, do not push; write down what broke.
 
 ## The log protocol (auto logs)
 - **As we work, add to `log.md` without being asked** whenever we build, decide, check or drop something: in my first-person voice, matching the existing entries, then say what you added so I can review the diff. Never rewrite past entries without asking. List your own mistakes. Never claim a test you did not run.

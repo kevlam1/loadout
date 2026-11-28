@@ -11,6 +11,7 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 **Planned features** (checked off as they land, with the log entry; dropped items stay on the list, marked dropped)
 - [x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)
+- [ ] Card-by-link (entry 3): build my card in the browser (games, typed-in ranks, mains from real rosters) and share it with a link, no accounts. The steps are in `docs/todo.md`
 - [ ] Port the prototype to Next.js: landing, search, profile at `/u/[username]`, game catalog with chips and search
 - [ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags
 - [ ] Recovery codes, CAPTCHA and rate limits before real people sign up
@@ -63,6 +64,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 **Decisions**
 - No Riot API at all, so no key to manage. Ranks and stats are typed in by the user.
 - The champion and agent lists will be copied into the repo by a script, not fetched from the community sites on every page view, because CommunityDragon says its files get reorganized.
+
+---
+
+## 3. Planning for Claude to work on its own (2026-11-28)
+
+**What I asked for**
+- Asked whether Claude could work by itself and add features to the site automatically.
+
+**What changed**
+- Claude explained that real accounts need Supabase, which means packages I have to approve, a dashboard I have to set up, and password security that shouldn't be built unattended.
+- Added `docs/todo.md` with a backlog for a "card-by-link" phase: I build my card in the browser and share it with a link, with no accounts, no server and no packages. Added a "Working alone" section to `CLAUDE.md`.
+
+**Decisions**
+- Card-by-link comes first. Accounts and username search come later, on top of it.
+- Unattended work is pushed straight to `main`, so it goes live right away. I chose that over a development branch.
+- Entries Claude writes while I'm away will say so, and I'll review them afterwards.
+- I start unattended work myself by typing `/loop`.
 
 ---
 

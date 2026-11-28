@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 2 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 3 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,9 +614,10 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">1</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">2</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
+    <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -631,7 +632,7 @@
 
       <section class="setout"><h2>What I set out to build</h2><p>A profile site that works like a resume for your gaming personality. It is mostly a personal &quot;card&quot; site, much less a win/loss tracker, and more about what a person is based on their games and who they play. People sign up, link their in-game accounts per game, pick their mains, and others look them up by their Loadout username, never their in-game name. This is an extra artifact, outside the five the class requires.</p>
 <p><strong>Planned features</strong> (checked off as they land, with the log entry; dropped items stay on the list, marked dropped)</p>
-<ul><li>[x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)</li><li>[ ] Port the prototype to Next.js: landing, search, profile at <code>/u/[username]</code>, game catalog with chips and search</li><li>[ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags</li><li>[ ] Recovery codes, CAPTCHA and rate limits before real people sign up</li><li>[ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)</li><li>[ ] Character rosters for the fighting and Smash games</li><li>[ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data</li><li>[ ] A &quot;verified&quot; badge for linked accounts</li><li>[ ] More API-backed games, one at a time</li><li>[ ] Light and dark mode with a manual toggle, on phone and desktop</li></ul></section>
+<ul><li>[x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)</li><li>[ ] Card-by-link (entry 3): build my card in the browser (games, typed-in ranks, mains from real rosters) and share it with a link, no accounts. The steps are in <code>docs/todo.md</code></li><li>[ ] Port the prototype to Next.js: landing, search, profile at <code>/u/[username]</code>, game catalog with chips and search</li><li>[ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags</li><li>[ ] Recovery codes, CAPTCHA and rate limits before real people sign up</li><li>[ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)</li><li>[ ] Character rosters for the fighting and Smash games</li><li>[ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data</li><li>[ ] A &quot;verified&quot; badge for linked accounts</li><li>[ ] More API-backed games, one at a time</li><li>[ ] Light and dark mode with a manual toggle, on phone and desktop</li></ul></section>
 
       <section aria-labelledby="build-title">
         <h2 class="group-title" id="build-title">The build</h2>
@@ -670,6 +671,21 @@
 <ul><li>Claude downloaded the raw lists. CommunityDragon's champion list had 262 entries, and the first is a placeholder called &quot;None&quot;, so it still has to be filtered down to real champions. valorant-api.com listed 30 playable agents, each with a name, an icon link and a role. A champion icon loaded as a PNG that any site is allowed to load.</li><li>Claude read Riot's &quot;Legal Jibber Jabber&quot; fan policy. Fan projects have to be free and noncommercial and show Riot's disclaimer. One part bans Riot's art &quot;in games and apps&quot; with icons as an example, and it doesn't say anything about websites. That is a risk I'm accepting for now; the fallback is names without icons.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>No Riot API at all, so no key to manage. Ranks and stats are typed in by the user.</li><li>The champion and agent lists will be copied into the repo by a script, not fetched from the community sites on every page view, because CommunityDragon says its files get reorganized.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-3">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-3-body">
+    <span class="num">3</span>
+    <span><span class="title">Planning for Claude to work on its own</span><span class="sum">I planned for Claude to build features on its own, starting with a card I build in my browser and share by link, since real accounts need setup and approvals from me.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-3-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Asked whether Claude could work by itself and add features to the site automatically.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Claude explained that real accounts need Supabase, which means packages I have to approve, a dashboard I have to set up, and password security that shouldn't be built unattended.</li><li>Added <code>docs/todo.md</code> with a backlog for a &quot;card-by-link&quot; phase: I build my card in the browser and share it with a link, with no accounts, no server and no packages. Added a &quot;Working alone&quot; section to <code>CLAUDE.md</code>.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Card-by-link comes first. Accounts and username search come later, on top of it.</li><li>Unattended work is pushed straight to <code>main</code>, so it goes live right away. I chose that over a development branch.</li><li>Entries Claude writes while I'm away will say so, and I'll review them afterwards.</li><li>I start unattended work myself by typing <code>/loop</code>.</li></ul>
   </div></div></div>
 </article>
       </section>
