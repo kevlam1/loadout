@@ -707,6 +707,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 27. Hearthstone is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B11). Claude built it on its own while I was away.
+
+**What changed**
+- Hearthstone has 8 slots:
+  - top 3 classes, each shown with its original hero's portrait (Mage with Jaina, Death Knight with the Lich King...);
+  - ranked;
+  - what I play (Standard, Wild, Battlegrounds, Arena, Casual, Tavern Brawl);
+  - archetype (aggro, midrange, control, combo, tempo);
+  - Battlegrounds rating;
+  - favorite card, go-to deck and a hot take.
+- New data: the 11 classes from HearthstoneJSON's card data, with hero art cropped square (47 KB).
+
+**What I checked**
+- HearthstoneJSON's site says it "is licensed CC0" and that the card data is "Copyright © Blizzard Entertainment"; both are in the credits.
+- The script counts the classes in the card data and checks there's exactly one original hero for each (11 for 11).
+- The ranked tiers weren't checked, so the rank is typed in and shows as a stat ("Legend 1200").
+- 8,328 collectible cards are too many for a picker grid, and their pictures would blow past the per-game size limit, so the favorite card is typed in for now.
+- In headless Chrome, a card with Mage, Priest, Death Knight, Legend 1200 and Battlegrounds showed with 0 broken pictures. The home page says "12 games are ready".
+- All 6 test files and all 6 scenarios pass.
+
+**Decisions**
+- A searchable favorite card and Battlegrounds heroes wait for Hearthstone's second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

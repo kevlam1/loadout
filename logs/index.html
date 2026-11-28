@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 26 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 27 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">25</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">26</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -641,6 +641,7 @@
     <li><a href="#entry-24"><span class="n">24</span><span>Chess is ready</span></a></li>
     <li><a href="#entry-25"><span class="n">25</span><span>Age of Empires II is ready</span></a></li>
     <li><a href="#entry-26"><span class="n">26</span><span>StarCraft II is ready</span></a></li>
+    <li><a href="#entry-27"><span class="n">27</span><span>Hearthstone is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1098,6 +1099,23 @@
 <ul><li>The races come from Blizzard's own StarCraft II client code on GitHub (<code>s2client-proto</code>, MIT), where the Race list is exactly Terran, Zerg, Protoss and Random.</li><li>No readable source lists the leagues (Blizzard's pages are built by scripts, and the open replay library sc2reader doesn't list them), so the league is typed in and shown as a stat. No open list of unit names with pictures was found either, so the favorite unit is typed in too.</li><li>In headless Chrome, a card with StarCraft II (Zerg, Diamond 2) and League (Thresh) showed both mains and both tiles correctly. The design review caught that Zerg looked bare without a picture next to Thresh, so it has the SC2 badge now, checked on a phone.</li><li>All 6 test files and all 6 scenarios pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>No guessed lists. Leagues, unit pictures and race icons wait for a source.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-27">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-27-body">
+    <span class="num">27</span>
+    <span><span class="title">Hearthstone is ready</span><span class="sum">Claude made Hearthstone ready with all 11 classes shown by their original heroes, modes, archetypes and a typed rank, from HearthstoneJSON's public data.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-27-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B11). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Hearthstone has 8 slots:<ul><li>top 3 classes, each shown with its original hero's portrait (Mage with Jaina, Death Knight with the Lich King...);</li><li>ranked;</li><li>what I play (Standard, Wild, Battlegrounds, Arena, Casual, Tavern Brawl);</li><li>archetype (aggro, midrange, control, combo, tempo);</li><li>Battlegrounds rating;</li><li>favorite card, go-to deck and a hot take.</li></ul></li><li>New data: the 11 classes from HearthstoneJSON's card data, with hero art cropped square (47 KB).</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>HearthstoneJSON's site says it &quot;is licensed CC0&quot; and that the card data is &quot;Copyright © Blizzard Entertainment&quot;; both are in the credits.</li><li>The script counts the classes in the card data and checks there's exactly one original hero for each (11 for 11).</li><li>The ranked tiers weren't checked, so the rank is typed in and shows as a stat (&quot;Legend 1200&quot;).</li><li>8,328 collectible cards are too many for a picker grid, and their pictures would blow past the per-game size limit, so the favorite card is typed in for now.</li><li>In headless Chrome, a card with Mage, Priest, Death Knight, Legend 1200 and Battlegrounds showed with 0 broken pictures. The home page says &quot;12 games are ready&quot;.</li><li>All 6 test files and all 6 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>A searchable favorite card and Battlegrounds heroes wait for Hearthstone's second pass.</li></ul>
   </div></div></div>
 </article>
       </section>
