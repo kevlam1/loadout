@@ -27,8 +27,9 @@ import fortnite from './fortnite.mjs'
 import warzone from './warzone.mjs'
 import haloInfinite from './halo-infinite.mjs'
 import splitgate from './splitgate-2.mjs'
+import sf6 from './sf6.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
