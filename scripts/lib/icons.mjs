@@ -1,7 +1,9 @@
 // Shrinks icons for the site: downloads each picture in Node, then lets headless Chrome draw it onto a square canvas and
 // save it as WebP. No image packages needed. Used by scripts/fetch-data.mjs.
-//   await shrinkIcons([{ url, out }], { size: 96 })  ->  [{ out, bytes }]
-// The picture is scaled to fit inside size x size (keeping its shape, centred, transparent around it).
+//   await shrinkIcons([{ url, out, width?, height?, trim? }], { size: 96 })  ->  [{ out, bytes }]
+// trim: true cuts away fully transparent borders first (League's rank emblems are mostly empty space).
+// The picture is scaled to fit inside size x size, or width x height when an item gives them (wide weapon or map art),
+// keeping its shape, centred, transparent around it.
 import { writeFile, mkdir } from 'node:fs/promises'
 import { dirname } from 'node:path'
 import { startChrome } from './chrome.mjs'
@@ -10,7 +12,7 @@ export async function shrinkIcons(items, { size = 96, quality = 0.86 } = {}) {
   const chrome = await startChrome()
   const results = []
   try {
-    for (const { url, out } of items) {
+    for (const { url, out, width = size, height = size, trim = false } of items) {
       const res = await fetch(url, { signal: AbortSignal.timeout(20000) })
       if (!res.ok) throw new Error(`${res.status} for ${url}`)
       const type = res.headers.get('content-type') || 'image/png'
@@ -19,12 +21,23 @@ export async function shrinkIcons(items, { size = 96, quality = 0.86 } = {}) {
       const webp = await chrome.evaluate(`(async () => {
         const bytes = Uint8Array.from(atob(${JSON.stringify(base64)}), (c) => c.charCodeAt(0))
         const bitmap = await createImageBitmap(new Blob([bytes], { type: ${JSON.stringify(type)} }))
-        const scale = Math.min(${size} / bitmap.width, ${size} / bitmap.height)
-        const w = Math.round(bitmap.width * scale), h = Math.round(bitmap.height * scale)
-        const canvas = new OffscreenCanvas(${size}, ${size})
+        let sx = 0, sy = 0, sw = bitmap.width, sh = bitmap.height
+        if (${trim}) {
+          const probe = new OffscreenCanvas(bitmap.width, bitmap.height).getContext('2d')
+          probe.drawImage(bitmap, 0, 0)
+          const px = probe.getImageData(0, 0, bitmap.width, bitmap.height).data
+          let x0 = bitmap.width, y0 = bitmap.height, x1 = -1, y1 = -1
+          for (let y = 0; y < bitmap.height; y++) for (let x = 0; x < bitmap.width; x++) {
+            if (px[(y * bitmap.width + x) * 4 + 3] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y }
+          }
+          if (x1 >= x0) { sx = x0; sy = y0; sw = x1 - x0 + 1; sh = y1 - y0 + 1 }
+        }
+        const scale = Math.min(${width} / sw, ${height} / sh)
+        const w = Math.round(sw * scale), h = Math.round(sh * scale)
+        const canvas = new OffscreenCanvas(${width}, ${height})
         const ctx = canvas.getContext('2d')
         ctx.imageSmoothingQuality = 'high'
-        ctx.drawImage(bitmap, Math.round((${size} - w) / 2), Math.round((${size} - h) / 2), w, h)
+        ctx.drawImage(bitmap, sx, sy, sw, sh, Math.round((${width} - w) / 2), Math.round((${height} - h) / 2), w, h)
         const blob = await canvas.convertToBlob({ type: 'image/webp', quality: ${quality} })
         if (blob.type !== 'image/webp') throw new Error('This Chrome cannot write WebP')
         const buf = new Uint8Array(await blob.arrayBuffer())
