@@ -703,7 +703,9 @@ async function fortnite() {
 // ---------- Rosters from a Wikipedia article (fighting games) ----------
 // Wikipedia's robots.txt allows /wiki/ article pages (not /w/ or /api/), and a roster is a list of facts. wikiRoster
 // reads the bulleted lists inside one section (from its heading id to the next <h2>) and returns each item with the
-// sub-heading it sits under ("Base roster", "Season 1"...), whether it is bold (new to the series) or italic (a guest).
+// sub-heading it sits under ("Base roster", "Season 1"...), whether it is bold (new to the series) or italic (a guest),
+// its footnote letters (notes: "b" for Tekken 8's "Unplayable boss") and, for "Name: description" items, the
+// description (desc), so each game can leave out unplayable or unreleased entries.
 // It stops if the section is missing or has too few names, so a changed page can't quietly empty a game.
 async function wikiRoster(title, sectionId, min) {
   const url = `https://en.wikipedia.org/wiki/${title}`
@@ -712,18 +714,25 @@ async function wikiRoster(title, sectionId, min) {
   const html = await res.text()
   const start = html.indexOf(`id="${sectionId}"`)
   if (start < 0) throw new Error(`no section "${sectionId}" on ${url}`)
-  const section = html.slice(start, html.indexOf('<h2', start + 10)).replace(/<style.*?<\/style>/gs, '').replace(/<sup.*?<\/sup>/gs, '')
+  // Footnote letters ([a], [b]...) become a "\u0001x" marker so they survive stripping tags; other <sup> (citations) go.
+  const section = html.slice(start, html.indexOf('<h2', start + 10)).replace(/<style.*?<\/style>/gs, '')
+    .replace(/<sup[^>]*>(.*?)<\/sup>/gs, (_, inner) => { const t = inner.replace(/<[^>]*>/g, '').replace(/[[\]]/g, '').trim(); return /^[a-z]$/.test(t) ? `\u0001${t}` : '' })
   const text = (s) => s.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#39;/g, '\'').replace(/&nbsp;/g, ' ').trim()
   const items = []
+  const prose = [] // the section's paragraphs, for notes like "X will be released in early 2027"
   let group = ''
-  for (const m of section.matchAll(/<(p|dt|h3|h4)[^>]*>(.*?)<\/\1>|<li>(.*?)<\/li>/gs)) {
-    if (m[2] !== undefined) { const t = text(m[2]); if (t && t.length < 40) group = t.replace(/\[edit\]$/, ''); continue }
-    const name = text(m[3])
+  for (const m of section.matchAll(/<(p|dt|h3|h4)[^>]*>(.*?)<\/\1>|<li(?:\s[^>]*)?>(.*?)<\/li>/gs)) {
+    if (m[2] !== undefined) { const t = text(m[2]).replace(/\u0001./g, ''); if (t && t.length < 40) group = t.replace(/\s*\[\s*edit\s*\]$/, ''); else if (t) prose.push(t); continue }
+    const full = text(m[3])
+    const colon = full.indexOf(': ')
+    const head = colon > 0 ? full.slice(0, colon) : full
+    const notes = [...head.matchAll(/\u0001(.)/g)].map((x) => x[1]).join('')
+    const name = head.replace(/\u0001./g, '').trim()
     if (!name || name.length > 40 || /[<>]/.test(name)) continue
-    items.push({ name, group, bold: /^\s*<b>/.test(m[3]), italic: /^\s*<i>/.test(m[3]) })
+    items.push({ name, group, notes, desc: colon > 0 ? full.slice(colon + 2).replace(/\u0001./g, '') : '', bold: /^\s*<b>/.test(m[3]), italic: /^\s*<i>/.test(m[3]) })
   }
   if (items.length < min) throw new Error(`only ${items.length} names in "${sectionId}" on ${url}`)
-  return { url: `${url}#${sectionId}`, items }
+  return { url: `${url}#${sectionId}`, items, prose }
 }
 
 // Street Fighter 6: the roster from Wikipedia's article (checked 2026-11-28, log entry 45): the base roster of 18 and
@@ -735,7 +744,26 @@ async function sf6() {
   return { files: { 'data/sf6/characters.json': dataFile(url, characters, 'role is the roster group (Base roster, Season 1...); guest = from another series') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6 }
+// Tekken 8: Wikipedia's article (checked 2026-11-28, log entry 47), "New characters" and "Returning characters". Its
+// footnotes say a = "Playable only during the story mode, unplayable boss", b = "Unplayable boss", c = "Unplayable enemy
+// during the story mode", d = "Heat State transformation" (Kazuya's Devil form), e = downloadable, f = guest. Left out:
+// a, b and c, and anyone whose description says they "will be released" (Yujiro Hanma, early 2027 on 2026-11-28).
+// "Kazuya Mishima / Devil Kazuya" is one fighter, kept as Kazuya Mishima.
+async function tekken8() {
+  const { url, items, prose } = await wikiRoster('Tekken_8', 'Characters', 35)
+  // Sentences like "The second guest character, Yujiro Hanma ..., will be released in early 2027."
+  const upcoming = prose.join(' ').split(/(?<=\.)\s+/).filter((x) => /will be released/i.test(x))
+  const characters = items
+    .filter((c) => !/[abc]/.test(c.notes) && !/will be released/i.test(c.desc) && !upcoming.some((x) => x.includes(c.name)))
+    .map((c) => {
+      const name = c.name.split(' / ')[0].trim()
+      return { id: shortId(name), name, role: c.notes.includes('e') ? 'DLC' : 'Base roster', ...(c.notes.includes('f') ? { guest: true } : {}) }
+    })
+    .sort((a, b) => a.name.localeCompare(b.name))
+  return { files: { 'data/tekken-8/characters.json': dataFile(url, characters, 'playable characters only; role is Base roster or DLC') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

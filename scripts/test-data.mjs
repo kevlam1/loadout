@@ -38,6 +38,7 @@ const EXPECTED = {
   'data/cs2/skins.json': 2126, // 2026-11-28, phases apart, exact repeats once
   'data/fortnite/outfits.json': 2898, // 2026-11-28, no NPCs or placeholders, each name once
   'data/sf6/characters.json': 34, // 2026-11-28, base roster and Seasons 1-4 from Wikipedia
+  'data/tekken-8/characters.json': 43, // 2026-11-28, playable only, Yujiro (early 2027) not yet
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -141,6 +142,11 @@ const sf = read('data/sf6/characters.json')
 check(() => assert.ok(['A.K.I.', 'M. Bison', 'E. Honda', 'Chun-Li', 'C. Viper'].every((n) => sf.some((c) => c.name === n))))
 check(() => assert.equal(sf.filter((c) => c.role === 'Base roster').length, 18, 'the base roster has 18'))
 check(() => assert.deepEqual(sf.filter((c) => c.guest).map((c) => c.name).sort(), ['Mai', 'Terry', 'Tifa']))
+// Tekken 8: only playable, released characters; Kazuya once, under his own name.
+const t8 = read('data/tekken-8/characters.json')
+check(() => assert.ok(!t8.some((c) => /Azazel|JACK-7|Angel Jin|Yujiro/.test(c.name)), 'no bosses, story-only or unreleased fighters'))
+check(() => assert.ok(t8.some((c) => c.name === 'Kazuya Mishima') && !t8.some((c) => c.name.includes('/')), 'Kazuya Mishima, not "Kazuya Mishima / Devil Kazuya"'))
+check(() => assert.deepEqual(t8.filter((c) => c.guest).map((c) => c.name), ['Clive Rosfield']))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))

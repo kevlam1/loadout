@@ -1,0 +1,224 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Tekken_8#Characters",
+ "note": "playable characters only; role is Base roster or DLC",
+ "checked": "2026-11-28",
+ "count": 43,
+ "items": [
+  {
+   "id": "alisa-bosconovitch",
+   "name": "Alisa Bosconovitch",
+   "role": "Base roster"
+  },
+  {
+   "id": "anna-williams",
+   "name": "Anna Williams",
+   "role": "DLC"
+  },
+  {
+   "id": "armor-king-ii",
+   "name": "Armor King II",
+   "role": "DLC"
+  },
+  {
+   "id": "asuka-kazama",
+   "name": "Asuka Kazama",
+   "role": "Base roster"
+  },
+  {
+   "id": "azucena-milagros-ortiz-castillo",
+   "name": "Azucena Milagros Ortiz Castillo",
+   "role": "Base roster"
+  },
+  {
+   "id": "bob-richards",
+   "name": "Bob Richards",
+   "role": "DLC"
+  },
+  {
+   "id": "bryan-fury",
+   "name": "Bryan Fury",
+   "role": "Base roster"
+  },
+  {
+   "id": "claudio-serafino",
+   "name": "Claudio Serafino",
+   "role": "Base roster"
+  },
+  {
+   "id": "clive-rosfield",
+   "name": "Clive Rosfield",
+   "role": "DLC",
+   "guest": true
+  },
+  {
+   "id": "devil-jin",
+   "name": "Devil Jin",
+   "role": "Base roster"
+  },
+  {
+   "id": "eddy-gordo",
+   "name": "Eddy Gordo",
+   "role": "DLC"
+  },
+  {
+   "id": "fahkumram",
+   "name": "Fahkumram",
+   "role": "DLC"
+  },
+  {
+   "id": "feng-wei",
+   "name": "Feng Wei",
+   "role": "Base roster"
+  },
+  {
+   "id": "heihachi-mishima",
+   "name": "Heihachi Mishima",
+   "role": "DLC"
+  },
+  {
+   "id": "hwoarang",
+   "name": "Hwoarang",
+   "role": "Base roster"
+  },
+  {
+   "id": "jack-8",
+   "name": "JACK-8",
+   "role": "Base roster"
+  },
+  {
+   "id": "jin-kazama",
+   "name": "Jin Kazama",
+   "role": "Base roster"
+  },
+  {
+   "id": "jun-kazama",
+   "name": "Jun Kazama",
+   "role": "Base roster"
+  },
+  {
+   "id": "kazuya-mishima",
+   "name": "Kazuya Mishima",
+   "role": "Base roster"
+  },
+  {
+   "id": "king-ii",
+   "name": "King II",
+   "role": "Base roster"
+  },
+  {
+   "id": "kuma-ii",
+   "name": "Kuma II",
+   "role": "Base roster"
+  },
+  {
+   "id": "kunimitsu-ii",
+   "name": "Kunimitsu II",
+   "role": "DLC"
+  },
+  {
+   "id": "lars-alexandersson",
+   "name": "Lars Alexandersson",
+   "role": "Base roster"
+  },
+  {
+   "id": "lee-chaolan",
+   "name": "Lee Chaolan",
+   "role": "Base roster"
+  },
+  {
+   "id": "leo-kliesen",
+   "name": "Leo Kliesen",
+   "role": "Base roster"
+  },
+  {
+   "id": "leroy-smith",
+   "name": "Leroy Smith",
+   "role": "Base roster"
+  },
+  {
+   "id": "lidia-sobieska",
+   "name": "Lidia Sobieska",
+   "role": "DLC"
+  },
+  {
+   "id": "lili-de-rochefort",
+   "name": "Lili De Rochefort",
+   "role": "Base roster"
+  },
+  {
+   "id": "ling-xiaoyu",
+   "name": "Ling Xiaoyu",
+   "role": "Base roster"
+  },
+  {
+   "id": "marshall-law",
+   "name": "Marshall Law",
+   "role": "Base roster"
+  },
+  {
+   "id": "nina-williams",
+   "name": "Nina Williams",
+   "role": "Base roster"
+  },
+  {
+   "id": "nomenjanahary-miary-zo-andrianavalona",
+   "name": "Nomenjanahary Miary Zo Andrianavalona",
+   "role": "DLC"
+  },
+  {
+   "id": "panda",
+   "name": "Panda",
+   "role": "Base roster"
+  },
+  {
+   "id": "paul-phoenix",
+   "name": "Paul Phoenix",
+   "role": "Base roster"
+  },
+  {
+   "id": "raven",
+   "name": "Raven",
+   "role": "Base roster"
+  },
+  {
+   "id": "reina",
+   "name": "Reina",
+   "role": "Base roster"
+  },
+  {
+   "id": "roger-jr",
+   "name": "Roger Jr.",
+   "role": "DLC"
+  },
+  {
+   "id": "sergei-dragunov",
+   "name": "Sergei Dragunov",
+   "role": "Base roster"
+  },
+  {
+   "id": "shaheen",
+   "name": "Shaheen",
+   "role": "Base roster"
+  },
+  {
+   "id": "steve-fox",
+   "name": "Steve Fox",
+   "role": "Base roster"
+  },
+  {
+   "id": "victor-chevalier",
+   "name": "Victor Chevalier",
+   "role": "Base roster"
+  },
+  {
+   "id": "yoshimitsu",
+   "name": "Yoshimitsu",
+   "role": "Base roster"
+  },
+  {
+   "id": "zafina",
+   "name": "Zafina",
+   "role": "Base roster"
+  }
+ ]
+}
