@@ -798,7 +798,19 @@ async function ggst() {
   return { files: { 'data/ggst/characters.json': dataFile(url, characters, 'base roster and Season Passes 1-5, in the order the table lists them') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst }
+// Dragon Ball FighterZ: Wikipedia's article "Dragon_Ball_FighterZ" (checked 2026-11-28, log entry 50): the base roster,
+// FighterZ Passes 1 to 3 and additional DLC in one table, "for a total of 45", which matches the list. Names like
+// "Broly ( DBS )" lose the spaces inside the brackets.
+async function dbfz() {
+  const { url, items } = await wikiRoster('Dragon_Ball_FighterZ', 'Characters', 40)
+  const characters = items.map((c) => {
+    const name = c.name.replace(/\(\s+/g, '(').replace(/\s+\)/g, ')')
+    return { id: shortId(name), name }
+  })
+  return { files: { 'data/dbfz/characters.json': dataFile(url, characters, 'base roster, FighterZ Passes 1-3 and additional DLC, in the table\'s order') }, icons: [], iconDirs: [] }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

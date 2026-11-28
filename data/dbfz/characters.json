@@ -1,0 +1,188 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Dragon_Ball_FighterZ#Characters",
+ "note": "base roster, FighterZ Passes 1-3 and additional DLC, in the table's order",
+ "checked": "2026-11-28",
+ "count": 45,
+ "items": [
+  {
+   "id": "android-16",
+   "name": "Android 16"
+  },
+  {
+   "id": "android-18",
+   "name": "Android 18"
+  },
+  {
+   "id": "android-21",
+   "name": "Android 21"
+  },
+  {
+   "id": "beerus",
+   "name": "Beerus"
+  },
+  {
+   "id": "captain-ginyu",
+   "name": "Captain Ginyu"
+  },
+  {
+   "id": "cell",
+   "name": "Cell"
+  },
+  {
+   "id": "frieza",
+   "name": "Frieza"
+  },
+  {
+   "id": "gohan-teen",
+   "name": "Gohan (Teen)"
+  },
+  {
+   "id": "gohan-adult",
+   "name": "Gohan (Adult)"
+  },
+  {
+   "id": "goku-super-saiyan",
+   "name": "Goku (Super Saiyan)"
+  },
+  {
+   "id": "goku-ssgss",
+   "name": "Goku (SSGSS)"
+  },
+  {
+   "id": "goku-black",
+   "name": "Goku Black"
+  },
+  {
+   "id": "gotenks",
+   "name": "Gotenks"
+  },
+  {
+   "id": "hit",
+   "name": "Hit"
+  },
+  {
+   "id": "kid-buu",
+   "name": "Kid Buu"
+  },
+  {
+   "id": "krillin",
+   "name": "Krillin"
+  },
+  {
+   "id": "majin-buu",
+   "name": "Majin Buu"
+  },
+  {
+   "id": "nappa",
+   "name": "Nappa"
+  },
+  {
+   "id": "piccolo",
+   "name": "Piccolo"
+  },
+  {
+   "id": "tien",
+   "name": "Tien"
+  },
+  {
+   "id": "trunks",
+   "name": "Trunks"
+  },
+  {
+   "id": "vegeta-super-saiyan",
+   "name": "Vegeta (Super Saiyan)"
+  },
+  {
+   "id": "vegeta-ssgss",
+   "name": "Vegeta (SSGSS)"
+  },
+  {
+   "id": "yamcha",
+   "name": "Yamcha"
+  },
+  {
+   "id": "android-17",
+   "name": "Android 17"
+  },
+  {
+   "id": "bardock",
+   "name": "Bardock"
+  },
+  {
+   "id": "broly",
+   "name": "Broly"
+  },
+  {
+   "id": "cooler",
+   "name": "Cooler"
+  },
+  {
+   "id": "goku",
+   "name": "Goku"
+  },
+  {
+   "id": "vegeta",
+   "name": "Vegeta"
+  },
+  {
+   "id": "vegito-ssgss",
+   "name": "Vegito (SSGSS)"
+  },
+  {
+   "id": "zamasu-fused",
+   "name": "Zamasu (Fused)"
+  },
+  {
+   "id": "broly-dbs",
+   "name": "Broly (DBS)"
+  },
+  {
+   "id": "gogeta-ssgss",
+   "name": "Gogeta (SSGSS)"
+  },
+  {
+   "id": "goku-gt",
+   "name": "Goku (GT)"
+  },
+  {
+   "id": "janemba",
+   "name": "Janemba"
+  },
+  {
+   "id": "jiren",
+   "name": "Jiren"
+  },
+  {
+   "id": "videl",
+   "name": "Videl"
+  },
+  {
+   "id": "gogeta-ss4",
+   "name": "Gogeta (SS4)"
+  },
+  {
+   "id": "goku-ultra-instinct",
+   "name": "Goku (Ultra Instinct)"
+  },
+  {
+   "id": "kefla",
+   "name": "Kefla"
+  },
+  {
+   "id": "master-roshi",
+   "name": "Master Roshi"
+  },
+  {
+   "id": "super-baby-2",
+   "name": "Super Baby 2"
+  },
+  {
+   "id": "android-21-lab-coat",
+   "name": "Android 21 (Lab Coat)"
+  },
+  {
+   "id": "goku-ss4daima",
+   "name": "Goku (SS4/Daima)"
+  }
+ ]
+}

@@ -42,6 +42,7 @@ const EXPECTED = {
   'data/mk1/fighters.json': 35, // 2026-11-28, base 22 + Shang Tsung + two packs of six
   'data/mk1/kameos.json': 21, // 2026-11-28, 15 + 6
   'data/ggst/characters.json': 34, // 2026-11-28, base roster and Season Passes 1-5 as the table lists them
+  'data/dbfz/characters.json': 45, // 2026-11-28, "for a total of 45"
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -161,6 +162,10 @@ const gg = read('data/ggst/characters.json')
 check(() => assert.ok(['I-No', 'Jack-O\'', 'Bedman?', 'A.B.A', 'Asuka R♯'].every((n) => gg.some((c) => c.name === n))))
 check(() => assert.ok(!gg.some((c) => c.name.includes('/')), 'no "Asuka R♯ / Asuka R. Kreutz"'))
 check(() => assert.deepEqual(gg.filter((c) => c.guest).map((c) => c.name), ['Lucy Kushinada']))
+// Dragon Ball FighterZ: forms stay apart and brackets are tidy.
+const fz = read('data/dbfz/characters.json')
+check(() => assert.ok(['Goku', 'Goku (SSGSS)', 'Goku (Ultra Instinct)', 'Broly (DBS)', 'Android 21 (Lab Coat)'].every((n) => fz.some((c) => c.name === n))))
+check(() => assert.ok(!fz.some((c) => /\(\s|\s\)/.test(c.name)), 'no spaces just inside brackets'))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
