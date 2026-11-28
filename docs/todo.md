@@ -156,7 +156,7 @@ Racing and sports
 - [ ] D1. For each ready game, ask the expression question again with fresh eyes, add at least two new slots, and better icons where they exist. One game per round; add a line here for each game as you start it.
 
 ## Part E: UI and polish (mix one in every 5 rounds)
-- [ ] E1. Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
+- [x] E1 (log entry 21; `scripts/checks/speed.js` keeps measuring it). Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)

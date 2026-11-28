@@ -23,6 +23,7 @@ export const SUMMARIES = {
   18: 'Claude made Wild Rift ready with its own roster (including Norra), lanes and Sovereign rank from Riot\'s pages, and fixed the editor losing your place in the search after each pick.',
   19: 'Claude made Dota 2 ready with heroes, positions, medals with stars, items and attributes, using OpenDota\'s open data when Valve\'s own pages could not be read.',
   20: 'Smite 2 got blocked because its only data source is an internal API, so Claude moved on and made Pokémon Unite ready, including a slot for the game ending in March 2027.',
+  21: 'In the first polish round Claude timed 12 actions, made adding a game about twice as fast with lazy pickers and early downloads, and made new games scroll into view on phones.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

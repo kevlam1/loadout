@@ -540,6 +540,32 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 21. Making the editor snappy (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop's first polish round (to-do E1, the snappiness audit). Claude did it on its own while I was away.
+
+**What changed**
+- New scenario `scripts/checks/speed.js`. It times 12 everyday actions in headless Chrome, from the action until the page has drawn the result: opening the editor, typing a name, adding a game, searching the picker, picking two champions, choosing a role and a tier, opening a card, switching game tiles and searching games. It fails if any click takes over 100 ms (600 ms for opening the editor or a card, which load data).
+- Adding a game was the slow one, at 174 ms the first time. Three fixes:
+  - The editor downloads the ready games' data in idle time after it opens, and as soon as the pointer or keyboard reaches an "Add a game" button.
+  - A picker grid is only built when it first shows on screen. Adding League used to build about 650 hidden buttons with pictures for the folded-away slots (learning, can't stand, favorite item...).
+  - Big grids draw the first 48 icons at once and the rest a frame later, which also made search faster.
+- On a phone, a newly added game used to land below the screen, so the tap seemed to do nothing. Now the page scrolls it into view, smoothly unless the phone asks for less motion, and its main pickers are built right away.
+- A picker that was already showing is rebuilt at once after a pick, so it never blinks.
+
+**What I checked**
+- Final timings: adding a game takes 92 to 96 ms on the very first run in a fresh browser and 24 to 39 ms after that. Searching the picker went from 40-60 ms to 13-18 ms. Typing, picking, choosing and switching are all 9 to 37 ms. Opening a card is about 23 ms.
+- The first "typing the name" measurement looked slow (110 ms), but the scenario was typing within milliseconds of the editor opening, which no person does. With a one-second pause like a real visitor, it's 10 to 18 ms.
+- The editor scenario needed one change: with three champions picked, the "Swap someone in" picker is folded and now isn't built until it's opened, so the check opens it first. A screenshot on a phone looks the same as before.
+- All 6 test files and all 6 scenarios pass.
+- Claude's mistake: it piped the page checker through `head` again, which can kill it before it cleans up its Chrome profile. Nothing was left behind this time, but it's the same mistake as entry 19.
+
+**Decisions**
+- The timings come from headless Chrome on my PC, so they're a guide, not a promise for every phone. The scenario keeps them from getting worse.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
