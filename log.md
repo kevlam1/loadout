@@ -1332,6 +1332,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 55. Virtua Fighter 5 R.E.V.O. (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B34). Claude did it on its own while I was away.
+
+**What changed**
+- Virtua Fighter 5 R.E.V.O. is the 35th ready game, with 7 slots: top 3 characters as the headline, rank, and, folded away, style, what I play (including the World Stage mode), go-to combo, which Virtua Fighter I've played since, and a hot take.
+- The roster is the 20 characters in Wikipedia's Virtua Fighter 5 article: the 17 at launch, the boss Dural, and the 2 added in the R revision. Dural is kept and marked DLC, because the article's footnote says Dural is "DLC in Ultimate Showdown and R.E.V.O.". R.E.V.O. itself adds no characters; it's a port with rollback netcode, and its console version adds the World Stage mode. A footnote line ("1 2 Added in Virtua Fighter 5 R") is short enough to look like a name, so the script drops lines that start with a number or "↑". It stops if the total isn't 20.
+
+**What I checked**
+- All 6 test files pass. New data checks: no footnote lines, and Dural is there as DLC.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (Akira, Pai, Wolf, 1st Dan, World Stage) at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- The rank is typed in until the dan ladder can be checked against a source.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

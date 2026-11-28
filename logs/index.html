@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 54 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 55 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">53</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">54</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -669,6 +669,7 @@
     <li><a href="#entry-52"><span class="n">52</span><span>Adding a game when there are 32 to choose from</span></a></li>
     <li><a href="#entry-53"><span class="n">53</span><span>Granblue Fantasy Versus: Rising, from two articles</span></a></li>
     <li><a href="#entry-54"><span class="n">54</span><span>Fatal Fury: City of the Wolves</span></a></li>
+    <li><a href="#entry-55"><span class="n">55</span><span>Virtua Fighter 5 R.E.V.O.</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1602,6 +1603,23 @@
 <ul><li>All 6 test files pass. New data checks: 17 base characters, Ronaldo flagged as a guest and Terry not, and the long-vowel names spelled right.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Terry, Rock, Ken Ryūgūji, Arcade Style, Grand Master) at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>None new; this follows the pattern of the other fighting games.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-55">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-55-body">
+    <span class="num">55</span>
+    <span><span class="title">Virtua Fighter 5 R.E.V.O.</span><span class="sum">Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-55-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B34). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Virtua Fighter 5 R.E.V.O. is the 35th ready game, with 7 slots: top 3 characters as the headline, rank, and, folded away, style, what I play (including the World Stage mode), go-to combo, which Virtua Fighter I've played since, and a hot take.</li><li>The roster is the 20 characters in Wikipedia's Virtua Fighter 5 article: the 17 at launch, the boss Dural, and the 2 added in the R revision. Dural is kept and marked DLC, because the article's footnote says Dural is &quot;DLC in Ultimate Showdown and R.E.V.O.&quot;. R.E.V.O. itself adds no characters; it's a port with rollback netcode, and its console version adds the World Stage mode. A footnote line (&quot;1 2 Added in Virtua Fighter 5 R&quot;) is short enough to look like a name, so the script drops lines that start with a number or &quot;↑&quot;. It stops if the total isn't 20.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: no footnote lines, and Dural is there as DLC.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Akira, Pai, Wolf, 1st Dan, World Stage) at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The rank is typed in until the dan ladder can be checked against a source.</li></ul>
   </div></div></div>
 </article>
       </section>

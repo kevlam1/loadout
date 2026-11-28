@@ -57,6 +57,7 @@ export const SUMMARIES = {
   52: 'In a polish round Claude turned the editor\'s wall of 32 add-a-game buttons into the first 8, a search box and "Show all", cutting the row from 1,372 px to a short list on phones.',
   53: 'Claude made Granblue Fantasy Versus: Rising ready with 41 characters joined from two Wikipedia articles, and taught the roster helper table headings without changing any earlier game.',
   54: 'Claude made Fatal Fury: City of the Wolves ready with 35 characters from Wikipedia, its eight guests flagged, and its Arcade and Smart Style controls.',
+  55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
