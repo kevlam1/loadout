@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 51 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 52 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">50</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">51</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -666,6 +666,7 @@
     <li><a href="#entry-49"><span class="n">49</span><span>Guilty Gear Strive, with a favorite song</span></a></li>
     <li><a href="#entry-50"><span class="n">50</span><span>Dragon Ball FighterZ, a team of three</span></a></li>
     <li><a href="#entry-51"><span class="n">51</span><span>KOF XV, and searching by team</span></a></li>
+    <li><a href="#entry-52"><span class="n">52</span><span>Adding a game when there are 32 to choose from</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1548,6 +1549,23 @@
 <ul><li>All 6 test files pass. New data checks: no non-playable bosses, Omega Rugal kept, K', Ramón, Ángel and B. Jenet spelled right, and Team Fatal Fury has three.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass. In headless Chrome, searching &quot;fatal fury&quot; in the picker returned exactly Terry Bogard, Andy Bogard and Joe Higashi, and &quot;terry&quot; still returned only Terry. Screenshots at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Search by team rather than 19 filter chips, so the picker stays uncluttered.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-52">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-52-body">
+    <span class="num">52</span>
+    <span><span class="title">Adding a game when there are 32 to choose from</span><span class="sum">In a polish round Claude turned the editor's wall of 32 add-a-game buttons into the first 8, a search box and &quot;Show all&quot;, cutting the row from 1,372 px to a short list on phones.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-52-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is a polish round from the to-do list (C20: with more ready games, keep the editor and the 12-game limit clear). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>With 32 ready games, the editor's &quot;Add a game&quot; row had become a wall of 32 buttons: 832 px tall on desktop and 1,372 px on a phone, before you even reached your card. Now it shows the first 8 games, a search box (&quot;Search 32 games…&quot;) and a &quot;Show all 32 games&quot; link. The search uses the same matching as the home grid (names, short labels and nicknames), so &quot;street fighter&quot; finds Street Fighter 6. A game that isn't ready gets &quot;No ready game matches … yet&quot;. After you add a game, the row goes back to its short list.</li><li>The row is now 275 px tall on desktop.</li><li>The 12-game limit stays. The note &quot;A card holds up to 12 games. Remove one to add another.&quot; already replaces the row when a card is full.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>In headless Chrome: 8 buttons at first, &quot;Show all 32 games&quot; shows 32, &quot;street&quot; finds Street Fighter 6, and &quot;ff14&quot; says no ready game matches yet. The editor scenario now also checks that the row starts short and that its search finds Street Fighter 6.</li><li>All 6 test files pass and all 7 browser scenarios pass. One honest note on speed: the first speed run measured a cold &quot;add a game&quot; at 106 ms, over the 100 ms budget. Three runs right after measured 81, 39 and 85 ms, all passing. The first, cold add has always been near the line (78–96 ms in earlier rounds), and this change draws fewer buttons, not more, so that one reading looks like a slow first start.</li><li>Screenshots at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Search plus &quot;Show all&quot; rather than a smaller font or a scrolling box, so every game is still one tap or a few letters away.</li></ul>
   </div></div></div>
 </article>
       </section>

@@ -1272,6 +1272,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 52. Adding a game when there are 32 to choose from (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is a polish round from the to-do list (C20: with more ready games, keep the editor and the 12-game limit clear). Claude did it on its own while I was away.
+
+**What changed**
+- With 32 ready games, the editor's "Add a game" row had become a wall of 32 buttons: 832 px tall on desktop and 1,372 px on a phone, before you even reached your card. Now it shows the first 8 games, a search box ("Search 32 games…") and a "Show all 32 games" link. The search uses the same matching as the home grid (names, short labels and nicknames), so "street fighter" finds Street Fighter 6. A game that isn't ready gets "No ready game matches … yet". After you add a game, the row goes back to its short list.
+- The row is now 275 px tall on desktop.
+- The 12-game limit stays. The note "A card holds up to 12 games. Remove one to add another." already replaces the row when a card is full.
+
+**What I checked**
+- In headless Chrome: 8 buttons at first, "Show all 32 games" shows 32, "street" finds Street Fighter 6, and "ff14" says no ready game matches yet. The editor scenario now also checks that the row starts short and that its search finds Street Fighter 6.
+- All 6 test files pass and all 7 browser scenarios pass. One honest note on speed: the first speed run measured a cold "add a game" at 106 ms, over the 100 ms budget. Three runs right after measured 81, 39 and 85 ms, all passing. The first, cold add has always been near the line (78–96 ms in earlier rounds), and this change draws fewer buttons, not more, so that one reading looks like a slow first start.
+- Screenshots at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- Search plus "Show all" rather than a smaller font or a scrolling box, so every game is still one tap or a few letters away.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

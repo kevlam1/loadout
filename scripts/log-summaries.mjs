@@ -54,6 +54,7 @@ export const SUMMARIES = {
   49: 'Claude made Guilty Gear Strive ready with 34 characters from Wikipedia\'s roster table and a favorite song slot, since the music is part of the game\'s identity.',
   50: 'Claude made Dragon Ball FighterZ ready with 45 characters from Wikipedia and a team of three as point, mid and anchor.',
   51: 'Claude made KOF XV ready with 61 playable fighters grouped by team and a team of three in order, and let every picker\'s search match a group name like a team.',
+  52: 'In a polish round Claude turned the editor\'s wall of 32 add-a-game buttons into the first 8, a search box and "Show all", cutting the row from 1,372 px to a short list on phones.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

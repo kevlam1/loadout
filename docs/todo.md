@@ -151,7 +151,7 @@ Racing and sports
 - [ ] C16. A 404 page in the site's style.
 - [ ] C17. QR code for the card link, drawn by our own code (the QR algorithm is public; no packages), so a card can be shown at an event.
 - [x] C19 (log entry 40; `ign` in a game file, a hint only, the 40-character limit stays the same for every game). Per-game in-game name hint: the field says "Name#TAG" for every game, but only Riot games use tags (Marvel Snap, Chess, Clash Royale do not). Put a placeholder and max length per game in `src/games/<id>.mjs`.
-- [ ] C20. A card holds 12 games (`LIMITS.games`). With more than 12 ready games, check the home grid and editor still make that clear, and decide whether 12 stays right once there are dozens of ready games.
+- [x] C20 (log entry 52; the editor's add row now shows 8 games, a search and "Show all", the full-card note stays, and 12 stays the limit). A card holds 12 games (`LIMITS.games`). With more than 12 ready games, check the home grid and editor still make that clear, and decide whether 12 stays right once there are dozens of ready games.
 - [ ] C18. Short links without a server: shrink the link (shorter keys, number packing) and measure it on a full card.
 
 ## Part D: second pass on every game (after Part B)
