@@ -18,11 +18,14 @@ export function matches(game, query) {
 export const ordered = (games) => [...games.filter((g) => g.status === 'ready'), ...games.filter((g) => g.status !== 'ready')]
 
 // "League of Legends, Valorant and TFT are ready." (the names joined in plain English)
+// With more than four ready games, the first four are named and the rest counted, so the sentence stays short:
+// "8 games are ready, including League of Legends, Valorant, TFT and Dota 2. 62 more are on the way."
 export function readySentence(games = GAMES) {
   const names = games.filter((g) => g.status === 'ready').map((g) => g.name)
-  const list = names.length <= 1 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
   const rest = games.length - names.length
-  return `${list} ${names.length === 1 ? 'is' : 'are'} ready. ${rest} more, from fighting games to every popular Smash, are on the way.`
+  const join = (list) => (list.length <= 1 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`)
+  const lead = names.length > 4 ? `${names.length} games are ready, including ${join(names.slice(0, 4))}.` : `${join(names)} ${names.length === 1 ? 'is' : 'are'} ready.`
+  return `${lead} ${rest} more, from fighting games to every popular Smash, are on the way.`
 }
 
 export function setupCatalog({ search, chips, grid, lead }) {
