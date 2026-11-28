@@ -61,7 +61,8 @@ export const GAMES = [
   { ...game('fortnite', 'Fortnite', 'FN', '#5a6aa8', 'shooters', true), status: 'ready' },
   { ...game('warzone', 'Call of Duty: Warzone', 'WZ', '#5a6a4a', 'shooters', false), status: 'ready' },
   { ...game('halo-infinite', 'Halo Infinite', 'HI', '#4a7a6a', 'shooters', false), status: 'ready' },
-  game('splitgate-2', 'Splitgate 2', 'SG2', '#4a80a0', 'shooters', false),
+  // Renamed 2026-11-28 (log entry 44): splitgate.com now calls the game "SPLITGATE: Arena Reloaded"; the id stays.
+  { ...game('splitgate-2', 'Splitgate: Arena Reloaded', 'SG', '#4a80a0', 'shooters', false), status: 'ready' },
   { ...game('dota-2', 'Dota 2', 'DOTA', '#a04a3a', 'moba-strategy', true), status: 'ready' },
   game('smite-2', 'Smite 2', 'SM2', '#a08a3a', 'moba-strategy', false),
   { ...game('pokemon-unite', 'Pokémon Unite', 'PU', '#c0883a', 'moba-strategy', false), status: 'ready' },
@@ -100,7 +101,7 @@ const ALIASES = {
   'killer-instinct': ['ki'], 'overwatch-2': ['overwatch', 'ow2'], cs2: ['csgo', 'cs go', 'counter strike'],
   warzone: ['cod', 'call of duty'], 'halo-infinite': ['halo'], 'dota-2': ['dota'], 'smite-2': ['smite'],
   'pokemon-unite': ['pokemon', 'unite'], 'wild-rift': ['league mobile', 'lol mobile'], aoe2: ['age of empires', 'aoe'],
-  sc2: ['starcraft'], hearthstone: ['hs'], 'marvel-snap': ['snap'], 'pokemon-vgc': ['pokemon', 'vgc', 'showdown'],
+  sc2: ['starcraft'], hearthstone: ['hs'], 'marvel-snap': ['snap'], 'splitgate-2': ['splitgate 2', 'splitgate', 'arena reloaded'], 'pokemon-vgc': ['pokemon', 'vgc', 'showdown'],
   mk8dx: ['mario kart', 'mk8'], gt7: ['gran turismo'], 'ea-fc': ['fifa', 'fc'], madden: ['nfl'], genshin: ['gi'],
   hsr: ['honkai', 'star rail'], zzz: ['zenless'], 'elden-ring': ['er'], minecraft: ['mc'], 'animal-crossing': ['acnh'],
   'splatoon-3': ['splatoon'],
