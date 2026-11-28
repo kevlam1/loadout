@@ -28,6 +28,7 @@ export const SUMMARIES = {
   23: 'Claude made Brawl Stars ready with brawlers, classes, trophies, ranked leagues and modes, confirming the rank order by lining up the game\'s own numbered icons.',
   24: 'Claude made Chess ready with favorite openings as White and Black, ratings, FIDE titles from FIDE\'s handbook and an MIT piece set, and made text-only pickers show full names.',
   25: 'Claude made Age of Empires II ready with all 56 civilizations and their crests, ratings and strategies, leaving out a favorite unit until its names can be trusted.',
+  26: 'Claude made StarCraft II ready with races from Blizzard\'s own code, typed leagues and builds, and let a game\'s headline be a choice like a race, shown with the game\'s badge.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

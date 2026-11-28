@@ -679,6 +679,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 26. StarCraft II is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B10). Claude built it on its own while I was away.
+
+**What changed**
+- StarCraft II has 9 slots:
+  - race (Terran, Zerg, Protoss, Random);
+  - league and MMR;
+  - favorite unit and go-to build;
+  - what I play (1v1 ladder, team games, co-op, arcade, campaign);
+  - style (macro, all-in aggression, cheese, turtle, harass, micro god);
+  - favorite pro and a hot take.
+- It's the first game with no data lists: everything is a choice, tags or typed text.
+- StarCraft players say who they are by race, not by a top 3, so a game's headline can now be a single choice. "Mains across games" shows "Zerg · SC2 main". A main with no picture shows the game's colored badge, and a game tile uses a typed league ("Diamond 2") when there's no rank list.
+- The catalog test is stricter now: every ready game has exactly one headline, and it's required.
+
+**What I checked**
+- The races come from Blizzard's own StarCraft II client code on GitHub (`s2client-proto`, MIT), where the Race list is exactly Terran, Zerg, Protoss and Random.
+- No readable source lists the leagues (Blizzard's pages are built by scripts, and the open replay library sc2reader doesn't list them), so the league is typed in and shown as a stat. No open list of unit names with pictures was found either, so the favorite unit is typed in too.
+- In headless Chrome, a card with StarCraft II (Zerg, Diamond 2) and League (Thresh) showed both mains and both tiles correctly. The design review caught that Zerg looked bare without a picture next to Thresh, so it has the SC2 badge now, checked on a phone.
+- All 6 test files and all 6 scenarios pass.
+
+**Decisions**
+- No guessed lists. Leagues, unit pictures and race icons wait for a source.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
