@@ -62,7 +62,7 @@ export const GAMES = [
   game('warzone', 'Call of Duty: Warzone', 'WZ', '#5a6a4a', 'shooters', false),
   game('halo-infinite', 'Halo Infinite', 'HI', '#4a7a6a', 'shooters', false),
   game('splitgate-2', 'Splitgate 2', 'SG2', '#4a80a0', 'shooters', false),
-  game('dota-2', 'Dota 2', 'DOTA', '#a04a3a', 'moba-strategy', true),
+  { ...game('dota-2', 'Dota 2', 'DOTA', '#a04a3a', 'moba-strategy', true), status: 'ready' },
   game('smite-2', 'Smite 2', 'SM2', '#a08a3a', 'moba-strategy', false),
   game('pokemon-unite', 'Pokémon Unite', 'PU', '#c0883a', 'moba-strategy', false),
   { ...game('wild-rift', 'Wild Rift', 'WR', '#4a7a9a', 'moba-strategy', false), status: 'ready' },

@@ -5,8 +5,9 @@ import lol from './lol.mjs'
 import valorant from './valorant.mjs'
 import tft from './tft.mjs'
 import wildRift from './wild-rift.mjs'
+import dota from './dota-2.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift]
+const DEFS = [lol, valorant, tft, wildRift, dota]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
