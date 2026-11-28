@@ -85,7 +85,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B27 (log entry 47; 7 slots, 43 playable characters from Wikipedia, using its own footnotes to leave out bosses, story-only and unreleased fighters. Left for its second pass: rank tiers and Prowess from a checked source). Tekken 8: characters, rank, prowess, favorite move.
 - [x] B28 (log entry 48; 8 slots, 35 fighters and 21 Kameos as separate lists from Wikipedia, six guests flagged. Left for its second pass: ranked tiers and a Fatality list from a checked source). Mortal Kombat 1: fighters plus Kameo, rank, favorite fatality (text).
 - [x] B29 (log entry 49; 7 slots, 34 characters from Wikipedia's roster table, a favorite song slot. Left for its second pass: a checked rank/floor list, release dates for Season Pass 5). Guilty Gear Strive: characters, rank or floor, favorite song (the soundtrack is part of the identity).
-- [ ] B30. Dragon Ball FighterZ: team of three as point/mid/anchor, assists, rank.
+- [x] B30 (log entry 50; 7 slots, 45 characters from Wikipedia, the team as Point/Mid/Anchor. Left for its second pass: assist types per character and rank tiers from a checked source). Dragon Ball FighterZ: team of three as point/mid/anchor, assists, rank.
 - [ ] B31. KOF XV: team of three in order, rank.
 - [ ] B32. Granblue Fantasy Versus: Rising.
 - [ ] B33. Fatal Fury: City of the Wolves.

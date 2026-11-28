@@ -1233,6 +1233,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 50. Dragon Ball FighterZ, a team of three (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B30: team of three as point/mid/anchor, assists, rank). Claude did it on its own while I was away. Before it, Claude also finished and pushed the Guilty Gear round (entry 49), which had stopped just before committing when my usage limit ran out.
+
+**What changed**
+- Dragon Ball FighterZ is the 31st ready game, with 7 slots: my team as the headline, three fighters in order with the roles Point, Mid and Anchor, then rank, the assists I run, and, folded away, style, go-to combo, a favorite character to watch and a hot take.
+- The roster is the 45 characters in Wikipedia's article, the base roster, FighterZ Passes 1 to 3 and additional DLC, which matches the article's own "for a total of 45". Forms stay separate (Goku, Goku (SSGSS), Goku (Ultra Instinct)…), and names like "Broly ( DBS )" lose the spaces inside the brackets. Rank tiers and assist names weren't checked, so they're typed in.
+
+**What I checked**
+- All 6 test files pass. New data checks: the forms are separate and there are no spaces just inside brackets.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (Goku (Ultra Instinct) on point, Android 21 (Lab Coat) mid, Vegito (SSGSS) anchor) at 1280 and 390 px, in light and dark. The long names wrap cleanly with their roles.
+
+**Decisions**
+- The team uses the game's own words for the three spots instead of Main/Secondary/Pocket.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
