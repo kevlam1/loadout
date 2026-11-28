@@ -1,0 +1,203 @@
+{
+ "source": "https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/cards/",
+ "note": "the -ev1 card images",
+ "checked": "2026-11-28",
+ "count": 39,
+ "items": [
+  {
+   "id": "archers-evolution",
+   "name": "Archers Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/archers-evolution.webp"
+  },
+  {
+   "id": "baby-dragon-evolution",
+   "name": "Baby Dragon Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/baby-dragon-evolution.webp"
+  },
+  {
+   "id": "barbarians-evolution",
+   "name": "Barbarians Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/barbarians-evolution.webp"
+  },
+  {
+   "id": "bats-evolution",
+   "name": "Bats Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/bats-evolution.webp"
+  },
+  {
+   "id": "battle-ram-evolution",
+   "name": "Battle Ram Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/battle-ram-evolution.webp"
+  },
+  {
+   "id": "bomber-evolution",
+   "name": "Bomber Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/bomber-evolution.webp"
+  },
+  {
+   "id": "cannon-evolution",
+   "name": "Cannon Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/cannon-evolution.webp"
+  },
+  {
+   "id": "dart-goblin-evolution",
+   "name": "Dart Goblin Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/dart-goblin-evolution.webp"
+  },
+  {
+   "id": "electro-dragon-evolution",
+   "name": "Electro Dragon Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/electro-dragon-evolution.webp"
+  },
+  {
+   "id": "executioner-evolution",
+   "name": "Executioner Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/executioner-evolution.webp"
+  },
+  {
+   "id": "firecracker-evolution",
+   "name": "Firecracker Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/firecracker-evolution.webp"
+  },
+  {
+   "id": "furnace-evolution",
+   "name": "Furnace Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/furnace-evolution.webp"
+  },
+  {
+   "id": "giant-snowball-evolution",
+   "name": "Giant Snowball Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/giant-snowball-evolution.webp"
+  },
+  {
+   "id": "goblin-barrel-evolution",
+   "name": "Goblin Barrel Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/goblin-barrel-evolution.webp"
+  },
+  {
+   "id": "goblin-cage-evolution",
+   "name": "Goblin Cage Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/goblin-cage-evolution.webp"
+  },
+  {
+   "id": "goblin-drill-evolution",
+   "name": "Goblin Drill Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/goblin-drill-evolution.webp"
+  },
+  {
+   "id": "goblin-giant-evolution",
+   "name": "Goblin Giant Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/goblin-giant-evolution.webp"
+  },
+  {
+   "id": "hunter-evolution",
+   "name": "Hunter Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/hunter-evolution.webp"
+  },
+  {
+   "id": "ice-spirit-evolution",
+   "name": "Ice Spirit Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/ice-spirit-evolution.webp"
+  },
+  {
+   "id": "inferno-dragon-evolution",
+   "name": "Inferno Dragon Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/inferno-dragon-evolution.webp"
+  },
+  {
+   "id": "knight-evolution",
+   "name": "Knight Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/knight-evolution.webp"
+  },
+  {
+   "id": "lumberjack-evolution",
+   "name": "Lumberjack Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/lumberjack-evolution.webp"
+  },
+  {
+   "id": "mega-knight-evolution",
+   "name": "Mega Knight Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/mega-knight-evolution.webp"
+  },
+  {
+   "id": "mortar-evolution",
+   "name": "Mortar Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/mortar-evolution.webp"
+  },
+  {
+   "id": "musketeer-evolution",
+   "name": "Musketeer Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/musketeer-evolution.webp"
+  },
+  {
+   "id": "pekka-evolution",
+   "name": "P.E.K.K.A Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/pekka-evolution.webp"
+  },
+  {
+   "id": "royal-ghost-evolution",
+   "name": "Royal Ghost Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/royal-ghost-evolution.webp"
+  },
+  {
+   "id": "royal-giant-evolution",
+   "name": "Royal Giant Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/royal-giant-evolution.webp"
+  },
+  {
+   "id": "royal-hogs-evolution",
+   "name": "Royal Hogs Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/royal-hogs-evolution.webp"
+  },
+  {
+   "id": "royal-recruits-evolution",
+   "name": "Royal Recruits Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/royal-recruits-evolution.webp"
+  },
+  {
+   "id": "skeleton-army-evolution",
+   "name": "Skeleton Army Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/skeleton-army-evolution.webp"
+  },
+  {
+   "id": "skeleton-barrel-evolution",
+   "name": "Skeleton Barrel Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/skeleton-barrel-evolution.webp"
+  },
+  {
+   "id": "skeletons-evolution",
+   "name": "Skeletons Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/skeletons-evolution.webp"
+  },
+  {
+   "id": "tesla-evolution",
+   "name": "Tesla Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/tesla-evolution.webp"
+  },
+  {
+   "id": "valkyrie-evolution",
+   "name": "Valkyrie Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/valkyrie-evolution.webp"
+  },
+  {
+   "id": "wall-breakers-evolution",
+   "name": "Wall Breakers Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/wall-breakers-evolution.webp"
+  },
+  {
+   "id": "witch-evolution",
+   "name": "Witch Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/witch-evolution.webp"
+  },
+  {
+   "id": "wizard-evolution",
+   "name": "Wizard Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/wizard-evolution.webp"
+  },
+  {
+   "id": "zap-evolution",
+   "name": "Zap Evolution",
+   "icon": "assets/icons/clash-royale/evolutions/zap-evolution.webp"
+  }
+ ]
+}

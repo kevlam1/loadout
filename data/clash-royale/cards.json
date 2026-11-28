@@ -1,0 +1,1058 @@
+{
+ "source": "https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master/cards/",
+ "note": "names from cr-api-data (2023) where known, else from the file name",
+ "checked": "2026-11-28",
+ "count": 137,
+ "items": [
+  {
+   "id": "archer-queen",
+   "name": "Archer Queen",
+   "elixir": 5,
+   "rarity": "Champion",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/archer-queen.webp"
+  },
+  {
+   "id": "archers",
+   "name": "Archers",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/archers.webp"
+  },
+  {
+   "id": "arrows",
+   "name": "Arrows",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/arrows.webp"
+  },
+  {
+   "id": "baby-dragon",
+   "name": "Baby Dragon",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/baby-dragon.webp"
+  },
+  {
+   "id": "baby-goblins",
+   "name": "Baby Goblins",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/baby-goblins.webp"
+  },
+  {
+   "id": "balloon",
+   "name": "Balloon",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/balloon.webp"
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "elixir": 3,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/bandit.webp"
+  },
+  {
+   "id": "barbarian-barrel",
+   "name": "Barbarian Barrel",
+   "elixir": 2,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/barbarian-barrel.webp"
+  },
+  {
+   "id": "barbarian-hut",
+   "name": "Barbarian Hut",
+   "elixir": 6,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/barbarian-hut.webp"
+  },
+  {
+   "id": "barbarian-launcher",
+   "name": "Barbarian Launcher",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/barbarian-launcher.webp"
+  },
+  {
+   "id": "barbarians",
+   "name": "Barbarians",
+   "elixir": 5,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/barbarians.webp"
+  },
+  {
+   "id": "bats",
+   "name": "Bats",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/bats.webp"
+  },
+  {
+   "id": "battle-healer",
+   "name": "Battle Healer",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/battle-healer.webp"
+  },
+  {
+   "id": "battle-ram",
+   "name": "Battle Ram",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/battle-ram.webp"
+  },
+  {
+   "id": "berserker",
+   "name": "Berserker",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/berserker.webp"
+  },
+  {
+   "id": "bomb-tower",
+   "name": "Bomb Tower",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/bomb-tower.webp"
+  },
+  {
+   "id": "bomber",
+   "name": "Bomber",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/bomber.webp"
+  },
+  {
+   "id": "boss-bandit",
+   "name": "Boss Bandit",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/boss-bandit.webp"
+  },
+  {
+   "id": "bowler",
+   "name": "Bowler",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/bowler.webp"
+  },
+  {
+   "id": "cannon",
+   "name": "Cannon",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/cannon.webp"
+  },
+  {
+   "id": "cannon-cart",
+   "name": "Cannon Cart",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/cannon-cart.webp"
+  },
+  {
+   "id": "cannoneer",
+   "name": "Cannoneer",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/cannoneer.webp"
+  },
+  {
+   "id": "clone",
+   "name": "Clone",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/clone.webp"
+  },
+  {
+   "id": "dagger-duchess",
+   "name": "Dagger Duchess",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/dagger-duchess.webp"
+  },
+  {
+   "id": "dark-prince",
+   "name": "Dark Prince",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/dark-prince.webp"
+  },
+  {
+   "id": "dart-goblin",
+   "name": "Dart Goblin",
+   "elixir": 3,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/dart-goblin.webp"
+  },
+  {
+   "id": "earthquake",
+   "name": "Earthquake",
+   "elixir": 3,
+   "rarity": "Rare",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/earthquake.webp"
+  },
+  {
+   "id": "electro-dragon",
+   "name": "Electro Dragon",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/electro-dragon.webp"
+  },
+  {
+   "id": "electro-giant",
+   "name": "Electro Giant",
+   "elixir": 7,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/electro-giant.webp"
+  },
+  {
+   "id": "electro-spirit",
+   "name": "Electro Spirit",
+   "elixir": 1,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/electro-spirit.webp"
+  },
+  {
+   "id": "electro-wizard",
+   "name": "Electro Wizard",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/electro-wizard.webp"
+  },
+  {
+   "id": "elite-barbarians",
+   "name": "Elite Barbarians",
+   "elixir": 6,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/elite-barbarians.webp"
+  },
+  {
+   "id": "elixir-collector",
+   "name": "Elixir Collector",
+   "elixir": 6,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/elixir-collector.webp"
+  },
+  {
+   "id": "elixir-golem",
+   "name": "Elixir Golem",
+   "elixir": 3,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/elixir-golem.webp"
+  },
+  {
+   "id": "executioner",
+   "name": "Executioner",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/executioner.webp"
+  },
+  {
+   "id": "fire-spirit",
+   "name": "Fire Spirit",
+   "elixir": 1,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/fire-spirit.webp"
+  },
+  {
+   "id": "fire-spirits",
+   "name": "Fire Spirits",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/fire-spirits.webp"
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/fireball.webp"
+  },
+  {
+   "id": "firecracker",
+   "name": "Firecracker",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/firecracker.webp"
+  },
+  {
+   "id": "fisherman",
+   "name": "Fisherman",
+   "elixir": 3,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/fisherman.webp"
+  },
+  {
+   "id": "flying-machine",
+   "name": "Flying Machine",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/flying-machine.webp"
+  },
+  {
+   "id": "freeze",
+   "name": "Freeze",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/freeze.webp"
+  },
+  {
+   "id": "furnace",
+   "name": "Furnace",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/furnace.webp"
+  },
+  {
+   "id": "giant",
+   "name": "Giant",
+   "elixir": 5,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/giant.webp"
+  },
+  {
+   "id": "giant-skeleton",
+   "name": "Giant Skeleton",
+   "elixir": 6,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/giant-skeleton.webp"
+  },
+  {
+   "id": "giant-snowball",
+   "name": "Giant Snowball",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/giant-snowball.webp"
+  },
+  {
+   "id": "goblin-barrel",
+   "name": "Goblin Barrel",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/goblin-barrel.webp"
+  },
+  {
+   "id": "goblin-cage",
+   "name": "Goblin Cage",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/goblin-cage.webp"
+  },
+  {
+   "id": "goblin-curse",
+   "name": "Goblin Curse",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/goblin-curse.webp"
+  },
+  {
+   "id": "goblin-demolisher",
+   "name": "Goblin Demolisher",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/goblin-demolisher.webp"
+  },
+  {
+   "id": "goblin-drill",
+   "name": "Goblin Drill",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/goblin-drill.webp"
+  },
+  {
+   "id": "goblin-gang",
+   "name": "Goblin Gang",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/goblin-gang.webp"
+  },
+  {
+   "id": "goblin-giant",
+   "name": "Goblin Giant",
+   "elixir": 6,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/goblin-giant.webp"
+  },
+  {
+   "id": "goblin-hut",
+   "name": "Goblin Hut",
+   "elixir": 5,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/goblin-hut.webp"
+  },
+  {
+   "id": "goblin-machine",
+   "name": "Goblin Machine",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/goblin-machine.webp"
+  },
+  {
+   "id": "goblins",
+   "name": "Goblins",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/goblins.webp"
+  },
+  {
+   "id": "goblinstein",
+   "name": "Goblinstein",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/goblinstein.webp"
+  },
+  {
+   "id": "golden-knight",
+   "name": "Golden Knight",
+   "elixir": 4,
+   "rarity": "Champion",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/golden-knight.webp"
+  },
+  {
+   "id": "golem",
+   "name": "Golem",
+   "elixir": 8,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/golem.webp"
+  },
+  {
+   "id": "graveyard",
+   "name": "Graveyard",
+   "elixir": 5,
+   "rarity": "Legendary",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/graveyard.webp"
+  },
+  {
+   "id": "guards",
+   "name": "Guards",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/guards.webp"
+  },
+  {
+   "id": "heal",
+   "name": "Heal",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/heal.webp"
+  },
+  {
+   "id": "heal-spirit",
+   "name": "Heal Spirit",
+   "elixir": 1,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/heal-spirit.webp"
+  },
+  {
+   "id": "hog-rider",
+   "name": "Hog Rider",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/hog-rider.webp"
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/hunter.webp"
+  },
+  {
+   "id": "ice-golem",
+   "name": "Ice Golem",
+   "elixir": 2,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/ice-golem.webp"
+  },
+  {
+   "id": "ice-spirit",
+   "name": "Ice Spirit",
+   "elixir": 1,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/ice-spirit.webp"
+  },
+  {
+   "id": "ice-wizard",
+   "name": "Ice Wizard",
+   "elixir": 3,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/ice-wizard.webp"
+  },
+  {
+   "id": "inferno-dragon",
+   "name": "Inferno Dragon",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/inferno-dragon.webp"
+  },
+  {
+   "id": "inferno-tower",
+   "name": "Inferno Tower",
+   "elixir": 5,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/inferno-tower.webp"
+  },
+  {
+   "id": "knight",
+   "name": "Knight",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/knight.webp"
+  },
+  {
+   "id": "lava-hound",
+   "name": "Lava Hound",
+   "elixir": 7,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/lava-hound.webp"
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning",
+   "elixir": 6,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/lightning.webp"
+  },
+  {
+   "id": "little-prince",
+   "name": "Little Prince",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/little-prince.webp"
+  },
+  {
+   "id": "lumberjack",
+   "name": "Lumberjack",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/lumberjack.webp"
+  },
+  {
+   "id": "magic-archer",
+   "name": "Magic Archer",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/magic-archer.webp"
+  },
+  {
+   "id": "mega-knight",
+   "name": "Mega Knight",
+   "elixir": 7,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/mega-knight.webp"
+  },
+  {
+   "id": "mega-minion",
+   "name": "Mega Minion",
+   "elixir": 3,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/mega-minion.webp"
+  },
+  {
+   "id": "mighty-miner",
+   "name": "Mighty Miner",
+   "elixir": 4,
+   "rarity": "Champion",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/mighty-miner.webp"
+  },
+  {
+   "id": "miner",
+   "name": "Miner",
+   "elixir": 3,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/miner.webp"
+  },
+  {
+   "id": "mini-pekka",
+   "name": "Mini P.E.K.K.A",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/mini-pekka.webp"
+  },
+  {
+   "id": "minion-horde",
+   "name": "Minion Horde",
+   "elixir": 5,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/minion-horde.webp"
+  },
+  {
+   "id": "minions",
+   "name": "Minions",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/minions.webp"
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror",
+   "elixir": 1,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/mirror.webp"
+  },
+  {
+   "id": "monk",
+   "name": "Monk",
+   "elixir": 5,
+   "rarity": "Champion",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/monk.webp"
+  },
+  {
+   "id": "mortar",
+   "name": "Mortar",
+   "elixir": 4,
+   "rarity": "Common",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/mortar.webp"
+  },
+  {
+   "id": "mother-witch",
+   "name": "Mother Witch",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/mother-witch.webp"
+  },
+  {
+   "id": "musketeer",
+   "name": "Musketeer",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/musketeer.webp"
+  },
+  {
+   "id": "night-witch",
+   "name": "Night Witch",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/night-witch.webp"
+  },
+  {
+   "id": "pekka",
+   "name": "P.E.K.K.A",
+   "elixir": 7,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/pekka.webp"
+  },
+  {
+   "id": "party-hut",
+   "name": "Party Hut",
+   "elixir": 5,
+   "rarity": "Legendary",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/party-hut.webp"
+  },
+  {
+   "id": "party-rocket",
+   "name": "Party Rocket",
+   "elixir": 5,
+   "rarity": "Legendary",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/party-rocket.webp"
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix",
+   "elixir": 4,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/phoenix.webp"
+  },
+  {
+   "id": "poison",
+   "name": "Poison",
+   "elixir": 4,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/poison.webp"
+  },
+  {
+   "id": "prince",
+   "name": "Prince",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/prince.webp"
+  },
+  {
+   "id": "princess",
+   "name": "Princess",
+   "elixir": 3,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/princess.webp"
+  },
+  {
+   "id": "rage",
+   "name": "Rage",
+   "elixir": 2,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/rage.webp"
+  },
+  {
+   "id": "raging-prince",
+   "name": "Raging Prince",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/raging-prince.webp"
+  },
+  {
+   "id": "ram-rider",
+   "name": "Ram Rider",
+   "elixir": 5,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/ram-rider.webp"
+  },
+  {
+   "id": "rascals",
+   "name": "Rascals",
+   "elixir": 5,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/rascals.webp"
+  },
+  {
+   "id": "rocket",
+   "name": "Rocket",
+   "elixir": 6,
+   "rarity": "Rare",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/rocket.webp"
+  },
+  {
+   "id": "rocket-silo",
+   "name": "Rocket Silo",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/rocket-silo.webp"
+  },
+  {
+   "id": "royal-chef",
+   "name": "Royal Chef",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/royal-chef.webp"
+  },
+  {
+   "id": "royal-delivery",
+   "name": "Royal Delivery",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/royal-delivery.webp"
+  },
+  {
+   "id": "royal-ghost",
+   "name": "Royal Ghost",
+   "elixir": 3,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/royal-ghost.webp"
+  },
+  {
+   "id": "royal-giant",
+   "name": "Royal Giant",
+   "elixir": 6,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/royal-giant.webp"
+  },
+  {
+   "id": "royal-hogs",
+   "name": "Royal Hogs",
+   "elixir": 5,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/royal-hogs.webp"
+  },
+  {
+   "id": "royal-recruits",
+   "name": "Royal Recruits",
+   "elixir": 7,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/royal-recruits.webp"
+  },
+  {
+   "id": "rune-giant",
+   "name": "Rune Giant",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/rune-giant.webp"
+  },
+  {
+   "id": "santa-hog-rider",
+   "name": "Santa Hog Rider",
+   "elixir": 5,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/santa-hog-rider.webp"
+  },
+  {
+   "id": "skeleton-army",
+   "name": "Skeleton Army",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/skeleton-army.webp"
+  },
+  {
+   "id": "skeleton-barrel",
+   "name": "Skeleton Barrel",
+   "elixir": 3,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/skeleton-barrel.webp"
+  },
+  {
+   "id": "skeleton-dragons",
+   "name": "Skeleton Dragons",
+   "elixir": 4,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/skeleton-dragons.webp"
+  },
+  {
+   "id": "skeleton-king",
+   "name": "Skeleton King",
+   "elixir": 4,
+   "rarity": "Champion",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/skeleton-king.webp"
+  },
+  {
+   "id": "skeletons",
+   "name": "Skeletons",
+   "elixir": 1,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/skeletons.webp"
+  },
+  {
+   "id": "sparky",
+   "name": "Sparky",
+   "elixir": 6,
+   "rarity": "Legendary",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/sparky.webp"
+  },
+  {
+   "id": "spear-goblins",
+   "name": "Spear Goblins",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/spear-goblins.webp"
+  },
+  {
+   "id": "spirit-empress",
+   "name": "Spirit Empress",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/spirit-empress.webp"
+  },
+  {
+   "id": "suspicious-bush",
+   "name": "Suspicious Bush",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/suspicious-bush.webp"
+  },
+  {
+   "id": "terry",
+   "name": "Terry",
+   "elixir": 4,
+   "rarity": "Champion",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/terry.webp"
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "elixir": 4,
+   "rarity": "Common",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/tesla.webp"
+  },
+  {
+   "id": "the-log",
+   "name": "The Log",
+   "elixir": 2,
+   "rarity": "Legendary",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/the-log.webp"
+  },
+  {
+   "id": "three-musketeers",
+   "name": "Three Musketeers",
+   "elixir": 9,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/three-musketeers.webp"
+  },
+  {
+   "id": "tombstone",
+   "name": "Tombstone",
+   "elixir": 3,
+   "rarity": "Rare",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/tombstone.webp"
+  },
+  {
+   "id": "tornado",
+   "name": "Tornado",
+   "elixir": 3,
+   "rarity": "Epic",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/tornado.webp"
+  },
+  {
+   "id": "tower-princess",
+   "name": "Tower Princess",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/tower-princess.webp"
+  },
+  {
+   "id": "valkyrie",
+   "name": "Valkyrie",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/valkyrie.webp"
+  },
+  {
+   "id": "vines",
+   "name": "Vines",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/vines.webp"
+  },
+  {
+   "id": "void",
+   "name": "Void",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/void.webp"
+  },
+  {
+   "id": "wall-breakers",
+   "name": "Wall Breakers",
+   "elixir": 2,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/wall-breakers.webp"
+  },
+  {
+   "id": "warmth",
+   "name": "Warmth",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/warmth.webp"
+  },
+  {
+   "id": "witch",
+   "name": "Witch",
+   "elixir": 5,
+   "rarity": "Epic",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/witch.webp"
+  },
+  {
+   "id": "wizard",
+   "name": "Wizard",
+   "elixir": 5,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/wizard.webp"
+  },
+  {
+   "id": "wizard-trio",
+   "name": "Wizard Trio",
+   "nameFromFile": true,
+   "icon": "assets/icons/clash-royale/cards/wizard-trio.webp"
+  },
+  {
+   "id": "x-bow",
+   "name": "X-Bow",
+   "elixir": 6,
+   "rarity": "Epic",
+   "type": "Building",
+   "icon": "assets/icons/clash-royale/cards/x-bow.webp"
+  },
+  {
+   "id": "zap",
+   "name": "Zap",
+   "elixir": 2,
+   "rarity": "Common",
+   "type": "Spell",
+   "icon": "assets/icons/clash-royale/cards/zap.webp"
+  },
+  {
+   "id": "zappies",
+   "name": "Zappies",
+   "elixir": 4,
+   "rarity": "Rare",
+   "type": "Troop",
+   "icon": "assets/icons/clash-royale/cards/zappies.webp"
+  }
+ ]
+}

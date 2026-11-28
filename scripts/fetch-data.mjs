@@ -292,7 +292,42 @@ async function pokemonUnite() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite }
+// ---------- Clash Royale: RoyaleAPI's cr-api-assets and cr-api-data ----------
+// cr-api-assets (under Supercell's Fan Content Policy, its LICENSE says; updated 2026-03) has 206 card images in cards/:
+// 157 base cards and 49 evolutions (-ev1). cr-api-data (last updated 2023-12) names 120 of them with elixir and rarity.
+// The newer 37 get their name from the file name (nameFromFile: true). Left out: the placeholders (card-*-unknown), the
+// "-hero" variants and the "super-" event cards. Its README asks to clone the files rather than link to them, which is
+// what this script does.
+async function clashRoyale() {
+  const assets = 'https://raw.githubusercontent.com/RoyaleAPI/cr-api-assets/master'
+  const tree = (await getJson('https://api.github.com/repos/RoyaleAPI/cr-api-assets/git/trees/master?recursive=1')).tree
+  const known = new Map((await getJson('https://raw.githubusercontent.com/RoyaleAPI/cr-api-data/master/docs/json/cards.json')).map((c) => [c.key, c]))
+  const title = (key) => key.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ')
+  const files = tree.filter((x) => /^cards\/[^/_]+\.png$/.test(x.path)).map((x) => x.path.slice(6, -4))
+  const keep = (k) => !/^card-.*-unknown$/.test(k) && !/-hero$/.test(k) && !/^super-/.test(k)
+  const nameOf = (key) => known.get(key)?.name ?? title(key)
+  const cards = files.filter((k) => !/-ev\d$/.test(k) && keep(k)).map((k) => {
+    const c = known.get(k)
+    return { id: slug(nameOf(k)), name: nameOf(k), ...(c ? { elixir: c.elixir, rarity: c.rarity, type: c.type } : { nameFromFile: true }), icon: `assets/icons/clash-royale/cards/${slug(nameOf(k))}.webp`, file: k }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  const evolutions = files.filter((k) => /-ev\d$/.test(k) && keep(k.replace(/-ev\d$/, ''))).map((k) => {
+    const base = k.replace(/-ev\d$/, '')
+    const name = `${nameOf(base)} Evolution`
+    return { id: slug(name), name, icon: `assets/icons/clash-royale/evolutions/${slug(name)}.webp`, file: k }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  const icons = [...cards, ...evolutions].map((c) => ({ url: `${assets}/cards/${c.file}.png`, out: out(c.icon), trim: true }))
+  const strip = (list) => list.map(({ file, ...rest }) => rest)
+  return {
+    files: {
+      'data/clash-royale/cards.json': dataFile(`${assets}/cards/`, strip(cards), 'names from cr-api-data (2023) where known, else from the file name'),
+      'data/clash-royale/evolutions.json': dataFile(`${assets}/cards/`, strip(evolutions), 'the -ev1 card images'),
+    },
+    icons,
+    iconDirs: ['assets/icons/clash-royale'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

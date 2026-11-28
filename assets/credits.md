@@ -4,6 +4,8 @@ Loadout is a free, noncommercial class project. It is not affiliated with or end
 
 Loadout was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
 
+This content is not affiliated with, endorsed, sponsored, or specifically approved by Supercell and Supercell is not responsible for it. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy.
+
 Every set below was copied into this repo (icons shrunk to 96 px WebP by `scripts/fetch-data.mjs`) on the date shown.
 
 | Game | What | Source | License or terms | Copied |
@@ -18,5 +20,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Dota 2 | Heroes and items (`data/dota-2/`, `assets/icons/dota-2/heroes/`, `items/`) | OpenDota's dotaconstants, `raw.githubusercontent.com/odota/dotaconstants`; pictures from Valve's CDN | MIT (dotaconstants); the art belongs to Valve | 2026-11-28 |
 | Dota 2 | Medal icons (`assets/icons/dota-2/ranks/`) and medal names | OpenDota's web app, `github.com/odota/web` | MIT | 2026-11-28 |
 | Pokémon Unite | Roster, battle types and roster art (`data/pokemon-unite/pokemon.json`, `assets/icons/pokemon-unite/`) | The official site, `unite.pokemon.com` (roster page) | No fan terms found; the art belongs to The Pokémon Company | 2026-11-28 |
+| Clash Royale | Card and evolution images (`data/clash-royale/`, `assets/icons/clash-royale/`) | RoyaleAPI, `raw.githubusercontent.com/RoyaleAPI/cr-api-assets`; card names from `cr-api-data` | Supercell's Fan Content Policy (the repo's LICENSE) | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |
