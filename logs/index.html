@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 37 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 38 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">36</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">37</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -652,6 +652,7 @@
     <li><a href="#entry-35"><span class="n">35</span><span>Deadlock, typed in, and favorites that share the width</span></a></li>
     <li><a href="#entry-36"><span class="n">36</span><span>Rainbow Six Siege, attackers and defenders</span></a></li>
     <li><a href="#entry-37"><span class="n">37</span><span>Destiny 2, and a better layout for typed-in games</span></a></li>
+    <li><a href="#entry-38"><span class="n">38</span><span>Team Fortress 2, nine classes</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1296,6 +1297,23 @@
 <ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots at 1280 and 390 px, light and dark, of a Destiny 2 card (Warlock, Prismatic, Gjallarhorn, 312 raid clears), an Apex card and a StarCraft II card with the new layout. The 12-game card is unchanged.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Exotics and raids stay typed in until there's a key. Making one is free, but it's my account and a secret, so Claude didn't make one.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-38">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-38-body">
+    <span class="num">38</span>
+    <span><span class="title">Team Fortress 2, nine classes</span><span class="sum">Claude made Team Fortress 2 ready with the nine classes and their emblems from the official wiki, and competitive formats quoted from it.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-38-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B20). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Team Fortress 2 is the 21st ready game, with 8 slots: top 3 classes as the headline, the format I play (Casual, 6v6, Highlander, Prolander, 4v4, Ultiduo, Bball), favorite weapon, and, folded away, time played in hours, favorite map, the hat I flex, style (including Mann vs. Machine and Trickstabber) and a hot take.</li><li>Sources, checked before downloading: teamfortress.com has no robots.txt and links the nine classes. The official TF2 wiki allows its article and file pages (it blocks only its API and special pages). Each class's emblem comes from its wiki file page, which says it was extracted from the game and is © Valve. The script reads the image address from that page, so nothing is guessed. It's in the credits.</li><li>The competitive formats are quoted from the wiki's &quot;Competitive play&quot; page, which also confirmed &quot;Casual&quot; as the name of the normal mode. &quot;Mann vs. Machine&quot; is from the official site.</li><li>A small fix from the design review: the time stat read &quot;Hours played / 3,120 / hours&quot;, so the label is &quot;Time played&quot; now.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card with Medic, Soldier and Spy, Highlander, the Crusader's Crossbow and Badwater Basin, at 1280 and 390 px, in light and dark: the emblems read clearly on both themes.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Weapons and maps are typed in for now. A favorite weapon per main is noted for this game's second pass.</li></ul>
   </div></div></div>
 </article>
       </section>

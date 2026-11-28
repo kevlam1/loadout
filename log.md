@@ -974,6 +974,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 38. Team Fortress 2, nine classes (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B20). Claude did it on its own while I was away.
+
+**What changed**
+- Team Fortress 2 is the 21st ready game, with 8 slots: top 3 classes as the headline, the format I play (Casual, 6v6, Highlander, Prolander, 4v4, Ultiduo, Bball), favorite weapon, and, folded away, time played in hours, favorite map, the hat I flex, style (including Mann vs. Machine and Trickstabber) and a hot take.
+- Sources, checked before downloading: teamfortress.com has no robots.txt and links the nine classes. The official TF2 wiki allows its article and file pages (it blocks only its API and special pages). Each class's emblem comes from its wiki file page, which says it was extracted from the game and is © Valve. The script reads the image address from that page, so nothing is guessed. It's in the credits.
+- The competitive formats are quoted from the wiki's "Competitive play" page, which also confirmed "Casual" as the name of the normal mode. "Mann vs. Machine" is from the official site.
+- A small fix from the design review: the time stat read "Hours played / 3,120 / hours", so the label is "Time played" now.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card with Medic, Soldier and Spy, Highlander, the Crusader's Crossbow and Badwater Basin, at 1280 and 390 px, in light and dark: the emblems read clearly on both themes.
+
+**Decisions**
+- Weapons and maps are typed in for now. A favorite weapon per main is noted for this game's second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
