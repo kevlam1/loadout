@@ -13,6 +13,7 @@ export const SUMMARIES = {
   8: 'Claude built the slot system every game will use (rank, picks, top 3 with roles, choices, tags, text, numbers) with a strict checker for shared links, and its tests caught all six bugs it planted on purpose.',
   9: 'Claude built the card and its shareable link, which keeps the card out of server logs and drops broken pieces instead of breaking, and fixed a test that had let one planted bug through.',
   10: 'Claude gave League 13 slots and Valorant 10 (ranks from official sources, items, keystones, weapons, maps and more, with 400 icons) and fixed three icon problems its own design review found.',
+  11: 'Claude made card links open a real card on the page, turned Bob and Mika into sample cards, added in-game names, and fixed four layout problems its design review found.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

@@ -245,6 +245,39 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 11. Opening a card link shows the card (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A5). Claude built it on its own while I was away.
+
+**What changed**
+- A link with `#card=...` now opens that card on the page, in the prototype's layout:
+  - a side panel with the name, bio, tags, games count, years gaming, platforms and a "Copy card link" button;
+  - "Mains across games" when there are two or more games;
+  - game tiles that show each game's rank;
+  - the chosen game's details.
+- In the details, ranks show with their emblem and peak rank, top 3 picks show as icon tiles with Main, Secondary and Pocket, favorites show as icon rows, tags show as chips, and the hot take shows as a quote.
+- The page loads only the data for the games on the card, and redraws when the link in the address bar changes.
+- The prototype's hard-coded Bob and Mika are gone. They're real sample cards now (`src/samples.mjs`), and looking one up opens their card's link, so the address can be shared. They only have League and Valorant for now. Their Street Fighter, Smash, Melee, Tekken and Genshin come back when those games are ready (listed in `docs/todo.md`).
+- Cards got an in-game name per game (shown under the game's title), because the product rules call for one and the card had no place for it. It's an optional extra, so links made before still work. Cards also got `peekGameIds`, which reads which games a link has before loading their data.
+- The page is built with a small helper (`src/ui/dom.mjs`) that always puts card text in as plain text, never as HTML.
+
+**What I checked**
+- In headless Chrome at 1280 and 390 px, light and dark, Bob's card shows 2 game tiles, 3 stats, 5 mains and 6 favorites with 0 broken icons, and Mika's Valorant card shows its white role icon and pale weapon art drawn properly in both themes.
+- A card link with HTML and script tags in the name, bio, tags, in-game name and hot take showed every one of them as plain text, with 0 extra elements on the page. It also had a game that isn't ready (chess), which was dropped with a short note. A broken link shows "This card link doesn't work", and clearing the address hides the card again. No page errors.
+- All 5 test files pass (16 new checks for in-game names and `peekGameIds`, and a new `test-samples.mjs`).
+- The design review fixed four things before pushing:
+  - The left column (top champions) was much shorter than the favorites, so playstyle tags moved under the champions.
+  - "412,000 pts" repeated the label, so the unit is gone.
+  - On phones the side panel filled the whole first screen, so it's a compact header now, with the avatar beside the name and game tiles two to a row.
+  - A single rank stat stretched across the whole panel, and a one-game card repeated its main in "Mains across games", so both are fixed.
+
+**Decisions**
+- Every game is labeled "Self-reported", since there are no live stats.
+- Mika keeps her Melee, Tekken and Genshin bio even though only Valorant shows for now, because those games are on the way.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
