@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 52 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 53 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">51</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">52</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -667,6 +667,7 @@
     <li><a href="#entry-50"><span class="n">50</span><span>Dragon Ball FighterZ, a team of three</span></a></li>
     <li><a href="#entry-51"><span class="n">51</span><span>KOF XV, and searching by team</span></a></li>
     <li><a href="#entry-52"><span class="n">52</span><span>Adding a game when there are 32 to choose from</span></a></li>
+    <li><a href="#entry-53"><span class="n">53</span><span>Granblue Fantasy Versus: Rising, from two articles</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1566,6 +1567,23 @@
 <ul><li>In headless Chrome: 8 buttons at first, &quot;Show all 32 games&quot; shows 32, &quot;street&quot; finds Street Fighter 6, and &quot;ff14&quot; says no ready game matches yet. The editor scenario now also checks that the row starts short and that its search finds Street Fighter 6.</li><li>All 6 test files pass and all 7 browser scenarios pass. One honest note on speed: the first speed run measured a cold &quot;add a game&quot; at 106 ms, over the 100 ms budget. Three runs right after measured 81, 39 and 85 ms, all passing. The first, cold add has always been near the line (78–96 ms in earlier rounds), and this change draws fewer buttons, not more, so that one reading looks like a slow first start.</li><li>Screenshots at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Search plus &quot;Show all&quot; rather than a smaller font or a scrolling box, so every game is still one tap or a few letters away.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-53">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-53-body">
+    <span class="num">53</span>
+    <span><span class="title">Granblue Fantasy Versus: Rising, from two articles</span><span class="sum">Claude made Granblue Fantasy Versus: Rising ready with 41 characters joined from two Wikipedia articles, and taught the roster helper table headings without changing any earlier game.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-53-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B32). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Granblue Fantasy Versus: Rising is the 33rd ready game, with 7 slots: top 3 characters as the headline, rank, and, folded away, style, favorite Skybound Art, whether I also play the Granblue Fantasy RPG, a favorite character in the story and a hot take.</li><li>The roster needed two articles. Rising's article says &quot;All twenty five characters from the first game return&quot; and lists only its 4 new base characters and 12 DLC, so the other 25 come from the first game's article, which says &quot;In total, there are 25 characters&quot;. That's 41 in all, grouped as &quot;From the first game&quot;, &quot;New in Rising&quot; and &quot;Rising DLC&quot; so the picker can filter. The script stops if the total isn't 41. Footnote lines like &quot;↑ Guest character&quot; are dropped.</li><li>A change to the roster helper: Rising's article labels its lists with table headings, which the helper didn't read, so the 4 new base characters first came out as DLC. The helper now reads table headings too. That broke Mortal Kombat 1, whose fetcher found its Kameo list by a sub-heading that a table heading now overwrote. So each name also gets its real sub-heading as a separate field, and Mortal Kombat uses that. Claude then refetched all seven Wikipedia games; git shows no change to any of the six earlier ones.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: the 25 + 4 + 12 split, no footnote lines, and Margaret &quot;Meg&quot; Bluemarine spelled right.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Gran, 2B, Margaret &quot;Meg&quot; Bluemarine, Master) at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>When a helper change could ripple, refetch every game that uses it and let git show what moved.</li></ul>
   </div></div></div>
 </article>
       </section>

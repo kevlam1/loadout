@@ -1292,6 +1292,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 53. Granblue Fantasy Versus: Rising, from two articles (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B32). Claude did it on its own while I was away.
+
+**What changed**
+- Granblue Fantasy Versus: Rising is the 33rd ready game, with 7 slots: top 3 characters as the headline, rank, and, folded away, style, favorite Skybound Art, whether I also play the Granblue Fantasy RPG, a favorite character in the story and a hot take.
+- The roster needed two articles. Rising's article says "All twenty five characters from the first game return" and lists only its 4 new base characters and 12 DLC, so the other 25 come from the first game's article, which says "In total, there are 25 characters". That's 41 in all, grouped as "From the first game", "New in Rising" and "Rising DLC" so the picker can filter. The script stops if the total isn't 41. Footnote lines like "↑ Guest character" are dropped.
+- A change to the roster helper: Rising's article labels its lists with table headings, which the helper didn't read, so the 4 new base characters first came out as DLC. The helper now reads table headings too. That broke Mortal Kombat 1, whose fetcher found its Kameo list by a sub-heading that a table heading now overwrote. So each name also gets its real sub-heading as a separate field, and Mortal Kombat uses that. Claude then refetched all seven Wikipedia games; git shows no change to any of the six earlier ones.
+
+**What I checked**
+- All 6 test files pass. New data checks: the 25 + 4 + 12 split, no footnote lines, and Margaret "Meg" Bluemarine spelled right.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (Gran, 2B, Margaret "Meg" Bluemarine, Master) at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- When a helper change could ripple, refetch every game that uses it and let git show what moved.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
