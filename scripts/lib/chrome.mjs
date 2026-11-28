@@ -2,6 +2,7 @@
 // WebSocket and fetch, no packages). Used by scripts/check-pages.mjs and scripts/lib/icons.mjs.
 // close() stops only the Chrome this started and deletes its profile folder (cdp-loadout-... in Temp).
 import { mkdtemp, rm } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { spawn } from 'node:child_process'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
@@ -13,16 +14,27 @@ export async function startChrome() {
   const profile = await mkdtemp(join(tmpdir(), 'cdp-loadout-'))
   const debugPort = 9300 + Math.floor(Math.random() * 600)
   const proc = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${debugPort}`, `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'])
-  // Chrome can hold files in its profile for a moment after it is stopped (a profile was left behind once,
-  // 2026-11-28), so the delete is retried a few times before giving up with a message.
+  const exited = new Promise((resolve) => proc.once('exit', resolve))
+  // Profiles were left behind twice on 2026-11-28: killing only Chrome's main process left its helper processes
+  // writing into the profile after it was deleted. So: ask Chrome to quit (Browser.close on the browser connection),
+  // wait for it to exit (kill only as a fallback), then delete, and check again a moment later in case a helper wrote
+  // back into the folder.
   const close = async () => {
-    proc.kill()
-    for (let attempt = 1; attempt <= 6; attempt++) {
-      await sleep(attempt === 1 ? 800 : 700)
-      try { await rm(profile, { recursive: true, force: true }); return } catch (e) {
-        if (attempt === 6) console.log(`Could not delete the Chrome profile ${profile}: ${e.message}`)
-      }
+    try {
+      const version = await (await fetch(`http://127.0.0.1:${debugPort}/json/version`, { signal: AbortSignal.timeout(2000) })).json()
+      const browser = new WebSocket(version.webSocketDebuggerUrl)
+      await new Promise((resolve, reject) => { browser.addEventListener('open', resolve); browser.addEventListener('error', reject) })
+      browser.send(JSON.stringify({ id: 1, method: 'Browser.close' }))
+    } catch { /* Chrome never started or already stopped */ }
+    const done = await Promise.race([exited.then(() => true), sleep(4000).then(() => false)])
+    if (!done) { proc.kill(); await Promise.race([exited, sleep(2000)]) }
+    for (let attempt = 1; attempt <= 8; attempt++) {
+      await sleep(attempt === 1 ? 300 : 600)
+      try { await rm(profile, { recursive: true, force: true }) } catch { continue }
+      await sleep(700)
+      if (!existsSync(profile)) return
     }
+    console.log(`Could not delete the Chrome profile ${profile}; delete it by hand.`)
   }
   try {
     let targets
