@@ -17,6 +17,9 @@ const RIOT = 'Loadout was created under Riot Games\' "Legal Jibber Jabber" polic
 check(() => assert.ok(page.includes(RIOT), 'the footer has Riot\'s disclaimer word for word'))
 check(() => assert.ok(credits.includes(RIOT), 'the credits repeat it'))
 check(() => assert.match(page, /not affiliated with or endorsed by any game publisher/, 'the footer says Loadout is not affiliated'))
+// Supercell's Fan Content Policy asks for this text wherever its games' art is used (Clash Royale, Brawl Stars).
+check(() => assert.ok(page.includes('This content is not affiliated with, endorsed, sponsored, or specifically approved by Supercell and Supercell is not responsible for it.'), 'the footer has Supercell\x27s disclaimer'))
+check(() => assert.ok(page.includes('https://supercell.com/en/fan-content-policy/'), 'and links to the policy'))
 check(() => assert.match(page, /href="#credits"/, 'the footer links to the credits'))
 
 // Every data file's source host is credited.
