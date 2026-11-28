@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 16 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 17 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">15</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">16</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -631,6 +631,7 @@
     <li><a href="#entry-14"><span class="n">14</span><span>Footer, Riot's disclaimer and a credits page</span></a></li>
     <li><a href="#entry-15"><span class="n">15</span><span>Light and dark mode button</span></a></li>
     <li><a href="#entry-16"><span class="n">16</span><span>The game grid, and the foundation is done</span></a></li>
+    <li><a href="#entry-17"><span class="n">17</span><span>TFT is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -918,6 +919,23 @@
 <ul><li>New scenario <code>scripts/checks/catalog.js</code>, which passes at 1280 and 390 px, light and dark:<ul><li>70 tiles, with the two ready games first and the only links;</li><li>&quot;ssbu&quot; finds Smash Ultimate and &quot;ff14&quot; finds FFXIV;</li><li>a nonsense search says so and every chip counts 0;</li><li>Fighting shows 18;</li><li>clicking League opens the editor with League added once, even when clicked again.</li></ul></li><li>New Node checks for the search and the order (682 catalog checks now), including that every nickname belongs to a real game.</li><li>The design review caught a layout slip of Claude's own: without the line break the old grid had, the &quot;Coming soon&quot; label sat on the same line as short names (&quot;TFT Coming soon&quot;) but under long ones. It's fixed, with the name always on its own line.</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Part A is done. From the next round, the loop goes one game per round (Part B), with a polish round mixed in every five rounds.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-17">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-17-body">
+    <span class="num">17</span>
+    <span><span class="title">TFT is ready</span><span class="sum">Claude made TFT the third ready game, with Set 17 champions as Carry, Tank and Flex, traits, ranks, Little Legends and comps, after checking the tiers with Riot and untangling messy data.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-17-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B1, the first game round). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>TFT has 12 slots:<ul><li>favorite champions labelled Carry, Tank and Flex (how TFT players actually talk about their board);</li><li>favorite traits;</li><li>Ranked and Double Up ranks with the rank emblems;</li><li>Little Legend;</li><li>go-to comp;</li><li>playstyle tags (reroll, fast 8, flex, econ, lose-streak, win-streak, one-comp forcer, augment gambler, always scouting);</li><li>Double Up partner, top 4 rate and a hot take.</li></ul></li><li>New data from CommunityDragon: Set 17's 63 champions and 35 traits, and 123 Little Legend species, with 221 icons (695 KB). Trait icons are white glyphs, so they're drawn in the text color like Valorant's role icons. TFT uses the same rank art as League, so it reuses League's emblems.</li><li>The icon shrinker now retries a slow download up to three times, after one slow file stopped a whole run, and can crop wide art to fill a square.</li><li>The home page's &quot;League of Legends and Valorant are ready&quot; sentence is generated from the catalog now (&quot;League of Legends, Valorant and TFT are ready. 67 more…&quot;), so it stays true as games are added.</li><li>In the editor, the preview card uses the compact header (avatar beside the name), because the preview column is narrow.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>TFT's tiers come from Riot's &quot;Teamfight Tactics Ranked FAQ&quot; (March 2026): &quot;the same Tiers are available: Iron, Bronze, Silver, Gold, Platinum, Emerald, and Diamond, as well as Master, Grandmaster and Challenger&quot;. Riot's Double Up article says it uses &quot;the same metallic tiers ... with four divisions per tier&quot;. Hyper Roll's ranks couldn't be found on any page Claude read, so there's no Hyper Roll slot instead of a guessed one.</li><li>The data needed care:<ul><li>CommunityDragon's file has 70+ old sets and modes, so Claude used Set 17, the current regular set.</li><li>One Miss Fortune was an internal &quot;TraitClone&quot; copy, so it's left out.</li><li>&quot;Stargazer&quot; appeared 8 times as internal variants with one icon, which the script's duplicate check caught, so each trait name is kept once.</li><li>The 2,040 Little Legends are 141 species, so the pick is by species, one icon each, with no work-in-progress entries.</li><li>Augments are a tangle of 1,604 entries across modes, so they wait for TFT's second pass.</li></ul></li><li>In headless Chrome, Claude built a TFT card in the editor: Aatrox (Carry), Briar (Tank), Fizz (Flex), two traits, Gold IV and a Little Legend, with 0 broken icons and a 227-character link.</li><li>The design review caught that the Little Legend pictures are wide banners, which came out as thin strips in a square. They're cropped to fill the tile now, and Claude checked them in a screenshot.</li><li>All 6 test files and all 5 scenarios pass. The catalog scenario had &quot;2 ready games&quot; written into it, which broke when TFT became the third, so it counts the ready games from the page now.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Champions are tied to Set 17, and the label says so. When the set changes and the data is fetched again, cards that pick a champion from an old set keep everything else and show a short note.</li><li>Champion roles are Carry, Tank and Flex instead of Main, Secondary and Pocket, because that's how TFT players describe their picks.</li></ul>
   </div></div></div>
 </article>
       </section>

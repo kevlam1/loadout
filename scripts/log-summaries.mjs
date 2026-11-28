@@ -19,6 +19,7 @@ export const SUMMARIES = {
   14: 'Claude added a footer with Riot\'s required disclaimer, a credits page built from the credits file, and a test that fails if a new icon source is not credited.',
   15: 'Claude added a light and dark mode button that remembers my choice, follows my system setting until I click it, and never flashes the wrong theme on load.',
   16: 'Claude finished the foundation: ready games lead the grid and open the editor with that game added, search understands nicknames like "ff14", and CLAUDE.md got slimmer.',
+  17: 'Claude made TFT the third ready game, with Set 17 champions as Carry, Tank and Flex, traits, ranks, Little Legends and comps, after checking the tiers with Riot and untangling messy data.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

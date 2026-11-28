@@ -50,7 +50,7 @@ Use icons and images that exist online for free: open-source repos, community AP
 Each line: candidate slots, then data/icon sources **to check** (not verified yet). Run the expression question anyway; these are starting points.
 
 MOBA and strategy
-- [ ] B1. TFT: favorite traits, favorite comp (text), favorite augment, Little Legend, arena skin, rank + peak, Double Up partner. CommunityDragon TFT data (traits, champions, augments, companions).
+- [x] B1 (log entry 17; 12 slots. Left for its second pass: augments, which are 1,604 entries across modes in CommunityDragon's data, and Hyper Roll ranks, which could not be confirmed). TFT: favorite traits, favorite comp (text), favorite augment, Little Legend, arena skin, rank + peak, Double Up partner. CommunityDragon TFT data (traits, champions, augments, companions).
 - [ ] B2. Wild Rift: top 3 champions, lane, rank (its own tiers), favorite item. Check whether Data Dragon icons match its roster; official site for the roster.
 - [ ] B3. Dota 2: top 3 heroes, position 1-5, rank medal + MMR, favorite item, favorite courier/ward (text). `odota/dotaconstants` (heroes, items) and Dota's CDN images.
 - [ ] B4. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.

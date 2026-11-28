@@ -414,6 +414,43 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 17. TFT is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B1, the first game round). Claude built it on its own while I was away.
+
+**What changed**
+- TFT has 12 slots:
+  - favorite champions labelled Carry, Tank and Flex (how TFT players actually talk about their board);
+  - favorite traits;
+  - Ranked and Double Up ranks with the rank emblems;
+  - Little Legend;
+  - go-to comp;
+  - playstyle tags (reroll, fast 8, flex, econ, lose-streak, win-streak, one-comp forcer, augment gambler, always scouting);
+  - Double Up partner, top 4 rate and a hot take.
+- New data from CommunityDragon: Set 17's 63 champions and 35 traits, and 123 Little Legend species, with 221 icons (695 KB). Trait icons are white glyphs, so they're drawn in the text color like Valorant's role icons. TFT uses the same rank art as League, so it reuses League's emblems.
+- The icon shrinker now retries a slow download up to three times, after one slow file stopped a whole run, and can crop wide art to fill a square.
+- The home page's "League of Legends and Valorant are ready" sentence is generated from the catalog now ("League of Legends, Valorant and TFT are ready. 67 more…"), so it stays true as games are added.
+- In the editor, the preview card uses the compact header (avatar beside the name), because the preview column is narrow.
+
+**What I checked**
+- TFT's tiers come from Riot's "Teamfight Tactics Ranked FAQ" (March 2026): "the same Tiers are available: Iron, Bronze, Silver, Gold, Platinum, Emerald, and Diamond, as well as Master, Grandmaster and Challenger". Riot's Double Up article says it uses "the same metallic tiers ... with four divisions per tier". Hyper Roll's ranks couldn't be found on any page Claude read, so there's no Hyper Roll slot instead of a guessed one.
+- The data needed care:
+  - CommunityDragon's file has 70+ old sets and modes, so Claude used Set 17, the current regular set.
+  - One Miss Fortune was an internal "TraitClone" copy, so it's left out.
+  - "Stargazer" appeared 8 times as internal variants with one icon, which the script's duplicate check caught, so each trait name is kept once.
+  - The 2,040 Little Legends are 141 species, so the pick is by species, one icon each, with no work-in-progress entries.
+  - Augments are a tangle of 1,604 entries across modes, so they wait for TFT's second pass.
+- In headless Chrome, Claude built a TFT card in the editor: Aatrox (Carry), Briar (Tank), Fizz (Flex), two traits, Gold IV and a Little Legend, with 0 broken icons and a 227-character link.
+- The design review caught that the Little Legend pictures are wide banners, which came out as thin strips in a square. They're cropped to fill the tile now, and Claude checked them in a screenshot.
+- All 6 test files and all 5 scenarios pass. The catalog scenario had "2 ready games" written into it, which broke when TFT became the third, so it counts the ready games from the page now.
+
+**Decisions**
+- Champions are tied to Set 17, and the label says so. When the set changes and the data is fetched again, cards that pick a champion from an old set keep everything else and show a short note.
+- Champion roles are Carry, Tank and Flex instead of Main, Secondary and Pocket, because that's how TFT players describe their picks.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
