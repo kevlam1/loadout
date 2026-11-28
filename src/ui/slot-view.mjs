@@ -6,9 +6,10 @@ import { describeValue, DEFAULT_DIVISIONS } from '../slots.mjs'
 
 // An icon. mono icons (white or pale art) are drawn as a mask filled with the text color, so they show in both themes.
 // Icons are decorative here: the name is always written next to them, so alt is empty.
-export function icon(src, { mono = false, wide = false, cls = '' } = {}) {
+// backdrop: a data file with iconStyle 'backdrop' (dark art, like Counter-Strike's guns) gets a light backdrop in dark mode.
+export function icon(src, { mono = false, wide = false, cls = '', backdrop = false } = {}) {
   if (!src) return null
-  const classes = ['ic', wide ? 'wide' : '', cls].filter(Boolean).join(' ')
+  const classes = ['ic', wide ? 'wide' : '', backdrop ? 'bd' : '', cls].filter(Boolean).join(' ')
   if (mono) return h('span', { class: classes + ' mono', 'aria-hidden': 'true' }, h('i', { style: { '--mask': `url("/${src}")` } }))
   return h('img', { class: classes, src: `/${src}`, alt: '', loading: 'lazy', decoding: 'async', width: wide ? 80 : 36, height: wide ? 32 : 36 })
 }
@@ -17,7 +18,7 @@ const itemIcon = (slot, id, env) => {
   const item = env.item(slot.source, id)
   if (!item?.icon) return null
   const style = env.iconStyle(slot.source)
-  return icon(item.icon, { mono: style === 'mono', wide: /weapons|maps/.test(slot.source) })
+  return icon(item.icon, { mono: style === 'mono', backdrop: style === 'backdrop', wide: /weapons|maps/.test(slot.source) })
 }
 const optionOf = (slot, id) => slot.options?.find((o) => o.id === id)
 

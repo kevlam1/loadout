@@ -11,10 +11,10 @@ window.__applyStoredTheme=function(){try{var t=localStorage.getItem("loadout.the
 window.__applyStoredTheme();
 </script>
 <style>
-:root{--bg:#f3f0ea;--card:#fffdf9;--ink:#1f1d1a;--mute:#7a746a;--line:#e6e0d4;--acc:#2f6f5e;--accs:#e1eee9;--warm:#c0653b;--chip:#ece7dc;
+:root{--bg:#f3f0ea;--card:#fffdf9;--ink:#1f1d1a;--mute:#7a746a;--line:#e6e0d4;--acc:#2f6f5e;--accs:#e1eee9;--warm:#c0653b;--chip:#ece7dc;--pic:#ece7dc;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151412;--card:#201e1b;--ink:#f1ede4;--mute:#a09a8e;--line:#33302a;--acc:#6fbba5;--accs:#223a33;--warm:#e08a63;--chip:#2c2925;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#151412;--card:#201e1b;--ink:#f1ede4;--mute:#a09a8e;--line:#33302a;--acc:#6fbba5;--accs:#223a33;--warm:#e08a63;--chip:#2c2925;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151412;--card:#201e1b;--ink:#f1ede4;--mute:#a09a8e;--line:#33302a;--acc:#6fbba5;--accs:#223a33;--warm:#e08a63;--chip:#2c2925;--pic:#d8d2c5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151412;--card:#201e1b;--ink:#f1ede4;--mute:#a09a8e;--line:#33302a;--acc:#6fbba5;--accs:#223a33;--warm:#e08a63;--chip:#2c2925;--pic:#d8d2c5;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
@@ -112,6 +112,8 @@ footer a{color:var(--ink);font-weight:600}
 /* ---------- card view (src/ui/card-view.mjs, slot-view.mjs) ---------- */
 .ic{width:36px;height:36px;border-radius:11px;background:var(--chip);object-fit:contain;flex:none;display:block}
 .ic.wide{width:80px;height:32px;border-radius:9px;padding:2px 4px}
+/* Dark art (a data file with iconStyle 'backdrop', like Counter-Strike's guns) gets a light backdrop, so it stays visible in dark mode (log entry 39). */
+img.ic.bd{background:var(--pic)}
 .ic.mono{position:relative}
 .ic.mono i{position:absolute;inset:6px;background:var(--ink);-webkit-mask:var(--mask) center/contain no-repeat;mask:var(--mask) center/contain no-repeat}
 .ic.wide.mono i{inset:4px 8px}

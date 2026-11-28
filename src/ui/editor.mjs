@@ -334,6 +334,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const grid = h('div', { class: 'pk-grid' + (/weapons|maps/.test(slot.source) ? ' wide' : '') + (textOnly ? ' text' : '') })
     const chipRow = roles.length > 1 && roles.length <= 12 ? h('div', { class: 'tog-row pk-roles' }) : null
     const mono = env.iconStyle(slot.source) === 'mono'
+    const backdrop = env.iconStyle(slot.source) === 'backdrop'
     function drawChips() {
       if (!chipRow) return
       replace(chipRow, roles.map((r) => toggle(r[0].toUpperCase() + r.slice(1), role === r, () => { role = role === r ? null : r; drawChips(); drawGrid() })))
@@ -344,7 +345,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       const tile = (it) => {
         const on = isOn(it.id)
         return h('button', { type: 'button', class: 'pk', 'aria-pressed': on ? 'true' : 'false', disabled: !on && isFull() ? true : null, title: it.name, on: { click: () => onPick(it.id) } },
-          icon(it.icon, { mono, wide: /weapons|maps/.test(slot.source) }), h('span', null, it.name))
+          icon(it.icon, { mono, backdrop, wide: /weapons|maps/.test(slot.source) }), h('span', null, it.name))
       }
       // Big lists draw in two parts: what fits on screen now, the rest when the browser is idle (at most 200 ms later), so
       // a click or keystroke never waits for 100+ icons (log entry 21). The second part used to come on the next frame,
@@ -378,7 +379,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   }
 
   function pickEditor(slot, value, set, head, clearBtn) {
-    const chosen = value ? h('div', { class: 'picked' }, icon(env.item(slot.source, value)?.icon, { mono: env.iconStyle(slot.source) === 'mono', wide: /weapons|maps/.test(slot.source) }), h('b', null, env.name(slot.source, value)), clearBtn) : null
+    const chosen = value ? h('div', { class: 'picked' }, icon(env.item(slot.source, value)?.icon, { mono: env.iconStyle(slot.source) === 'mono', backdrop: env.iconStyle(slot.source) === 'backdrop', wide: /weapons|maps/.test(slot.source) }), h('b', null, env.name(slot.source, value)), clearBtn) : null
     const open = !value
     return h('div', null, head(), chosen,
       h('details', { class: 'pick-more', open }, h('summary', null, value ? 'Change' : 'Choose'),
@@ -388,7 +389,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   function multiEditor(slot, value, set, head) {
     const list = value.map((e) => ({ ...e }))
     const rows = list.length ? h('ol', { class: 'picked-list' }, list.map((e, i) => h('li', null,
-      icon(env.item(slot.source, e.id)?.icon, { mono: env.iconStyle(slot.source) === 'mono' }),
+      icon(env.item(slot.source, e.id)?.icon, { mono: env.iconStyle(slot.source) === 'mono', backdrop: env.iconStyle(slot.source) === 'backdrop' }),
       h('b', null, env.name(slot.source, e.id)),
       slot.roles ? h('select', { 'aria-label': `Role for ${env.name(slot.source, e.id)}`, on: { change: (ev) => { if (ev.target.value) list[i].role = ev.target.value; else delete list[i].role; set(list) } } },
         h('option', { value: '' }, 'No label'), slot.roles.map((r) => { const o = h('option', { value: r }, r); if (e.role === r) o.selected = true; return o })) : null,
