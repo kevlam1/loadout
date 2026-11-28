@@ -49,6 +49,7 @@ const EXPECTED = {
   'data/vf5-revo/characters.json': 20, // 2026-11-28, 17 + Dural + 2 from R
   'data/uni2/characters.json': 27, // 2026-11-28, the series article's list (its text says 28)
   'data/2xko/champions.json': 18, // 2026-11-28, Riot's champion gallery (Wikipedia's table had 15)
+  'data/rivals-2/characters.json': 18, // 2026-11-28, without Burnette (out December 1) and Mina (2027)
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -196,6 +197,11 @@ check(() => assert.deepEqual(uni.filter((c) => c.guest).map((c) => c.name).sort(
 // 2XKO: every champion is a League champion with League's spelling and icon.
 const lolChamps = new Map(read('data/lol/champions.json').map((c) => [c.id, c]))
 check(() => assert.ok(read('data/2xko/champions.json').every((c) => lolChamps.get(c.id)?.name === c.name && lolChamps.get(c.id)?.icon === c.icon), 'every 2XKO champion matches League'))
+// Rivals of Aether II: the broken first list item came through as just "Absa"; unreleased characters stay out.
+const roa = read('data/rivals-2/characters.json')
+check(() => assert.ok(roa.some((c) => c.name === 'Absa') && !roa.some((c) => /["<>{}]/.test(c.name)), 'Absa is clean'))
+check(() => assert.ok(!roa.some((c) => c.name === 'Mina'), 'Mina is not out yet'))
+check(() => assert.equal(roa.filter((c) => c.role === 'New in II').length, 7))
 // Fortnite: no placeholder or NPC outfits, no name twice, no stray spaces.
 const outfits = read('data/fortnite/outfits.json')
 check(() => assert.ok(!outfits.some((o) => /^(TBD|null|NPC)$/i.test(o.name)), 'no placeholder names'))
