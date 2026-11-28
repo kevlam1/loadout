@@ -42,6 +42,7 @@ export const SUMMARIES = {
   37: 'Claude made Destiny 2 ready with classes and subclasses checked without Bungie\'s API key, and gave typed-in games a fuller favorites layout.',
   38: 'Claude made Team Fortress 2 ready with the nine classes and their emblems from the official wiki, and competitive formats quoted from it.',
   39: 'Claude made Counter-Strike 2 ready with role, Premier rating, 55 weapons, all 2,126 skins and 63 agents from an MIT data set, and gave its dark gun pictures a light backdrop in dark mode.',
+  40: 'In a polish round Claude gave every game its own in-game name hint, like Name#TAG for Riot games and "Your Steam name" for Valve games, instead of Name#TAG everywhere.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

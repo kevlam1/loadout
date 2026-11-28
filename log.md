@@ -1024,6 +1024,32 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 40. The right name hint for every game (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is a polish round from the to-do list (C19). Claude did it on its own while I was away.
+
+**What changed**
+- The in-game name field said "Name#TAG" for every game, but that's Riot's format. Each game file can now give its own hint:
+  - "Name#TAG" for League, Valorant, TFT and Wild Rift;
+  - "Name#1234" for the Battle.net games (Overwatch 2, StarCraft II, Hearthstone) and Destiny 2;
+  - a "#" player tag for Clash Royale and Brawl Stars;
+  - "Chess.com or Lichess username";
+  - "Your Steam name" for Dota 2, Team Fortress 2, Counter-Strike 2 and Deadlock;
+  - "Your Ubisoft name", "Your EA ID" and "Your Showdown name".
+  - Every other game says "Your name in the game".
+- It's only a hint: the field still takes up to 40 characters for every game, and what someone types is checked the same way as before.
+
+**What I checked**
+- All 6 test files pass. The catalog test now checks every hint is a short plain line.
+- All 7 browser scenarios pass.
+- Claude opened the editor for six games in headless Chrome and read the hint each one shows: Name#TAG, Name#1234, the # tag, the chess one, the Steam one and the default. A phone screenshot shows Marvel Snap's field with the default.
+
+**Decisions**
+- No per-game length limits. The old to-do idea was a placeholder and a max length per game, but one 40-character limit is simpler and safe for all of them.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

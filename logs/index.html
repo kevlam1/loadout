@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 39 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 40 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">38</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">39</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -654,6 +654,7 @@
     <li><a href="#entry-37"><span class="n">37</span><span>Destiny 2, and a better layout for typed-in games</span></a></li>
     <li><a href="#entry-38"><span class="n">38</span><span>Team Fortress 2, nine classes</span></a></li>
     <li><a href="#entry-39"><span class="n">39</span><span>Counter-Strike 2, with every skin</span></a></li>
+    <li><a href="#entry-40"><span class="n">40</span><span>The right name hint for every game</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1332,6 +1333,23 @@
 <ul><li>All 6 test files pass. New data checks: Doppler phases stay apart, both Sunset Storms are there, every id fits the 40-character limit, and the weapons are guns and knives only.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots at 1280 and 390 px, light and dark: the weapon picker, the skin picker, a card (AWPer, Premier 18,450, the AWP, a Ruby Karambit, an agent), and a Valorant card to make sure its maps look as before.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Skins have no pictures: 2,126 of them would blow the 3 MB icon budget. Maps are typed in until there's a checked list.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-40">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-40-body">
+    <span class="num">40</span>
+    <span><span class="title">The right name hint for every game</span><span class="sum">In a polish round Claude gave every game its own in-game name hint, like Name#TAG for Riot games and &quot;Your Steam name&quot; for Valve games, instead of Name#TAG everywhere.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-40-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is a polish round from the to-do list (C19). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The in-game name field said &quot;Name#TAG&quot; for every game, but that's Riot's format. Each game file can now give its own hint:<ul><li>&quot;Name#TAG&quot; for League, Valorant, TFT and Wild Rift;</li><li>&quot;Name#1234&quot; for the Battle.net games (Overwatch 2, StarCraft II, Hearthstone) and Destiny 2;</li><li>a &quot;#&quot; player tag for Clash Royale and Brawl Stars;</li><li>&quot;Chess.com or Lichess username&quot;;</li><li>&quot;Your Steam name&quot; for Dota 2, Team Fortress 2, Counter-Strike 2 and Deadlock;</li><li>&quot;Your Ubisoft name&quot;, &quot;Your EA ID&quot; and &quot;Your Showdown name&quot;.</li><li>Every other game says &quot;Your name in the game&quot;.</li></ul></li><li>It's only a hint: the field still takes up to 40 characters for every game, and what someone types is checked the same way as before.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. The catalog test now checks every hint is a short plain line.</li><li>All 7 browser scenarios pass.</li><li>Claude opened the editor for six games in headless Chrome and read the hint each one shows: Name#TAG, Name#1234, the # tag, the chess one, the Steam one and the default. A phone screenshot shows Marvel Snap's field with the default.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>No per-game length limits. The old to-do idea was a placeholder and a max length per game, but one 40-character limit is simpler and safe for all of them.</li></ul>
   </div></div></div>
 </article>
       </section>
