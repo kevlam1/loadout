@@ -40,7 +40,10 @@ check(() => assert.equal(gameById('nope'), undefined))
 check(() => assert.equal(categoryLabel('smash'), 'Smash Bros'))
 
 // ---------- search and order on the home page grid (src/ui/catalog-view.mjs) ----------
-const { matches, ordered } = await import('../src/ui/catalog-view.mjs')
+const { matches, ordered, readySentence } = await import('../src/ui/catalog-view.mjs')
+check(() => assert.equal(readySentence([{ name: 'A', status: 'ready' }, { name: 'B', status: 'soon' }]), 'A is ready. 1 more, from fighting games to every popular Smash, are on the way.'))
+check(() => assert.match(readySentence([{ name: 'A', status: 'ready' }, { name: 'B', status: 'ready' }, { name: 'C', status: 'ready' }]), /^A, B and C are ready\./))
+check(() => assert.ok(READY_IDS.every((id) => readySentence().includes(gameById(id).name)), 'the home page names every ready game'))
 const { ALIAS_IDS } = await import('../src/catalog.mjs')
 for (const id of ALIAS_IDS) check(() => assert.ok(gameById(id), `nickname list names a real game: ${id}`))
 const found = (q) => GAMES.filter((g) => matches(g, q)).map((g) => g.id)

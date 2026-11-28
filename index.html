@@ -236,6 +236,10 @@ a.btn{display:inline-block;text-decoration:none}
 .ed-status{font-size:13px;color:var(--warm);margin:0 0 8px}
 .ed-status:empty{display:none}
 .ed-preview .pg{grid-template-columns:1fr}
+/* The preview column is narrow, so the card uses the compact phone header there too (avatar beside the name). */
+.ed-preview .who{display:flex;align-items:center;gap:14px}
+.ed-preview .who .av{width:60px;height:60px;border-radius:18px;font-size:28px;flex:none}
+.ed-preview .who h3{margin:0}
 .ed-preview .side{position:static}
 /* ---------- sharing (src/ui/share.mjs) ---------- */
 .share-btns{display:flex;gap:8px;flex-wrap:wrap}
@@ -277,7 +281,7 @@ body.editing #make-nav{visibility:hidden}
 <section id="profile" hidden></section>
 
 <h2>Supported games</h2>
-<p class="lead">League of Legends and Valorant are ready. Fighting games, every popular Smash and many more are on the way.</p>
+<p class="lead" id="games-lead">League of Legends and Valorant are ready. Fighting games, every popular Smash and many more are on the way.</p>
 <input class="gs" id="gs" type="search" placeholder="Search games…" aria-label="Search games">
 <div class="chips" id="chips"></div>
 <div class="grid" id="games"></div>
@@ -313,7 +317,7 @@ import { renderCredits } from "./src/ui/credits.mjs";
 import { setupThemeButton } from "./src/ui/theme.mjs";
 setupThemeButton(document.getElementById("theme"));
 var $=function(i){return document.getElementById(i)};
-setupCatalog({search:$("gs"),chips:$("chips"),grid:$("games")});
+setupCatalog({search:$("gs"),chips:$("chips"),grid:$("games"),lead:$("games-lead")});
 // ---------- cards: #card=... in the address shows that card (src/card.mjs, src/ui/card-view.mjs) ----------
 var reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var current={text:null,card:null,env:null,warnings:[],active:null};

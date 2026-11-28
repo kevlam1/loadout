@@ -17,7 +17,16 @@ export function matches(game, query) {
 // Ready games first, otherwise in catalog order.
 export const ordered = (games) => [...games.filter((g) => g.status === 'ready'), ...games.filter((g) => g.status !== 'ready')]
 
-export function setupCatalog({ search, chips, grid }) {
+// "League of Legends, Valorant and TFT are ready." (the names joined in plain English)
+export function readySentence(games = GAMES) {
+  const names = games.filter((g) => g.status === 'ready').map((g) => g.name)
+  const list = names.length <= 1 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
+  const rest = games.length - names.length
+  return `${list} ${names.length === 1 ? 'is' : 'are'} ready. ${rest} more, from fighting games to every popular Smash, are on the way.`
+}
+
+export function setupCatalog({ search, chips, grid, lead }) {
+  if (lead) lead.textContent = readySentence()
   let category = null
   let query = ''
 

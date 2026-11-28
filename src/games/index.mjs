@@ -3,8 +3,9 @@
 import { gameById } from '../catalog.mjs'
 import lol from './lol.mjs'
 import valorant from './valorant.mjs'
+import tft from './tft.mjs'
 
-const DEFS = [lol, valorant]
+const DEFS = [lol, valorant, tft]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))

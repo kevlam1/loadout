@@ -12,6 +12,9 @@ const EXPECTED = {
   'data/lol/items.json': 111, // 2026-11-28, Data Dragon 16.23.1, finished-item rule in scripts/fetch-data.mjs
   'data/lol/keystones.json': 17, // 2026-11-28, 5 rune trees
   'data/lol/spells.json': 9, // 2026-11-28, CLASSIC mode
+  'data/tft/champions.json': 63, // 2026-11-28, Set 17
+  'data/tft/traits.json': 35, // 2026-11-28, Set 17, one per name
+  'data/tft/legends.json': 123, // 2026-11-28, one per species
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites

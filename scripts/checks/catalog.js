@@ -10,9 +10,12 @@
 
   const tiles = $$('#games .g')
   expect(tiles.length === 70, 'all 70 games show')
-  expect(tiles[0].matches('a.g.ready') && tiles[1].matches('a.g.ready'), 'the ready games come first, as links')
-  expect(!tiles[2].matches('a'), 'coming-soon games are not links')
-  expect($$('#games a.g').length === 2, 'only ready games are links')
+  // Counted from the page, so this keeps working as games become ready.
+  const readyCount = $$('#games small.ready').length
+  expect(readyCount >= 2, 'at least League and Valorant are ready')
+  expect(tiles.slice(0, readyCount).every((t) => t.matches('a.g.ready')), 'the ready games come first, as links')
+  expect(!tiles[readyCount].matches('a'), 'coming-soon games are not links')
+  expect($$('#games a.g').length === readyCount, 'only ready games are links')
   expect($('#chips .chip.on').textContent.startsWith('All') && $('#chips .chip.on .chip-count').textContent === '70', 'All is chosen and counts 70')
 
   type('ssbu')
