@@ -18,6 +18,7 @@ const EXPECTED = {
   'data/wild-rift/champions.json': 143, // 2026-11-28, official page; Norra is Wild Rift only
   'data/dota-2/heroes.json': 127, // 2026-11-28, dotaconstants
   'data/dota-2/items.json': 107, // 2026-11-28, favorite-item rule in scripts/fetch-data.mjs
+  'data/pokemon-unite/pokemon.json': 79, // 2026-11-28, official roster page
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
