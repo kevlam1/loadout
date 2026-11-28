@@ -759,9 +759,37 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 29. Marvel Snap, typed in, and a source we had no right to use (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B12). Claude did it on its own while I was away.
+
+**What changed**
+- Marvel Snap is the 13th ready game, with 10 slots:
+  - favorite archetype as the headline (On Reveal, Ongoing, Destroy, Discard, Move and more);
+  - rank typed in and shown as a stat;
+  - favorite card;
+  - and, folded away, collection level, "When I snap" (snaps turn 1, retreats early, bluffer...), modes, go-to deck, favorite location, favorite variant and a hot take.
+- There are no card pickers yet. Claude first copied 514 cards and 183 locations from Marvel Snap Zone, with icons cropped to the art inside each card frame. Only after that did it read the site's robots.txt, which says `Disallow: /getinfo/` (the exact address it used) for every robot and blocks AI crawlers from the whole site. Claude deleted everything it had copied and didn't use the site. snap.fan's terms discourage scraping and offer bulk card data on request, the official site has no card list, and Claude found no openly licensed list. So asking snap.fan is on my "Needs Kevin" list, and until then the favorite card, location and deck are typed in.
+- The rank is typed in because two guides agree the ladder runs from 1 to 100 and then Infinite, but they disagree on the names of the steps in between.
+- A card holds 12 games, and with 13 ready games someone can now hit that. The editor used to keep showing "add" buttons that silently did nothing. Now it says "A card holds up to 12 games. Remove one to add another."
+- Faster editor: the speed check's first cold "add a game" was 102 ms, over the 100 ms budget. Claude measured it on the version from before this round: 95–96 ms there, so this round added a little and it was already close. The JavaScript only took 4–8 ms; the rest was drawing the other 125 champion tiles. Those tiles now wait for idle time, and tiles scrolled out of view skip layout and paint (`content-visibility`). The first add is now 78–89 ms, and the rest stay at 23–43 ms.
+- New rule in CLAUDE.md: before the first download from any new source, read its robots.txt and terms.
+
+**What I checked**
+- All 6 test files pass. New tests: a card with 12 games works and a 13th game is refused. A new editor check: a full card shows the note and no add buttons.
+- All 7 browser scenarios, the home page and `/logs/` pass at 1280 and 390 px, in light and dark. The speed check passed three runs in a row after the fix.
+- Screenshots: the Marvel Snap form and preview look right on desktop and phone. A League picker scrolled far down shows all 173 champions with their pictures, so the skipped tiles do draw when they come into view.
+
+**Decisions**
+- Kept the 12-game limit. A card with dozens of games stops being a card, and links get long. Whether 12 stays right is on the to-do list (C20).
+- Claude first spread the background downloads out one game at a time, thinking they were slowing the first click. Measuring showed the data had already arrived, so it took that change back out.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
-- Nothing yet.
+- Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
 
 ---
 

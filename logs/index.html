@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 28 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 29 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">27</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">28</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -643,6 +643,7 @@
     <li><a href="#entry-26"><span class="n">26</span><span>StarCraft II is ready</span></a></li>
     <li><a href="#entry-27"><span class="n">27</span><span>Hearthstone is ready</span></a></li>
     <li><a href="#entry-28"><span class="n">28</span><span>A card with every game, and a bug my checker missed</span></a></li>
+    <li><a href="#entry-29"><span class="n">29</span><span>Marvel Snap, typed in, and a source we had no right to use</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1136,6 +1137,23 @@
 <ul><li>Links for very full cards are long (6,000+ characters with everything filled). That's within the 12,000 limit, and making links shorter is already on the to-do list (C18).</li></ul>
   </div></div></div>
 </article>
+<article class="entry" id="entry-29">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-29-body">
+    <span class="num">29</span>
+    <span><span class="title">Marvel Snap, typed in, and a source we had no right to use</span><span class="sum">Claude made Marvel Snap ready with typed-in cards after deleting data it copied from a site whose robots.txt forbids it, told the editor to say when a card is full, and made adding a game faster.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-29-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B12). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Marvel Snap is the 13th ready game, with 10 slots:<ul><li>favorite archetype as the headline (On Reveal, Ongoing, Destroy, Discard, Move and more);</li><li>rank typed in and shown as a stat;</li><li>favorite card;</li><li>and, folded away, collection level, &quot;When I snap&quot; (snaps turn 1, retreats early, bluffer...), modes, go-to deck, favorite location, favorite variant and a hot take.</li></ul></li><li>There are no card pickers yet. Claude first copied 514 cards and 183 locations from Marvel Snap Zone, with icons cropped to the art inside each card frame. Only after that did it read the site's robots.txt, which says <code>Disallow: /getinfo/</code> (the exact address it used) for every robot and blocks AI crawlers from the whole site. Claude deleted everything it had copied and didn't use the site. snap.fan's terms discourage scraping and offer bulk card data on request, the official site has no card list, and Claude found no openly licensed list. So asking snap.fan is on my &quot;Needs Kevin&quot; list, and until then the favorite card, location and deck are typed in.</li><li>The rank is typed in because two guides agree the ladder runs from 1 to 100 and then Infinite, but they disagree on the names of the steps in between.</li><li>A card holds 12 games, and with 13 ready games someone can now hit that. The editor used to keep showing &quot;add&quot; buttons that silently did nothing. Now it says &quot;A card holds up to 12 games. Remove one to add another.&quot;</li><li>Faster editor: the speed check's first cold &quot;add a game&quot; was 102 ms, over the 100 ms budget. Claude measured it on the version from before this round: 95–96 ms there, so this round added a little and it was already close. The JavaScript only took 4–8 ms; the rest was drawing the other 125 champion tiles. Those tiles now wait for idle time, and tiles scrolled out of view skip layout and paint (<code>content-visibility</code>). The first add is now 78–89 ms, and the rest stay at 23–43 ms.</li><li>New rule in CLAUDE.md: before the first download from any new source, read its robots.txt and terms.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New tests: a card with 12 games works and a 13th game is refused. A new editor check: a full card shows the note and no add buttons.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass at 1280 and 390 px, in light and dark. The speed check passed three runs in a row after the fix.</li><li>Screenshots: the Marvel Snap form and preview look right on desktop and phone. A League picker scrolled far down shows all 173 champions with their pictures, so the skipped tiles do draw when they come into view.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Kept the 12-game limit. A card with dozens of games stops being a card, and links get long. Whether 12 stays right is on the to-do list (C20).</li><li>Claude first spread the background downloads out one game at a time, thinking they were slowing the first click. Measuring showed the data had already arrived, so it took that change back out.</li></ul>
+  </div></div></div>
+</article>
       </section>
 
       <section aria-labelledby="reflection-title">
@@ -1148,7 +1166,7 @@
     <span class="caret" aria-hidden="true"></span>
   </button></h3>
   <div class="body" id="reflection-misread-body"><div class="body-in"><div class="body-pad">
-<ul><li>Nothing yet.</li></ul>
+<ul><li>Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.</li></ul>
   </div></div></div>
 </article>
 <article class="entry" id="reflection-decisions">

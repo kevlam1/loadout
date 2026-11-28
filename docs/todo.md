@@ -61,7 +61,7 @@ MOBA and strategy
 - [x] B9 (log entry 25; 10 slots. Left for its second pass: favorite unit, once unit names are linked; favorite map from a checked list). Age of Empires II: top 3 civilizations, favorite unit, ELO 1v1 and team, map preference. `SiegeEngineers/aoe2techtree` icons.
 - [x] B10 (log entry 26; 9 slots, no data lists. Left for its second pass: league as a checked list, unit and race icons from an open source). StarCraft II: race (with icons), league + MMR, favorite unit, favorite pro, favorite build (text).
 - [x] B11 (log entry 27; 8 slots. Left for its second pass: a searchable favorite card from the 8328 collectible cards, Battlegrounds heroes, a checked rank list). Hearthstone: top classes, favorite archetype, favorite card, rank + legend number, Battlegrounds rating and favorite hero. HearthstoneJSON (cards and art).
-- [ ] B12. Marvel Snap: favorite deck (12 cards), favorite card, favorite location, rank / Infinite, collection level. Check a community card API.
+- [x] B12 (log entry 29; 10 slots, no data lists: archetype headline, typed rank, favorite card, location and deck. Card pickers and the 12-card deck wait for a source, see Needs Kevin; a 12-card deck also needs the multi-pick limit raised from 10 to 12 in `src/slots.mjs`). Marvel Snap: favorite deck (12 cards), favorite card, favorite location, rank / Infinite, collection level. Check a community card API.
 - [ ] B13. Pokémon (VGC and Showdown): favorite team of 6 (PokéAPI sprites), format, Showdown ladder rating, favorite Pokémon of all time, regionals/worlds results.
 
 Shooters and hero
@@ -150,6 +150,8 @@ Racing and sports
 - [ ] C15. Favicon and page meta (title, description, a static preview image for shared links).
 - [ ] C16. A 404 page in the site's style.
 - [ ] C17. QR code for the card link, drawn by our own code (the QR algorithm is public; no packages), so a card can be shown at an event.
+- [ ] C19. Per-game in-game name hint: the field says "Name#TAG" for every game, but only Riot games use tags (Marvel Snap, Chess, Clash Royale do not). Put a placeholder and max length per game in `src/games/<id>.mjs`.
+- [ ] C20. A card holds 12 games (`LIMITS.games`). With more than 12 ready games, check the home grid and editor still make that clear, and decide whether 12 stays right once there are dozens of ready games.
 - [ ] C18. Short links without a server: shrink the link (shorter keys, number packing) and measure it on a full card.
 
 ## Part D: second pass on every game (after Part B)
@@ -166,5 +168,6 @@ Racing and sports
 - [ ] F1. **Whenever fewer than 20 items are open, spend one round brainstorming at least 15 new ideas** (new slots, new games beyond the catalog, card features, UI ideas, fun extras) and add them to the right part. Never finish a night with an empty list.
 
 ## Needs Kevin (do not start alone)
+- Marvel Snap card and location lists (B12): Marvel Snap Zone's robots.txt disallows its card endpoint (`/getinfo/`) for all robots and blocks AI crawlers, so it is out. snap.fan's terms say "Automated scraping is discouraged; contact us if you'd like bulk access to card data." Options: Kevin emails snap.fan for bulk access, or OK to keep Marvel Snap typed-in only.
 - Smite 2 (B4): a source for the god list. The official page builds it with scripts and its data API is internal. Options: a wiki that allows reading, or OK to type the gods from the in-game list.
 - Accounts, username search, Supabase, Next.js, any npm package, anything paid, a custom domain.
