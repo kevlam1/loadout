@@ -1,0 +1,53 @@
+{
+ "source": "https://www.teamfortress.com/classes.php",
+ "note": "the nine classes in the official order; emblems from the TF2 wiki (Copyright Valve)",
+ "checked": "2026-11-28",
+ "count": 9,
+ "items": [
+  {
+   "id": "scout",
+   "name": "Scout",
+   "icon": "assets/icons/tf2/classes/scout.webp"
+  },
+  {
+   "id": "soldier",
+   "name": "Soldier",
+   "icon": "assets/icons/tf2/classes/soldier.webp"
+  },
+  {
+   "id": "pyro",
+   "name": "Pyro",
+   "icon": "assets/icons/tf2/classes/pyro.webp"
+  },
+  {
+   "id": "demoman",
+   "name": "Demoman",
+   "icon": "assets/icons/tf2/classes/demoman.webp"
+  },
+  {
+   "id": "heavy",
+   "name": "Heavy",
+   "icon": "assets/icons/tf2/classes/heavy.webp"
+  },
+  {
+   "id": "engineer",
+   "name": "Engineer",
+   "icon": "assets/icons/tf2/classes/engineer.webp"
+  },
+  {
+   "id": "medic",
+   "name": "Medic",
+   "icon": "assets/icons/tf2/classes/medic.webp"
+  },
+  {
+   "id": "sniper",
+   "name": "Sniper",
+   "icon": "assets/icons/tf2/classes/sniper.webp"
+  },
+  {
+   "id": "spy",
+   "name": "Spy",
+   "icon": "assets/icons/tf2/classes/spy.webp"
+  }
+ ]
+}

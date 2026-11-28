@@ -589,7 +589,32 @@ async function r6siege() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege }
+// ---------- Team Fortress 2: the nine classes, with their emblems from the official TF2 wiki ----------
+// Checked 2026-11-28 before use (log entry 38): teamfortress.com has no robots.txt and links the nine classes
+// (classes.php?class=scout ... spy); wiki.teamfortress.com's robots.txt allows article and File: pages (it blocks
+// api.php, Special: and action= URLs). Each class's emblem is File:Leaderboard_class_<class>.png (64 x 64), "extracted
+// from the game Team Fortress 2. The copyright for it is held by Valve Corporation". The image address is read from
+// that File: page, so nothing is guessed.
+async function tf2() {
+  const wiki = 'https://wiki.teamfortress.com'
+  const CLASSES = ['scout', 'soldier', 'pyro', 'demoman', 'heavy', 'engineer', 'medic', 'sniper', 'spy']
+  const classes = []
+  for (const id of CLASSES) {
+    const page = `${wiki}/wiki/File:Leaderboard_class_${id}.png`
+    const res = await fetch(page, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+    if (!res.ok) throw new Error(`${res.status} for ${page}`)
+    const path = (await res.text()).match(new RegExp(`href="(/w/images/[0-9a-f]/[0-9a-f]{2}/Leaderboard_class_${id}\\.png)"`))?.[1]
+    if (!path) throw new Error(`no image address on ${page}`)
+    classes.push({ id, name: id[0].toUpperCase() + id.slice(1), icon: `assets/icons/tf2/classes/${id}.webp`, url: wiki + path })
+  }
+  return {
+    files: { 'data/tf2/classes.json': dataFile('https://www.teamfortress.com/classes.php', classes.map(({ url, ...c }) => c), 'the nine classes in the official order; emblems from the TF2 wiki (Copyright Valve)') },
+    icons: classes.map((c) => ({ url: c.url, out: out(c.icon), width: 64, height: 64 })),
+    iconDirs: ['assets/icons/tf2'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

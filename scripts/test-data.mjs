@@ -32,6 +32,7 @@ const EXPECTED = {
   'data/overwatch-2/maps.json': 38, // 2026-11-28, the six main modes only
   'data/r6-siege/attackers.json': 38, // 2026-11-28, r6operators to Denari
   'data/r6-siege/defenders.json': 38, // 2026-11-28
+  'data/tf2/classes.json': 9, // 2026-11-28, the nine classes
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
