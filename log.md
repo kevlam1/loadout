@@ -218,6 +218,33 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 10. League and Valorant get their full set of slots (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A6). Claude built it on its own while I was away.
+
+**What changed**
+- Claude did A6 before A5, because the card view can't show a game until the game exists.
+- League of Legends now has 13 slots: top 3 champions (Main, Secondary, Pocket), main role and second role with the game's own position icons, Solo/Duo and Flex rank with the rank emblems and a peak rank, favorite item, go-to keystone, favorite summoner spell, the champion I'm learning, the champion I can't stand, mastery points on my main, playstyle tags, and a hot take.
+- Valorant has 10: top 3 agents, main role with role icons, competitive rank with rank icons and a peak, favorite weapon, favorite map, the map I dodge, the agent I'm learning, what I do for the team (entry, IGL, lurker, anchor...), crosshair code, and a hot take.
+- `scripts/fetch-data.mjs` now also copies 111 items, 17 keystones and 9 summoner spells from Riot's Data Dragon, and 21 weapons and 13 maps from valorant-api.com, plus the rank, position and role icons. That's 403 icons, about 1.4 MB.
+- The icon shrinker can make wide icons (weapons and map banners) and can trim empty transparent borders.
+- Added `src/games/` (one file per ready game), `scripts/lib/env.mjs`, and `scripts/test-all.mjs`, which runs every test and fails if any test fails. League and Valorant are marked ready in the catalog.
+
+**What I checked**
+- League's tiers come from Riot's support article "Ranked Tiers, Divisions, and Queues" (May 2026): ten tiers from Iron to Challenger, with Emerald between Platinum and Diamond, and "Tiers Iron through Diamond each have four divisions". Valorant's tiers come from valorant-api.com's current tier table: Iron through Immortal have divisions 1 to 3, and Radiant has none. Neither source gives a points maximum, so both allow up to 9999 instead of a made-up number.
+- Items: Data Dragon's "depth" field was wrong for some big items (Infinity Edge and Rabadon's Deathcap), and 20 items appear twice under the same name, so Claude used a simpler rule: finished items over 2,000 gold plus finished boots, no game-mode copies. The test checks Infinity Edge is in and no potions, wards or Doran's items are.
+- Maps: only the 13 with bomb sites, so no deathmatch, skirmish or training maps.
+- Every slot is valid, every icon exists, and a card with every slot of both games filled survives a link exactly (1,214 characters). All 4 test files pass, and the home page and `/logs/` still load.
+- The design review of an icon sheet found three problems. League's rank emblems were tiny, because the source images are mostly empty space, so they're trimmed now. Valorant's role icons are white and the weapons are pale grey, which nearly vanished on the light theme, so they're marked "mono" and will be drawn as a shape filled with the text color. Claude screenshotted that in both themes and they're crisp.
+- Claude's mistakes: a typo in its first item filter (`!i.inStore===false`) excluded every item, and its first "run every test" command wrote a temporary file to the drive root, which failed. That's why there's a proper `test-all.mjs` now.
+
+**Decisions**
+- Skins, player cards, titles and gun buddies are huge lists, so they wait for each game's second pass (D1).
+- Choice options and rank tiers are written by hand in the game files, with the source in a comment, and their icons are downloaded by the same data script as everything else.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
