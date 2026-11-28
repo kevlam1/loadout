@@ -88,6 +88,26 @@ export const GAMES = [
   game('splatoon-3', 'Splatoon 3', 'SP3', '#a04a8a', 'rpg-coop-cozy', false),
 ]
 
+// Nicknames people type when searching for a game (the search also matches the name, short label and id).
+const ALIASES = {
+  lol: ['league'], tft: ['teamfight tactics'], 'r6-siege': ['rainbow six', 'siege'], 'destiny-2': ['d2'],
+  sf6: ['street fighter'], 'kof-xv': ['king of fighters'], 'tekken-8': ['tekken'], mk1: ['mortal kombat'],
+  ggst: ['guilty gear', 'strive'], dbfz: ['dragon ball', 'dbz'], gbvsr: ['granblue'], 'fatal-fury-cotw': ['fatal fury', 'garou'],
+  'vf5-revo': ['virtua fighter'], uni2: ['under night', 'unist'], ssbu: ['smash bros ultimate'], ssbm: ['melee'],
+  ssb4: ['smash wii u', 'smash 3ds'], ssbb: ['brawl'], 'rocket-league': ['rl'], mcsr: ['minecraft speedrun', 'speedrunning'],
+  ffxiv: ['final fantasy xiv', 'ff14'], 'monster-hunter': ['mh', 'mhw', 'mh rise', 'wilds'], stardew: ['sdv'],
+  'rivals-2': ['rivals of aether', 'roa2'], mvc: ['marvel vs capcom', 'mvc2', 'umvc3'], 'melty-blood': ['mbtl'],
+  'killer-instinct': ['ki'], 'overwatch-2': ['overwatch', 'ow2'], cs2: ['csgo', 'cs go', 'counter strike'],
+  warzone: ['cod', 'call of duty'], 'halo-infinite': ['halo'], 'dota-2': ['dota'], 'smite-2': ['smite'],
+  'pokemon-unite': ['pokemon', 'unite'], 'wild-rift': ['league mobile', 'lol mobile'], aoe2: ['age of empires', 'aoe'],
+  sc2: ['starcraft'], hearthstone: ['hs'], 'marvel-snap': ['snap'], 'pokemon-vgc': ['pokemon', 'vgc', 'showdown'],
+  mk8dx: ['mario kart', 'mk8'], gt7: ['gran turismo'], 'ea-fc': ['fifa', 'fc'], madden: ['nfl'], genshin: ['gi'],
+  hsr: ['honkai', 'star rail'], zzz: ['zenless'], 'elden-ring': ['er'], minecraft: ['mc'], 'animal-crossing': ['acnh'],
+  'splatoon-3': ['splatoon'],
+}
+for (const g of GAMES) g.aliases = ALIASES[g.id] ?? []
+export const ALIAS_IDS = Object.keys(ALIASES)
+
 export const gameById = (id) => GAMES.find((g) => g.id === id)
 export const gameByName = (name) => GAMES.find((g) => g.name === name)
 export const categoryLabel = (id) => CATEGORIES.find((c) => c.id === id)?.label

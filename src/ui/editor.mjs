@@ -68,7 +68,8 @@ function field(label, control, extra) {
 const toggle = (label, pressed, onClick, attrs = {}) => h('button', { type: 'button', class: 'tog', 'aria-pressed': pressed ? 'true' : 'false', on: { click: onClick }, ...attrs }, label)
 
 // ---------- the editor ----------
-export async function renderEditor(container, { onView } = {}) {
+// addGame: a game id to add (or open, if it is already on the card) when the editor opens, from the game grid.
+export async function renderEditor(container, { onView, addGame: addOnOpen } = {}) {
   const draft = loadDraft()
   let env = await envFor(draft.games.map((g) => g.id))
   let activePreview = null
@@ -160,7 +161,7 @@ export async function renderEditor(container, { onView } = {}) {
   function drawAddRow() {
     const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
     replace(addRow, available.length
-      ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id) } }, h('span', { class: 'dot', style: { background: g.color } }, g.short), g.name)))]
+      ? [h('span', { class: 'label' }, draft.games.length ? 'Add another game' : 'Add a game'), h('div', { class: 'tog-row' }, available.map((g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id) } }, h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)))]
       : [h('p', { class: 'note' }, 'More games are on the way.')])
   }
   function drawGames(openId) {
@@ -183,8 +184,8 @@ export async function renderEditor(container, { onView } = {}) {
       else game.values[slot.id] = value
       changed()
     }
-    return h('details', { class: 'ed-game', open },
-      h('summary', null, h('span', { class: 'dot', style: { background: def.color } }, def.short), h('b', null, def.name)),
+    return h('details', { class: 'ed-game', open, 'data-game': game.id },
+      h('summary', null, h('span', { class: 'dot' + (def.short.length >= 4 ? ' long' : ''), style: { background: def.color } }, def.short), h('b', null, def.name)),
       h('div', { class: 'ed-game-body' },
         field('In-game name', ign, counted(ign, LIMITS.ign)),
         required.map((s) => slotEditor(s, game.values[s.id], set(s))),
@@ -373,4 +374,10 @@ export async function renderEditor(container, { onView } = {}) {
       h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), gamesBox, addRow)),
       h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, share.el, previewBox))))
   drawPreview()
+  if (addOnOpen && READY_IDS.includes(addOnOpen)) {
+    if (draft.games.some((g) => g.id === addOnOpen)) drawGames(addOnOpen)
+    else await addGame(addOnOpen)
+    const opened = container.querySelector(`.ed-game[data-game="${addOnOpen}"]`)
+    if (opened) { opened.open = true; opened.scrollIntoView({ block: 'start' }) }
+  }
 }

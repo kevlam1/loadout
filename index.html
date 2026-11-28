@@ -44,7 +44,19 @@ h2{font-size:30px;margin:52px 0 6px}
 .g{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
 .dot{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:12px;margin-bottom:10px}
 .g small{display:inline-block;margin-top:4px;font-size:11px;padding:2px 9px;border-radius:8px;background:var(--chip);color:var(--mute)}
-.g small.live{background:var(--accs);color:var(--acc);font-weight:600}
+.g small.ready{background:var(--accs);color:var(--acc);font-weight:600}
+.g>b{display:block}
+/* Ready games are links that open the editor with the game added; the rest are quieter. */
+a.g{display:block;color:var(--ink);text-decoration:none;border-color:var(--acc);transition:transform .12s,box-shadow .12s}
+a.g:hover{box-shadow:0 0 0 1px var(--acc);transform:translateY(-1px)}
+.g-go{display:block;margin-top:8px;font-size:12px;font-weight:600;color:var(--acc)}
+.g.soon{background:transparent}
+.g.soon .dot{opacity:.7}
+.g.soon b{color:var(--mute);font-weight:600}
+.dot.long{font-size:10px;letter-spacing:-.3px}
+.chip-count{margin-left:6px;font-size:12px;opacity:.65;font-variant-numeric:tabular-nums}
+.grid .empty{grid-column:1/-1}
+@media(prefers-reduced-motion:reduce){a.g{transition:none}a.g:hover{transform:none}}
 #profile{scroll-margin-top:12px;margin-top:8px}
 .pg{display:grid;grid-template-columns:300px 1fr;gap:18px;align-items:start}
 @media(max-width:820px){.pg{grid-template-columns:1fr}}
@@ -289,9 +301,8 @@ body.editing #make-nav{visibility:hidden}
 </div>
 
 <script type="module">
-// The game list lives in src/catalog.mjs. The drawing code below still uses the prototype array shape
-// [name, short, color, ready, category label], so it is rebuilt here. (Was "live stats"; there are no live stats.)
-import { GAMES as CATALOG, categoryLabel } from "./src/catalog.mjs";
+// The game list lives in src/catalog.mjs and its grid in src/ui/catalog-view.mjs.
+import { setupCatalog } from "./src/ui/catalog-view.mjs";
 import { decodeCard, encodeCard, checkCard, cardFromHash, peekGameIds } from "./src/card.mjs";
 import { envFor } from "./src/ui/data.mjs";
 import { renderCard } from "./src/ui/card-view.mjs";
@@ -301,20 +312,8 @@ import { renderEditor } from "./src/ui/editor.mjs";
 import { renderCredits } from "./src/ui/credits.mjs";
 import { setupThemeButton } from "./src/ui/theme.mjs";
 setupThemeButton(document.getElementById("theme"));
-var S="Shooters & hero",M="MOBA & strategy",F="Fighting",SM="Smash Bros",R="RPG, co-op & cozy",RS="Racing & sports";
-var GAMES=CATALOG.map(function(g){return [g.name,g.short,g.color,g.status==="ready"?1:0,categoryLabel(g.category)]});
-var CATS=["All",S,M,F,SM,RS,R],cat="All",gq="";
 var $=function(i){return document.getElementById(i)};
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function gm(n){return GAMES.filter(function(g){return g[0]===n})[0]||[n,n.slice(0,2),"#777",0]}
-function drawGrid(){
-$("chips").innerHTML=CATS.map(function(c){return '<button class="chip'+(c===cat?" on":"")+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("");
-$("games").innerHTML=GAMES.filter(function(g){return (cat==="All"||g[4]===cat)&&g[0].toLowerCase().indexOf(gq)>-1}).map(function(g){return '<div class="g"><div class="dot" style="background:'+g[2]+'">'+g[1]+'</div><b>'+g[0]+'</b><br><small class="'+(g[3]?"live":"")+'">'+(g[3]?"Ready":"Coming soon")+'</small></div>'}).join("")||'<p class="lead">No games match that search.</p>';
-Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.getAttribute("data-c");drawGrid()}});
-}
-// A module's variables aren't global, so the search box is wired here instead of with an inline oninput.
-$("gs").addEventListener("input",function(){gq=this.value.trim().toLowerCase();drawGrid()});
-drawGrid();
+setupCatalog({search:$("gs"),chips:$("chips"),grid:$("games")});
 // ---------- cards: #card=... in the address shows that card (src/card.mjs, src/ui/card-view.mjs) ----------
 var reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var current={text:null,card:null,env:null,warnings:[],active:null};
@@ -322,12 +321,15 @@ var HOME_TITLE=document.title;
 // #edit shows the editor (src/ui/editor.mjs) instead of the home page; anything else shows home, and a card if the
 // address has #card=.
 async function showCardFromHash(scroll){
-  var editing=location.hash==="#edit",crediting=location.hash==="#credits";
+  // #edit/lol opens the editor with League added (the ready tiles in the game grid link there).
+  var editing=location.hash==="#edit"||location.hash.indexOf("#edit/")===0,crediting=location.hash==="#credits";
+  var addGame=location.hash.indexOf("#edit/")===0?location.hash.slice(6):null;
   $("home").hidden=editing||crediting;$("editor").hidden=!editing;$("credits").hidden=!crediting;document.body.classList.toggle("editing",editing);
   if(editing){
     document.title="Make your card · Loadout";
-    await renderEditor($("editor"),{onView:function(hash){location.hash=hash}});
+    if(addGame)history.replaceState(null,"","#edit");
     window.scrollTo(0,0);
+    await renderEditor($("editor"),{addGame:addGame,onView:function(hash){location.hash=hash}});
     return;
   }
   if(crediting){

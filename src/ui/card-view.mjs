@@ -37,7 +37,7 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
     games.map(({ g, def }) => h('button', {
       class: 'tile' + (g === current.g ? ' on' : ''), type: 'button', role: 'tab', 'aria-selected': g === current.g ? 'true' : 'false',
       on: { click: () => onSelect?.(g.id) },
-    }, h('div', { class: 'dot', style: { background: def.color } }, def.short), h('b', null, def.name), h('span', null, heads.get(g.id).line || ' '))))) : null
+    }, h('div', { class: 'dot' + (def.short.length >= 4 ? ' long' : ''), style: { background: def.color } }, def.short), h('b', null, def.name), h('span', null, heads.get(g.id).line || ' '))))) : null
 
   const detail = current ? h('div', { class: 'panel', role: games.length > 1 ? 'tabpanel' : null },
     h('div', { class: 'dh' }, h('h3', null, current.def.name), h('span', { class: 'badge man', title: 'Everything on a card is filled in by the player' }, 'Self-reported')),
