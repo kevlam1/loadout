@@ -37,5 +37,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Fortnite | Outfit names (`data/fortnite/outfits.json`; no pictures) | Fortnite-API, `fortnite-api.com` (`/v2/cosmetics/br`) | Epic Games Fan Content Policy (the disclaimer above); Fortnite-API is not affiliated with Epic | 2026-11-28 |
 | Street Fighter 6 | Character names by season (`data/sf6/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about Capcom's game | 2026-11-28 |
 | Tekken 8 | Playable character names (`data/tekken-8/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about Bandai Namco's game | 2026-11-28 |
+| Mortal Kombat 1 | Fighter and Kameo names (`data/mk1/`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about Warner Bros. Games' game | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |

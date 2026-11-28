@@ -1,0 +1,154 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_1#Characters",
+ "note": "playable fighters; guest = from another series",
+ "checked": "2026-11-28",
+ "count": 35,
+ "items": [
+  {
+   "id": "ashrah",
+   "name": "Ashrah"
+  },
+  {
+   "id": "baraka",
+   "name": "Baraka"
+  },
+  {
+   "id": "conan-the-barbarian",
+   "name": "Conan the Barbarian",
+   "guest": true
+  },
+  {
+   "id": "cyrax",
+   "name": "Cyrax"
+  },
+  {
+   "id": "ermac",
+   "name": "Ermac"
+  },
+  {
+   "id": "general-shao",
+   "name": "General Shao"
+  },
+  {
+   "id": "geras",
+   "name": "Geras"
+  },
+  {
+   "id": "ghostface",
+   "name": "Ghostface",
+   "guest": true
+  },
+  {
+   "id": "havik",
+   "name": "Havik"
+  },
+  {
+   "id": "homelander",
+   "name": "Homelander",
+   "guest": true
+  },
+  {
+   "id": "johnny-cage",
+   "name": "Johnny Cage"
+  },
+  {
+   "id": "kenshi",
+   "name": "Kenshi"
+  },
+  {
+   "id": "kitana",
+   "name": "Kitana"
+  },
+  {
+   "id": "kung-lao",
+   "name": "Kung Lao"
+  },
+  {
+   "id": "li-mei",
+   "name": "Li Mei"
+  },
+  {
+   "id": "liu-kang",
+   "name": "Liu Kang"
+  },
+  {
+   "id": "mileena",
+   "name": "Mileena"
+  },
+  {
+   "id": "nitara",
+   "name": "Nitara"
+  },
+  {
+   "id": "noob-saibot",
+   "name": "Noob Saibot"
+  },
+  {
+   "id": "omni-man",
+   "name": "Omni-Man",
+   "guest": true
+  },
+  {
+   "id": "peacemaker",
+   "name": "Peacemaker",
+   "guest": true
+  },
+  {
+   "id": "quan-chi",
+   "name": "Quan Chi"
+  },
+  {
+   "id": "raiden",
+   "name": "Raiden"
+  },
+  {
+   "id": "rain",
+   "name": "Rain"
+  },
+  {
+   "id": "reiko",
+   "name": "Reiko"
+  },
+  {
+   "id": "reptile",
+   "name": "Reptile"
+  },
+  {
+   "id": "scorpion",
+   "name": "Scorpion"
+  },
+  {
+   "id": "sektor",
+   "name": "Sektor"
+  },
+  {
+   "id": "shang-tsung",
+   "name": "Shang Tsung"
+  },
+  {
+   "id": "sindel",
+   "name": "Sindel"
+  },
+  {
+   "id": "smoke",
+   "name": "Smoke"
+  },
+  {
+   "id": "sub-zero",
+   "name": "Sub-Zero"
+  },
+  {
+   "id": "t-1000",
+   "name": "T-1000",
+   "guest": true
+  },
+  {
+   "id": "takeda",
+   "name": "Takeda"
+  },
+  {
+   "id": "tanya",
+   "name": "Tanya"
+  }
+ ]
+}

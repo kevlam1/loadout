@@ -729,7 +729,7 @@ async function wikiRoster(title, sectionId, min) {
     const notes = [...head.matchAll(/\u0001(.)/g)].map((x) => x[1]).join('')
     const name = head.replace(/\u0001./g, '').trim()
     if (!name || name.length > 40 || /[<>]/.test(name)) continue
-    items.push({ name, group, notes, desc: colon > 0 ? full.slice(colon + 2).replace(/\u0001./g, '') : '', bold: /^\s*<b>/.test(m[3]), italic: /^\s*<i>/.test(m[3]) })
+    items.push({ name, group, notes, desc: colon > 0 ? full.slice(colon + 2).replace(/\u0001./g, '') : '', bold: /^\s*<b[\s>]/.test(m[3]), italic: /^\s*<i[\s>]/.test(m[3]) }) // tags may carry an id (<i id="mw...">)
   }
   if (items.length < min) throw new Error(`only ${items.length} names in "${sectionId}" on ${url}`)
   return { url: `${url}#${sectionId}`, items, prose }
@@ -763,7 +763,28 @@ async function tekken8() {
   return { files: { 'data/tekken-8/characters.json': dataFile(url, characters, 'playable characters only; role is Base roster or DLC') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8 }
+// Mortal Kombat 1: Wikipedia's article "Mortal_Kombat_1" (checked 2026-11-28, log entry 48). Its Characters section has
+// the playable fighters (the base roster of 22, Shang Tsung, and two packs of six, guests in italics) and then a
+// "Kameo Fighters" sub-section with the partner roster (15 in the base game and six more). Names before that heading
+// are fighters, names after it are Kameos. Footnote lines ("↑ Unlockable via...") are too long to count as names.
+async function mk1() {
+  const { url, items } = await wikiRoster('Mortal_Kombat_1', 'Characters', 40)
+  const kameoAt = items.findIndex((c) => /^Kameo Fighters/.test(c.group))
+  if (kameoAt < 20) throw new Error('could not find the Kameo Fighters heading after the fighters')
+  const clean = (list) => list.filter((c) => !/^[↑\d]/.test(c.name))
+  const fighters = clean(items.slice(0, kameoAt)).map((c) => ({ id: shortId(c.name), name: c.name, ...(c.italic ? { guest: true } : {}) })).sort((a, b) => a.name.localeCompare(b.name))
+  const kameos = clean(items.slice(kameoAt)).map((c) => ({ id: shortId(c.name), name: c.name })).sort((a, b) => a.name.localeCompare(b.name))
+  return {
+    files: {
+      'data/mk1/fighters.json': dataFile(url, fighters, 'playable fighters; guest = from another series'),
+      'data/mk1/kameos.json': dataFile(`https://en.wikipedia.org/wiki/Mortal_Kombat_1#Kameo_Fighters`, kameos, 'Kameo Fighters, the partner roster'),
+    },
+    icons: [],
+    iconDirs: [],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1 }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

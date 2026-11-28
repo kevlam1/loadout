@@ -1,0 +1,92 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Mortal_Kombat_1#Kameo_Fighters",
+ "note": "Kameo Fighters, the partner roster",
+ "checked": "2026-11-28",
+ "count": 21,
+ "items": [
+  {
+   "id": "cyrax",
+   "name": "Cyrax"
+  },
+  {
+   "id": "darrius",
+   "name": "Darrius"
+  },
+  {
+   "id": "ferra",
+   "name": "Ferra"
+  },
+  {
+   "id": "frost",
+   "name": "Frost"
+  },
+  {
+   "id": "goro",
+   "name": "Goro"
+  },
+  {
+   "id": "janet-cage",
+   "name": "Janet Cage"
+  },
+  {
+   "id": "jax",
+   "name": "Jax"
+  },
+  {
+   "id": "kano",
+   "name": "Kano"
+  },
+  {
+   "id": "khameleon",
+   "name": "Khameleon"
+  },
+  {
+   "id": "kung-lao",
+   "name": "Kung Lao"
+  },
+  {
+   "id": "madam-bo",
+   "name": "Madam Bo"
+  },
+  {
+   "id": "mavado",
+   "name": "Mavado"
+  },
+  {
+   "id": "motaro",
+   "name": "Motaro"
+  },
+  {
+   "id": "sareena",
+   "name": "Sareena"
+  },
+  {
+   "id": "scorpion",
+   "name": "Scorpion"
+  },
+  {
+   "id": "sektor",
+   "name": "Sektor"
+  },
+  {
+   "id": "shujinko",
+   "name": "Shujinko"
+  },
+  {
+   "id": "sonya-blade",
+   "name": "Sonya Blade"
+  },
+  {
+   "id": "stryker",
+   "name": "Stryker"
+  },
+  {
+   "id": "sub-zero",
+   "name": "Sub-Zero"
+  },
+  {
+   "id": "tremor",
+   "name": "Tremor"
+  }
+ ]
+}
