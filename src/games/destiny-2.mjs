@@ -10,6 +10,7 @@
 export default {
   id: 'destiny-2',
   mainsLabel: 'Class',
+  ign: 'Name#1234', // the in-game name field's hint
   slots: [
     { id: 'class', type: 'choice', label: 'Main class', headline: true, options: [
       { id: 'titan', name: 'Titan' }, { id: 'hunter', name: 'Hunter' }, { id: 'warlock', name: 'Warlock' },

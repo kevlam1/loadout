@@ -14,6 +14,7 @@ const role = (id, name) => ({ id, name, icon: `assets/icons/overwatch-2/roles/${
 export default {
   id: 'overwatch-2',
   mainsLabel: 'Heroes',
+  ign: 'Name#1234', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top heroes', source: 'overwatch-2/heroes', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'role', type: 'choice', label: 'Main role', options: [role('tank', 'Tank'), role('damage', 'Damage'), role('support', 'Support'), { id: 'flex', name: 'Flex' }] },

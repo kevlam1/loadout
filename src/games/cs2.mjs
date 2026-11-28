@@ -9,6 +9,7 @@
 export default {
   id: 'cs2',
   mainsLabel: 'Role',
+  ign: 'Your Steam name', // the in-game name field's hint
   slots: [
     { id: 'role', type: 'choice', label: 'My role', headline: true, options: [
       { id: 'entry', name: 'Entry fragger' }, { id: 'awper', name: 'AWPer' }, { id: 'igl', name: 'In-game leader' },

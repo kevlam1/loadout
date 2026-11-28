@@ -8,6 +8,7 @@
 export default {
   id: 'deadlock',
   mainsLabel: 'Playstyle',
+  ign: 'Your Steam name', // the in-game name field's hint
   slots: [
     { id: 'style', type: 'choice', label: 'How I play', headline: true, options: [
       { id: 'carry', name: 'Carry' }, { id: 'support', name: 'Support' }, { id: 'frontline', name: 'Frontline' },

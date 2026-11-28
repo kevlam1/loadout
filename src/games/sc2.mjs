@@ -7,6 +7,7 @@
 export default {
   id: 'sc2',
   mainsLabel: 'Race',
+  ign: 'Name#1234', // the in-game name field's hint
   slots: [
     // The race is how StarCraft players say who they are, so it is the headline ("Zerg" in Mains across games).
     { id: 'race', type: 'choice', label: 'Race', headline: true, options: [

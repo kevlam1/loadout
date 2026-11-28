@@ -8,6 +8,7 @@
 export default {
   id: 'clash-royale',
   mainsLabel: 'Cards',
+  ign: '#2PQ8L9V0', // the in-game name field's hint
   slots: [
     // Clash players talk about their win condition, so the roles are Win condition / Support / Spell.
     { id: 'mains', type: 'multi-pick', label: 'Favorite cards', source: 'clash-royale/cards', max: 3, roles: ['Win condition', 'Support', 'Spell'], headline: true },

@@ -183,7 +183,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
 
   function gameEditor(game, index, open) {
     const def = gameDef(game.id)
-    const ign = h('input', { type: 'text', value: game.ign, maxlength: LIMITS.ign * 2, placeholder: 'Name#TAG', autocomplete: 'off' })
+    const ign = h('input', { type: 'text', value: game.ign, maxlength: LIMITS.ign * 2, placeholder: def.ign ?? 'Your name in the game', autocomplete: 'off' })
     ign.addEventListener('input', () => { game.ign = ign.value; changed() })
     const required = def.slots.filter((s) => !s.optional)
     const optional = def.slots.filter((s) => s.optional)

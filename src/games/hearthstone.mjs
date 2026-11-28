@@ -6,6 +6,7 @@
 export default {
   id: 'hearthstone',
   mainsLabel: 'Classes',
+  ign: 'Name#1234', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top classes', source: 'hearthstone/classes', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'rank', type: 'text', display: 'stat', label: 'Ranked', max: 30, placeholder: 'Legend 1200', help: 'As the game shows it' },

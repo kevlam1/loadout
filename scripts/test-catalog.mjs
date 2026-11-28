@@ -90,6 +90,8 @@ for (const id of READY_IDS) {
   const def = gameDef(id)
   check(() => assert.equal(def.name, gameById(id).name, `${id} is joined with its catalog entry`))
   check(() => assert.ok(def.slots.length >= 5, `${id} has a rich set of slots (${def.slots.length})`))
+  // The in-game name hint (log entry 40) is optional; when given it is a short plain line.
+  check(() => assert.ok(def.ign === undefined || (typeof def.ign === 'string' && def.ign.length >= 3 && def.ign.length <= 40 && !/[<>]/.test(def.ign)), `${id}: in-game name hint`))
   check(() => assert.equal(new Set(def.slots.map((s) => s.id)).size, def.slots.length, `${id} slot ids are unique`))
   check(() => assert.equal(def.slots.filter((s) => s.headline).length, 1, `${id} has exactly one headline slot`))
   check(() => assert.ok(def.slots.some((s) => s.headline && (s.type === 'multi-pick' || s.type === 'choice') && !s.optional), `${id}: its headline is a required top-N pick or choice`))

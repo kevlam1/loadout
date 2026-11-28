@@ -21,6 +21,7 @@ const POSITIONS = [
 export default {
   id: 'dota-2',
   mainsLabel: 'Heroes',
+  ign: 'Your Steam name', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top heroes', source: 'dota-2/heroes', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'position', type: 'choice', label: 'Main position', options: POSITIONS },

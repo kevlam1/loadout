@@ -17,6 +17,7 @@ const CLASSES = ['Damage Dealer', 'Tank', 'Assassin', 'Marksman', 'Controller', 
 export default {
   id: 'brawl-stars',
   mainsLabel: 'Brawlers',
+  ign: '#2PQ8L9V0', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top brawlers', source: 'brawl-stars/brawlers', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'class', type: 'choice', label: 'Favorite class', options: CLASSES },

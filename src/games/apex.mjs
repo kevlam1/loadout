@@ -9,6 +9,7 @@
 export default {
   id: 'apex',
   mainsLabel: 'Squad role',
+  ign: 'Your EA ID', // the in-game name field's hint
   slots: [
     { id: 'role', type: 'choice', label: 'My role in the squad', headline: true, options: [
       { id: 'fragger', name: 'Fragger' }, { id: 'igl', name: 'In-game leader' }, { id: 'support', name: 'Support' },

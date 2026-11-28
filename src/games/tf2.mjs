@@ -7,6 +7,7 @@
 export default {
   id: 'tf2',
   mainsLabel: 'Classes',
+  ign: 'Your Steam name', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top classes', source: 'tf2/classes', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'format', type: 'choice', label: 'Format I play', options: [

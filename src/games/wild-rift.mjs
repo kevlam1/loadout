@@ -22,6 +22,7 @@ const POSITIONS = [pos('baron', 'Baron Lane', 'top'), pos('jungle', 'Jungle', 'j
 export default {
   id: 'wild-rift',
   mainsLabel: 'Champions',
+  ign: 'Name#TAG', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top champions', source: 'wild-rift/champions', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'position', type: 'choice', label: 'Main lane', options: POSITIONS },

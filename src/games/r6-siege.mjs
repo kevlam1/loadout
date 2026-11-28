@@ -8,6 +8,7 @@
 export default {
   id: 'r6-siege',
   mainsLabel: 'Operators',
+  ign: 'Your Ubisoft name', // the in-game name field's hint
   slots: [
     { id: 'attackers', type: 'multi-pick', label: 'Top attackers', source: 'r6-siege/attackers', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'defenders', type: 'multi-pick', label: 'Top defenders', source: 'r6-siege/defenders', max: 3, roles: ['Main', 'Secondary', 'Pocket'] },

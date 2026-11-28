@@ -15,6 +15,7 @@ const REGIONS = ['kanto', 'johto', 'hoenn', 'sinnoh', 'unova', 'kalos', 'alola',
 export default {
   id: 'pokemon-vgc',
   mainsLabel: 'Team',
+  ign: 'Your Showdown name', // the in-game name field's hint
   slots: [
     { id: 'team', type: 'multi-pick', label: 'My team', source: 'pokemon-vgc/pokemon', max: 6, headline: true, help: 'Up to 6, your lead first' },
     { id: 'format', type: 'choice', label: 'Format I play most', options: [

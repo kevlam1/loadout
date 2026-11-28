@@ -18,6 +18,7 @@ const ROLES = [role('duelist', 'Duelist'), role('initiator', 'Initiator'), role(
 export default {
   id: 'valorant',
   mainsLabel: 'Agents',
+  ign: 'Name#TAG', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Top agents', source: 'valorant/agents', max: 3, roles: ['Main', 'Secondary', 'Pocket'], headline: true },
     { id: 'role', type: 'choice', label: 'Main role', options: [...ROLES, { id: 'flex', name: 'Flex' }] },

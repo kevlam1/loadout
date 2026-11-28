@@ -17,6 +17,7 @@ const rank = (id, label, optional) => ({ id, type: 'rank', label, optional, tier
 export default {
   id: 'tft',
   mainsLabel: 'Champions',
+  ign: 'Name#TAG', // the in-game name field's hint
   slots: [
     // TFT players talk about their carry, so the roles are Carry / Tank / Flex rather than Main / Secondary / Pocket.
     { id: 'mains', type: 'multi-pick', label: 'Favorite champions (Set 17)', source: 'tft/champions', max: 3, roles: ['Carry', 'Tank', 'Flex'], headline: true },

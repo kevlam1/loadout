@@ -12,6 +12,7 @@ const rating = (id, label, optional) => ({ id, type: 'number', label, optional, 
 export default {
   id: 'chess',
   mainsLabel: 'Openings',
+  ign: 'Chess.com or Lichess username', // the in-game name field's hint
   slots: [
     { id: 'mains', type: 'multi-pick', label: 'Favorite openings', source: 'chess/openings', max: 3, roles: ['As White', 'As Black', 'Surprise weapon'], headline: true },
     rating('chesscom-rapid', 'Chess.com rapid', false),
