@@ -17,8 +17,9 @@ import marvelSnap from './marvel-snap.mjs'
 import pokemonVgc from './pokemon-vgc.mjs'
 import apex from './apex.mjs'
 import marvelRivals from './marvel-rivals.mjs'
+import overwatch from './overwatch-2.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))

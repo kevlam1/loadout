@@ -56,7 +56,7 @@ export const GAMES = [
   game('melty-blood', 'Melty Blood: Type Lumina', 'MB', '#6a5a8a', 'fighting', false),
   game('killer-instinct', 'Killer Instinct', 'KI', '#5a6a8a', 'fighting', false),
   game('tekken-7', 'Tekken 7', 'T7', '#7a4a4a', 'fighting', false),
-  game('overwatch-2', 'Overwatch 2', 'OW', '#c0763a', 'shooters', false),
+  { ...game('overwatch-2', 'Overwatch 2', 'OW', '#c0763a', 'shooters', false), status: 'ready' },
   game('cs2', 'Counter-Strike 2', 'CS2', '#8a7a4a', 'shooters', true),
   game('fortnite', 'Fortnite', 'FN', '#5a6aa8', 'shooters', true),
   game('warzone', 'Call of Duty: Warzone', 'WZ', '#5a6a4a', 'shooters', false),
