@@ -905,9 +905,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 35. Deadlock, typed in, and favorites that share the width (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B17). Claude did it on its own while I was away.
+
+**What changed**
+- Deadlock is the 18th ready game, with 8 slots: how I play as the headline (Carry, Support, Frontline, Ganker, Farmer, Flex), main hero, rank, and, folded away, also plays, favorite item, go-to build, playing since and a hot take. Everything about the game itself is typed in.
+- There's no hero list because every source said no:
+  - The community deadlock-api project (MIT code) serves game data for apps, but the robots.txt on its data host disallows everything except its docs. Claude had already downloaded the hero list once before reading that file, and deleted the copy without using it.
+  - deadlock.wiki's robots.txt blocks ClaudeBot and anthropic-ai.
+  - Valve has no hero list of its own.
+  
+  Whether app use of that API is welcome despite its robots.txt is a judgement call for me, so it's on my "Needs Kevin" list. The game is still changing a lot anyway, so typed text ages better for now.
+- A layout fix from the design review: when a game has only Favorites (no top-3 list or tags), its rows stretched across the whole card in one long column. Now they share the width, two to a row on desktop and one on phones.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a filled Deadlock card at 1280 and 390 px, light and dark: two columns of favorites on desktop (334 px each), one on phones. The 12-game card scenario still looks the same.
+
+**Decisions**
+- The order this round went wrong: Claude fetched the API's hero list, then read the robots.txt of that host. It had read robots.txt on the project's main site, but not on the separate data host. Lesson for the rule: read robots.txt on the exact host that serves the data, before the first request to it.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
+- Entry 35: Claude did it again in a smaller way. It read robots.txt on deadlock-api.com but not on its separate data host, fetched the hero list, and only then found that host disallows it. It deleted the copy, and the rule now says to check the exact host.
 
 ---
 

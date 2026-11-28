@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 34 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 35 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">33</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">34</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -649,6 +649,7 @@
     <li><a href="#entry-32"><span class="n">32</span><span>Marvel Rivals, from the official hero list</span></a></li>
     <li><a href="#entry-33"><span class="n">33</span><span>Overwatch 2, with a rank for every role</span></a></li>
     <li><a href="#entry-34"><span class="n">34</span><span>Stats two to a row on phones</span></a></li>
+    <li><a href="#entry-35"><span class="n">35</span><span>Deadlock, typed in, and favorites that share the width</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1244,6 +1245,23 @@
 <ul><li>On desktop, four stats leave one alone on a second row (Apex). That's the existing 3-across layout, and it reads fine, so it stays.</li></ul>
   </div></div></div>
 </article>
+<article class="entry" id="entry-35">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-35-body">
+    <span class="num">35</span>
+    <span><span class="title">Deadlock, typed in, and favorites that share the width</span><span class="sum">Claude made Deadlock ready with everything typed in, because every hero list source said no to it, and made a card with only favorites use two columns.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-35-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B17). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Deadlock is the 18th ready game, with 8 slots: how I play as the headline (Carry, Support, Frontline, Ganker, Farmer, Flex), main hero, rank, and, folded away, also plays, favorite item, go-to build, playing since and a hot take. Everything about the game itself is typed in.</li><li>There's no hero list because every source said no:<ul><li>The community deadlock-api project (MIT code) serves game data for apps, but the robots.txt on its data host disallows everything except its docs. Claude had already downloaded the hero list once before reading that file, and deleted the copy without using it.</li><li>deadlock.wiki's robots.txt blocks ClaudeBot and anthropic-ai.</li><li>Valve has no hero list of its own.</li></ul><p>Whether app use of that API is welcome despite its robots.txt is a judgement call for me, so it's on my &quot;Needs Kevin&quot; list. The game is still changing a lot anyway, so typed text ages better for now.</p></li><li>A layout fix from the design review: when a game has only Favorites (no top-3 list or tags), its rows stretched across the whole card in one long column. Now they share the width, two to a row on desktop and one on phones.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a filled Deadlock card at 1280 and 390 px, light and dark: two columns of favorites on desktop (334 px each), one on phones. The 12-game card scenario still looks the same.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The order this round went wrong: Claude fetched the API's hero list, then read the robots.txt of that host. It had read robots.txt on the project's main site, but not on the separate data host. Lesson for the rule: read robots.txt on the exact host that serves the data, before the first request to it.</li></ul>
+  </div></div></div>
+</article>
       </section>
 
       <section aria-labelledby="reflection-title">
@@ -1256,7 +1274,7 @@
     <span class="caret" aria-hidden="true"></span>
   </button></h3>
   <div class="body" id="reflection-misread-body"><div class="body-in"><div class="body-pad">
-<ul><li>Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.</li></ul>
+<ul><li>Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.</li><li>Entry 35: Claude did it again in a smaller way. It read robots.txt on deadlock-api.com but not on its separate data host, fetched the hero list, and only then found that host disallows it. It deleted the copy, and the rule now says to check the exact host.</li></ul>
   </div></div></div>
 </article>
 <article class="entry" id="reflection-decisions">

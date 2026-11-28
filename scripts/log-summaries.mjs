@@ -37,6 +37,7 @@ export const SUMMARIES = {
   32: 'Claude made Marvel Rivals ready with all 54 heroes, their roles and portraits from the official home page, after checking it had no rules against that.',
   33: 'Claude made Overwatch 2 ready with 54 heroes, a rank picker for each role from Bronze to Champion, and main-mode maps, all from the open OverFast API.',
   34: 'In a polish round Claude put game stats two to a row on phones and tightened their labels, so a card shows more before you scroll.',
+  35: 'Claude made Deadlock ready with everything typed in, because every hero list source said no to it, and made a card with only favorites use two columns.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }
