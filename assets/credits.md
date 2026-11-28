@@ -1,0 +1,13 @@
+# Credits for icons and game data
+
+Loadout is a free, noncommercial class project. It is not affiliated with or endorsed by any game publisher. Game names, characters and art belong to their owners.
+
+Loadout was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
+
+Every set below was copied into this repo (icons shrunk to 96 px WebP by `scripts/fetch-data.mjs`) on the date shown.
+
+| Game | What | Source | License or terms | Copied |
+|---|---|---|---|---|
+| League of Legends | Champion list and icons (`data/lol/champions.json`, `assets/icons/lol/champions/`) | CommunityDragon, `raw.communitydragon.org` | Made under Riot's "Legal Jibber Jabber" policy; no other terms found | 2026-11-28 |
+| Valorant | Agent list and icons (`data/valorant/agents.json`, `assets/icons/valorant/agents/`) | valorant-api.com (unofficial) | No terms found on its homepage | 2026-11-28 |
+| FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
