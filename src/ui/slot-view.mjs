@@ -41,10 +41,11 @@ const numberStat = (slot, value, env) => h('div', { class: 'stat' }, h('span', n
 // A text slot with display: 'stat' (a rank that has to be typed, like Pokémon UNITE's) is shown as a stat, not a quote.
 const textStat = (slot, value) => h('div', { class: 'stat' }, h('span', null, slot.label), h('b', null, value))
 
+// Lists of more than three (a Clash Royale deck of 8, a team of 6) use a compact grid: icon above a small name.
 function mainsList(slot, value, env) {
   return h('div', { class: 'block' },
     h('h4', null, slot.label),
-    h('div', { class: 'mains' }, value.map((e) => h('div', { class: 'm' },
+    h('div', { class: slot.max > 3 ? 'mains compact' : 'mains' }, value.map((e) => h('div', { class: 'm' },
       itemIcon(slot, e.id, env),
       h('div', null, h('b', null, env.name(slot.source, e.id)), e.role ? h('span', null, e.role) : null)))))
 }
