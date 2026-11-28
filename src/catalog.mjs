@@ -33,7 +33,7 @@ export const GAMES = [
   { ...game('ggst', 'Guilty Gear Strive', 'GG', '#5a4a6a', 'fighting', false), status: 'ready' },
   { ...game('dbfz', 'Dragon Ball FighterZ', 'FZ', '#c07a30', 'fighting', false), status: 'ready' },
   { ...game('gbvsr', 'Granblue Fantasy Versus: Rising', 'GBV', '#4a7a8a', 'fighting', false), status: 'ready' },
-  game('fatal-fury-cotw', 'Fatal Fury: City of the Wolves', 'FF', '#8a5a3a', 'fighting', false),
+  { ...game('fatal-fury-cotw', 'Fatal Fury: City of the Wolves', 'FF', '#8a5a3a', 'fighting', false), status: 'ready' },
   game('vf5-revo', 'Virtua Fighter 5 R.E.V.O.', 'VF', '#5a6a7a', 'fighting', false),
   game('uni2', 'Under Night In-Birth II', 'UNI', '#7a4a6a', 'fighting', false),
   game('2xko', '2XKO', '2X', '#4a8a7a', 'fighting', false),
