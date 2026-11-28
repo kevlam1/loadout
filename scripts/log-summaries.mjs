@@ -7,6 +7,7 @@ export const SUMMARIES = {
   2: 'I dropped the Riot API for typed-in ranks plus champion and agent lists from community data, after Claude checked those lists and Riot\'s fan policy, and let Claude push to main after each big prompt.',
   3: 'I planned for Claude to build features on its own, starting with a card I build in my browser and share by link, since real accounts need setup and approvals from me.',
   4: 'I had Claude fill the to-do list with 90 items, one per game for all 70 games plus the card features, so it can work through them overnight.',
+  5: 'I told Claude to think bigger about how players express themselves in each game and to use free icon sets, so it moved my FFXIV icons in and packed the to-do list with ideas for every game.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

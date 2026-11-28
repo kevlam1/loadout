@@ -102,6 +102,27 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 5. Thinking bigger: more ways to express yourself, and free icons (2026-11-28)
+
+**What I asked for**
+- Told Claude to keep asking, for every game, what other ways a player shows who they are. In League that's not only the top 3 champions but also their main role and favorite item.
+- Told Claude to use free and open-source icons and images from online, like MHW_Icons_SVG, the FFXIV job icons I put in the folder, and monster-hunter-db for top 3 monsters. Legality isn't a worry for me since this is a class project, never for profit.
+- Asked for snappy, intuitive, clear UI, and for the to-do list to be packed so the loop is still busy in the morning.
+
+**What changed**
+- Moved my 45 FFXIV icons from `FFXIVIcons JobIcons/` to `assets/icons/ffxiv/` (roles, classes, jobs, crafters, gatherers, limited) with lowercase names, and deleted the Windows `desktop.ini` that came with them.
+- Rewrote `docs/todo.md` around a slot system: each game is a list of slots (rank, pick, top 3, choice, tags, text, number), so new ways to express yourself are data instead of new forms. Every game now has a list of slot ideas and icon sources to check, plus a second pass on every game, UI polish rounds, and a rule to brainstorm 15 new ideas whenever fewer than 20 items are open. 104 items are open.
+- Added "Think big", "UI principles" and my icon decision to `CLAUDE.md`.
+
+**What I checked**
+- Claude looked both repos up on GitHub. `OthelloRhin/MHW_Icons_SVG` is MIT licensed, with 168 weapon SVGs and hunter, decoration and mantle icons. `CrimsonNynja/monster-hunter-DB` is MIT licensed, has monster icons across the series, and was updated this year.
+
+**Decisions**
+- Use free icons everywhere instead of names only. Claude pointed out that a class project isn't automatically allowed to reuse art on a public site, so every source gets credited in `assets/credits.md` and on the site.
+- Copy small icon sets into the repo instead of linking to other sites, so they load fast, never break, and work in "save as image".
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

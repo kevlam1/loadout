@@ -1,138 +1,167 @@
 # Loadout to-do
 
-Phase (decided 2026-11-28): **site features only, no databases or accounts.** A card is built in the browser and shared by link. Work top to bottom, **one item per loop round**. When an item lands, mark it `[x]` with its log entry number. Dropped or blocked items stay, marked, with the reason.
+Phase (Kevin, 2026-11-28): **site features only, no databases or accounts.** A card is built in the browser and shared by link. **Think big**: a card should show who someone is as a player, not only their rank. Work top to bottom, **one item per loop round, done carefully**. When an item lands, mark it `[x]` with its log entry number. Dropped or blocked items stay, marked, with the reason. This list must never run dry (see Part F).
 
 ## Rules for every round
 - Plain HTML, CSS and JavaScript (ES modules, no build step, no npm packages). Logic with no browser code goes in `src/*.mjs` so `node scripts/test-*.mjs` can test it. Run every `scripts/test-*.mjs` before pushing.
-- A shared link is hostile input: decode it with a strict validator (types, lengths, allowed characters, known game and character ids only) and render every string as text, never HTML.
-- Check every UI change in headless Chrome at 1280 and 390 px, light and dark, and look at the screenshots. Keep the prototype's look (tokens in `CLAUDE.md`).
+- A shared link is hostile input: decode it with a strict validator (types, lengths, allowed characters, known game, slot and option ids only) and render every string as text, never HTML.
+- Check every UI change in headless Chrome at 1280 and 390 px, light and dark, and look at the screenshots. Snappy, intuitive, clear (see "UI principles" in `CLAUDE.md`).
 - Then: log entry (it says Claude did it alone), summary, `node scripts/make-logs-page.mjs`, commit, push to `main`.
-- **Never stall a round.** If a source is down, unclear or slow, use the fallback and note it in the log; do not wait or retry in a loop.
+- **Never stall a round.** If a source is down, unclear or slow, use the fallback and note it; do not wait or retry in a loop. If a round can't finish, don't push half of it: note what is left here and do it next round.
+
+## The expression question (ask it for every game, every time)
+Before building a game, write down in the log **every way a player of that game shows who they are**, then build the best ones as slots. Prompts:
+- **Who** they play: top 3 mains with roles (Main / Secondary / Pocket / Favorite), a "one-trick" flag, the character they *want* to learn.
+- **How** they play: position/role/lane, playstyle (aggressive, support, flex), control scheme, input device, build or loadout.
+- **What** they love: favorite item, weapon, skin, map, mode, deck, monster, mount, car, track, opening, team.
+- **Pride**: peak rank and current rank, a title, a badge, a personal best, a tournament result, hours or years played, mastery level, a rare achievement.
+- **Social**: who they duo with, their club/guild/clan/team, the server or region, "looking for" (duo, team, casual).
+- **Flavor**: a quote, a hot take ("most overrated champion"), a favorite moment, their most hated enemy/monster.
+Not every prompt fits every game; pick what that game's players actually brag about. More slots are better than fewer, as long as the editor stays clear (optional slots start collapsed).
+
+## Icons and pictures (Kevin, 2026-11-28)
+Use icons and images that exist online for free: open-source repos, community APIs, official free asset CDNs. Prefer files we copy into `assets/` (fast, never break) over hotlinking; hotlink only big image sets (skins, cards). **Record every source in `assets/credits.md` (repo, URL, license if stated, date)** and show credits on the site. Names-only is the last fallback, not the first.
 
 ## How a game is added (the Part B recipe, set up by Part A)
-1. **Facts first.** Find the game's official site (or official wiki/patch notes) for its ranks and its roster. Print the raw page or data you used. Never write ranks or characters from memory.
-2. **Roster source**, in this order:
-   - a community data source with an API and stated terms (CommunityDragon, valorant-api.com, and similar), copied into `data/rosters/<id>.json` by `scripts/fetch-rosters.mjs` (one function per game). Icons only if the source serves them for reuse;
-   - otherwise names typed from the official roster page into `data/rosters/<id>.json`, **names only, no icons**, with `source` (URL) and `checked` (date) fields;
-   - otherwise (no roster makes sense, or none found) the mains are free text.
-3. **Game file** `src/games/<id>.mjs`: what a "main" is called (Champion, Agent, Legend, Character, Job, Deck, Car...), the role labels, the typed-in fields (`manualFields`: rank as a `select` of the real tiers where they are verified, else `text`; plus a few stats that game's players actually show off), and limits.
-4. **Catalog**: mark the game `ready` in `src/catalog.mjs`, so it leaves "coming soon" and appears in the editor.
-5. **Tests**: `scripts/test-catalog.mjs` checks every ready game automatically (roster non-empty, unique ids, fields valid, a card using it round-trips through a link). Add a sample main to one sample card if it helps the screenshots.
-6. Screenshot the editor and a card with that game, at 1280 and 390 px.
-- If a game is no longer sold or played much, still add it: people main characters in old games.
-- Riot games (League, TFT, Valorant, Wild Rift, 2XKO) fall under Riot's fan policy in `CLAUDE.md`; other publishers: check for a fan content policy, note it in the log, and use names only if there is none.
+1. **Facts first.** Ranks, rosters and items come from official pages or real data, printed raw in the round. Never from memory.
+2. **The expression question** (above): list the slots in the log.
+3. **Data and icons**: one fetch function per source in `scripts/fetch-data.mjs` (run by hand, writes `data/<game>/*.json`, copies icons into `assets/icons/<game>/` when the set is small enough, under about 3 MB per game). Hand-typed lists keep `source` and `checked` fields.
+4. **Game file** `src/games/<id>.mjs`: its slots (see A3), labels, limits.
+5. **Catalog**: mark it `ready` in `src/catalog.mjs`.
+6. **Tests**: `scripts/test-catalog.mjs` checks every ready game automatically (data non-empty, unique ids, every icon file exists, every slot valid, a full card round-trips through a link).
+7. Add it to a sample card, screenshot editor and card at 1280 and 390 px.
 
 ---
 
-## Part A: the foundation (do these first, in order)
-- [ ] A1. **Catalog in code**: move the prototype's `GAMES` list into `src/catalog.mjs` (id, name, short label, color, category, status `soon`), loaded by `index.html` as a module. The page looks exactly as before (screenshot before and after). Test: 70 games, unique ids and names.
-- [ ] A2. **Roster script**: `scripts/fetch-rosters.mjs` (run by hand, writes `data/rosters/*.json`) with League (CommunityDragon) and Valorant (valorant-api.com). Work out which of CommunityDragon's 262 entries are real champions (print them; no "None", no bots or test entries; compare the count with the official champion page). Test counts and no duplicates.
-- [ ] A3. **Card model**: `src/card.mjs`: the card shape (display name, bio, tags, games; each game: game id, in-game name, region, typed fields, mains with roles), limits, `validateCard`, `encodeCard`/`decodeCard` (UTF-8 JSON, base64url, in the `#` part of the URL so it never reaches a server log; mains stored by roster id to keep links short). `scripts/test-card.mjs`: round trips, every limit, junk, unknown ids, HTML in every field.
-- [ ] A4. **Card view**: `/#card=...` shows the card in the prototype's profile layout, built with DOM text (no `innerHTML` with card data). Bob and Mika become sample cards made by the same code (search still finds them).
-- [ ] A5. **Game files for League and Valorant** (`src/games/lol.mjs`, `valorant.mjs`) following the recipe, and mark both `ready`.
-- [ ] A6. **Card editor**: name, bio, tags; add a ready game; its typed fields; pick mains from the roster with search and icons (names only where there are no icons), a role per main, reorder (buttons, plus drag with a mouse). Saved in the browser (localStorage in try/catch; works without it). Remove a game, clear the card.
-- [ ] A7. **Share**: "Copy link" button (with a fallback when the clipboard is blocked), the link's length shown, and a friendly message for a broken or tampered link.
-- [ ] A8. **Footer**: Riot's disclaimer (exact text in `CLAUDE.md`) and the not-affiliated line.
-- [ ] A9. **Light/dark toggle**: manual, remembered, on top of `prefers-color-scheme`.
-- [ ] A10. **Catalog page polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added.
+## Part A: the foundation (first, in order)
+- [ ] A1. **Catalog in code**: move the prototype's `GAMES` list into `src/catalog.mjs` (id, name, short label, color, category, status `soon`), loaded by `index.html` as a module. Looks exactly as before (screenshots before and after). Test: 70 games, unique ids and names.
+- [ ] A2. **Data script**: `scripts/fetch-data.mjs` with League (CommunityDragon champions; work out which of its 262 entries are real champions by printing them, no "None", no bots) and Valorant (valorant-api.com agents). Writes `data/lol/champions.json`, `data/valorant/agents.json`; copies icons into `assets/icons/`. Test counts, no duplicates, icon files exist. Start `assets/credits.md` (also list `assets/icons/ffxiv/`: added by Kevin, source not recorded).
+- [ ] A3. **The slot system** (`src/slots.mjs`): a game is a list of slots, each with an id, label, optional flag and a type: `rank` (tier select + division + optional LP/points, with peak), `pick` (one item from a data list, with icons and search), `multi-pick` (top N in order, each with a role label), `choice` (one of a few options with icons, e.g. role/lane), `chips` (several tags from a fixed list), `text` (short, length-limited), `number` (with min/max and a unit), `link-free` facts like years played. Each type has a validator, an encoder (short keys and option ids, so links stay small) and a renderer for the card and the editor. `scripts/test-slots.mjs` covers every type: valid, invalid, junk, limits, HTML.
+- [ ] A4. **Card model**: `src/card.mjs`: profile fields (display name, bio, tags, platforms, years gaming), games (each a game id plus its slot values), `validateCard`, `encodeCard`/`decodeCard` (UTF-8 JSON, base64url in the `#` part of the URL). Version number in the link so old links keep working. `scripts/test-card.mjs`.
+- [ ] A5. **Card view**: `/#card=...` shows the card in the prototype's profile layout, built with DOM text. Bob and Mika become sample cards made through the same code (search still finds them).
+- [ ] A6. **League and Valorant**, full recipe, rich slots. League ideas: top 3 champions with roles, main position (Top/Jungle/Mid/Bot/Support with position icons if a free set exists), rank + peak per queue, favorite item, favorite keystone rune, favorite summoner spell, favorite skin, mastery on the main, "champ I'm learning", most hated champion. Data Dragon (`ddragon.leagueoflegends.com`, official, no key) and CommunityDragon have items, runes, spells and skins: check both. Valorant ideas: top 3 agents, role (Duelist/Initiator/Controller/Sentinel with icons), rank + peak (tier icons from valorant-api `competitivetiers`), favorite weapon and skin, favorite map, player card, title, gun buddy, crosshair code as text.
+- [ ] A7. **Card editor**: profile; add a ready game; each slot's editor (searchable icon grids filtered by role, top-N with drag to reorder and role labels); live preview of the card beside the form (below it on phones); saved in the browser (localStorage in try/catch, works without it); remove a game; clear the card; optional slots collapsed until opened.
+- [ ] A8. **Share**: "Copy link" (fallback when the clipboard is blocked), link length shown, a friendly message for a broken or tampered link.
+- [ ] A9. **Footer and credits**: Riot's disclaimer (exact text in `CLAUDE.md`), the not-affiliated line, and a Credits page or panel generated from `assets/credits.md`.
+- [ ] A10. **Light/dark toggle**: manual, remembered, on top of `prefers-color-scheme`.
+- [ ] A11. **Catalog polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added; the game search matches short names too ("lol", "val", "ssbu").
 
-## Part B: one game per round (League and Valorant are done in A5)
-Hints say what a "main" probably is; verify everything with the recipe.
+## Part B: one game per round (League and Valorant are in A6)
+Each line: candidate slots, then data/icon sources **to check** (not verified yet). Run the expression question anyway; these are starting points.
 
 MOBA and strategy
-- [ ] B1. TFT (main: favorite traits/comps or Little Legend; CommunityDragon has TFT data, check it)
-- [ ] B2. Wild Rift (champions; roster differs from PC League, check the official site)
-- [ ] B3. Dota 2 (heroes; check OpenDota's or Valve's public hero list and its terms)
-- [ ] B4. Smite 2 (gods)
-- [ ] B5. Pokémon Unite (Pokémon)
-- [ ] B6. Clash Royale (deck or favorite cards; check the official API's terms, cards list may be public)
-- [ ] B7. Brawl Stars (brawlers)
-- [ ] B8. Chess (favorite openings as "mains", rating fields for Chess.com and Lichess, both typed in)
-- [ ] B9. Age of Empires II (civilizations)
-- [ ] B10. StarCraft II (race: Terran, Zerg, Protoss, Random)
-- [ ] B11. Hearthstone (classes, favorite archetype as text)
-- [ ] B12. Marvel Snap (favorite cards or decks)
-- [ ] B13. Pokémon (VGC and Showdown) (favorite Pokémon / team as text, format as a field)
+- [ ] B1. TFT: favorite traits, favorite comp (text), favorite augment, Little Legend, arena skin, rank + peak, Double Up partner. CommunityDragon TFT data (traits, champions, augments, companions).
+- [ ] B2. Wild Rift: top 3 champions, lane, rank (its own tiers), favorite item. Check whether Data Dragon icons match its roster; official site for the roster.
+- [ ] B3. Dota 2: top 3 heroes, position 1-5, rank medal + MMR, favorite item, favorite courier/ward (text). `odota/dotaconstants` (heroes, items) and Dota's CDN images.
+- [ ] B4. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.
+- [ ] B5. Pokémon Unite: top 3 Pokémon, role (Attacker/Defender/Supporter/Speedster/All-Rounder), lane, rank, held items. PokéAPI sprites (`PokeAPI/sprites`).
+- [ ] B6. Clash Royale: current deck of 8 (card picks), favorite card, trophies/arena, best season finish, clan. RoyaleAPI's `cr-api-assets` / `cr-api-data`.
+- [ ] B7. Brawl Stars: top 3 brawlers, trophies, favorite mode, favorite skin, club. Brawlify / BrawlAPI assets.
+- [ ] B8. Chess: Chess.com and Lichess ratings per time control (typed), favorite opening as White and as Black (`lichess-org/chess-openings`, CC0), favorite piece, favorite player, title (FM/IM/GM...), piece-set icons from Lichess (check each set's license).
+- [ ] B9. Age of Empires II: top 3 civilizations, favorite unit, ELO 1v1 and team, map preference. `SiegeEngineers/aoe2techtree` icons.
+- [ ] B10. StarCraft II: race (with icons), league + MMR, favorite unit, favorite pro, favorite build (text).
+- [ ] B11. Hearthstone: top classes, favorite archetype, favorite card, rank + legend number, Battlegrounds rating and favorite hero. HearthstoneJSON (cards and art).
+- [ ] B12. Marvel Snap: favorite deck (12 cards), favorite card, favorite location, rank / Infinite, collection level. Check a community card API.
+- [ ] B13. Pokémon (VGC and Showdown): favorite team of 6 (PokéAPI sprites), format, Showdown ladder rating, favorite Pokémon of all time, regionals/worlds results.
 
 Shooters and hero
-- [ ] B14. Apex Legends (legends)
-- [ ] B15. Marvel Rivals (heroes, with roles Vanguard / Duelist / Strategist if verified)
-- [ ] B16. Overwatch 2 (heroes, roles Tank / Damage / Support if verified)
-- [ ] B17. Deadlock (heroes; the game is in testing, roster changes, note the date)
-- [ ] B18. Rainbow Six Siege (operators, attack and defense)
-- [ ] B19. Destiny 2 (class: Titan / Hunter / Warlock, subclass as a field)
-- [ ] B20. Team Fortress 2 (the nine classes)
-- [ ] B21. Counter-Strike 2 (role as text, favorite weapon, Premier rating and Faceit level typed in)
-- [ ] B22. Fortnite (mode and rank typed in, favorite skin as text: no roster)
-- [ ] B23. Call of Duty: Warzone (favorite loadout/weapon as text)
-- [ ] B24. Halo Infinite (rank, favorite weapon or mode)
-- [ ] B25. Splitgate 2 (check what it has: classes or factions)
+- [ ] B14. Apex Legends: top 3 legends with class icons, rank + peak, favorite weapon, badge flex, kill record, favorite map.
+- [ ] B15. Marvel Rivals: top 3 heroes, role (Vanguard/Duelist/Strategist), rank, favorite team-up. Check a community API for portraits.
+- [ ] B16. Overwatch 2: top 3 heroes per role, role queue ranks (Tank/Damage/Support), favorite skin, endorsement level. `TeKrop/overfast-api` (portraits, roles).
+- [ ] B17. Deadlock: top 3 heroes, favorite item, rank (note the date: the game is still changing).
+- [ ] B18. Rainbow Six Siege: favorite attacker and defender (top 3 each), rank, favorite map, role (entry, support, anchor, roamer).
+- [ ] B19. Destiny 2: main class (Titan/Hunter/Warlock), subclass, favorite exotic weapon and armor, raid clears, triumph title, clan. Bungie's manifest needs a key: names typed, or a key-free community mirror.
+- [ ] B20. Team Fortress 2: the nine classes as top 3, favorite weapon per main, favorite map, competitive format (6s/Highlander), hat flex (text), hours.
+- [ ] B21. Counter-Strike 2: role (entry/AWP/IGL/support/lurk), Premier rating, Faceit level (with level icons), favorite map, favorite skin (`ByMykel/CSGO-API` has weapons, skins, stickers, agents), favorite pro team.
+- [ ] B22. Fortnite: favorite skins (fortnite-api.com cosmetics, check key rules), mode (Battle Royale, Zero Build, Creative, Festival...), rank per mode, wins, favorite drop spot (text).
+- [ ] B23. Call of Duty: Warzone: favorite loadout (weapon + attachments as text), mode, K/D, favorite map.
+- [ ] B24. Halo Infinite: rank (CSR tiers), favorite weapon, favorite map/mode, armor core.
+- [ ] B25. Splitgate 2: check what it has (factions, weapons), rank.
 
-Fighting
-- [ ] B26. Street Fighter 6 (characters; control type Classic / Modern; League rank)
-- [ ] B27. Tekken 8 (characters, rank)
-- [ ] B28. Mortal Kombat 1 (fighters, Kameo as a second field if verified)
-- [ ] B29. Guilty Gear Strive (characters, floor or rank)
-- [ ] B30. Dragon Ball FighterZ (team of three, point / mid / anchor as roles)
-- [ ] B31. KOF XV (team of three)
-- [ ] B32. Granblue Fantasy Versus: Rising
-- [ ] B33. Fatal Fury: City of the Wolves
+Fighting (shared slots: main + subs, control type, rank, tag, tournament results, favorite stage, favorite combo as text)
+- [ ] B26. Street Fighter 6: characters, Classic/Modern, League rank + MR, avatar name, favorite Drive move (text).
+- [ ] B27. Tekken 8: characters, rank, prowess, favorite move.
+- [ ] B28. Mortal Kombat 1: fighters plus Kameo, rank, favorite fatality (text).
+- [ ] B29. Guilty Gear Strive: characters, rank or floor, favorite song (the soundtrack is part of the identity).
+- [ ] B30. Dragon Ball FighterZ: team of three as point/mid/anchor, assists, rank.
+- [ ] B31. KOF XV: team of three in order, rank.
+- [ ] B32. Granblue Fantasy Versus: Rising.
+- [ ] B33. Fatal Fury: City of the Wolves.
 - [ ] B34. Virtua Fighter 5 R.E.V.O.
-- [ ] B35. Under Night In-Birth II
-- [ ] B36. 2XKO (Riot; champions and duo/tag pairs; Riot fan policy)
-- [ ] B37. Rivals of Aether 2
-- [ ] B38. Brawlhalla (legends, weapons as a field)
-- [ ] B39. Marvel vs. Capcom (MVC2 and Collection; teams of three)
-- [ ] B40. Skullgirls (teams of one to three)
-- [ ] B41. Melty Blood: Type Lumina
-- [ ] B42. Killer Instinct
-- [ ] B43. Tekken 7
+- [ ] B35. Under Night In-Birth II.
+- [ ] B36. 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
+- [ ] B37. Rivals of Aether 2.
+- [ ] B38. Brawlhalla: legends, weapons pair, rank + elo, favorite skin.
+- [ ] B39. Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
+- [ ] B40. Skullgirls: team of one to three, assists.
+- [ ] B41. Melty Blood: Type Lumina.
+- [ ] B42. Killer Instinct.
+- [ ] B43. Tekken 7.
 
-Smash Bros (shared roster code where the games overlap; each game's own roster)
-- [ ] B44. Smash Ultimate (fighters; online rank like Elite Smash, local PR, tag)
-- [ ] B45. Smash Melee (characters, tag, PR)
-- [ ] B46. Smash 4 (Wii U)
-- [ ] B47. Smash Brawl
-- [ ] B48. Smash 64
+Smash Bros (shared roster code where the games overlap; costumes/alts as a slot; tag, local PR, favorite stage, controller: GameCube/Pro/joycon/box)
+- [ ] B44. Smash Ultimate: fighters with alt costume number, Elite Smash, PR, favorite stage, Mii fighter moveset (text).
+- [ ] B45. Smash Melee: characters, PR, controller (notched? box?), favorite tech (text).
+- [ ] B46. Smash 4 (Wii U).
+- [ ] B47. Smash Brawl.
+- [ ] B48. Smash 64.
+Stock icons: check community repos of Smash stock icons; names only as the fallback.
 
 RPG, co-op and cozy
-- [ ] B49. Genshin Impact (characters; check Enka.Network or another source's terms; Adventure Rank, Spiral Abyss)
-- [ ] B50. Honkai: Star Rail (characters, Trailblaze Level)
-- [ ] B51. Zenless Zone Zero (agents, Inter-Knot level)
-- [ ] B52. FFXIV (jobs, roles Tank / Healer / DPS; data center as a field)
-- [ ] B53. Monster Hunter (weapon types as mains; which game as a field)
-- [ ] B54. Elden Ring (build as text: class and weapon)
-- [ ] B55. Rocket League (rank per playlist, favorite car)
-- [ ] B56. MCSR (Minecraft speedrunning: category and personal best, ranked elo typed in)
-- [ ] B57. Minecraft (favorite mode or server as text)
-- [ ] B58. War Thunder (nation and favorite vehicle)
-- [ ] B59. Stardew Valley (favorite villager or spouse; villagers as roster)
-- [ ] B60. Animal Crossing (favorite villagers as text: there are hundreds)
-- [ ] B61. Uma Musume (favorite horse girls)
-- [ ] B62. Splatoon 3 (weapon as main, rank)
+- [ ] B49. Genshin Impact: top characters (team of 4), main element, Adventure Rank, Spiral Abyss stars, favorite region, favorite weapon, server. `genshin.jmp.blue` (genshin.dev) or Enka.Network assets.
+- [ ] B50. Honkai: Star Rail: team of 4, path and element icons, Trailblaze Level, Memory of Chaos, favorite Light Cone. `Mar-7th/StarRailRes`.
+- [ ] B51. Zenless Zone Zero: team of 3 agents, Bangboo, Inter-Knot level, Shiyu Defense.
+- [ ] B52. FFXIV: main job and other jobs (Kevin's icons in `assets/icons/ffxiv/`, roles Tank/Healer/DPS, crafters and gatherers too), data center and world, race and clan, Grand Company, favorite mount and minion (XIVAPI icons), ultimates cleared, Free Company.
+- [ ] B53. Monster Hunter: favorite weapon type (`OthelloRhin/MHW_Icons_SVG`, MIT: 168 weapon SVGs), **top 3 monsters** and the monster they hate (`CrimsonNynja/monster-hunter-DB`, MIT: monsters with icons across the series), which games they played, Hunter Rank, favorite armor set, palico name, playstyle. Make "which game" a slot so the monster list fits the game.
+- [ ] B54. Elden Ring: starting class, favorite weapon, build (stats as text), favorite boss and most hated boss, ending chosen, NG+ count. `eldenring.fanapis.com`.
+- [ ] B55. Rocket League: rank per playlist, favorite car, decal, goal explosion, title, platform. Check a free item list.
+- [ ] B56. MCSR (Minecraft speedrunning): category, personal best, ranked elo, seed type, favorite split strategy.
+- [ ] B57. Minecraft: favorite mode, server, favorite mob, favorite block, build style; Java username shown as a head (check a free skin-head service such as mc-heads, privacy: only if the user types it).
+- [ ] B58. War Thunder: nations (flag icons), favorite vehicle per branch (ground/air/naval), battle rating, mode (AB/RB/SB).
+- [ ] B59. Stardew Valley: spouse, favorite villager, farm type, favorite crop, perfection %. Check the Stardew wiki's license for portraits.
+- [ ] B60. Animal Crossing: dreamie villagers (pick from the list with icons), island name, native fruit, hemisphere, favorite fish. `alexislours/ACNHAPI` or similar.
+- [ ] B61. Uma Musume: favorite horse girls, favorite support card, best race finish.
+- [ ] B62. Splatoon 3: main weapon, sub/special, rank (X rank power), favorite mode, Splatfest team. Check Leanny's or Inkipedia's assets.
 
 Racing and sports
-- [ ] B63. Mario Kart 8 Deluxe (character, kart combo as text)
-- [ ] B64. Gran Turismo 7 (driver rating, favorite car)
-- [ ] B65. iRacing (license class and iRating typed in, favorite series)
-- [ ] B66. EA FC (favorite club, division)
-- [ ] B67. Madden (favorite team)
-- [ ] B68. Fall Guys (crown count, favorite round)
+- [ ] B63. Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.
+- [ ] B64. Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
+- [ ] B65. iRacing: license class per category (colored badges drawn by us), iRating, favorite series and car, team.
+- [ ] B66. EA FC: favorite club (crest or colors), division, Ultimate Team favorite player, formation.
+- [ ] B67. Madden: favorite team, mode, favorite playbook.
+- [ ] B68. Fall Guys: crowns, favorite round, favorite costume.
 
-## Part C: site features (after Part B, or between games if a game round is blocked)
-- [ ] C1. "Who I play with": up to 5 friends, each a link to their own card (validated as a Loadout card link) with a name.
-- [ ] C2. Playstyle and availability: tags from a fixed list (Casual, Ranked grinder, Tournament, ...), time zone and usual play times (no exact location).
-- [ ] C3. Card themes: a few accent colors from the token palette, chosen per card and kept in the link.
-- [ ] C4. "Save as image": draw the card onto a canvas and download a PNG (no packages). Icons from other hosts may block canvas export: check, and draw names only if so.
-- [ ] C5. Pin up to 3 "headline" mains shown at the top of the card across games.
-- [ ] C6. Game order on the card (drag or buttons), and hide a game from the card without deleting it.
-- [ ] C7. A sample gallery: 4 to 6 sample cards (made-up people, clearly labeled) showing different games, linked from the home page.
-- [ ] C8. Editor quality: undo the last change, a "you have unsaved changes" warning only where it matters, field counters (characters left).
-- [ ] C9. Accessibility pass: labels, focus order, focus styles, contrast in both themes, everything usable with a keyboard, `prefers-reduced-motion`.
-- [ ] C10. Speed pass: icons lazy-loaded, rosters loaded only for games on the card, page weight measured before and after.
-- [ ] C11. Favicon and page meta (title, description, a static preview image for shared links).
-- [ ] C12. A 404 page in the site's style.
+## Part C: the card and the site (between games when a game is blocked, then after Part B)
+- [ ] C1. "Who I play with": up to 5 friends, each a link to their own card (validated) with a name and the games you play together.
+- [ ] C2. Playstyle and availability: tags (Casual, Ranked grinder, Tournament, Lore nerd, Completionist...), time zone and usual play times (no exact location), voice chat yes/no, languages, "looking for".
+- [ ] C3. Platforms and setup: PC/PlayStation/Xbox/Switch/mobile icons, input device, "my setup" (mouse, keyboard, controller, headset as text).
+- [ ] C4. Card themes: accent colors from the palette, a background pattern, per card, kept in the link.
+- [ ] C5. "Save as image": draw the card onto a canvas and download a PNG (no packages); copied icons in `assets/` make this possible.
+- [ ] C6. Pin up to 3 headline mains shown at the top of the card across games; a one-line "player summary" made from the slots ("Support main, Diamond, plays Thresh and Sage").
+- [ ] C7. Game order on the card, and hide a game from the card without deleting it.
+- [ ] C8. Sample gallery: 6 to 10 made-up cards (clearly labeled) showing different kinds of players, linked from the home page.
+- [ ] C9. "Hall of fame": up to 3 proud moments or achievements (text plus game).
+- [ ] C10. "Currently playing" and "all-time favorite game" on the card.
+- [ ] C11. Compare two cards side by side (paste two links): games in common, shared mains.
+- [ ] C12. Editor quality: undo, keyboard shortcuts (`/` to search, Esc to close), field counters, recently picked items first.
+- [ ] C13. Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
+- [ ] C14. Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
+- [ ] C15. Favicon and page meta (title, description, a static preview image for shared links).
+- [ ] C16. A 404 page in the site's style.
+- [ ] C17. QR code for the card link, drawn by our own code (the QR algorithm is public; no packages), so a card can be shown at an event.
+- [ ] C18. Short links without a server: shrink the link (shorter keys, number packing) and measure it on a full card.
+
+## Part D: second pass on every game (after Part B)
+- [ ] D1. For each ready game, ask the expression question again with fresh eyes, add at least two new slots, and better icons where they exist. One game per round; add a line here for each game as you start it.
+
+## Part E: UI and polish (mix one in every 5 rounds)
+- [ ] E1. Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
+- [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
+- [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
+- [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale.
+- [ ] E5. Card layout pass: the card looks great with 1 game and with 8.
+
+## Part F: keep this list full
+- [ ] F1. **Whenever fewer than 20 items are open, spend one round brainstorming at least 15 new ideas** (new slots, new games beyond the catalog, card features, UI ideas, fun extras) and add them to the right part. Never finish a night with an empty list.
 
 ## Needs Kevin (do not start alone)
 - Accounts, username search, Supabase, Next.js, any npm package, anything paid, a custom domain.
-- Anything legal beyond what `CLAUDE.md` already records.

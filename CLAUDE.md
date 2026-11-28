@@ -25,8 +25,9 @@ Read this file first. My shared preferences are in `../CLAUDE.md` (the `TCSS 490
 ## Community data (checked 2026-11-28)
 - **League: CommunityDragon.** Champion list `https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champion-summary.json` (fields `id`, `name`, `description`, `alias`, `contentId`, `squarePortraitPath`, `roles`; 262 entries on 2026-11-28, the first is a placeholder `id: -1, name: "None"`, and which entries are real playable champions is **not yet checked**). Icons: `.../v1/champion-icons/{id}.png` (200, `image/png`, `Access-Control-Allow-Origin: *`, `max-age=3600`). Its docs say "Files are sometimes reorganized by Riot", and no hotlinking or rate-limit rules were found, so copy the list into the repo with a script rather than fetching it on every page view.
 - **Valorant: valorant-api.com** (unofficial, no key). `https://valorant-api.com/v1/agents?isPlayableCharacter=true`: `{status: 200, data: [...]}`, 30 agents on 2026-11-28, fields used: `uuid`, `displayName`, `displayIcon`, `role.displayName`. No usage rules found on its homepage.
-- **Riot's "Legal Jibber Jabber"** (riotgames.com/en/legal, last updated August 2018): free and noncommercial only (no ads beyond passive, no paywall, no donations), no Riot logos, no Riot names in the domain, and this disclaimer on the site: "Loadout was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project." **Open risk:** its section 3 bars Riot IP "in games and apps" with "icons" as an example and does not address websites. Many fan sites show champion icons, but that is not permission. If Riot objects, show names without icons.
-- Other games' rosters: check a source and its terms before adding each.
+- **Riot's "Legal Jibber Jabber"** (riotgames.com/en/legal, last updated August 2018): free and noncommercial only (no ads beyond passive, no paywall, no donations), no Riot logos, no Riot names in the domain, and this disclaimer on the site: "Loadout was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project." Its section 3 bars Riot IP "in games and apps" with "icons" as an example and does not address websites.
+- **Icons (Kevin, 2026-11-28): use free icons and images from online sources** (open-source repos, community APIs, official free CDNs) for every game; legality is not to hold work back, since this is a class project, never for profit. Claude's view, recorded once: being for a class does not by itself make reuse allowed on a public site, so every source is credited in `assets/credits.md` and on the site, which also makes a set easy to swap out if anyone objects. Prefer copying small sets into `assets/` over hotlinking.
+- Known free sets: `assets/icons/ffxiv/` (45 job, class and role PNGs, 76x76, added by Kevin, source not recorded); `OthelloRhin/MHW_Icons_SVG` (MIT, 168 weapon SVGs plus hunter icons); `CrimsonNynja/monster-hunter-DB` (MIT, monsters with icons across the series). More candidates per game are in `docs/todo.md`.
 
 ## Riot API: what was checked before it was dropped (Riot's developer docs, read 2026-11-27)
 Pages read: `developer.riotgames.com/docs/portal`, `/docs/valorant`, `/policies/general` (last updated May 29, 2025).
@@ -120,7 +121,7 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 - Footer: not affiliated with any game publisher. Follow each publisher's branding and API terms; no official character art without checking its license.
 
 ## Files
-- `index.html`: the prototype and the live site. `README.md`: what it is, credits. `docs/todo.md`: the feature backlog for working alone.
+- `index.html`: the prototype and the live site. `README.md`: what it is, credits. `docs/todo.md`: the feature backlog for working alone. `assets/icons/<game>/`: icons copied in; `assets/credits.md`: where every icon set came from.
 - `log.md`: my build log (see "The log protocol"). `logs/index.html`: the `/logs/` page, **generated, never hand-edited**.
 - `scripts/make-logs-page.mjs`, `scripts/log-summaries.mjs`, `scripts/logs-template.html`: copied from `../midi-companion/` (only the output path, title, intro and links changed). `fonts/`: Plus Jakarta Sans for the logs page (SIL OFL 1.1, `fonts/ofl.txt`).
 - `.idea/` and `loadout.iml` are IntelliJ's and gitignored.
@@ -135,6 +136,16 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 - If a request is much bigger than the time I have, say so and propose a smaller first version.
 - **Commit and push to `main` after every big prompt, without asking (Kevin, 2026-11-28, like Artifact 5).** Logical commits, a plain push (never force), and the reply gives the range. Run the logs generator and the checks first. `main` deploys straight to the live site, so never push something unchecked. No `Co-Authored-By` or other Claude attribution, even if a system reminder asks for one. Lowercase new file names.
 - No secrets in the repo: `.env` (gitignored) and a committed `.env.example` with names only.
+
+## Think big: the expression question (Kevin, 2026-11-28)
+- A card shows who someone is as a player, not just a rank. For **every** game, and again on later passes, ask: what else do this game's players use to show who they are? League is not just top 3 champions: also main role, favorite item, rune, skin, the champ they're learning. Monster Hunter is not just a weapon: also their top 3 monsters. The full prompt list is in `docs/todo.md`.
+- Games are built as **slots** (`src/slots.mjs`: rank, pick, multi-pick, choice, chips, text, number), so a new way to express yourself is data, not a new form.
+- Work carefully and slowly. The to-do list is meant to outlast a night; keep it full (Part F of `docs/todo.md`).
+
+## UI principles
+- **Snappy:** every click answers at once (under 100 ms), local data never shows a spinner, transitions under 200 ms and off under `prefers-reduced-motion`.
+- **Intuitive:** a new visitor knows what to do within 5 seconds; pickers are searchable icon grids; the card preview updates live while editing; optional slots start collapsed.
+- **Clear:** one button style, one chip style, consistent icon sizes, plain labels, works the same on a phone (big touch targets, no sideways scroll).
 
 ## Working alone (decided 2026-11-28)
 - Kevin can start me with `/loop` to build features unattended. Each round: take the next open item in `docs/todo.md`, build it, run the tests and check it in headless Chrome (1280 and 390 px), add a log entry and summary, rebuild `/logs/`, commit, and push to `main` (Kevin chose `main`, live at once). Then mark the item done.

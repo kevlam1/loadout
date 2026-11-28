@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 4 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 5 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,11 +614,12 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">3</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">4</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
     <li><a href="#entry-4"><span class="n">4</span><span>Filling the to-do list for overnight work</span></a></li>
+    <li><a href="#entry-5"><span class="n">5</span><span>Thinking bigger: more ways to express yourself, and free icons</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -702,6 +703,23 @@
 <ul><li>Rewrote <code>docs/todo.md</code> with 90 items: Part A (10 foundation steps: the catalog in code, roster data, the card model and link, card view, editor, share, footer, theme toggle), Part B (one item per game, 68 games, so all 70 in my catalog with League and Valorant in Part A), and Part C (12 site features such as friends on the card, themes and saving the card as an image).</li><li>Added a recipe for adding a game: verify ranks and rosters from official sources, use a community data source only if it has terms, otherwise names typed from the official roster page with no icons, otherwise free text. A round never waits on a slow or unclear source.</li><li><code>CLAUDE.md</code> now says I don't review log entries and that the scope is site features only.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>One game per loop round, so each game gets its own log entry and commit.</li><li>Names without icons when a source has no clear terms, to stay on the safe side of each publisher's rules.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-5">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-5-body">
+    <span class="num">5</span>
+    <span><span class="title">Thinking bigger: more ways to express yourself, and free icons</span><span class="sum">I told Claude to think bigger about how players express themselves in each game and to use free icon sets, so it moved my FFXIV icons in and packed the to-do list with ideas for every game.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-5-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Told Claude to keep asking, for every game, what other ways a player shows who they are. In League that's not only the top 3 champions but also their main role and favorite item.</li><li>Told Claude to use free and open-source icons and images from online, like MHW_Icons_SVG, the FFXIV job icons I put in the folder, and monster-hunter-db for top 3 monsters. Legality isn't a worry for me since this is a class project, never for profit.</li><li>Asked for snappy, intuitive, clear UI, and for the to-do list to be packed so the loop is still busy in the morning.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Moved my 45 FFXIV icons from <code>FFXIVIcons JobIcons/</code> to <code>assets/icons/ffxiv/</code> (roles, classes, jobs, crafters, gatherers, limited) with lowercase names, and deleted the Windows <code>desktop.ini</code> that came with them.</li><li>Rewrote <code>docs/todo.md</code> around a slot system: each game is a list of slots (rank, pick, top 3, choice, tags, text, number), so new ways to express yourself are data instead of new forms. Every game now has a list of slot ideas and icon sources to check, plus a second pass on every game, UI polish rounds, and a rule to brainstorm 15 new ideas whenever fewer than 20 items are open. 104 items are open.</li><li>Added &quot;Think big&quot;, &quot;UI principles&quot; and my icon decision to <code>CLAUDE.md</code>.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Claude looked both repos up on GitHub. <code>OthelloRhin/MHW_Icons_SVG</code> is MIT licensed, with 168 weapon SVGs and hunter, decoration and mantle icons. <code>CrimsonNynja/monster-hunter-DB</code> is MIT licensed, has monster icons across the series, and was updated this year.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Use free icons everywhere instead of names only. Claude pointed out that a class project isn't automatically allowed to reuse art on a public site, so every source gets credited in <code>assets/credits.md</code> and on the site.</li><li>Copy small icon sets into the repo instead of linking to other sites, so they load fast, never break, and work in &quot;save as image&quot;.</li></ul>
   </div></div></div>
 </article>
       </section>
