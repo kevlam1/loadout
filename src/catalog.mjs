@@ -30,7 +30,7 @@ export const GAMES = [
   game('kof-xv', 'KOF XV', 'KOF', '#4a4f7a', 'fighting', false),
   { ...game('tekken-8', 'Tekken 8', 'T8', '#8a3f3f', 'fighting', false), status: 'ready' },
   { ...game('mk1', 'Mortal Kombat 1', 'MK1', '#8a6a30', 'fighting', false), status: 'ready' },
-  game('ggst', 'Guilty Gear Strive', 'GG', '#5a4a6a', 'fighting', false),
+  { ...game('ggst', 'Guilty Gear Strive', 'GG', '#5a4a6a', 'fighting', false), status: 'ready' },
   game('dbfz', 'Dragon Ball FighterZ', 'FZ', '#c07a30', 'fighting', false),
   game('gbvsr', 'Granblue Fantasy Versus: Rising', 'GBV', '#4a7a8a', 'fighting', false),
   game('fatal-fury-cotw', 'Fatal Fury: City of the Wolves', 'FF', '#8a5a3a', 'fighting', false),
