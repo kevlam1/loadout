@@ -34,7 +34,7 @@ Use icons and images that exist online for free: open-source repos, community AP
 ---
 
 ## Part A: the foundation (first, in order)
-- [ ] A1. **Catalog in code**: move the prototype's `GAMES` list into `src/catalog.mjs` (id, name, short label, color, category, status `soon`), loaded by `index.html` as a module. Looks exactly as before (screenshots before and after). Test: 70 games, unique ids and names.
+- [x] A1 (log entry 6). **Catalog in code**: move the prototype's `GAMES` list into `src/catalog.mjs` (id, name, short label, color, category, status `soon`), loaded by `index.html` as a module. Looks exactly as before (screenshots before and after). Test: 70 games, unique ids and names.
 - [ ] A2. **Data script**: `scripts/fetch-data.mjs` with League (CommunityDragon champions; work out which of its 262 entries are real champions by printing them, no "None", no bots) and Valorant (valorant-api.com agents). Writes `data/lol/champions.json`, `data/valorant/agents.json`; copies icons into `assets/icons/`. Test counts, no duplicates, icon files exist. Start `assets/credits.md` (also list `assets/icons/ffxiv/`: added by Kevin, source not recorded).
 - [ ] A3. **The slot system** (`src/slots.mjs`): a game is a list of slots, each with an id, label, optional flag and a type: `rank` (tier select + division + optional LP/points, with peak), `pick` (one item from a data list, with icons and search), `multi-pick` (top N in order, each with a role label), `choice` (one of a few options with icons, e.g. role/lane), `chips` (several tags from a fixed list), `text` (short, length-limited), `number` (with min/max and a unit), `link-free` facts like years played. Each type has a validator, an encoder (short keys and option ids, so links stay small) and a renderer for the card and the editor. `scripts/test-slots.mjs` covers every type: valid, invalid, junk, limits, HTML.
 - [ ] A4. **Card model**: `src/card.mjs`: profile fields (display name, bio, tags, platforms, years gaming), games (each a game id plus its slot values), `validateCard`, `encodeCard`/`decodeCard` (UTF-8 JSON, base64url in the `#` part of the URL). Version number in the link so old links keep working. `scripts/test-card.mjs`.
@@ -157,7 +157,7 @@ Racing and sports
 - [ ] E1. Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
-- [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale.
+- [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. Known: "SSBU" is too wide for the 30 px badge in a profile's game tiles (seen in entry 6).
 - [ ] E5. Card layout pass: the card looks great with 1 game and with 8.
 
 ## Part F: keep this list full

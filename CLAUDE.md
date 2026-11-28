@@ -121,13 +121,15 @@ All calls server-side; never ship keys to the client. Cache every response in `s
 - Footer: not affiliated with any game publisher. Follow each publisher's branding and API terms; no official character art without checking its license.
 
 ## Files
-- `index.html`: the prototype and the live site. `README.md`: what it is, credits. `docs/todo.md`: the feature backlog for working alone. `assets/icons/<game>/`: icons copied in; `assets/credits.md`: where every icon set came from.
+- `index.html`: the prototype and the live site (a module script). `src/catalog.mjs`: the 70 games (id, name, short label, color, category, status), imported by `index.html`. `README.md`: what it is, credits. `docs/todo.md`: the feature backlog for working alone. `assets/icons/<game>/`: icons copied in; `assets/credits.md`: where every icon set came from.
 - `log.md`: my build log (see "The log protocol"). `logs/index.html`: the `/logs/` page, **generated, never hand-edited**.
 - `scripts/make-logs-page.mjs`, `scripts/log-summaries.mjs`, `scripts/logs-template.html`: copied from `../midi-companion/` (only the output path, title, intro and links changed). `fonts/`: Plus Jakarta Sans for the logs page (SIL OFL 1.1, `fonts/ofl.txt`).
 - `.idea/` and `loadout.iml` are IntelliJ's and gitignored.
 
 ## Run and check
-- No build yet. Open `index.html` in a browser, or serve the folder (`python -m http.server 8000`) to test `/logs/`.
+- No build step. The page uses ES modules, so it must be served, not opened from disk (`file://` blocks module imports): `python -m http.server 8000` in the repo, then `http://localhost:8000/`.
+- `node scripts/check-pages.mjs <out-dir> / /logs/` loads each page in headless Chrome at 1280 and 390 px, light and dark, saves screenshots to `<out-dir>`, prints errors and sideways scrolling, and exits 1 on any problem. `--js="..."` runs an expression before each screenshot and prints what it returns (use it to click through a feature). Put `<out-dir>` in the scratchpad or Temp, never in the repo.
+- `node scripts/test-catalog.mjs` tests `src/catalog.mjs` (70 games, unique ids and names, categories, per-category counts).
 - `node scripts/make-logs-page.mjs` rebuilds `logs/index.html` from `log.md`. It stops if a section has no summary, numbers skip, or any word is missing from the page.
 - Check UI changes in headless Chrome at desktop and phone width (how is in `../CLAUDE.md`).
 

@@ -123,6 +123,29 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 6. The game catalog moves into its own file (2026-11-28)
+
+**What I asked for**
+- Started the overnight loop with `/loop keep building Loadout from docs/todo.md`, and told Claude to lock in and be a great UX and UI designer. Claude built this round on its own (to-do A1).
+
+**What changed**
+- Added a design review to every round in `CLAUDE.md`: before pushing, Claude critiques the desktop and phone screenshots in light and dark (what the eye lands on first, one obvious next action, spacing, hierarchy, icons, first-time clarity) and fixes what fails. Plus craft details like focus states, designed empty states and 44 px touch targets.
+- Moved the 70-game list out of `index.html` into `src/catalog.mjs`, with a proper id for each game (`lol`, `valorant`, `ssbu`...), its category as an id, and a `status` that is `soon` for all of them until a game gets its own file. `index.html` now loads it as a module.
+- The search box used an inline `oninput`, which can't see a module's variables, so it's wired with `addEventListener` now.
+- Added `scripts/check-pages.mjs`, a reusable page checker: it serves the folder, opens each page in headless Chrome at 1280 and 390 px in light and dark, saves screenshots, reports page errors and sideways scrolling, and can run a bit of JavaScript to click through a feature. It uses its own temporary Chrome profile and deletes it.
+- Added `scripts/test-catalog.mjs` (505 checks).
+
+**What I checked**
+- Claude compared the new catalog with the old array entry by entry: all 70 games, same order, same fields, 0 differences.
+- The screenshots before and after are byte-for-byte identical at 1280 and 390 px, light and dark. In the browser, searching "tek" finds Tekken 8 and Tekken 7, the Smash Bros chip shows 5 games, and looking up Bob opens his profile with 4 games. No page errors.
+- Claude's first run of the checker failed with 404s because the folder path has a space (`TCSS 490`) that came through as `%20`; fixed with Node's `fileURLToPath`. Its first try at swapping the array also missed because `index.html` has Windows line endings, but it stopped before changing anything.
+
+**Decisions**
+- A pure move with no visual change, so later rounds start from a known-good page. The page now has to be served (modules don't load from `file://`), which Vercel does anyway.
+- Design notes from the review, left for their own rounds: Bob's profile still says "Live · Riot API" even though there are no live stats any more (fixed when Bob becomes a sample card in A5), and "SSBU" is too wide for its badge (to-do E4).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

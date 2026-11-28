@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 5 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 6 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,12 +614,13 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">4</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">5</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
     <li><a href="#entry-4"><span class="n">4</span><span>Filling the to-do list for overnight work</span></a></li>
     <li><a href="#entry-5"><span class="n">5</span><span>Thinking bigger: more ways to express yourself, and free icons</span></a></li>
+    <li><a href="#entry-6"><span class="n">6</span><span>The game catalog moves into its own file</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -720,6 +721,23 @@
 <ul><li>Claude looked both repos up on GitHub. <code>OthelloRhin/MHW_Icons_SVG</code> is MIT licensed, with 168 weapon SVGs and hunter, decoration and mantle icons. <code>CrimsonNynja/monster-hunter-DB</code> is MIT licensed, has monster icons across the series, and was updated this year.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Use free icons everywhere instead of names only. Claude pointed out that a class project isn't automatically allowed to reuse art on a public site, so every source gets credited in <code>assets/credits.md</code> and on the site.</li><li>Copy small icon sets into the repo instead of linking to other sites, so they load fast, never break, and work in &quot;save as image&quot;.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-6">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-6-body">
+    <span class="num">6</span>
+    <span><span class="title">The game catalog moves into its own file</span><span class="sum">Claude moved my 70-game list into its own file with an id for each game and built a reusable headless Chrome checker, with screenshots that came out identical before and after.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-6-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Started the overnight loop with <code>/loop keep building Loadout from docs/todo.md</code>, and told Claude to lock in and be a great UX and UI designer. Claude built this round on its own (to-do A1).</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Added a design review to every round in <code>CLAUDE.md</code>: before pushing, Claude critiques the desktop and phone screenshots in light and dark (what the eye lands on first, one obvious next action, spacing, hierarchy, icons, first-time clarity) and fixes what fails. Plus craft details like focus states, designed empty states and 44 px touch targets.</li><li>Moved the 70-game list out of <code>index.html</code> into <code>src/catalog.mjs</code>, with a proper id for each game (<code>lol</code>, <code>valorant</code>, <code>ssbu</code>...), its category as an id, and a <code>status</code> that is <code>soon</code> for all of them until a game gets its own file. <code>index.html</code> now loads it as a module.</li><li>The search box used an inline <code>oninput</code>, which can't see a module's variables, so it's wired with <code>addEventListener</code> now.</li><li>Added <code>scripts/check-pages.mjs</code>, a reusable page checker: it serves the folder, opens each page in headless Chrome at 1280 and 390 px in light and dark, saves screenshots, reports page errors and sideways scrolling, and can run a bit of JavaScript to click through a feature. It uses its own temporary Chrome profile and deletes it.</li><li>Added <code>scripts/test-catalog.mjs</code> (505 checks).</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Claude compared the new catalog with the old array entry by entry: all 70 games, same order, same fields, 0 differences.</li><li>The screenshots before and after are byte-for-byte identical at 1280 and 390 px, light and dark. In the browser, searching &quot;tek&quot; finds Tekken 8 and Tekken 7, the Smash Bros chip shows 5 games, and looking up Bob opens his profile with 4 games. No page errors.</li><li>Claude's first run of the checker failed with 404s because the folder path has a space (<code>TCSS 490</code>) that came through as <code>%20</code>; fixed with Node's <code>fileURLToPath</code>. Its first try at swapping the array also missed because <code>index.html</code> has Windows line endings, but it stopped before changing anything.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>A pure move with no visual change, so later rounds start from a known-good page. The page now has to be served (modules don't load from <code>file://</code>), which Vercel does anyway.</li><li>Design notes from the review, left for their own rounds: Bob's profile still says &quot;Live · Riot API&quot; even though there are no live stats any more (fixed when Bob becomes a sample card in A5), and &quot;SSBU&quot; is too wide for its badge (to-do E4).</li></ul>
   </div></div></div>
 </article>
       </section>
