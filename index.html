@@ -218,6 +218,9 @@ a.btn{display:inline-block;text-decoration:none}
 .pk:disabled{opacity:.35;cursor:not-allowed}
 .pk span{overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}
 .pk-roles{margin-top:8px}
+.pk-grid.text{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.pk-grid.text .pk{flex-direction:row;justify-content:flex-start;text-align:left;font-size:13px;padding:8px 10px;min-height:40px}
+.pk-grid.text .pk span{white-space:normal;overflow:visible}
 .picked{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:6px 12px 6px 6px}
 .picked b{flex:1;min-width:0}
 .picked-list{list-style:none;padding:0;margin:0 0 4px;display:grid;gap:6px}

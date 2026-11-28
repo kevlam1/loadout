@@ -323,7 +323,9 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     let role = null
     let drawn = 0
     const search = h('input', { type: 'search', placeholder: `Search ${items.length}…`, 'aria-label': `Search for ${slot.label}`, autocomplete: 'off' })
-    const grid = h('div', { class: 'pk-grid' + (/weapons|maps/.test(slot.source) ? ' wide' : '') })
+    // A list with no pictures (chess openings) gets wider cells with the full name, instead of names cut off.
+    const textOnly = items.length > 0 && !items.some((it) => it.icon)
+    const grid = h('div', { class: 'pk-grid' + (/weapons|maps/.test(slot.source) ? ' wide' : '') + (textOnly ? ' text' : '') })
     const chipRow = roles.length > 1 && roles.length <= 12 ? h('div', { class: 'tog-row pk-roles' }) : null
     const mono = env.iconStyle(slot.source) === 'mono'
     function drawChips() {

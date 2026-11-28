@@ -38,7 +38,8 @@
   document.execCommand = realExec
   if (realClipboard) delete navigator.clipboard
 
-  const evil = b64({ v: 1, n: '<img src=x onerror=alert(1)>', b: '<script>alert(2)</script>', g: [['valorant', { 'hot-take': '<svg onload=alert(3)>' }, '<i>x</i>'], ['chess', {}]] })
+  // 'not-a-real-game' is an id no game will ever have, so it stays "not ready" as games are added (it was 'chess').
+  const evil = b64({ v: 1, n: '<img src=x onerror=alert(1)>', b: '<script>alert(2)</script>', g: [['valorant', { 'hot-take': '<svg onload=alert(3)>' }, '<i>x</i>'], ['not-a-real-game', {}]] })
   location.hash = '#card=' + evil
   await wait(1000)
   expect($('#profile .side h3').textContent === '<img src=x onerror=alert(1)>', 'markup in a name is text')

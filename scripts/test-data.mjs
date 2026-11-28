@@ -23,6 +23,7 @@ const EXPECTED = {
   'data/clash-royale/evolutions.json': 39, // 2026-11-28
   'data/brawl-stars/brawlers.json': 108, // 2026-11-28, released only
   'data/brawl-stars/modes.json': 61, // 2026-11-28, not disabled
+  'data/chess/openings.json': 149, // 2026-11-28, opening families from lichess-org/chess-openings
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites

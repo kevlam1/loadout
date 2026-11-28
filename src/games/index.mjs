@@ -9,8 +9,9 @@ import dota from './dota-2.mjs'
 import pokemonUnite from './pokemon-unite.mjs'
 import clashRoyale from './clash-royale.mjs'
 import brawlStars from './brawl-stars.mjs'
+import chess from './chess.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
