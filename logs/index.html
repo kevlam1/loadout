@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 47 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 48 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">46</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">47</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -662,6 +662,7 @@
     <li><a href="#entry-45"><span class="n">45</span><span>Street Fighter 6, and Bob gets his Ken back</span></a></li>
     <li><a href="#entry-46"><span class="n">46</span><span>A clearer first five seconds</span></a></li>
     <li><a href="#entry-47"><span class="n">47</span><span>Tekken 8, playable characters only</span></a></li>
+    <li><a href="#entry-48"><span class="n">48</span><span>Mortal Kombat 1, fighters and Kameos</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1476,6 +1477,23 @@
 <ul><li>The upgraded roster helper still produces Street Fighter 6's 34 characters exactly as before (Claude compared the two files).</li><li>All 6 test files pass. New data checks: no bosses, story-only or unreleased fighters, Kazuya appears once under his own name, and Clive is the one guest. The sample test passes with Mika's new game.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass. Screenshots of Mika's card on her Tekken tile at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Trust the article's footnotes over its headline count, because the footnotes say who you can actually pick today.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-48">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-48-body">
+    <span class="num">48</span>
+    <span><span class="title">Mortal Kombat 1, fighters and Kameos</span><span class="sum">Claude made Mortal Kombat 1 ready with 35 fighters and a separate list of 21 Kameos from Wikipedia, and fixed the roster helper so guests in italics are flagged.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-48-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B28: fighters plus Kameo). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Mortal Kombat 1 is the 29th ready game, with 8 slots: top 3 fighters as the headline, favorite Kameo (picked from its own list), rank, and, folded away, favorite Fatality, the finisher I go for (Fatality, Brutality, Animality), what I play (online matches, Story Mode, Invasions, Towers of Time, King of the Hill), style and a hot take.</li><li>Both rosters come from Wikipedia's article: 35 fighters (the base roster of 22, Shang Tsung, and two packs of six) and 21 Kameo Fighters (15 plus 6), which the article says are &quot;chosen separately from the main roster&quot;. They're two lists, so the Kameo picker only offers Kameos. The counts match the article's own text. Mode and finisher names are from the same article; the ranked tiers weren't, so the rank is typed in.</li><li>A bug fix in the roster helper: Wikipedia writes italics as <code>&lt;i id=&quot;…&quot;&gt;</code>, and the helper only knew a plain <code>&lt;i&gt;</code>, so it missed Mortal Kombat's six guests (Homelander, Omni-Man, Peacemaker, Conan, Ghostface, T-1000). With the fix they're flagged. Street Fighter 6 and Tekken 8 come out exactly the same as before (git shows no change to their files).</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. New data checks: six guest fighters, Goro is a Kameo and not a fighter, and no footnote lines got in as names.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Scorpion, Kitana, Homelander, Goro as Kameo, Elder God) at 1280 and 390 px, in light and dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Fighters and Kameos are separate lists, the same way the game separates them.</li></ul>
   </div></div></div>
 </article>
       </section>

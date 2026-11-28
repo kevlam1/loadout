@@ -1193,6 +1193,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 48. Mortal Kombat 1, fighters and Kameos (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B28: fighters plus Kameo). Claude did it on its own while I was away.
+
+**What changed**
+- Mortal Kombat 1 is the 29th ready game, with 8 slots: top 3 fighters as the headline, favorite Kameo (picked from its own list), rank, and, folded away, favorite Fatality, the finisher I go for (Fatality, Brutality, Animality), what I play (online matches, Story Mode, Invasions, Towers of Time, King of the Hill), style and a hot take.
+- Both rosters come from Wikipedia's article: 35 fighters (the base roster of 22, Shang Tsung, and two packs of six) and 21 Kameo Fighters (15 plus 6), which the article says are "chosen separately from the main roster". They're two lists, so the Kameo picker only offers Kameos. The counts match the article's own text. Mode and finisher names are from the same article; the ranked tiers weren't, so the rank is typed in.
+- A bug fix in the roster helper: Wikipedia writes italics as `<i id="…">`, and the helper only knew a plain `<i>`, so it missed Mortal Kombat's six guests (Homelander, Omni-Man, Peacemaker, Conan, Ghostface, T-1000). With the fix they're flagged. Street Fighter 6 and Tekken 8 come out exactly the same as before (git shows no change to their files).
+
+**What I checked**
+- All 6 test files pass. New data checks: six guest fighters, Goro is a Kameo and not a fighter, and no footnote lines got in as names.
+- All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots of a card (Scorpion, Kitana, Homelander, Goro as Kameo, Elder God) at 1280 and 390 px, in light and dark.
+
+**Decisions**
+- Fighters and Kameos are separate lists, the same way the game separates them.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
