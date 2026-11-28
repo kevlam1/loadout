@@ -1,0 +1,482 @@
+{
+ "source": "https://unite.pokemon.com/en-us/pokemon/",
+ "note": "official roster page; role is the battle type",
+ "checked": "2026-11-28",
+ "count": 79,
+ "items": [
+  {
+   "id": "absol",
+   "name": "Absol",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/absol.webp"
+  },
+  {
+   "id": "aegislash",
+   "name": "Aegislash",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/aegislash.webp"
+  },
+  {
+   "id": "alcremie",
+   "name": "Alcremie",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/alcremie.webp"
+  },
+  {
+   "id": "alolan-ninetales",
+   "name": "Alolan Ninetales",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/alolan-ninetales.webp"
+  },
+  {
+   "id": "alolan-raichu",
+   "name": "Alolan Raichu",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/alolan-raichu.webp"
+  },
+  {
+   "id": "armarouge",
+   "name": "Armarouge",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/armarouge.webp"
+  },
+  {
+   "id": "azumarill",
+   "name": "Azumarill",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/azumarill.webp"
+  },
+  {
+   "id": "blastoise",
+   "name": "Blastoise",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/blastoise.webp"
+  },
+  {
+   "id": "blaziken",
+   "name": "Blaziken",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/blaziken.webp"
+  },
+  {
+   "id": "blissey",
+   "name": "Blissey",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/blissey.webp"
+  },
+  {
+   "id": "buzzwole",
+   "name": "Buzzwole",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/buzzwole.webp"
+  },
+  {
+   "id": "ceruledge",
+   "name": "Ceruledge",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/ceruledge.webp"
+  },
+  {
+   "id": "chandelure",
+   "name": "Chandelure",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/chandelure.webp"
+  },
+  {
+   "id": "charizard",
+   "name": "Charizard",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/charizard.webp"
+  },
+  {
+   "id": "cinderace",
+   "name": "Cinderace",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/cinderace.webp"
+  },
+  {
+   "id": "clefable",
+   "name": "Clefable",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/clefable.webp"
+  },
+  {
+   "id": "comfey",
+   "name": "Comfey",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/comfey.webp"
+  },
+  {
+   "id": "cramorant",
+   "name": "Cramorant",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/cramorant.webp"
+  },
+  {
+   "id": "crustle",
+   "name": "Crustle",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/crustle.webp"
+  },
+  {
+   "id": "darkrai",
+   "name": "Darkrai",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/darkrai.webp"
+  },
+  {
+   "id": "decidueye",
+   "name": "Decidueye",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/decidueye.webp"
+  },
+  {
+   "id": "delphox",
+   "name": "Delphox",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/delphox.webp"
+  },
+  {
+   "id": "dhelmise",
+   "name": "Dhelmise",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/dhelmise.webp"
+  },
+  {
+   "id": "dodrio",
+   "name": "Dodrio",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/dodrio.webp"
+  },
+  {
+   "id": "dragapult",
+   "name": "Dragapult",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/dragapult.webp"
+  },
+  {
+   "id": "dragonite",
+   "name": "Dragonite",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/dragonite.webp"
+  },
+  {
+   "id": "duraludon",
+   "name": "Duraludon",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/duraludon.webp"
+  },
+  {
+   "id": "eldegoss",
+   "name": "Eldegoss",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/eldegoss.webp"
+  },
+  {
+   "id": "empoleon",
+   "name": "Empoleon",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/empoleon.webp"
+  },
+  {
+   "id": "espeon",
+   "name": "Espeon",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/espeon.webp"
+  },
+  {
+   "id": "falinks",
+   "name": "Falinks",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/falinks.webp"
+  },
+  {
+   "id": "galarian-rapidash",
+   "name": "Galarian Rapidash",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/galarian-rapidash.webp"
+  },
+  {
+   "id": "garchomp",
+   "name": "Garchomp",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/garchomp.webp"
+  },
+  {
+   "id": "gardevoir",
+   "name": "Gardevoir",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/gardevoir.webp"
+  },
+  {
+   "id": "gengar",
+   "name": "Gengar",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/gengar.webp"
+  },
+  {
+   "id": "glaceon",
+   "name": "Glaceon",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/glaceon.webp"
+  },
+  {
+   "id": "goodra",
+   "name": "Goodra",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/goodra.webp"
+  },
+  {
+   "id": "greedent",
+   "name": "Greedent",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/greedent.webp"
+  },
+  {
+   "id": "greninja",
+   "name": "Greninja",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/greninja.webp"
+  },
+  {
+   "id": "gyarados",
+   "name": "Gyarados",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/gyarados.webp"
+  },
+  {
+   "id": "ho-oh",
+   "name": "Ho-oh",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/ho-oh.webp"
+  },
+  {
+   "id": "hoopa",
+   "name": "Hoopa",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/hoopa.webp"
+  },
+  {
+   "id": "inteleon",
+   "name": "Inteleon",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/inteleon.webp"
+  },
+  {
+   "id": "lapras",
+   "name": "Lapras",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/lapras.webp"
+  },
+  {
+   "id": "latias",
+   "name": "Latias",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/latias.webp"
+  },
+  {
+   "id": "latios",
+   "name": "Latios",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/latios.webp"
+  },
+  {
+   "id": "leafeon",
+   "name": "Leafeon",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/leafeon.webp"
+  },
+  {
+   "id": "lucario",
+   "name": "Lucario",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/lucario.webp"
+  },
+  {
+   "id": "machamp",
+   "name": "Machamp",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/machamp.webp"
+  },
+  {
+   "id": "mamoswine",
+   "name": "Mamoswine",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/mamoswine.webp"
+  },
+  {
+   "id": "meowscarada",
+   "name": "Meowscarada",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/meowscarada.webp"
+  },
+  {
+   "id": "metagross",
+   "name": "Metagross",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/metagross.webp"
+  },
+  {
+   "id": "mew",
+   "name": "Mew",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/mew.webp"
+  },
+  {
+   "id": "mewtwo",
+   "name": "Mewtwo",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/mewtwo.webp"
+  },
+  {
+   "id": "mimikyu",
+   "name": "Mimikyu",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/mimikyu.webp"
+  },
+  {
+   "id": "miraidon",
+   "name": "Miraidon",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/miraidon.webp"
+  },
+  {
+   "id": "mr-mime",
+   "name": "Mr. Mime",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/mr-mime.webp"
+  },
+  {
+   "id": "pawmot",
+   "name": "Pawmot",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/pawmot.webp"
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/pikachu.webp"
+  },
+  {
+   "id": "psyduck",
+   "name": "Psyduck",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/psyduck.webp"
+  },
+  {
+   "id": "sableye",
+   "name": "Sableye",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/sableye.webp"
+  },
+  {
+   "id": "scizor",
+   "name": "Scizor",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/scizor.webp"
+  },
+  {
+   "id": "slowbro",
+   "name": "Slowbro",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/slowbro.webp"
+  },
+  {
+   "id": "snorlax",
+   "name": "Snorlax",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/snorlax.webp"
+  },
+  {
+   "id": "suicune",
+   "name": "Suicune",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/suicune.webp"
+  },
+  {
+   "id": "sylveon",
+   "name": "Sylveon",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/sylveon.webp"
+  },
+  {
+   "id": "talonflame",
+   "name": "Talonflame",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/talonflame.webp"
+  },
+  {
+   "id": "tinkaton",
+   "name": "Tinkaton",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/tinkaton.webp"
+  },
+  {
+   "id": "trevenant",
+   "name": "Trevenant",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/trevenant.webp"
+  },
+  {
+   "id": "tsareena",
+   "name": "Tsareena",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/tsareena.webp"
+  },
+  {
+   "id": "tyranitar",
+   "name": "Tyranitar",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/tyranitar.webp"
+  },
+  {
+   "id": "umbreon",
+   "name": "Umbreon",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/umbreon.webp"
+  },
+  {
+   "id": "urshifu",
+   "name": "Urshifu",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/urshifu.webp"
+  },
+  {
+   "id": "vaporeon",
+   "name": "Vaporeon",
+   "role": "defender",
+   "icon": "assets/icons/pokemon-unite/pokemon/vaporeon.webp"
+  },
+  {
+   "id": "venusaur",
+   "name": "Venusaur",
+   "role": "attacker",
+   "icon": "assets/icons/pokemon-unite/pokemon/venusaur.webp"
+  },
+  {
+   "id": "wigglytuff",
+   "name": "Wigglytuff",
+   "role": "supporter",
+   "icon": "assets/icons/pokemon-unite/pokemon/wigglytuff.webp"
+  },
+  {
+   "id": "zacian",
+   "name": "Zacian",
+   "role": "all-rounder",
+   "icon": "assets/icons/pokemon-unite/pokemon/zacian.webp"
+  },
+  {
+   "id": "zeraora",
+   "name": "Zeraora",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/zeraora.webp"
+  },
+  {
+   "id": "zoroark",
+   "name": "Zoroark",
+   "role": "speedster",
+   "icon": "assets/icons/pokemon-unite/pokemon/zoroark.webp"
+  }
+ ]
+}

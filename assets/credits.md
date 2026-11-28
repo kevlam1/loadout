@@ -17,5 +17,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Wild Rift | Champion list and portraits (`data/wild-rift/champions.json`, `assets/icons/wild-rift/`); lane icons reuse League's | The official Wild Rift site, `wildrift.leagueoflegends.com` (champions page) | Riot's "Legal Jibber Jabber" policy | 2026-11-28 |
 | Dota 2 | Heroes and items (`data/dota-2/`, `assets/icons/dota-2/heroes/`, `items/`) | OpenDota's dotaconstants, `raw.githubusercontent.com/odota/dotaconstants`; pictures from Valve's CDN | MIT (dotaconstants); the art belongs to Valve | 2026-11-28 |
 | Dota 2 | Medal icons (`assets/icons/dota-2/ranks/`) and medal names | OpenDota's web app, `github.com/odota/web` | MIT | 2026-11-28 |
+| Pokémon Unite | Roster, battle types and roster art (`data/pokemon-unite/pokemon.json`, `assets/icons/pokemon-unite/`) | The official site, `unite.pokemon.com` (roster page) | No fan terms found; the art belongs to The Pokémon Company | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |

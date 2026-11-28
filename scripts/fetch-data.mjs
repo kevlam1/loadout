@@ -264,7 +264,35 @@ async function dota() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota }
+// ---------- Pokémon UNITE: the official roster page ----------
+// unite.pokemon.com/en-us/pokemon/ renders its roster in the HTML (79 cards on 2026-11-28): each <li class="cards__item">
+// has a link ../pokemon/<id>/, data-pokemon-battle-type (attacker, speedster, all-rounder, defender, supporter) and a
+// roster image. The page writes one name in lower case ("ceruledge"), so the first letter of each word is capitalized.
+async function pokemonUnite() {
+  const page = 'https://unite.pokemon.com/en-us/pokemon/'
+  const res = await fetch(page, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'Mozilla/5.0 (loadout-data-script)' } })
+  if (!res.ok) throw new Error(`${res.status} for ${page}`)
+  const html = await res.text()
+  const cards = [...html.matchAll(/<li class="cards__item"[\s\S]*?<\/li>/g)].map((m) => m[0])
+  if (cards.length < 50) throw new Error(`only ${cards.length} Pokémon found on ${page}`)
+  const capital = (s) => s.replace(/(^|[\s-])([a-z])/g, (_, sep, ch) => sep + ch.toUpperCase())
+  const pokemon = cards.map((c) => {
+    const pageId = c.match(/href="\.\.\/pokemon\/([a-z0-9-]+)\/"/)?.[1]
+    const type = c.match(/data-pokemon-battle-type="([a-z-]+)"/)?.[1]
+    const img = c.match(/<img src="([^"]+)"/)?.[1]
+    const rawName = (c.match(/pokemon-card__name[^>]*>\s*([^<]+?)\s*</) || c.match(/alt="([^"]+)"/))?.[1]
+    if (!pageId || !type || !img || !rawName) throw new Error(`could not read a roster card: ${c.slice(0, 120)}`)
+    const name = /^[a-z]/.test(rawName) ? capital(rawName) : rawName
+    return { id: slug(name), name, role: type, icon: `assets/icons/pokemon-unite/pokemon/${slug(name)}.webp`, iconUrl: new URL(img, page).href }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  return {
+    files: { 'data/pokemon-unite/pokemon.json': dataFile(page, pokemon.map(({ iconUrl, ...rest }) => rest), 'official roster page; role is the battle type') },
+    icons: pokemon.map((p) => ({ url: p.iconUrl, out: out(p.icon), trim: true })),
+    iconDirs: ['assets/icons/pokemon-unite'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
