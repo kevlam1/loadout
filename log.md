@@ -1151,6 +1151,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 46. A clearer first five seconds (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is a polish round from the to-do list (E3: a new visitor knows what to do within 5 seconds). Claude did it on its own while I was away.
+
+**What changed**
+- Claude looked at the top of the home page the way a first-time visitor would. The headline and the "Make your card" button were clear, but under them sat a "Look up a card by name…" box. A card lives in its own link and there are no accounts, so that box could only ever find the two sample cards. Anyone typing a friend's name got "No Loadout card named … yet". It looked like a search for real people and was a dead end.
+- The box is gone. In its place is one line under the main button: "See an example: Bob's card · Mika's card". So there's one obvious thing to do (make a card) and an honest second one (see what a card looks like). Name search can come back with accounts, where the plan already has "search by Loadout username".
+- Its unused styles and script went with it. CLAUDE.md and the samples file no longer say "search finds them".
+- On a phone, the start of the game list now shows on the first screen too.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios pass. The card scenario opens Bob through the new "Bob's card" button.
+- Screenshots of the top of the page at 1280 and 390 px, in light and dark. The example buttons are 43 px tall, about the 44 px touch-target size.
+
+**Decisions**
+- Removed rather than explained: help text under a box that can only find two names would still be a trap.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

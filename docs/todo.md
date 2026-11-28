@@ -160,7 +160,7 @@ Racing and sports
 ## Part E: UI and polish (mix one in every 5 rounds)
 - [x] E1 (log entry 21; `scripts/checks/speed.js` keeps measuring it). Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
-- [ ] E3. Empty states and first-time help: a new visitor knows what to do within 5 seconds.
+- [x] E3 (log entry 46; the hero has one main button and two example cards; the name lookup that could only find the samples is gone until accounts). Empty states and first-time help: a new visitor knows what to do within 5 seconds.
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
 - [x] E6 (log entry 34). Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.

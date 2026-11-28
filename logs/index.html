@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 45 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 46 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">44</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">45</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -660,6 +660,7 @@
     <li><a href="#entry-43"><span class="n">43</span><span>Halo Infinite, with the real CSR ranks</span></a></li>
     <li><a href="#entry-44"><span class="n">44</span><span>Splitgate, under its new name</span></a></li>
     <li><a href="#entry-45"><span class="n">45</span><span>Street Fighter 6, and Bob gets his Ken back</span></a></li>
+    <li><a href="#entry-46"><span class="n">46</span><span>A clearer first five seconds</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1440,6 +1441,23 @@
 <ul><li>All 6 test files pass. New data checks: A.K.I., M. Bison, E. Honda, Chun-Li and C. Viper are spelled right, the base roster has 18, and the guests are Mai, Terry and Tifa. The sample test passes with Bob's new game.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a card (Juri, Cammy, A.K.I., Diamond 3, MR 1,620) and of Bob's card on his new Street Fighter 6 tile, at 1280 and 390 px, in light and dark. A top-3 list without pictures still reads clearly.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Rosters from Wikipedia for fighting games, since a list of characters is a fact and the publishers' sites refuse automated requests or have no list. Pictures wait for an open source.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-46">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-46-body">
+    <span class="num">46</span>
+    <span><span class="title">A clearer first five seconds</span><span class="sum">In a polish round Claude replaced the name lookup, which could only ever find the two samples, with &quot;See an example&quot; buttons under the one main button.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-46-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is a polish round from the to-do list (E3: a new visitor knows what to do within 5 seconds). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Claude looked at the top of the home page the way a first-time visitor would. The headline and the &quot;Make your card&quot; button were clear, but under them sat a &quot;Look up a card by name…&quot; box. A card lives in its own link and there are no accounts, so that box could only ever find the two sample cards. Anyone typing a friend's name got &quot;No Loadout card named … yet&quot;. It looked like a search for real people and was a dead end.</li><li>The box is gone. In its place is one line under the main button: &quot;See an example: Bob's card · Mika's card&quot;. So there's one obvious thing to do (make a card) and an honest second one (see what a card looks like). Name search can come back with accounts, where the plan already has &quot;search by Loadout username&quot;.</li><li>Its unused styles and script went with it. CLAUDE.md and the samples file no longer say &quot;search finds them&quot;.</li><li>On a phone, the start of the game list now shows on the first screen too.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. All 7 browser scenarios pass. The card scenario opens Bob through the new &quot;Bob's card&quot; button.</li><li>Screenshots of the top of the page at 1280 and 390 px, in light and dark. The example buttons are 43 px tall, about the 44 px touch-target size.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Removed rather than explained: help text under a box that can only find two names would still be a trap.</li></ul>
   </div></div></div>
 </article>
       </section>
