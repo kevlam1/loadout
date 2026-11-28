@@ -482,6 +482,34 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 19. Dota 2 is ready (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do B3). Claude built it on its own while I was away.
+
+**What changed**
+- Dota 2 has 10 slots:
+  - top 3 heroes and main position (Carry Pos 1 to Hard Support Pos 5);
+  - ranked medal from Herald to Immortal, with stars, plus an Immortal leaderboard place;
+  - favorite attribute (Strength, Agility, Intelligence, Universal);
+  - favorite item;
+  - the hero I'm learning and the one I can't stand;
+  - playstyle tags (farmer, ganker, ward master, stacker, Turbo player...) and a hot take.
+- New data from OpenDota's `dotaconstants` (MIT, updated the same day): 127 heroes and 107 favorite-worthy items, with pictures from Valve's image server, plus the 8 medal icons from OpenDota's web app (MIT). That's 242 icons, 748 KB.
+
+**What I checked**
+- Valve's own pages build their text with scripts, so they came back empty, and the community wikis refused automated reads. Instead of guessing, the medal names come from OpenDota's English text file ("rank_tier_1 = Herald" through "rank_tier_8 = Immortal"), and its icon set has 1 to 5 stars, with none for Immortal.
+- The game file says plainly which labels weren't checked against Valve: the "Pos 1 to 5" names (community terms) and "Universal" for the all-attribute heroes (the data only says `all`).
+- Items: the rule keeps rare, epic, artifact and common items of 1,000+ gold plus the Blink Daggers. Claude's first run also kept variants like "Aghanim's Shard - Consumable", so names with " - " are left out now, and the real Scepter, Shard and every Blink and boot are kept.
+- In headless Chrome, a sheet of medals, heroes and items had 0 broken pictures, and hero faces survive the square crop. A card with Invoker, Pudge and Crystal Maiden, Mid (Pos 2) and Ancient showed correctly.
+- The design review changed "Ancient 1 star" to "Ancient 1", the way players say it, with "The number is your stars" as the hint in the editor.
+- All 6 test files and all 5 scenarios pass.
+
+**Decisions**
+- Couriers, wards and Valve's own wording for medals and attributes wait for Dota's second pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

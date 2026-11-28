@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 18 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 19 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">17</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">18</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -633,6 +633,7 @@
     <li><a href="#entry-16"><span class="n">16</span><span>The game grid, and the foundation is done</span></a></li>
     <li><a href="#entry-17"><span class="n">17</span><span>TFT is ready</span></a></li>
     <li><a href="#entry-18"><span class="n">18</span><span>Wild Rift is ready, and picking keeps your place</span></a></li>
+    <li><a href="#entry-19"><span class="n">19</span><span>Dota 2 is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -954,6 +955,23 @@
 <ul><li>From Riot's Wild Rift support pages:<ul><li>&quot;Ranked Overview&quot; (April 2026) lists Iron through Challenger plus Sovereign, says &quot;Diamond and below are further subdivided into four divisions&quot;, and progress is counted in Ranked Marks.</li><li>&quot;Preferred Positions&quot; names the lanes.</li></ul></li><li>The pages disagree on whether Master and Grandmaster have three divisions or none, so those tiers have no divisions here and are told apart by Marks. That's noted in the game file.</li><li>There's no confirmed source for Wild Rift's rank emblems, so the ranks show as names. League's PC emblems would be wrong, since Sovereign doesn't exist there.</li><li>The data script stopped the first time on Norra, as designed, because it checks every Wild Rift champion against League's list. Now champions League doesn't have keep their official name and are marked Wild Rift only.</li><li>In headless Chrome, a Wild Rift card with Norra, Baron Lane and Sovereign showed with 0 broken pictures. Typing three names in a row with Enter picked all three without losing focus. The editor scenario now checks this with a remove, then type-and-Enter.</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Wild Rift items, emblems and a clear answer on Master and Grandmaster divisions are left for its second pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-19">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-19-body">
+    <span class="num">19</span>
+    <span><span class="title">Dota 2 is ready</span><span class="sum">Claude made Dota 2 ready with heroes, positions, medals with stars, items and attributes, using OpenDota's open data when Valve's own pages could not be read.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-19-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do B3). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Dota 2 has 10 slots:<ul><li>top 3 heroes and main position (Carry Pos 1 to Hard Support Pos 5);</li><li>ranked medal from Herald to Immortal, with stars, plus an Immortal leaderboard place;</li><li>favorite attribute (Strength, Agility, Intelligence, Universal);</li><li>favorite item;</li><li>the hero I'm learning and the one I can't stand;</li><li>playstyle tags (farmer, ganker, ward master, stacker, Turbo player...) and a hot take.</li></ul></li><li>New data from OpenDota's <code>dotaconstants</code> (MIT, updated the same day): 127 heroes and 107 favorite-worthy items, with pictures from Valve's image server, plus the 8 medal icons from OpenDota's web app (MIT). That's 242 icons, 748 KB.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Valve's own pages build their text with scripts, so they came back empty, and the community wikis refused automated reads. Instead of guessing, the medal names come from OpenDota's English text file (&quot;rank_tier_1 = Herald&quot; through &quot;rank_tier_8 = Immortal&quot;), and its icon set has 1 to 5 stars, with none for Immortal.</li><li>The game file says plainly which labels weren't checked against Valve: the &quot;Pos 1 to 5&quot; names (community terms) and &quot;Universal&quot; for the all-attribute heroes (the data only says <code>all</code>).</li><li>Items: the rule keeps rare, epic, artifact and common items of 1,000+ gold plus the Blink Daggers. Claude's first run also kept variants like &quot;Aghanim's Shard - Consumable&quot;, so names with &quot; - &quot; are left out now, and the real Scepter, Shard and every Blink and boot are kept.</li><li>In headless Chrome, a sheet of medals, heroes and items had 0 broken pictures, and hero faces survive the square crop. A card with Invoker, Pudge and Crystal Maiden, Mid (Pos 2) and Ancient showed correctly.</li><li>The design review changed &quot;Ancient 1 star&quot; to &quot;Ancient 1&quot;, the way players say it, with &quot;The number is your stars&quot; as the hint in the editor.</li><li>All 6 test files and all 5 scenarios pass.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Couriers, wards and Valve's own wording for medals and attributes wait for Dota's second pass.</li></ul>
   </div></div></div>
 </article>
       </section>
