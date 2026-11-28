@@ -39,6 +39,7 @@ export const SUMMARIES = {
   34: 'In a polish round Claude put game stats two to a row on phones and tightened their labels, so a card shows more before you scroll.',
   35: 'Claude made Deadlock ready with everything typed in, because every hero list source said no to it, and made a card with only favorites use two columns.',
   36: 'Claude made Rainbow Six Siege ready with top attackers and defenders from an MIT icon set, after finding Ubisoft\'s terms forbid scraping its own site.',
+  37: 'Claude made Destiny 2 ready with classes and subclasses checked without Bungie\'s API key, and gave typed-in games a fuller favorites layout.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

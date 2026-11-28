@@ -951,6 +951,29 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 37. Destiny 2, and a better layout for typed-in games (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the next game on the overnight to-do list (B19). Claude did it on its own while I was away.
+
+**What changed**
+- Destiny 2 is the 20th ready game, with 10 slots: main class as the headline (Titan, Hunter, Warlock), favorite subclass (Arc, Solar, Void, Stasis, Strand, Prismatic), favorite exotic weapon, and, folded away, raid clears, favorite exotic armor, the title I wear, favorite raid, what I play (Raids, Dungeons, Crucible, Trials, Iron Banner, Gambit, Nightfalls, Strikes), clan and a hot take.
+- Bungie's own data (the "manifest") needs an API key, which is a secret and on my "Needs Kevin" list, so Claude checked facts without it:
+  - The classes and five of the subclasses come from the names in Destiny Item Manager's open data (MIT).
+  - Prismatic comes from Bungie's own article about it.
+  - The activities come from the same open data's list of sources.
+  - Exotic and raid names had no key-free list with proper spelling, so they're typed in. The data only says "trials", so the chip says "Trials".
+- A layout fix found in the design review. In a game with no top-3 list, the left column held just a couple of tags next to six favorites, leaving a big empty space. Now those games show favorites across the whole width, two to a row, with the tags below. That changes StarCraft II, Marvel Snap, Apex, Deadlock and Destiny 2; games with a top-3 list look the same as before.
+
+**What I checked**
+- All 6 test files pass. All 7 browser scenarios, the home page and `/logs/` pass.
+- Screenshots at 1280 and 390 px, light and dark, of a Destiny 2 card (Warlock, Prismatic, Gjallarhorn, 312 raid clears), an Apex card and a StarCraft II card with the new layout. The 12-game card is unchanged.
+
+**Decisions**
+- Exotics and raids stay typed in until there's a key. Making one is free, but it's my account and a secret, so Claude didn't make one.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

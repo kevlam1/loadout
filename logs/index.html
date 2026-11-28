@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 36 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 37 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">35</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">36</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -651,6 +651,7 @@
     <li><a href="#entry-34"><span class="n">34</span><span>Stats two to a row on phones</span></a></li>
     <li><a href="#entry-35"><span class="n">35</span><span>Deadlock, typed in, and favorites that share the width</span></a></li>
     <li><a href="#entry-36"><span class="n">36</span><span>Rainbow Six Siege, attackers and defenders</span></a></li>
+    <li><a href="#entry-37"><span class="n">37</span><span>Destiny 2, and a better layout for typed-in games</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1278,6 +1279,23 @@
 <ul><li>All 6 test files pass. New data checks: Nøkk and Jäger are spelled right, Ash is an attacker, no operator is on both sides, and no recruits.</li><li>All 7 browser scenarios pass, as do the home page and <code>/logs/</code>.</li><li>Screenshots of a card with Ash, Thermite and Nøkk, then Jäger, Mira and Valkyrie, at 1280 and 390 px, in light and dark: the icons read clearly on both themes.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The rank tiers and the map list weren't checked against a source, so both are typed in for now.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-37">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-37-body">
+    <span class="num">37</span>
+    <span><span class="title">Destiny 2, and a better layout for typed-in games</span><span class="sum">Claude made Destiny 2 ready with classes and subclasses checked without Bungie's API key, and gave typed-in games a fuller favorites layout.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-37-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the next game on the overnight to-do list (B19). Claude did it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Destiny 2 is the 20th ready game, with 10 slots: main class as the headline (Titan, Hunter, Warlock), favorite subclass (Arc, Solar, Void, Stasis, Strand, Prismatic), favorite exotic weapon, and, folded away, raid clears, favorite exotic armor, the title I wear, favorite raid, what I play (Raids, Dungeons, Crucible, Trials, Iron Banner, Gambit, Nightfalls, Strikes), clan and a hot take.</li><li>Bungie's own data (the &quot;manifest&quot;) needs an API key, which is a secret and on my &quot;Needs Kevin&quot; list, so Claude checked facts without it:<ul><li>The classes and five of the subclasses come from the names in Destiny Item Manager's open data (MIT).</li><li>Prismatic comes from Bungie's own article about it.</li><li>The activities come from the same open data's list of sources.</li><li>Exotic and raid names had no key-free list with proper spelling, so they're typed in. The data only says &quot;trials&quot;, so the chip says &quot;Trials&quot;.</li></ul></li><li>A layout fix found in the design review. In a game with no top-3 list, the left column held just a couple of tags next to six favorites, leaving a big empty space. Now those games show favorites across the whole width, two to a row, with the tags below. That changes StarCraft II, Marvel Snap, Apex, Deadlock and Destiny 2; games with a top-3 list look the same as before.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots at 1280 and 390 px, light and dark, of a Destiny 2 card (Warlock, Prismatic, Gjallarhorn, 312 raid clears), an Apex card and a StarCraft II card with the new layout. The 12-game card is unchanged.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Exotics and raids stay typed in until there's a key. Making one is free, but it's my account and a secret, so Claude didn't make one.</li></ul>
   </div></div></div>
 </article>
       </section>
