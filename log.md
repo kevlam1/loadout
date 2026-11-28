@@ -278,6 +278,46 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 12. The card editor (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A7). Claude built it on its own while I was away.
+
+**What changed**
+- "Make your card" (in the nav and as the main button on the home page) opens the editor at `#edit`. The form is on the left and a live preview of the real card is on the right, or below it on a phone. The preview is drawn by the same code as a shared card, so it shows exactly what others will see.
+- About you: display name and bio with a "characters left" counter near the limit, tags (type one and press Enter), platform buttons, and years gaming.
+- Your games: add League or Valorant, then the in-game name and the main slots. The optional slots sit under "More about you in LoL", folded away until opened.
+- Every slot type has its own control:
+  - Ranks are a row of buttons with the rank emblems, then the division, points and a foldable "Add your peak rank".
+  - The top 3 picks use a searchable grid of icons with role filters (Fighter, Mage... or Duelist, Sentinel...). Picking fills Main, then Secondary, then Pocket, each with a role menu and up/down/remove buttons. Pressing Enter in the search picks the first match.
+  - Single picks use the same grid.
+  - Choices and tags are toggle buttons, and text and numbers are fields.
+- The draft is saved in the browser as I type, and comes back when I return. "View my card" opens my card's link, and "Copy link" copies it. Both wait until there's a name.
+- The prototype's mock "Log in / Sign up" box is gone, since there are no accounts in this phase. The home page text no longer promises linked accounts or stats from game APIs.
+- `scripts/check-pages.mjs` can now run saved scenarios (`--js-file`). `scripts/checks/editor.js` drives the editor from start to finish, and `scripts/checks/card.js` covers the sample cards and bad links. Either one fails the run if anything is off.
+- From the end of the last round: the shared Chrome launcher now retries deleting its temporary profile, after one was left behind once.
+
+**What I checked**
+- The editor scenario passes at 1280 and 390 px, light and dark:
+  - name, then add League, then search and pick Thresh, Nautilus and Leona (labeled Main, Secondary, Pocket), with the grid full at three;
+  - move Leona up, pick Support and Diamond II, and see both in the preview;
+  - a name with HTML shows as text;
+  - the draft comes back after leaving;
+  - "View my card" opens a card with my three champions.
+- The card scenario passes too, and all 5 test files pass.
+- The design review fixed four things before pushing:
+  - On a phone, a picked champion's name was squeezed into a column of single letters ("T h r e s h"), so rows wrap now with the name on its own line.
+  - The preview had its own green copy button competing with "View my card", so it's gone and there's a quiet "Copy link" beside it instead.
+  - The nav's "Make your card" button showed inside the editor, so it hides there now.
+  - Phone padding was doubled, so it's lighter.
+- Claude's own testing mistake: its second editor test reused the first one's saved draft, because the screenshots share one browser, so it failed. That actually showed saving works. The saved scenario clears the draft first.
+
+**Decisions**
+- Reordering uses buttons for now. Dragging with a mouse, undo, and "Start from a sample card" went to to-do C12.
+- Removing a game has no "are you sure" yet. Undo will cover it (C12).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.

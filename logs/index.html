@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 11 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 12 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">10</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">11</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -626,6 +626,7 @@
     <li><a href="#entry-9"><span class="n">9</span><span>The card and its link</span></a></li>
     <li><a href="#entry-10"><span class="n">10</span><span>League and Valorant get their full set of slots</span></a></li>
     <li><a href="#entry-11"><span class="n">11</span><span>Opening a card link shows the card</span></a></li>
+    <li><a href="#entry-12"><span class="n">12</span><span>The card editor</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -828,6 +829,23 @@
 <ul><li>In headless Chrome at 1280 and 390 px, light and dark, Bob's card shows 2 game tiles, 3 stats, 5 mains and 6 favorites with 0 broken icons, and Mika's Valorant card shows its white role icon and pale weapon art drawn properly in both themes.</li><li>A card link with HTML and script tags in the name, bio, tags, in-game name and hot take showed every one of them as plain text, with 0 extra elements on the page. It also had a game that isn't ready (chess), which was dropped with a short note. A broken link shows &quot;This card link doesn't work&quot;, and clearing the address hides the card again. No page errors.</li><li>All 5 test files pass (16 new checks for in-game names and <code>peekGameIds</code>, and a new <code>test-samples.mjs</code>).</li><li>The design review fixed four things before pushing:<ul><li>The left column (top champions) was much shorter than the favorites, so playstyle tags moved under the champions.</li><li>&quot;412,000 pts&quot; repeated the label, so the unit is gone.</li><li>On phones the side panel filled the whole first screen, so it's a compact header now, with the avatar beside the name and game tiles two to a row.</li><li>A single rank stat stretched across the whole panel, and a one-game card repeated its main in &quot;Mains across games&quot;, so both are fixed.</li></ul></li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Every game is labeled &quot;Self-reported&quot;, since there are no live stats.</li><li>Mika keeps her Melee, Tekken and Genshin bio even though only Valorant shows for now, because those games are on the way.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-12">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-12-body">
+    <span class="num">12</span>
+    <span><span class="title">The card editor</span><span class="sum">Claude built the card editor with searchable icon pickers, a live preview and a saved draft, replaced the mock login, and fixed a squeezed name on phones before pushing.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-12-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A7). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>&quot;Make your card&quot; (in the nav and as the main button on the home page) opens the editor at <code>#edit</code>. The form is on the left and a live preview of the real card is on the right, or below it on a phone. The preview is drawn by the same code as a shared card, so it shows exactly what others will see.</li><li>About you: display name and bio with a &quot;characters left&quot; counter near the limit, tags (type one and press Enter), platform buttons, and years gaming.</li><li>Your games: add League or Valorant, then the in-game name and the main slots. The optional slots sit under &quot;More about you in LoL&quot;, folded away until opened.</li><li>Every slot type has its own control:<ul><li>Ranks are a row of buttons with the rank emblems, then the division, points and a foldable &quot;Add your peak rank&quot;.</li><li>The top 3 picks use a searchable grid of icons with role filters (Fighter, Mage... or Duelist, Sentinel...). Picking fills Main, then Secondary, then Pocket, each with a role menu and up/down/remove buttons. Pressing Enter in the search picks the first match.</li><li>Single picks use the same grid.</li><li>Choices and tags are toggle buttons, and text and numbers are fields.</li></ul></li><li>The draft is saved in the browser as I type, and comes back when I return. &quot;View my card&quot; opens my card's link, and &quot;Copy link&quot; copies it. Both wait until there's a name.</li><li>The prototype's mock &quot;Log in / Sign up&quot; box is gone, since there are no accounts in this phase. The home page text no longer promises linked accounts or stats from game APIs.</li><li><code>scripts/check-pages.mjs</code> can now run saved scenarios (<code>--js-file</code>). <code>scripts/checks/editor.js</code> drives the editor from start to finish, and <code>scripts/checks/card.js</code> covers the sample cards and bad links. Either one fails the run if anything is off.</li><li>From the end of the last round: the shared Chrome launcher now retries deleting its temporary profile, after one was left behind once.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>The editor scenario passes at 1280 and 390 px, light and dark:<ul><li>name, then add League, then search and pick Thresh, Nautilus and Leona (labeled Main, Secondary, Pocket), with the grid full at three;</li><li>move Leona up, pick Support and Diamond II, and see both in the preview;</li><li>a name with HTML shows as text;</li><li>the draft comes back after leaving;</li><li>&quot;View my card&quot; opens a card with my three champions.</li></ul></li><li>The card scenario passes too, and all 5 test files pass.</li><li>The design review fixed four things before pushing:<ul><li>On a phone, a picked champion's name was squeezed into a column of single letters (&quot;T h r e s h&quot;), so rows wrap now with the name on its own line.</li><li>The preview had its own green copy button competing with &quot;View my card&quot;, so it's gone and there's a quiet &quot;Copy link&quot; beside it instead.</li><li>The nav's &quot;Make your card&quot; button showed inside the editor, so it hides there now.</li><li>Phone padding was doubled, so it's lighter.</li></ul></li><li>Claude's own testing mistake: its second editor test reused the first one's saved draft, because the screenshots share one browser, so it failed. That actually showed saving works. The saved scenario clears the draft first.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Reordering uses buttons for now. Dragging with a mouse, undo, and &quot;Start from a sample card&quot; went to to-do C12.</li><li>Removing a game has no &quot;are you sure&quot; yet. Undo will cover it (C12).</li></ul>
   </div></div></div>
 </article>
       </section>
