@@ -555,7 +555,41 @@ async function overwatch() {
   }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch }
+// ---------- Rainbow Six Siege: marcopixel/r6operators (MIT, icons remade by hand) ----------
+// Checked 2026-11-28 before use (log entry 36): Ubisoft's terms forbid "Data scraping or mining our Services", so
+// nothing is copied from Ubisoft's own site. This community repo (MIT; "not affiliated with Ubisoft") has one folder per
+// operator with an index.ts (name, role: "Attacker" or "Defender") and a hand-made SVG icon; 82 folders on 2026-11-28,
+// last updated 2025-09-14 (Denari), so newer operators are missing. The five recruit_* folders are generic recruits,
+// not operators, and are left out. The SVGs are 40 to 70 KB, so they are drawn to 96 px WebP (svg: true).
+async function r6siege() {
+  const repo = 'marcopixel/r6operators'
+  const raw = `https://raw.githubusercontent.com/${repo}/master/operators`
+  const folders = (await getJson(`https://api.github.com/repos/${repo}/contents/operators`))
+    .filter((x) => x.type === 'dir' && /^[a-z0-9]+$/.test(x.name)).map((x) => x.name)
+  const operators = []
+  for (const folder of folders) {
+    const res = await fetch(`${raw}/${folder}/index.ts`, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+    if (!res.ok) throw new Error(`${res.status} for ${folder}/index.ts`)
+    const ts = await res.text()
+    const name = ts.match(/\bname:\s*"([^"]+)"/)?.[1]
+    const side = ts.match(/\brole:\s*"([^"]+)"/)?.[1]
+    if (!name || !['Attacker', 'Defender'].includes(side)) throw new Error(`${folder}: name "${name}", role "${side}"`)
+    if (/[<>]/.test(name)) throw new Error(`markup in a name: ${name}`)
+    operators.push({ id: folder, name, role: side, icon: `assets/icons/r6-siege/operators/${folder}.webp` })
+  }
+  operators.sort((a, b) => a.name.localeCompare(b.name))
+  return {
+    // One file per side, so the "Top attackers" picker only offers attackers.
+    files: {
+      'data/r6-siege/attackers.json': dataFile(`https://github.com/${repo}`, operators.filter((o) => o.role === 'Attacker').map(({ role, ...o }) => o), 'attackers to Denari (the list\'s last update, 2025-09-14)'),
+      'data/r6-siege/defenders.json': dataFile(`https://github.com/${repo}`, operators.filter((o) => o.role === 'Defender').map(({ role, ...o }) => o), 'defenders to Denari (the list\'s last update, 2025-09-14)'),
+    },
+    icons: operators.map((o) => ({ url: `${raw}/${o.id}/${o.id}.svg`, out: out(o.icon), svg: true, trim: true })),
+    iconDirs: ['assets/icons/r6-siege'],
+  }
+}
+
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

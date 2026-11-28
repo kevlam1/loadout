@@ -1,0 +1,198 @@
+{
+ "source": "https://github.com/marcopixel/r6operators",
+ "note": "defenders to Denari (the list's last update, 2025-09-14)",
+ "checked": "2026-11-28",
+ "count": 38,
+ "items": [
+  {
+   "id": "alibi",
+   "name": "Alibi",
+   "icon": "assets/icons/r6-siege/operators/alibi.webp"
+  },
+  {
+   "id": "aruni",
+   "name": "Aruni",
+   "icon": "assets/icons/r6-siege/operators/aruni.webp"
+  },
+  {
+   "id": "azami",
+   "name": "Azami",
+   "icon": "assets/icons/r6-siege/operators/azami.webp"
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "icon": "assets/icons/r6-siege/operators/bandit.webp"
+  },
+  {
+   "id": "castle",
+   "name": "Castle",
+   "icon": "assets/icons/r6-siege/operators/castle.webp"
+  },
+  {
+   "id": "caveira",
+   "name": "Caveira",
+   "icon": "assets/icons/r6-siege/operators/caveira.webp"
+  },
+  {
+   "id": "clash",
+   "name": "Clash",
+   "icon": "assets/icons/r6-siege/operators/clash.webp"
+  },
+  {
+   "id": "denari",
+   "name": "Denari",
+   "icon": "assets/icons/r6-siege/operators/denari.webp"
+  },
+  {
+   "id": "doc",
+   "name": "Doc",
+   "icon": "assets/icons/r6-siege/operators/doc.webp"
+  },
+  {
+   "id": "echo",
+   "name": "Echo",
+   "icon": "assets/icons/r6-siege/operators/echo.webp"
+  },
+  {
+   "id": "ela",
+   "name": "Ela",
+   "icon": "assets/icons/r6-siege/operators/ela.webp"
+  },
+  {
+   "id": "fenrir",
+   "name": "Fenrir",
+   "icon": "assets/icons/r6-siege/operators/fenrir.webp"
+  },
+  {
+   "id": "frost",
+   "name": "Frost",
+   "icon": "assets/icons/r6-siege/operators/frost.webp"
+  },
+  {
+   "id": "goyo",
+   "name": "Goyo",
+   "icon": "assets/icons/r6-siege/operators/goyo.webp"
+  },
+  {
+   "id": "jager",
+   "name": "Jäger",
+   "icon": "assets/icons/r6-siege/operators/jager.webp"
+  },
+  {
+   "id": "kaid",
+   "name": "Kaid",
+   "icon": "assets/icons/r6-siege/operators/kaid.webp"
+  },
+  {
+   "id": "kapkan",
+   "name": "Kapkan",
+   "icon": "assets/icons/r6-siege/operators/kapkan.webp"
+  },
+  {
+   "id": "lesion",
+   "name": "Lesion",
+   "icon": "assets/icons/r6-siege/operators/lesion.webp"
+  },
+  {
+   "id": "maestro",
+   "name": "Maestro",
+   "icon": "assets/icons/r6-siege/operators/maestro.webp"
+  },
+  {
+   "id": "melusi",
+   "name": "Melusi",
+   "icon": "assets/icons/r6-siege/operators/melusi.webp"
+  },
+  {
+   "id": "mira",
+   "name": "Mira",
+   "icon": "assets/icons/r6-siege/operators/mira.webp"
+  },
+  {
+   "id": "mozzie",
+   "name": "Mozzie",
+   "icon": "assets/icons/r6-siege/operators/mozzie.webp"
+  },
+  {
+   "id": "mute",
+   "name": "Mute",
+   "icon": "assets/icons/r6-siege/operators/mute.webp"
+  },
+  {
+   "id": "oryx",
+   "name": "Oryx",
+   "icon": "assets/icons/r6-siege/operators/oryx.webp"
+  },
+  {
+   "id": "pulse",
+   "name": "Pulse",
+   "icon": "assets/icons/r6-siege/operators/pulse.webp"
+  },
+  {
+   "id": "rook",
+   "name": "Rook",
+   "icon": "assets/icons/r6-siege/operators/rook.webp"
+  },
+  {
+   "id": "sentry",
+   "name": "Sentry",
+   "icon": "assets/icons/r6-siege/operators/sentry.webp"
+  },
+  {
+   "id": "skopos",
+   "name": "Skopós",
+   "icon": "assets/icons/r6-siege/operators/skopos.webp"
+  },
+  {
+   "id": "smoke",
+   "name": "Smoke",
+   "icon": "assets/icons/r6-siege/operators/smoke.webp"
+  },
+  {
+   "id": "solis",
+   "name": "Solis",
+   "icon": "assets/icons/r6-siege/operators/solis.webp"
+  },
+  {
+   "id": "tachanka",
+   "name": "Tachanka",
+   "icon": "assets/icons/r6-siege/operators/tachanka.webp"
+  },
+  {
+   "id": "thorn",
+   "name": "Thorn",
+   "icon": "assets/icons/r6-siege/operators/thorn.webp"
+  },
+  {
+   "id": "thunderbird",
+   "name": "Thunderbird",
+   "icon": "assets/icons/r6-siege/operators/thunderbird.webp"
+  },
+  {
+   "id": "tubarao",
+   "name": "Tubarão",
+   "icon": "assets/icons/r6-siege/operators/tubarao.webp"
+  },
+  {
+   "id": "valkyrie",
+   "name": "Valkyrie",
+   "icon": "assets/icons/r6-siege/operators/valkyrie.webp"
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil",
+   "icon": "assets/icons/r6-siege/operators/vigil.webp"
+  },
+  {
+   "id": "wamai",
+   "name": "Wamai",
+   "icon": "assets/icons/r6-siege/operators/wamai.webp"
+  },
+  {
+   "id": "warden",
+   "name": "Warden",
+   "icon": "assets/icons/r6-siege/operators/warden.webp"
+  }
+ ]
+}

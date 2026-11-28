@@ -7,6 +7,9 @@
 // quality: WebP quality for this icon (0.86 by default; 1,025 Pokémon sprites need less to fit the budget).
 // round: true clips the result to a circle (that type symbol, whose banner is only rounded on one side).
 // cover: true fills the whole box and crops the middle instead of fitting inside it (wide art like TFT Little Legends).
+// svg: true reads the file as an SVG even when the server calls it text (raw.githubusercontent.com does), shows it in an
+// <img> at 512 px and takes a PNG screenshot of it first (see below). Scripts in an SVG loaded as an image never run, so
+// a hostile file can't do anything here (Rainbow Six operator icons, log entry 36).
 // The picture is scaled to fit inside size x size, or width x height when an item gives them (wide weapon or map art),
 // keeping its shape, centred, transparent around it.
 import { writeFile, mkdir } from 'node:fs/promises'
@@ -17,7 +20,7 @@ export async function shrinkIcons(items, { size = 96, quality: defaultQuality = 
   const chrome = await startChrome()
   const results = []
   try {
-    for (const { url, out, width = size, height = size, trim = false, cover = false, crop = null, round = false, quality = defaultQuality } of items) {
+    for (const { url, out, width = size, height = size, trim = false, cover = false, crop = null, round = false, quality = defaultQuality, svg = false } of items) {
       // Up to three tries: one slow file once stopped a whole run (TFT, 2026-11-28).
       let res
       for (let attempt = 1; ; attempt++) {
@@ -30,9 +33,28 @@ export async function shrinkIcons(items, { size = 96, quality: defaultQuality = 
         await new Promise((r) => setTimeout(r, 1500 * attempt))
       }
       if (!res.ok) throw new Error(`${res.status} for ${url}`)
-      const type = res.headers.get('content-type') || 'image/png'
+      const body = Buffer.from(await res.arrayBuffer())
+      let type = svg ? 'image/svg+xml' : res.headers.get('content-type') || 'image/png'
       if (!type.startsWith('image/')) throw new Error(`${url} is ${type}, not an image`)
-      const base64 = Buffer.from(await res.arrayBuffer()).toString('base64')
+      let base64 = body.toString('base64')
+      if (svg) {
+        // Drawing an SVG <img> onto a canvas on this blank page taints the canvas (its origin is opaque), so the SVG is
+        // shown at 512 px on a transparent page and screenshotted as a PNG, which then goes through the normal path.
+        if (!/<svg[\s>]/.test(body.toString('utf8'))) throw new Error(`${url} is not an SVG`)
+        await chrome.send('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } })
+        await chrome.evaluate(`(async () => {
+          document.documentElement.style.background = 'transparent'
+          document.body.style.cssText = 'margin:0;background:transparent'
+          const img = new Image()
+          img.style.cssText = 'display:block;width:512px;height:512px;object-fit:contain'
+          img.src = 'data:image/svg+xml;base64,${base64}'
+          document.body.replaceChildren(img)
+          await img.decode()
+        })()`)
+        const shot = await chrome.send('Page.captureScreenshot', { format: 'png', clip: { x: 0, y: 0, width: 512, height: 512, scale: 1 }, captureBeyondViewport: true })
+        base64 = shot.result.data
+        type = 'image/png'
+      }
       const webp = await chrome.evaluate(`(async () => {
         const bytes = Uint8Array.from(atob(${JSON.stringify(base64)}), (c) => c.charCodeAt(0))
         const bitmap = await createImageBitmap(new Blob([bytes], { type: ${JSON.stringify(type)} }))

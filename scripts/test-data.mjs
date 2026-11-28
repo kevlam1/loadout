@@ -30,6 +30,8 @@ const EXPECTED = {
   'data/marvel-rivals/heroes.json': 54, // 2026-11-28, the official home page's hero list
   'data/overwatch-2/heroes.json': 54, // 2026-11-28, OverFast API
   'data/overwatch-2/maps.json': 38, // 2026-11-28, the six main modes only
+  'data/r6-siege/attackers.json': 38, // 2026-11-28, r6operators to Denari
+  'data/r6-siege/defenders.json': 38, // 2026-11-28
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
@@ -115,5 +117,13 @@ check(() => assert.equal(byId(owHeroes, 'dva')?.role, 'Tank'))
 check(() => assert.ok(owHeroes.every((h) => ['Tank', 'Damage', 'Support'].includes(h.role)), 'only the three roles'))
 check(() => assert.ok(owMaps.every((m) => m.modes.length > 0) && !owMaps.some((m) => /Practice Range|Workshop/.test(m.name)), 'main-mode maps only'))
 check(() => assert.equal(byId(owMaps, 'kings-row')?.name, 'King’s Row'))
+// Rainbow Six Siege: accented names, each operator on exactly one side, no generic recruits.
+const r6a = read('data/r6-siege/attackers.json')
+const r6d = read('data/r6-siege/defenders.json')
+check(() => assert.equal((byId(r6a, 'nokk') ?? byId(r6d, 'nokk'))?.name, 'Nøkk'))
+check(() => assert.equal(byId(r6d, 'jager')?.name, 'Jäger'))
+check(() => assert.equal(byId(r6a, 'ash')?.name, 'Ash'))
+check(() => assert.ok(!r6a.some((o) => r6d.some((d) => d.id === o.id)), 'no operator on both sides'))
+check(() => assert.ok(![...r6a, ...r6d].some((o) => /recruit/i.test(o.id)), 'no recruits'))
 
 console.log(`All data checks passed (${checks} checks).`)
