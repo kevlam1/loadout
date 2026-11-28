@@ -23,8 +23,9 @@ import r6siege from './r6-siege.mjs'
 import destiny2 from './destiny-2.mjs'
 import tf2 from './tf2.mjs'
 import cs2 from './cs2.mjs'
+import fortnite from './fortnite.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
