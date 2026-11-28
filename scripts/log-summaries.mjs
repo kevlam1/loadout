@@ -10,6 +10,7 @@ export const SUMMARIES = {
   5: 'I told Claude to think bigger about how players express themselves in each game and to use free icon sets, so it moved my FFXIV icons in and packed the to-do list with ideas for every game.',
   6: 'Claude moved my 70-game list into its own file with an id for each game and built a reusable headless Chrome checker, with screenshots that came out identical before and after.',
   7: 'Claude copied all 173 League champions and 30 Valorant agents into the repo with icons shrunk to about 3 KB each, after checking the champion list against Riot\'s own.',
+  8: 'Claude built the slot system every game will use (rank, picks, top 3 with roles, choices, tags, text, numbers) with a strict checker for shared links, and its tests caught all six bugs it planted on purpose.',
   misread: 'Where the AI misunderstood me or I had to steer it back.',
   decisions: 'The choices I made and the ideas I dropped, with the reasons.',
 }

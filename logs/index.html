@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 7 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 8 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">6</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">7</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -622,6 +622,7 @@
     <li><a href="#entry-5"><span class="n">5</span><span>Thinking bigger: more ways to express yourself, and free icons</span></a></li>
     <li><a href="#entry-6"><span class="n">6</span><span>The game catalog moves into its own file</span></a></li>
     <li><a href="#entry-7"><span class="n">7</span><span>Champion and agent lists with their icons</span></a></li>
+    <li><a href="#entry-8"><span class="n">8</span><span>The slot system</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -756,6 +757,23 @@
 <ul><li>CommunityDragon's list has 262 entries. Claude printed them: ids 1 to 999 are 173 real champions, id -1 is a &quot;None&quot; placeholder, and ids 60001 and up are copies of champions for a game mode. Riot's own Data Dragon list (version 16.23.1) has exactly the same 173 ids, with nothing missing on either side.</li><li>Tricky names came out right: Wukong (<code>wukong</code>), Nunu &amp; Willump (<code>nunu-willump</code>), Kai'Sa (<code>kaisa</code>), KAY/O (<code>kayo</code>). Valorant's roles are 9 Duelists and 7 each of Controller, Initiator and Sentinel.</li><li>Claude put 90 of the shrunk icons on a page in headless Chrome: 0 broken, all 96 px, and sharp in the screenshot. The home page and <code>/logs/</code> still load with no errors.</li><li>The data test really fails: a copy expecting 172 champions failed with the right message.</li><li>Claude's mistakes: its first icon-size check wrote to <code>/tmp</code>, which is a different folder for the shell and for Node on Windows, so it crashed; it measured in memory instead. The small Valorant icon address it guessed was a 404, so the script takes the real address from the API's own field.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Icons are copied into the repo instead of linked, as planned: small, fast, and they'll work in &quot;save as image&quot;.</li><li>Item ids come from the display name, so links stay short and readable.</li><li>The test pins the exact counts. When a game adds a character, the test fails until the new count is written in, so a half-downloaded list can't slip through.</li><li>Design note for the editor: Valorant icons are cut-out busts and League's are square portraits, so each icon will sit on a soft tinted tile to look consistent.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-8">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-8-body">
+    <span class="num">8</span>
+    <span><span class="title">The slot system</span><span class="sum">Claude built the slot system every game will use (rank, picks, top 3 with roles, choices, tags, text, numbers) with a strict checker for shared links, and its tests caught all six bugs it planted on purpose.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-8-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; this is the overnight loop (to-do A3). Claude built it on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Added <code>src/slots.mjs</code>, the base every game is built from. A game is a list of slots, and a slot is one way a player shows who they are. There are seven types: a rank (tier, division, points, and a peak rank), a pick from a list (a favorite item), a top-N pick in order with role labels (top 3 champions as Main, Secondary, Pocket), a choice (main role), chips (several tags like playstyle), short text (a hot take) and a number (hours played).</li><li>Each type can be checked, packed into a short form for links, unpacked again, and described in one line of text (like &quot;Diamond II · 72 LP (peak Master)&quot;).</li><li>Values come from shared links, so the checker treats them as hostile: exact shapes only, ids that really exist in the champion or agent list, text with a length limit and no control characters or the hidden characters that can flip text direction, and it hands back a clean copy. Unpacking a broken link never crashes.</li><li>Added <code>scripts/test-slots.mjs</code> (440 checks) against the real champion and agent lists.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 440 checks pass, including 19 kinds of junk thrown at every slot type, HTML in text (kept as plain text), emoji and accents counted as one character each, and round trips through the link form.</li><li>Claude broke <code>src/slots.mjs</code> on purpose in 6 ways (no control-character check, duplicate picks allowed, no division required, no text limit, the top-N limit off by one, picks not checked against the list). The tests caught all 6, and the file was restored byte for byte.</li><li>Claude's mistake: its first junk list counted 0 as junk, but 0 is a real number of hours, so its own test failed; it took 0 out of the shared junk list.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The to-do item also asked for the code that draws each slot on the page. That's browser code that needs screenshots, so it moved to the card view (A5) and the editor (A7). This round is pure logic that Node can test completely.</li><li>Links store short arrays (a rank like <code>[&quot;master&quot;]</code>), with the defaults dropped, so a full card's link stays short.</li></ul>
   </div></div></div>
 </article>
       </section>

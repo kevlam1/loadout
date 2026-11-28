@@ -172,6 +172,28 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 8. The slot system (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the overnight loop (to-do A3). Claude built it on its own while I was away.
+
+**What changed**
+- Added `src/slots.mjs`, the base every game is built from. A game is a list of slots, and a slot is one way a player shows who they are. There are seven types: a rank (tier, division, points, and a peak rank), a pick from a list (a favorite item), a top-N pick in order with role labels (top 3 champions as Main, Secondary, Pocket), a choice (main role), chips (several tags like playstyle), short text (a hot take) and a number (hours played).
+- Each type can be checked, packed into a short form for links, unpacked again, and described in one line of text (like "Diamond II · 72 LP (peak Master)").
+- Values come from shared links, so the checker treats them as hostile: exact shapes only, ids that really exist in the champion or agent list, text with a length limit and no control characters or the hidden characters that can flip text direction, and it hands back a clean copy. Unpacking a broken link never crashes.
+- Added `scripts/test-slots.mjs` (440 checks) against the real champion and agent lists.
+
+**What I checked**
+- All 440 checks pass, including 19 kinds of junk thrown at every slot type, HTML in text (kept as plain text), emoji and accents counted as one character each, and round trips through the link form.
+- Claude broke `src/slots.mjs` on purpose in 6 ways (no control-character check, duplicate picks allowed, no division required, no text limit, the top-N limit off by one, picks not checked against the list). The tests caught all 6, and the file was restored byte for byte.
+- Claude's mistake: its first junk list counted 0 as junk, but 0 is a real number of hours, so its own test failed; it took 0 out of the shared junk list.
+
+**Decisions**
+- The to-do item also asked for the code that draws each slot on the page. That's browser code that needs screenshots, so it moved to the card view (A5) and the editor (A7). This round is pure logic that Node can test completely.
+- Links store short arrays (a rank like `["master"]`), with the defaults dropped, so a full card's link stays short.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Nothing yet.
