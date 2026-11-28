@@ -55,6 +55,7 @@ function favRow(slot, value, env) {
   let pic = null
   let name = ''
   if (slot.type === 'pick') { pic = itemIcon(slot, value, env); name = env.name(slot.source, value) }
+  else if (slot.type === 'text') name = value // typed by the player; h() always makes it plain text
   else { const o = optionOf(slot, value); pic = icon(o?.icon, { mono: o?.mono }); name = o?.name ?? value }
   return h('div', { class: 'fav' + (pic?.classList?.contains('wide') ? ' has-wide' : '') }, pic, h('div', null, h('span', null, slot.label), h('b', null, name)))
 }
@@ -71,9 +72,10 @@ export function renderGameDetail(def, game, env) {
   const filled = def.slots.filter((s) => game.values[s.id] !== undefined)
   const stats = filled.filter((s) => s.type === 'rank' || s.type === 'number' || (s.type === 'text' && s.display === 'stat'))
   const lists = filled.filter((s) => s.type === 'multi-pick')
-  const favs = filled.filter((s) => s.type === 'pick' || s.type === 'choice')
+  // A typed name (display: 'fav', like a main legend or a favorite card) sits with the picked favorites, not as a quote.
+  const favs = filled.filter((s) => s.type === 'pick' || s.type === 'choice' || (s.type === 'text' && s.display === 'fav'))
   const chips = filled.filter((s) => s.type === 'chips')
-  const texts = filled.filter((s) => s.type === 'text' && s.display !== 'stat')
+  const texts = filled.filter((s) => s.type === 'text' && !s.display)
   const value = (s) => game.values[s.id]
   const parts = []
   if (stats.length) parts.push(h('div', { class: 'stats' }, stats.map((s) => (s.type === 'rank' ? rankStat(s, value(s)) : s.type === 'text' ? textStat(s, value(s)) : numberStat(s, value(s), env)))))

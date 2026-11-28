@@ -9,8 +9,9 @@
 //   multi-pick  [{ id, role }]  (in order, at most max)                     source, max, roles
 //   choice      'option-id'                                                options: [{ id, name, icon? }]
 //   chips       ['option-id', ...]  (at most max)                          options, max
-//   text        'a short line'                                             max (characters), placeholder?, display: 'stat'?
-//               (display: 'stat' shows it as a stat instead of a quote, for a rank that has to be typed in)
+//   text        'a short line'                                             max (characters), placeholder?, display?
+//               (no display: a quote, for a hot take; display: 'stat': a stat, for a rank that has to be typed in;
+//               display: 'fav': a Favorites row, for a typed name like a main legend or a favorite card)
 //   number      42                                                         min, max, integer?, unit?
 // Every slot may set optional: true (shown collapsed in the editor) and help: 'a hint'.
 //
@@ -81,6 +82,7 @@ export function checkSlotDef(slot, knownSources = null) {
     if (!Number.isInteger(slot.max) || slot.max < 1 || slot.max > (slot.options?.length ?? 0)) p('max must be at least 1 and at most the number of options')
   }
   if (slot.type === 'text' && (!Number.isInteger(slot.max) || slot.max < 1 || slot.max > MAX_TEXT)) p(`max must be 1 to ${MAX_TEXT}`)
+  if (slot.display !== undefined && !(slot.type === 'text' && (slot.display === 'stat' || slot.display === 'fav'))) p('display must be "stat" or "fav", on a text slot')
   if (slot.type === 'number') {
     if (typeof slot.min !== 'number' || typeof slot.max !== 'number' || !(slot.min < slot.max)) p('needs min below max')
   }

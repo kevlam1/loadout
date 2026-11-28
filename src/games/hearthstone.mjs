@@ -17,8 +17,8 @@ export default {
       { id: 'aggro', name: 'Aggro' }, { id: 'midrange', name: 'Midrange' }, { id: 'control', name: 'Control' }, { id: 'combo', name: 'Combo' }, { id: 'tempo', name: 'Tempo' },
     ] },
     { id: 'bg-rating', type: 'number', label: 'Battlegrounds rating', optional: true, min: 0, max: 20000, integer: true },
-    { id: 'fav-card', type: 'text', label: 'Favorite card', optional: true, max: 40, placeholder: 'Leeroy Jenkins' },
-    { id: 'deck', type: 'text', label: 'Go-to deck', optional: true, max: 60, placeholder: 'Big Spell Mage' },
+    { id: 'fav-card', type: 'text', display: 'fav', label: 'Favorite card', optional: true, max: 40, placeholder: 'Leeroy Jenkins' },
+    { id: 'deck', type: 'text', display: 'fav', label: 'Go-to deck', optional: true, max: 60, placeholder: 'Big Spell Mage' },
     { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Arena is the real skill test' },
   ],
 }

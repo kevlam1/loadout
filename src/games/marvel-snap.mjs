@@ -17,7 +17,7 @@ export default {
       { id: 'zoo', name: 'Zoo' }, { id: 'control', name: 'Control' }, { id: 'combo', name: 'Combo' },
     ] },
     { id: 'rank', type: 'text', display: 'stat', label: 'Ranked', max: 30, placeholder: 'Infinite', help: 'Rank 1 to 100, then Infinite' },
-    { id: 'fav-card', type: 'text', label: 'Favorite card', max: 40, placeholder: 'The card you always find room for' },
+    { id: 'fav-card', type: 'text', display: 'fav', label: 'Favorite card', max: 40, placeholder: 'The card you always find room for' },
     { id: 'collection-level', type: 'number', label: 'Collection level', optional: true, min: 1, max: 100000, integer: true },
     { id: 'snap-style', type: 'chips', label: 'When I snap', optional: true, max: 2, options: [
       { id: 'turn-one', name: 'Snaps turn 1' }, { id: 'when-ahead', name: 'Snaps when ahead' }, { id: 'bluffer', name: 'Bluffer' },
@@ -26,9 +26,9 @@ export default {
     { id: 'modes', type: 'chips', label: 'What I play', optional: true, max: 3, options: [
       { id: 'ranked', name: 'Ranked' }, { id: 'conquest', name: 'Conquest' }, { id: 'events', name: 'Limited-time events' }, { id: 'friendly', name: 'Friendly battles' },
     ] },
-    { id: 'deck', type: 'text', label: 'Go-to deck', optional: true, max: 60, placeholder: 'Ongoing control' },
-    { id: 'location', type: 'text', label: 'Favorite location', optional: true, max: 40, placeholder: 'The one you hope to see' },
-    { id: 'variant', type: 'text', label: 'Favorite variant', optional: true, max: 60, placeholder: 'The art you show off' },
+    { id: 'deck', type: 'text', display: 'fav', label: 'Go-to deck', optional: true, max: 60, placeholder: 'Ongoing control' },
+    { id: 'location', type: 'text', display: 'fav', label: 'Favorite location', optional: true, max: 40, placeholder: 'The one you hope to see' },
+    { id: 'variant', type: 'text', display: 'fav', label: 'Favorite variant', optional: true, max: 60, placeholder: 'The art you show off' },
     { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Retreating is a skill' },
   ],
 }

@@ -32,7 +32,7 @@ export default {
       { id: 'endgame', name: 'Endgame grinder' }, { id: 'tactician', name: 'Tactician' }, { id: 'speed', name: 'Speed demon' },
       { id: 'puzzles', name: 'Puzzle addict' }, { id: 'theory', name: 'Theory nerd' },
     ] },
-    { id: 'hero', type: 'text', label: 'Favorite player', optional: true, max: 40, placeholder: 'Who you love to watch' },
+    { id: 'hero', type: 'text', display: 'fav', label: 'Favorite player', optional: true, max: 40, placeholder: 'Who you love to watch' },
     { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'The London is a fine opening' },
   ],
 }

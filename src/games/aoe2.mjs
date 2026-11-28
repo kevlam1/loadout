@@ -18,7 +18,7 @@ export default {
       { id: 'ranked-1v1', name: 'Ranked 1v1' }, { id: 'team-games', name: 'Team games' }, { id: 'empire-wars', name: 'Empire Wars' },
       { id: 'campaigns', name: 'Campaigns' }, { id: 'vs-ai', name: 'Against the AI' }, { id: 'custom', name: 'Custom lobbies' },
     ] },
-    { id: 'map', type: 'text', label: 'Favorite map', optional: true, max: 30, placeholder: 'Arabia' },
+    { id: 'map', type: 'text', display: 'fav', label: 'Favorite map', optional: true, max: 30, placeholder: 'Arabia' },
     { id: 'edition', type: 'choice', label: 'Which edition', optional: true, options: [
       { id: 'de', name: 'Definitive Edition' }, { id: 'hd', name: 'HD Edition' }, { id: 'classic', name: 'The original' },
     ] },

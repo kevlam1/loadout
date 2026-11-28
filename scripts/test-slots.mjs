@@ -52,6 +52,10 @@ check(() => assert.ok(checkSlotDef({ id: 'x', type: 'choice', label: 'x', option
 check(() => assert.ok(checkSlotDef({ id: 'x', type: 'chips', label: 'x', max: 4, options: [{ id: 'a', name: 'A' }] }).length > 0, 'chips max above options'))
 check(() => assert.ok(checkSlotDef({ id: 'x', type: 'multi-pick', label: 'x', source: 'lol/champions', max: 0 }).length > 0))
 check(() => assert.ok(checkSlotDef({ id: 'x', type: 'number', label: 'x', min: 5, max: 5 }).length > 0))
+check(() => assert.deepEqual(checkSlotDef({ id: 'x', type: 'text', label: 'x', max: 5, display: 'fav' }), [], 'a text slot may show as a favorite'))
+check(() => assert.deepEqual(checkSlotDef({ id: 'x', type: 'text', label: 'x', max: 5, display: 'stat' }), [], 'or as a stat'))
+check(() => assert.ok(checkSlotDef({ id: 'x', type: 'text', label: 'x', max: 5, display: 'big' }).length > 0, 'an unknown display is refused'))
+check(() => assert.ok(checkSlotDef({ id: 'x', type: 'number', label: 'x', min: 0, max: 5, display: 'fav' }).length > 0, 'display is only for text slots'))
 check(() => assert.ok(checkSlotDef({ id: 'x', type: 'rank', label: 'x', tiers: [] }).length > 0))
 check(() => assert.ok(checkSlotDef(null).length > 0))
 

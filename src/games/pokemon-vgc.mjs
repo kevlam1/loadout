@@ -30,7 +30,7 @@ export default {
       { id: 'hyper-offense', name: 'Hyper offense' }, { id: 'balance', name: 'Balance' }, { id: 'stall', name: 'Stall' }, { id: 'goodstuffs', name: 'Goodstuffs' },
     ] },
     { id: 'ingame-rank', type: 'text', display: 'stat', label: 'In-game rank', optional: true, max: 30, placeholder: 'As your game shows it' },
-    { id: 'result', type: 'text', label: 'Best tournament result', optional: true, max: 60, placeholder: 'Top 32 at a Regional' },
+    { id: 'result', type: 'text', display: 'fav', label: 'Best tournament result', optional: true, max: 60, placeholder: 'Top 32 at a Regional' },
     { id: 'cp', type: 'number', label: 'Championship Points', optional: true, min: 0, max: 100000, integer: true },
     { id: 'region', type: 'choice', label: 'Favorite region', optional: true, options: REGIONS.map((r) => ({ id: r, name: cap(r) })) },
     { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Random Battle is the purest test' },

@@ -20,7 +20,7 @@ export default {
       { id: 'bait', name: 'Bait' }, { id: 'bridge-spam', name: 'Bridge spam' }, { id: 'split-lane', name: 'Split lane' },
     ] },
     { id: 'nemesis', type: 'pick', label: "Card I can't stand", source: 'clash-royale/cards', optional: true },
-    { id: 'clan', type: 'text', label: 'Clan', optional: true, max: 32, placeholder: 'Clan name' },
+    { id: 'clan', type: 'text', display: 'fav', label: 'Clan', optional: true, max: 32, placeholder: 'Clan name' },
     { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'The Log is the best card ever made' },
   ],
 }
