@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  70: 'Claude made Melty Blood: Type Lumina ready with its 22 released fighters, reading past a broken first list item on Wikipedia.',
   69: 'Claude made Skullgirls ready with its 18 fighters, named in the prose of the Wikipedia article and checked against it on every fetch.',
   68: 'Claude made Marvel vs. Capcom ready with MvC2\'s 56 characters and a point, mid and anchor team.',
   67: 'In a polish round, Claude fit a team of 4 on one row, let long names wrap, and drew Elden Ring weapons square instead of as thin strips.',

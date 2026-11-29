@@ -1591,6 +1591,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 70. Melty Blood: Type Lumina (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B41). Claude did it on its own.
+
+**What changed**
+- Melty Blood: Type Lumina is the 47th ready game, with 6 slots: top 3 characters as the headline, rank, and, folded away, style, go-to combo, favorite in the story, and playing since.
+- The 22 fighters come from Wikipedia: the 14 at launch and the 8 free DLC, the total the article gives. Three more are listed for Twi-Lumina, which isn't out, so they're left out for now.
+- Like Rivals II, the article's first list item is broken: it starts with stray CSS and markup, and the name, Shiki Tohno, comes at the end. Claude's first version only cut at `">` and missed him (21 instead of 22, which the script caught). It now also cuts at the CSS's last `}`.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

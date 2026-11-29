@@ -97,7 +97,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B38 (log entry 66; 7 slots, 70 legends with their weapon pairs from Wikipedia's weapon matrix. Left for its second pass: ranked tiers from a checked source, legend icons from a source that allows it). Brawlhalla: legends, weapons pair, rank + elo, favorite skin.
 - [x] B39 (log entry 68; 6 slots, MvC2's 56 characters from Wikipedia, team as Point/Mid/Anchor, assists typed in. Left for its second pass: the other games in the Fighting Collection). Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
 - [x] B40 (log entry 69; 6 slots, 18 fighters named in Wikipedia's Characters prose, team of one to three. Left for its second pass: assist moves per fighter from a checked source). Skullgirls: team of one to three, assists.
-- [ ] B41. Melty Blood: Type Lumina.
+- [x] B41 (log entry 70; 6 slots, 22 fighters from Wikipedia, launch and free DLC; Twi-Lumina's three join when it is out. Left for its second pass: rank names, moon styles if the game has them). Melty Blood: Type Lumina.
 
 Smash Bros (shared roster code where the games overlap; costumes/alts as a slot; tag, local PR, favorite stage, controller: GameCube/Pro/joycon/box)
 - [ ] B44. Smash Ultimate: fighters with alt costume number, Elite Smash, PR, favorite stage, Mii fighter moveset (text).
