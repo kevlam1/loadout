@@ -41,7 +41,9 @@ function rankStat(slot, value) {
     value.peak ? h('small', { class: 'peak' }, `Peak ${tierText(slot, value.peak.tier, value.peak.division)}`) : null)
 }
 
-const numberStat = (slot, value, env) => h('div', { class: 'stat' }, h('span', null, slot.label), h('b', null, value.toLocaleString('en-US')), slot.unit ? h('small', null, slot.unit) : null)
+// The unit sits on the number's line: "87%", "1,200 hours" (on its own line, "%" looked orphaned; entry 78).
+const withUnit = (slot, value) => value.toLocaleString('en-US') + (!slot.unit ? '' : slot.unit === '%' ? '%' : ` ${slot.unit}`)
+const numberStat = (slot, value, env) => h('div', { class: 'stat' }, h('span', null, slot.label), h('b', null, withUnit(slot, value)))
 // A text slot with display: 'stat' (a rank that has to be typed, like Pokémon UNITE's) is shown as a stat, not a quote.
 const textStat = (slot, value) => h('div', { class: 'stat' }, h('span', null, slot.label), h('b', null, value))
 
