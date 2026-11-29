@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 59 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 60 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">58</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">59</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -674,6 +674,7 @@
     <li><a href="#entry-57"><span class="n">57</span><span>2XKO, from Riot's own site</span></a></li>
     <li><a href="#entry-58"><span class="n">58</span><span>Polish: rank tiers without emblems</span></a></li>
     <li><a href="#entry-59"><span class="n">59</span><span>Rivals of Aether II, only the characters already out</span></a></li>
+    <li><a href="#entry-60"><span class="n">60</span><span>Trimming the list, and two API keys</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1692,6 +1693,23 @@
 <ul><li>All 6 test files pass. The first run failed because Claude reused a variable name already in the data test file; it was renamed. New data checks: Absa's name is clean, Mina isn't in the list, and 7 characters are new in II.</li><li>All 7 browser scenarios, the home page and <code>/logs/</code> pass.</li><li>Screenshots of a card (Zetterburn and La Reina, Platinum, GameCube controller, two style chips) at 1280 and 390 px, in light and dark.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The article's text says &quot;16 characters, 5 of which are newcomers&quot; as of April 7, 2026, but its own list is newer than that. The list is used, and the gap is noted in the game file.</li><li>The rank is typed in until the tiers can be checked against a source.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-60">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-60-body">
+    <span class="num">60</span>
+    <span><span class="title">Trimming the list, and two API keys</span><span class="sum">I trimmed the hot take slot, a few planned features and five games, set the next five games, and handed over two API keys that stay in a gitignored file.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-60-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>I removed the hot take slot, &quot;Who I play with&quot;, &quot;currently playing&quot;, and five games: Killer Instinct, Tekken 7, iRacing, EA FC and Madden. I rewrote Part F of the to-do list to be about card features, UI ideas and fun extras, and set the next games: Genshin, ZZZ, Elden Ring, Rocket League, MCSR. I gave a Bungie API key and an Apex API key, said to continue Smite 2, and said Marvel Snap's cards can go. I told Claude to be less careful per round, because it was using up too much of my usage.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The hot take slot is gone from all 38 ready games and both sample cards. Old links that have one still open, and the hot take is dropped.</li><li>The catalog has 65 games now. The tests and scenarios that pinned 70 (and 18 fighting games) were updated.</li><li>Both keys are in <code>.env</code>, which git ignores, with a <code>.env.example</code> that has only the names. Only the fetch script will read them, never the page. The Destiny 2 and Apex work is in <code>docs/todo.md</code> as D2 and D3.</li><li>Deadlock stays on hold: the client code I pointed to calls the same api.deadlock-api.com host, and its robots.txt still says no.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. The catalog scenario failed once, saying not all 65 games showed, then passed when run again; the page itself shows 65.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Accounts with Supabase wait until the site is done. Claude agreed it's the right order.</li></ul>
   </div></div></div>
 </article>
       </section>

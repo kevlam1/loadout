@@ -1426,6 +1426,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 - The article's text says "16 characters, 5 of which are newcomers" as of April 7, 2026, but its own list is newer than that. The list is used, and the gap is noted in the game file.
 - The rank is typed in until the tiers can be checked against a source.
 
+## 60. Trimming the list, and two API keys (2026-11-28)
+
+**What I asked for**
+- I removed the hot take slot, "Who I play with", "currently playing", and five games: Killer Instinct, Tekken 7, iRacing, EA FC and Madden. I rewrote Part F of the to-do list to be about card features, UI ideas and fun extras, and set the next games: Genshin, ZZZ, Elden Ring, Rocket League, MCSR. I gave a Bungie API key and an Apex API key, said to continue Smite 2, and said Marvel Snap's cards can go. I told Claude to be less careful per round, because it was using up too much of my usage.
+
+**What changed**
+- The hot take slot is gone from all 38 ready games and both sample cards. Old links that have one still open, and the hot take is dropped.
+- The catalog has 65 games now. The tests and scenarios that pinned 70 (and 18 fighting games) were updated.
+- Both keys are in `.env`, which git ignores, with a `.env.example` that has only the names. Only the fetch script will read them, never the page. The Destiny 2 and Apex work is in `docs/todo.md` as D2 and D3.
+- Deadlock stays on hold: the client code I pointed to calls the same api.deadlock-api.com host, and its robots.txt still says no.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. The catalog scenario failed once, saying not all 65 games showed, then passed when run again; the page itself shows 65.
+
+**Decisions**
+- Accounts with Supabase wait until the site is done. Claude agreed it's the right order.
+
 ---
 
 ## Where AI misread me, or I had to correct course
