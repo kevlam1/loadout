@@ -351,6 +351,29 @@ async function mvc() {
   return { files: { 'data/mvc/characters.json': dataFile(url, characters, 'MvC2\'s 56; role is Marvel or Capcom') }, icons: [], iconDirs: [] }
 }
 
+// ---------- Skullgirls: named in the prose of Wikipedia's Characters section (checked 2026-11-28, log entry 69) ----------
+// The section has no list, only sentences: the first eight, five DLC from the crowdfunding campaign, Fukua (a free
+// update) and four from the Season 1 Pass. The names are written here by group, and the script stops if any of them is
+// missing from the section's text.
+const SG_GROUPS = {
+  'Original eight': ['Filia', 'Cerebella', 'Peacock', 'Parasoul', 'Ms. Fortune', 'Painwheel', 'Valentine', 'Double'],
+  'Crowdfunded DLC': ['Squigly', 'Big Band', 'Eliza', 'Beowulf', 'Robo-Fortune', 'Fukua'],
+  'Season 1 Pass': ['Annie', 'Umbrella', 'Black Dahlia', 'Marie'],
+}
+async function skullgirls() {
+  const url = 'https://en.wikipedia.org/wiki/Skullgirls'
+  const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+  if (!res.ok) throw new Error(`${res.status} for ${url}`)
+  const html = await res.text()
+  const start = html.indexOf('id="Characters"')
+  const text = html.slice(start, html.indexOf('<h2', start + 10)).replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
+  const characters = Object.entries(SG_GROUPS).flatMap(([role, names]) => names.map((name) => {
+    if (!text.includes(name)) throw new Error(`"${name}" is no longer in the Characters section`)
+    return { id: shortId(name), name, role }
+  }))
+  return { files: { 'data/skullgirls/characters.json': dataFile(`${url}#Characters`, characters, 'named in the section\'s prose; role is when they were added (Fukua was a free update)') }, icons: [], iconDirs: [] }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1047,7 +1070,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

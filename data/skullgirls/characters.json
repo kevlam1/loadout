@@ -1,0 +1,98 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Skullgirls#Characters",
+ "note": "named in the section's prose; role is when they were added (Fukua was a free update)",
+ "checked": "2026-11-29",
+ "count": 18,
+ "items": [
+  {
+   "id": "filia",
+   "name": "Filia",
+   "role": "Original eight"
+  },
+  {
+   "id": "cerebella",
+   "name": "Cerebella",
+   "role": "Original eight"
+  },
+  {
+   "id": "peacock",
+   "name": "Peacock",
+   "role": "Original eight"
+  },
+  {
+   "id": "parasoul",
+   "name": "Parasoul",
+   "role": "Original eight"
+  },
+  {
+   "id": "ms-fortune",
+   "name": "Ms. Fortune",
+   "role": "Original eight"
+  },
+  {
+   "id": "painwheel",
+   "name": "Painwheel",
+   "role": "Original eight"
+  },
+  {
+   "id": "valentine",
+   "name": "Valentine",
+   "role": "Original eight"
+  },
+  {
+   "id": "double",
+   "name": "Double",
+   "role": "Original eight"
+  },
+  {
+   "id": "squigly",
+   "name": "Squigly",
+   "role": "Crowdfunded DLC"
+  },
+  {
+   "id": "big-band",
+   "name": "Big Band",
+   "role": "Crowdfunded DLC"
+  },
+  {
+   "id": "eliza",
+   "name": "Eliza",
+   "role": "Crowdfunded DLC"
+  },
+  {
+   "id": "beowulf",
+   "name": "Beowulf",
+   "role": "Crowdfunded DLC"
+  },
+  {
+   "id": "robo-fortune",
+   "name": "Robo-Fortune",
+   "role": "Crowdfunded DLC"
+  },
+  {
+   "id": "fukua",
+   "name": "Fukua",
+   "role": "Crowdfunded DLC"
+  },
+  {
+   "id": "annie",
+   "name": "Annie",
+   "role": "Season 1 Pass"
+  },
+  {
+   "id": "umbrella",
+   "name": "Umbrella",
+   "role": "Season 1 Pass"
+  },
+  {
+   "id": "black-dahlia",
+   "name": "Black Dahlia",
+   "role": "Season 1 Pass"
+  },
+  {
+   "id": "marie",
+   "name": "Marie",
+   "role": "Season 1 Pass"
+  }
+ ]
+}

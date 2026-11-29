@@ -52,5 +52,6 @@ Every set below was copied into this repo (icons shrunk to 96 px WebP by `script
 | Elden Ring | Starting classes, weapons and bosses, and their pictures (`data/elden-ring/`, `assets/icons/elden-ring/`) | The Elden Ring Fan API, `eldenring.fanapis.com` (`github.com/deliton/eldenring-api`) | No license file in the repo; the art belongs to FromSoftware and Bandai Namco | 2026-11-28 |
 | Brawlhalla | Legend names and their weapons (`data/brawlhalla/legends.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Playable characters table) | Text CC BY-SA 4.0; the names are facts about Blue Mammoth Games' game | 2026-11-28 |
 | Marvel vs. Capcom 2 | Character names (`data/mvc/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the MvC2 article's Playable characters section) | Text CC BY-SA 4.0; the names are facts about Capcom's game | 2026-11-28 |
+| Skullgirls | Character names (`data/skullgirls/characters.json`; no pictures) | Wikipedia, `en.wikipedia.org` (the article's Characters section) | Text CC BY-SA 4.0; the names are facts about Hidden Variable's game | 2026-11-28 |
 | FFXIV | Job, class and role icons (`assets/icons/ffxiv/`) | Added by Kevin | Source not recorded | 2026-11-28 |
 | Site | Plus Jakarta Sans typeface, used on the build log page (`fonts/`) | Tokotype | SIL Open Font License 1.1 (`fonts/ofl.txt`) | 2026-11-27 |
