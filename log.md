@@ -1461,6 +1461,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 62. Zenless Zone Zero (2026-11-28)
+
+**What I asked for**
+- ZZZ, second on my list. Claude did it on its own.
+
+**What changed**
+- Zenless Zone Zero is the 40th ready game, with 8 slots: my squad of 3 agents with their round icons, Inter-Knot Level, and, folded away, favorite attribute, Bangboo, Shiyu Defense, favorite agent, favorite faction, and server.
+- The 62 agents, with specialty, attribute, S or A rank and icons, come from the same Enka.Network data as Genshin. Bangboo are typed in, because Enka has no Bangboo list.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass, the speed check included this time. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
