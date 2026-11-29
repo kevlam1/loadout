@@ -100,11 +100,11 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B41 (log entry 70; 6 slots, 22 fighters from Wikipedia, launch and free DLC; Twi-Lumina's three join when it is out. Left for its second pass: rank names, moon styles if the game has them). Melty Blood: Type Lumina.
 
 Smash Bros (shared roster code where the games overlap; costumes/alts as a slot; tag, local PR, favorite stage, controller: GameCube/Pro/joycon/box)
-- [ ] B44. Smash Ultimate: fighters with alt costume number, Elite Smash, PR, favorite stage, Mii fighter moveset (text).
-- [ ] B45. Smash Melee: characters, PR, controller (notched? box?), favorite tech (text).
-- [ ] B46. Smash 4 (Wii U).
-- [ ] B47. Smash Brawl.
-- [ ] B48. Smash 64.
+- [x] B44 (log entry 71; all five Smash games from one Wikipedia table, shared slots in `src/games/smash-common.mjs`; Bob has Ultimate). Smash Ultimate: fighters with alt costume number, Elite Smash, PR, favorite stage, Mii fighter moveset (text).
+- [x] B45 (log entry 71; Slippi code and favorite tech; Mika has Melee). Smash Melee: characters, PR, controller (notched? box?), favorite tech (text).
+- [x] B46 (log entry 71). Smash 4 (Wii U).
+- [x] B47 (log entry 71). Smash Brawl.
+- [x] B48 (log entry 71). Smash 64.
 Stock icons: check community repos of Smash stock icons; names only as the fallback.
 
 RPG, co-op and cozy

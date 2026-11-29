@@ -1606,6 +1606,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 71. Every Smash game, from one table (2026-11-28)
+
+**What I asked for**
+- Nothing new; the Smash games were next on the list (B44 to B48). Claude did all five in one round on its own, since they share a roster source and slots.
+
+**What changed**
+- Smash Ultimate, Melee, Smash 4, Brawl and Smash 64 are ready, making 52 ready games. Wikipedia's "List of Super Smash Bros. series characters" has one table with a row per fighter and a column per game, so one fetch writes all five rosters: 12, 26, 39, 58 and 89 fighters, the totals the table itself gives, with each fighter's franchise and a DLC flag.
+- The five games share their slots through one file, `src/games/smash-common.mjs`: top 3 fighters, PR, controller, favorite stage and style. Ultimate adds GSP or Elite Smash, the main's costume number and a Mii Fighter moveset; Melee adds favorite tech and a Slippi code, and its controllers include notched and box.
+- The sample cards got their Smash games back, as planned from the prototype: Bob has Ultimate (Steve, Pikachu, Kazuya; Elite Smash, PR #12), and Mika has Melee (Falco, Marth, Fox; PR #4) and Genshin (Furina, Xiangling, Nahida; AR 60).
+- The home page said more games were coming "from fighting games to every popular Smash". Every Smash is ready now, so it just says how many more are on the way.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. The first test run failed twice: Smash 4's name has brackets in it, which my pattern for marking games ready skipped, and the credits test wants every data file named in full. Both were fixed.
+- Screenshots of Bob's card on the Smash tile at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
