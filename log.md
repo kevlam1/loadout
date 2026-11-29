@@ -1527,6 +1527,24 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 66. Brawlhalla (2026-11-28)
+
+**What I asked for**
+- Nothing new; back to the list after my five games (B38). Claude did it on its own.
+
+**What changed**
+- Brawlhalla is the 44th ready game, with 7 slots: top 3 legends as the headline, 1v1 rank, and, folded away, 1v1 elo, 2v2 rank, favorite weapon, favorite skin, and style.
+- The 70 legends come from Wikipedia's "Playable characters" table, which is a weapon-by-weapon grid: each cell is the legend who uses that row's weapon and that column's weapon. So every legend comes with its two weapons, and searching "scythe" in the picker finds the scythe legends. The script stops unless it finds exactly 70, which is the number the article gives.
+- Brawlhalla belongs to Ubisoft, whose terms forbid scraping its sites, so nothing comes from them.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+**Decisions**
+- Seven games have gone in since the last polish round, so the next round is polish (E8).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
