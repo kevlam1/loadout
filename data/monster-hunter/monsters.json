@@ -1,0 +1,1543 @@
+{
+ "source": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/monsters.json",
+ "note": "large monsters across the series; role is the monster type; icon from the newest game",
+ "checked": "2026-11-29",
+ "count": 256,
+ "items": [
+  {
+   "id": "abyssal-lagiacrus",
+   "name": "Abyssal Lagiacrus",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/abyssal-lagiacrus.webp"
+  },
+  {
+   "id": "acidic-glavenus",
+   "name": "Acidic Glavenus",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/acidic-glavenus.webp"
+  },
+  {
+   "id": "agnaktor",
+   "name": "Agnaktor",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/agnaktor.webp"
+  },
+  {
+   "id": "ahtal-ka",
+   "name": "Ahtal-Ka",
+   "role": "Neopteron",
+   "icon": "assets/icons/monster-hunter/monsters/ahtal-ka.webp"
+  },
+  {
+   "id": "ajarakan",
+   "name": "Ajarakan",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/ajarakan.webp"
+  },
+  {
+   "id": "akantor",
+   "name": "Akantor",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/akantor.webp"
+  },
+  {
+   "id": "aknosom",
+   "name": "Aknosom",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/aknosom.webp"
+  },
+  {
+   "id": "alatreon",
+   "name": "Alatreon",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/alatreon.webp"
+  },
+  {
+   "id": "almudron",
+   "name": "Almudron",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/almudron.webp"
+  },
+  {
+   "id": "amatsu",
+   "name": "Amatsu",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/amatsu.webp"
+  },
+  {
+   "id": "ancient-leshen",
+   "name": "Ancient Leshen",
+   "role": "Relict",
+   "icon": "assets/icons/monster-hunter/monsters/ancient-leshen.webp"
+  },
+  {
+   "id": "anjanath",
+   "name": "Anjanath",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/anjanath.webp"
+  },
+  {
+   "id": "apex-arzuros",
+   "name": "Apex Arzuros",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/apex-arzuros.webp"
+  },
+  {
+   "id": "apex-diablos",
+   "name": "Apex Diablos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/apex-diablos.webp"
+  },
+  {
+   "id": "apex-mizutsune",
+   "name": "Apex Mizutsune",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/apex-mizutsune.webp"
+  },
+  {
+   "id": "apex-rathalos",
+   "name": "Apex Rathalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/apex-rathalos.webp"
+  },
+  {
+   "id": "apex-rathian",
+   "name": "Apex Rathian",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/apex-rathian.webp"
+  },
+  {
+   "id": "apex-zinogre",
+   "name": "Apex Zinogre",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/apex-zinogre.webp"
+  },
+  {
+   "id": "arkveld",
+   "name": "Arkveld",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/arkveld.webp"
+  },
+  {
+   "id": "arzuros",
+   "name": "Arzuros",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/arzuros.webp"
+  },
+  {
+   "id": "ash-kecha-wacha",
+   "name": "Ash Kecha Wacha",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/ash-kecha-wacha.webp"
+  },
+  {
+   "id": "ashen-lao-shan-lung",
+   "name": "Ashen Lao-Shan Lung",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/ashen-lao-shan-lung.webp"
+  },
+  {
+   "id": "astalos",
+   "name": "Astalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/astalos.webp"
+  },
+  {
+   "id": "aurora-somnacanth",
+   "name": "Aurora Somnacanth",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/aurora-somnacanth.webp"
+  },
+  {
+   "id": "azure-rathalos",
+   "name": "Azure Rathalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/azure-rathalos.webp"
+  },
+  {
+   "id": "balahara",
+   "name": "Balahara",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/balahara.webp"
+  },
+  {
+   "id": "baleful-gigginox",
+   "name": "Baleful Gigginox",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/baleful-gigginox.webp"
+  },
+  {
+   "id": "banbaro",
+   "name": "Banbaro",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/banbaro.webp"
+  },
+  {
+   "id": "barioth",
+   "name": "Barioth",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/barioth.webp"
+  },
+  {
+   "id": "barroth",
+   "name": "Barroth",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/barroth.webp"
+  },
+  {
+   "id": "basarios",
+   "name": "Basarios",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/basarios.webp"
+  },
+  {
+   "id": "bazelgeuse",
+   "name": "Bazelgeuse",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/bazelgeuse.webp"
+  },
+  {
+   "id": "behemoth",
+   "name": "Behemoth",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/behemoth.webp"
+  },
+  {
+   "id": "beotodus",
+   "name": "Beotodus",
+   "role": "Piscine Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/beotodus.webp"
+  },
+  {
+   "id": "berserk-tetsucabra",
+   "name": "Berserk Tetsucabra",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/berserk-tetsucabra.webp"
+  },
+  {
+   "id": "bishaten",
+   "name": "Bishaten",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/bishaten.webp"
+  },
+  {
+   "id": "black-diablos",
+   "name": "Black Diablos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/black-diablos.webp"
+  },
+  {
+   "id": "black-gravios",
+   "name": "Black Gravios",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/black-gravios.webp"
+  },
+  {
+   "id": "blackveil-vaal-hazak",
+   "name": "Blackveil Vaal Hazak",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/blackveil-vaal-hazak.webp"
+  },
+  {
+   "id": "blangonga",
+   "name": "Blangonga",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/blangonga.webp"
+  },
+  {
+   "id": "blood-orange-bishaten",
+   "name": "Blood Orange Bishaten",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/blood-orange-bishaten.webp"
+  },
+  {
+   "id": "bloodbath-diablos",
+   "name": "Bloodbath Diablos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/bloodbath-diablos.webp"
+  },
+  {
+   "id": "blue-yian-kut-ku",
+   "name": "Blue Yian Kut-Ku",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/blue-yian-kut-ku.webp"
+  },
+  {
+   "id": "boltreaver-astalos",
+   "name": "Boltreaver Astalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/boltreaver-astalos.webp"
+  },
+  {
+   "id": "brachydios",
+   "name": "Brachydios",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/brachydios.webp"
+  },
+  {
+   "id": "brute-tigrex",
+   "name": "Brute Tigrex",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/brute-tigrex.webp"
+  },
+  {
+   "id": "bulldrome",
+   "name": "Bulldrome",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/bulldrome.webp"
+  },
+  {
+   "id": "ceadeus",
+   "name": "Ceadeus",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/ceadeus.webp"
+  },
+  {
+   "id": "cephadrome",
+   "name": "Cephadrome",
+   "role": "Piscine Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/cephadrome.webp"
+  },
+  {
+   "id": "chameleos",
+   "name": "Chameleos",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/chameleos.webp"
+  },
+  {
+   "id": "chaotic-gore-magala",
+   "name": "Chaotic Gore Magala",
+   "role": "Unknown",
+   "icon": "assets/icons/monster-hunter/monsters/chaotic-gore-magala.webp"
+  },
+  {
+   "id": "chatacabra",
+   "name": "Chatacabra",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/chatacabra.webp"
+  },
+  {
+   "id": "congalala",
+   "name": "Congalala",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/congalala.webp"
+  },
+  {
+   "id": "copper-blangonga",
+   "name": "Copper Blangonga",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/copper-blangonga.webp"
+  },
+  {
+   "id": "coral-pukei-pukei",
+   "name": "Coral Pukei-Pukei",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/coral-pukei-pukei.webp"
+  },
+  {
+   "id": "crimson-fatalis",
+   "name": "Crimson Fatalis",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/crimson-fatalis.webp"
+  },
+  {
+   "id": "crimson-glow-valstrax",
+   "name": "Crimson Glow Valstrax",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/crimson-glow-valstrax.webp"
+  },
+  {
+   "id": "crimson-qurupeco",
+   "name": "Crimson Qurupeco",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/crimson-qurupeco.webp"
+  },
+  {
+   "id": "crystalbeard-uragaan",
+   "name": "Crystalbeard Uragaan",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/crystalbeard-uragaan.webp"
+  },
+  {
+   "id": "dahren-mohran",
+   "name": "Dah'ren Mohran",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/dahren-mohran.webp"
+  },
+  {
+   "id": "daimyo-hermitaur",
+   "name": "Daimyo Hermitaur",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/daimyo-hermitaur.webp"
+  },
+  {
+   "id": "dalamadur",
+   "name": "Dalamadur",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/dalamadur.webp"
+  },
+  {
+   "id": "deadeye-yian-garuga",
+   "name": "Deadeye Yian Garuga",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/deadeye-yian-garuga.webp"
+  },
+  {
+   "id": "desert-seltas",
+   "name": "Desert Seltas",
+   "role": "Neopteron",
+   "icon": "assets/icons/monster-hunter/monsters/desert-seltas.webp"
+  },
+  {
+   "id": "desert-seltas-queen",
+   "name": "Desert Seltas Queen",
+   "role": "Neopteron",
+   "icon": "assets/icons/monster-hunter/monsters/desert-seltas-queen.webp"
+  },
+  {
+   "id": "deviljho",
+   "name": "Deviljho",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/deviljho.webp"
+  },
+  {
+   "id": "diablos",
+   "name": "Diablos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/diablos.webp"
+  },
+  {
+   "id": "dire-miralis",
+   "name": "Dire Miralis",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/dire-miralis.webp"
+  },
+  {
+   "id": "dodogama",
+   "name": "Dodogama",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/dodogama.webp"
+  },
+  {
+   "id": "doshaguma",
+   "name": "Doshaguma",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/doshaguma.webp"
+  },
+  {
+   "id": "dreadking-rathalos",
+   "name": "Dreadking Rathalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/dreadking-rathalos.webp"
+  },
+  {
+   "id": "dreadqueen-rathian",
+   "name": "Dreadqueen Rathian",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/dreadqueen-rathian.webp"
+  },
+  {
+   "id": "drilltusk-tetsucabra",
+   "name": "Drilltusk Tetsucabra",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/drilltusk-tetsucabra.webp"
+  },
+  {
+   "id": "duramboros",
+   "name": "Duramboros",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/duramboros.webp"
+  },
+  {
+   "id": "ebony-odogaron",
+   "name": "Ebony Odogaron",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/ebony-odogaron.webp"
+  },
+  {
+   "id": "elderfrost-gammoth",
+   "name": "Elderfrost Gammoth",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/elderfrost-gammoth.webp"
+  },
+  {
+   "id": "emerald-congalala",
+   "name": "Emerald Congalala",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/emerald-congalala.webp"
+  },
+  {
+   "id": "espinas",
+   "name": "Espinas",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/espinas.webp"
+  },
+  {
+   "id": "fatalis",
+   "name": "Fatalis",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/fatalis.webp"
+  },
+  {
+   "id": "flaming-espinas",
+   "name": "Flaming Espinas",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/flaming-espinas.webp"
+  },
+  {
+   "id": "frostfang-barioth",
+   "name": "Frostfang Barioth",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/frostfang-barioth.webp"
+  },
+  {
+   "id": "fulgur-anjanath",
+   "name": "Fulgur Anjanath",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/fulgur-anjanath.webp"
+  },
+  {
+   "id": "furious-rajang",
+   "name": "Furious Rajang",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/furious-rajang.webp"
+  },
+  {
+   "id": "gaismagorm",
+   "name": "Gaismagorm",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/gaismagorm.webp"
+  },
+  {
+   "id": "gammoth",
+   "name": "Gammoth",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/gammoth.webp"
+  },
+  {
+   "id": "garangolm",
+   "name": "Garangolm",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/garangolm.webp"
+  },
+  {
+   "id": "gendrome",
+   "name": "Gendrome",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/gendrome.webp"
+  },
+  {
+   "id": "giadrome",
+   "name": "Giadrome",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/giadrome.webp"
+  },
+  {
+   "id": "gigginox",
+   "name": "Gigginox",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/gigginox.webp"
+  },
+  {
+   "id": "glacial-agnaktor",
+   "name": "Glacial Agnaktor",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/glacial-agnaktor.webp"
+  },
+  {
+   "id": "glavenus",
+   "name": "Glavenus",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/glavenus.webp"
+  },
+  {
+   "id": "gobul",
+   "name": "Gobul",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/gobul.webp"
+  },
+  {
+   "id": "gogmazios",
+   "name": "Gogmazios",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/gogmazios.webp"
+  },
+  {
+   "id": "gold-rathian",
+   "name": "Gold Rathian",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/gold-rathian.webp"
+  },
+  {
+   "id": "goldbeard-ceadeus",
+   "name": "Goldbeard Ceadeus",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/goldbeard-ceadeus.webp"
+  },
+  {
+   "id": "gore-magala",
+   "name": "Gore Magala",
+   "role": "Demi Elder",
+   "icon": "assets/icons/monster-hunter/monsters/gore-magala.webp"
+  },
+  {
+   "id": "goss-harag",
+   "name": "Goss Harag",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/goss-harag.webp"
+  },
+  {
+   "id": "gravios",
+   "name": "Gravios",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/gravios.webp"
+  },
+  {
+   "id": "great-baggi",
+   "name": "Great Baggi",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-baggi.webp"
+  },
+  {
+   "id": "great-girros",
+   "name": "Great Girros",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-girros.webp"
+  },
+  {
+   "id": "great-izuchi",
+   "name": "Great Izuchi",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-izuchi.webp"
+  },
+  {
+   "id": "great-jaggi",
+   "name": "Great Jaggi",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-jaggi.webp"
+  },
+  {
+   "id": "great-jagras",
+   "name": "Great Jagras",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-jagras.webp"
+  },
+  {
+   "id": "great-maccao",
+   "name": "Great Maccao",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-maccao.webp"
+  },
+  {
+   "id": "great-wroggi",
+   "name": "Great Wroggi",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/great-wroggi.webp"
+  },
+  {
+   "id": "green-nargacuga",
+   "name": "Green Nargacuga",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/green-nargacuga.webp"
+  },
+  {
+   "id": "green-plesioth",
+   "name": "Green Plesioth",
+   "role": "Piscine Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/green-plesioth.webp"
+  },
+  {
+   "id": "grimclaw-tigrex",
+   "name": "Grimclaw Tigrex",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/grimclaw-tigrex.webp"
+  },
+  {
+   "id": "guardian-arkveld",
+   "name": "Guardian Arkveld",
+   "role": "Construct",
+   "icon": "assets/icons/monster-hunter/monsters/guardian-arkveld.webp"
+  },
+  {
+   "id": "guardian-doshaguma",
+   "name": "Guardian Doshaguma",
+   "role": "Construct",
+   "icon": "assets/icons/monster-hunter/monsters/guardian-doshaguma.webp"
+  },
+  {
+   "id": "guardian-ebony-odogaron",
+   "name": "Guardian Ebony Odogaron",
+   "role": "Construct",
+   "icon": "assets/icons/monster-hunter/monsters/guardian-ebony-odogaron.webp"
+  },
+  {
+   "id": "guardian-fulgur-anjanath",
+   "name": "Guardian Fulgur Anjanath",
+   "role": "Construct",
+   "icon": "assets/icons/monster-hunter/monsters/guardian-fulgur-anjanath.webp"
+  },
+  {
+   "id": "guardian-rathalos",
+   "name": "Guardian Rathalos",
+   "role": "Construct",
+   "icon": "assets/icons/monster-hunter/monsters/guardian-rathalos.webp"
+  },
+  {
+   "id": "gypceros",
+   "name": "Gypceros",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/gypceros.webp"
+  },
+  {
+   "id": "hallowed-jhen-mohran",
+   "name": "Hallowed Jhen Mohran",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/hallowed-jhen-mohran.webp"
+  },
+  {
+   "id": "hellblade-glavenus",
+   "name": "Hellblade Glavenus",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/hellblade-glavenus.webp"
+  },
+  {
+   "id": "hirabami",
+   "name": "Hirabami",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/hirabami.webp"
+  },
+  {
+   "id": "hypnocatrice",
+   "name": "Hypnocatrice",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/hypnocatrice.webp"
+  },
+  {
+   "id": "iodrome",
+   "name": "Iodrome",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/iodrome.webp"
+  },
+  {
+   "id": "ivory-lagiacrus",
+   "name": "Ivory Lagiacrus",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/ivory-lagiacrus.webp"
+  },
+  {
+   "id": "jade-barroth",
+   "name": "Jade Barroth",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/jade-barroth.webp"
+  },
+  {
+   "id": "jhen-mohran",
+   "name": "Jhen Mohran",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/jhen-mohran.webp"
+  },
+  {
+   "id": "jin-dahaad",
+   "name": "Jin Dahaad",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/jin-dahaad.webp"
+  },
+  {
+   "id": "jyuratodus",
+   "name": "Jyuratodus",
+   "role": "Piscine Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/jyuratodus.webp"
+  },
+  {
+   "id": "kecha-wacha",
+   "name": "Kecha Wacha",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/kecha-wacha.webp"
+  },
+  {
+   "id": "khezu",
+   "name": "Khezu",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/khezu.webp"
+  },
+  {
+   "id": "king-shakalaka",
+   "name": "King Shakalaka",
+   "role": "Lynian",
+   "icon": "assets/icons/monster-hunter/monsters/king-shakalaka.webp"
+  },
+  {
+   "id": "kirin",
+   "name": "Kirin",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/kirin.webp"
+  },
+  {
+   "id": "kulu-ya-ku",
+   "name": "Kulu-Ya-Ku",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/kulu-ya-ku.webp"
+  },
+  {
+   "id": "kulve-taroth",
+   "name": "Kulve Taroth",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/kulve-taroth.webp"
+  },
+  {
+   "id": "kushala-daora",
+   "name": "Kushala Daora",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/kushala-daora.webp"
+  },
+  {
+   "id": "lagiacrus",
+   "name": "Lagiacrus",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/lagiacrus.webp"
+  },
+  {
+   "id": "lagombi",
+   "name": "Lagombi",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/lagombi.webp"
+  },
+  {
+   "id": "lala-barina",
+   "name": "Lala Barina",
+   "role": "Temnoceran",
+   "icon": "assets/icons/monster-hunter/monsters/lala-barina.webp"
+  },
+  {
+   "id": "lao-shan-lung",
+   "name": "Lao-Shan Lung",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/lao-shan-lung.webp"
+  },
+  {
+   "id": "lavasioth",
+   "name": "Lavasioth",
+   "role": "Piscine Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/lavasioth.webp"
+  },
+  {
+   "id": "legiana",
+   "name": "Legiana",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/legiana.webp"
+  },
+  {
+   "id": "leshen",
+   "name": "Leshen",
+   "role": "Relict",
+   "icon": "assets/icons/monster-hunter/monsters/leshen.webp"
+  },
+  {
+   "id": "lucent-nargacuga",
+   "name": "Lucent Nargacuga",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/lucent-nargacuga.webp"
+  },
+  {
+   "id": "lunagaron",
+   "name": "Lunagaron",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/lunagaron.webp"
+  },
+  {
+   "id": "lunastra",
+   "name": "Lunastra",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/lunastra.webp"
+  },
+  {
+   "id": "magma-almudron",
+   "name": "Magma Almudron",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/magma-almudron.webp"
+  },
+  {
+   "id": "magnamalo",
+   "name": "Magnamalo",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/magnamalo.webp"
+  },
+  {
+   "id": "makili-pietru",
+   "name": "Makili Pietru",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/makili-pietru.webp"
+  },
+  {
+   "id": "malfestio",
+   "name": "Malfestio",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/malfestio.webp"
+  },
+  {
+   "id": "malzeno",
+   "name": "Malzeno",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/malzeno.webp"
+  },
+  {
+   "id": "mizutsune",
+   "name": "Mizutsune",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/mizutsune.webp"
+  },
+  {
+   "id": "molten-tigrex",
+   "name": "Molten Tigrex",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/molten-tigrex.webp"
+  },
+  {
+   "id": "monoblos",
+   "name": "Monoblos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/monoblos.webp"
+  },
+  {
+   "id": "najarala",
+   "name": "Najarala",
+   "role": "Snake Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/najarala.webp"
+  },
+  {
+   "id": "nakarkos",
+   "name": "Nakarkos",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/nakarkos.webp"
+  },
+  {
+   "id": "namielle",
+   "name": "Namielle",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/namielle.webp"
+  },
+  {
+   "id": "nargacuga",
+   "name": "Nargacuga",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/nargacuga.webp"
+  },
+  {
+   "id": "narwa-the-allmother",
+   "name": "Narwa the Allmother",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/narwa-the-allmother.webp"
+  },
+  {
+   "id": "nergigante",
+   "name": "Nergigante",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/nergigante.webp"
+  },
+  {
+   "id": "nerscylla",
+   "name": "Nerscylla",
+   "role": "Temnoceran",
+   "icon": "assets/icons/monster-hunter/monsters/nerscylla.webp"
+  },
+  {
+   "id": "nibelsnarf",
+   "name": "Nibelsnarf",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/nibelsnarf.webp"
+  },
+  {
+   "id": "nightcloak-malfestio",
+   "name": "Nightcloak Malfestio",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/nightcloak-malfestio.webp"
+  },
+  {
+   "id": "nightshade-paolumu",
+   "name": "Nightshade Paolumu",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/nightshade-paolumu.webp"
+  },
+  {
+   "id": "nu-udra",
+   "name": "Nu Udra",
+   "role": "Cephalopod",
+   "icon": "assets/icons/monster-hunter/monsters/nu-udra.webp"
+  },
+  {
+   "id": "odogaron",
+   "name": "Odogaron",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/odogaron.webp"
+  },
+  {
+   "id": "old-fatalis",
+   "name": "Old Fatalis",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/old-fatalis.webp"
+  },
+  {
+   "id": "oltura",
+   "name": "Oltura",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/oltura.webp"
+  },
+  {
+   "id": "omega-planetes",
+   "name": "Omega Planetes",
+   "role": "Unknown"
+  },
+  {
+   "id": "oroshi-kirin",
+   "name": "Oroshi Kirin",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/oroshi-kirin.webp"
+  },
+  {
+   "id": "paolumu",
+   "name": "Paolumu",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/paolumu.webp"
+  },
+  {
+   "id": "pink-rathian",
+   "name": "Pink Rathian",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/pink-rathian.webp"
+  },
+  {
+   "id": "plesioth",
+   "name": "Plesioth",
+   "role": "Piscine Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/plesioth.webp"
+  },
+  {
+   "id": "plum-daimyo-hermitaur",
+   "name": "Plum Daimyo Hermitaur",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/plum-daimyo-hermitaur.webp"
+  },
+  {
+   "id": "primordial-malzeno",
+   "name": "Primordial Malzeno",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/primordial-malzeno.webp"
+  },
+  {
+   "id": "pukei-pukei",
+   "name": "Pukei-Pukei",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/pukei-pukei.webp"
+  },
+  {
+   "id": "purple-gypceros",
+   "name": "Purple Gypceros",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/purple-gypceros.webp"
+  },
+  {
+   "id": "purple-ludroth",
+   "name": "Purple Ludroth",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/purple-ludroth.webp"
+  },
+  {
+   "id": "pyre-rakna-kadaki",
+   "name": "Pyre Rakna-Kadaki",
+   "role": "Temnoceran",
+   "icon": "assets/icons/monster-hunter/monsters/pyre-rakna-kadaki.webp"
+  },
+  {
+   "id": "quematrice",
+   "name": "Quematrice",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/quematrice.webp"
+  },
+  {
+   "id": "qurupeco",
+   "name": "Qurupeco",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/qurupeco.webp"
+  },
+  {
+   "id": "radobaan",
+   "name": "Radobaan",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/radobaan.webp"
+  },
+  {
+   "id": "raging-brachydios",
+   "name": "Raging Brachydios",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/raging-brachydios.webp"
+  },
+  {
+   "id": "rajang",
+   "name": "Rajang",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/rajang.webp"
+  },
+  {
+   "id": "rakna-kadaki",
+   "name": "Rakna-Kadaki",
+   "role": "Temnoceran",
+   "icon": "assets/icons/monster-hunter/monsters/rakna-kadaki.webp"
+  },
+  {
+   "id": "rathalos",
+   "name": "Rathalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/rathalos.webp"
+  },
+  {
+   "id": "rathian",
+   "name": "Rathian",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/rathian.webp"
+  },
+  {
+   "id": "red-khezu",
+   "name": "Red Khezu",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/red-khezu.webp"
+  },
+  {
+   "id": "redhelm-arzuros",
+   "name": "Redhelm Arzuros",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/redhelm-arzuros.webp"
+  },
+  {
+   "id": "rey-dau",
+   "name": "Rey Dau",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/rey-dau.webp"
+  },
+  {
+   "id": "risen-chameleos",
+   "name": "Risen Chameleos",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/risen-chameleos.webp"
+  },
+  {
+   "id": "risen-crimson-glow-valstrax",
+   "name": "Risen Crimson Glow Valstrax",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/risen-crimson-glow-valstrax.webp"
+  },
+  {
+   "id": "risen-kushala-daora",
+   "name": "Risen Kushala Daora",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/risen-kushala-daora.webp"
+  },
+  {
+   "id": "risen-shagaru-magala",
+   "name": "Risen Shagaru Magala",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/risen-shagaru-magala.webp"
+  },
+  {
+   "id": "risen-teostra",
+   "name": "Risen Teostra",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/risen-teostra.webp"
+  },
+  {
+   "id": "rompopolo",
+   "name": "Rompopolo",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/rompopolo.webp"
+  },
+  {
+   "id": "royal-ludroth",
+   "name": "Royal Ludroth",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/royal-ludroth.webp"
+  },
+  {
+   "id": "ruby-basarios",
+   "name": "Ruby Basarios",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/ruby-basarios.webp"
+  },
+  {
+   "id": "ruiner-nergigante",
+   "name": "Ruiner Nergigante",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/ruiner-nergigante.webp"
+  },
+  {
+   "id": "rust-duramboros",
+   "name": "Rust Duramboros",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/rust-duramboros.webp"
+  },
+  {
+   "id": "rusted-kushala-daora",
+   "name": "Rusted Kushala Daora",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/rusted-kushala-daora.webp"
+  },
+  {
+   "id": "rustrazor-ceanataur",
+   "name": "Rustrazor Ceanataur",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/rustrazor-ceanataur.webp"
+  },
+  {
+   "id": "safijiiva",
+   "name": "Safi'jiiva",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/safijiiva.webp"
+  },
+  {
+   "id": "sand-barioth",
+   "name": "Sand Barioth",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/sand-barioth.webp"
+  },
+  {
+   "id": "savage-deviljho",
+   "name": "Savage Deviljho",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/savage-deviljho.webp"
+  },
+  {
+   "id": "scarred-yian-garuga",
+   "name": "Scarred Yian Garuga",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/scarred-yian-garuga.webp"
+  },
+  {
+   "id": "scorned-magnamalo",
+   "name": "Scorned Magnamalo",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/scorned-magnamalo.webp"
+  },
+  {
+   "id": "seething-bazelgeuse",
+   "name": "Seething Bazelgeuse",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/seething-bazelgeuse.webp"
+  },
+  {
+   "id": "seltas",
+   "name": "Seltas",
+   "role": "Neopteron",
+   "icon": "assets/icons/monster-hunter/monsters/seltas.webp"
+  },
+  {
+   "id": "seltas-queen",
+   "name": "Seltas Queen",
+   "role": "Neopteron",
+   "icon": "assets/icons/monster-hunter/monsters/seltas-queen.webp"
+  },
+  {
+   "id": "seregios",
+   "name": "Seregios",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/seregios.webp"
+  },
+  {
+   "id": "shagaru-magala",
+   "name": "Shagaru Magala",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/shagaru-magala.webp"
+  },
+  {
+   "id": "shah-dalamadur",
+   "name": "Shah Dalamadur",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/shah-dalamadur.webp"
+  },
+  {
+   "id": "shara-ishvalda",
+   "name": "Shara Ishvalda",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/shara-ishvalda.webp"
+  },
+  {
+   "id": "shen-gaoren",
+   "name": "Shen Gaoren",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/shen-gaoren.webp"
+  },
+  {
+   "id": "shogun-ceanataur",
+   "name": "Shogun Ceanataur",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/shogun-ceanataur.webp"
+  },
+  {
+   "id": "shrieking-legiana",
+   "name": "Shrieking Legiana",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/shrieking-legiana.webp"
+  },
+  {
+   "id": "shrouded-nerscylla",
+   "name": "Shrouded Nerscylla",
+   "role": "Temnoceran",
+   "icon": "assets/icons/monster-hunter/monsters/shrouded-nerscylla.webp"
+  },
+  {
+   "id": "silver-rathalos",
+   "name": "Silver Rathalos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/silver-rathalos.webp"
+  },
+  {
+   "id": "silverwind-nargacuga",
+   "name": "Silverwind Nargacuga",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/silverwind-nargacuga.webp"
+  },
+  {
+   "id": "snowbaron-lagombi",
+   "name": "Snowbaron Lagombi",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/snowbaron-lagombi.webp"
+  },
+  {
+   "id": "somnacanth",
+   "name": "Somnacanth",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/somnacanth.webp"
+  },
+  {
+   "id": "soulseer-mizutsune",
+   "name": "Soulseer Mizutsune",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/soulseer-mizutsune.webp"
+  },
+  {
+   "id": "steel-uragaan",
+   "name": "Steel Uragaan",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/steel-uragaan.webp"
+  },
+  {
+   "id": "stonefist-hermitaur",
+   "name": "Stonefist Hermitaur",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/stonefist-hermitaur.webp"
+  },
+  {
+   "id": "stygian-zinogre",
+   "name": "Stygian Zinogre",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/stygian-zinogre.webp"
+  },
+  {
+   "id": "teostra",
+   "name": "Teostra",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/teostra.webp"
+  },
+  {
+   "id": "terra-shogun-ceanataur",
+   "name": "Terra Shogun Ceanataur",
+   "role": "Carapaceon",
+   "icon": "assets/icons/monster-hunter/monsters/terra-shogun-ceanataur.webp"
+  },
+  {
+   "id": "tetranadon",
+   "name": "Tetranadon",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/tetranadon.webp"
+  },
+  {
+   "id": "tetsucabra",
+   "name": "Tetsucabra",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/tetsucabra.webp"
+  },
+  {
+   "id": "thunder-serpent-narwa",
+   "name": "Thunder Serpent Narwa",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/thunder-serpent-narwa.webp"
+  },
+  {
+   "id": "thunderlord-zinogre",
+   "name": "Thunderlord Zinogre",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/thunderlord-zinogre.webp"
+  },
+  {
+   "id": "tidal-najarala",
+   "name": "Tidal Najarala",
+   "role": "Snake Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/tidal-najarala.webp"
+  },
+  {
+   "id": "tigerstripe-zamtrios",
+   "name": "Tigerstripe Zamtrios",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/tigerstripe-zamtrios.webp"
+  },
+  {
+   "id": "tigrex",
+   "name": "Tigrex",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/tigrex.webp"
+  },
+  {
+   "id": "tobi-kadachi",
+   "name": "Tobi-Kadachi",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/tobi-kadachi.webp"
+  },
+  {
+   "id": "tzitzi-ya-ku",
+   "name": "Tzitzi-Ya-Ku",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/tzitzi-ya-ku.webp"
+  },
+  {
+   "id": "ukanlos",
+   "name": "Ukanlos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/ukanlos.webp"
+  },
+  {
+   "id": "uragaan",
+   "name": "Uragaan",
+   "role": "Brute Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/uragaan.webp"
+  },
+  {
+   "id": "uth-duna",
+   "name": "Uth Duna",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/uth-duna.webp"
+  },
+  {
+   "id": "vaal-hazak",
+   "name": "Vaal Hazak",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/vaal-hazak.webp"
+  },
+  {
+   "id": "valstrax",
+   "name": "Valstrax",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/valstrax.webp"
+  },
+  {
+   "id": "velkhana",
+   "name": "Velkhana",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/velkhana.webp"
+  },
+  {
+   "id": "velocidrome",
+   "name": "Velocidrome",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/velocidrome.webp"
+  },
+  {
+   "id": "versa-pietru",
+   "name": "Versa Pietru",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/versa-pietru.webp"
+  },
+  {
+   "id": "vespoid-queen",
+   "name": "Vespoid Queen",
+   "role": "Neopteron",
+   "icon": "assets/icons/monster-hunter/monsters/vespoid-queen.webp"
+  },
+  {
+   "id": "violet-mizutsune",
+   "name": "Violet Mizutsune",
+   "role": "Leviathan",
+   "icon": "assets/icons/monster-hunter/monsters/violet-mizutsune.webp"
+  },
+  {
+   "id": "viper-tobi-kadachi",
+   "name": "Viper Tobi-Kadachi",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/viper-tobi-kadachi.webp"
+  },
+  {
+   "id": "volvidon",
+   "name": "Volvidon",
+   "role": "Fanged Beast",
+   "icon": "assets/icons/monster-hunter/monsters/volvidon.webp"
+  },
+  {
+   "id": "white-fatalis",
+   "name": "White Fatalis",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/white-fatalis.webp"
+  },
+  {
+   "id": "white-monoblos",
+   "name": "White Monoblos",
+   "role": "Flying Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/white-monoblos.webp"
+  },
+  {
+   "id": "wind-serpent-ibushi",
+   "name": "Wind Serpent Ibushi",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/wind-serpent-ibushi.webp"
+  },
+  {
+   "id": "xenojiiva",
+   "name": "Xeno'jiiva",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/xenojiiva.webp"
+  },
+  {
+   "id": "xu-wu",
+   "name": "Xu Wu",
+   "role": "Cephalopod",
+   "icon": "assets/icons/monster-hunter/monsters/xu-wu.webp"
+  },
+  {
+   "id": "yama-tsukami",
+   "name": "Yama Tsukami",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/yama-tsukami.webp"
+  },
+  {
+   "id": "yian-garuga",
+   "name": "Yian Garuga",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/yian-garuga.webp"
+  },
+  {
+   "id": "yian-kut-ku",
+   "name": "Yian Kut-Ku",
+   "role": "Bird Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/yian-kut-ku.webp"
+  },
+  {
+   "id": "zamtrios",
+   "name": "Zamtrios",
+   "role": "Amphibian",
+   "icon": "assets/icons/monster-hunter/monsters/zamtrios.webp"
+  },
+  {
+   "id": "zinogre",
+   "name": "Zinogre",
+   "role": "Fanged Wyvern",
+   "icon": "assets/icons/monster-hunter/monsters/zinogre.webp"
+  },
+  {
+   "id": "zoh-shia",
+   "name": "Zoh Shia",
+   "role": "Construct",
+   "icon": "assets/icons/monster-hunter/monsters/zoh-shia.webp"
+  },
+  {
+   "id": "zorah-magdaros",
+   "name": "Zorah Magdaros",
+   "role": "Elder Dragon",
+   "icon": "assets/icons/monster-hunter/monsters/zorah-magdaros.webp"
+  }
+ ]
+}

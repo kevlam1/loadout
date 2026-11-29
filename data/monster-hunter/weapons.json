@@ -1,0 +1,78 @@
+{
+ "source": "https://raw.githubusercontent.com/OthelloRhin/MHW_Icons_SVG/master/SVG/Weapons",
+ "note": "the 14 weapon types; icon is the rank 6 color",
+ "checked": "2026-11-29",
+ "count": 14,
+ "items": [
+  {
+   "id": "great-sword",
+   "name": "Great Sword",
+   "icon": "assets/icons/monster-hunter/weapons/great-sword.webp"
+  },
+  {
+   "id": "long-sword",
+   "name": "Long Sword",
+   "icon": "assets/icons/monster-hunter/weapons/long-sword.webp"
+  },
+  {
+   "id": "sword-and-shield",
+   "name": "Sword and Shield",
+   "icon": "assets/icons/monster-hunter/weapons/sword-and-shield.webp"
+  },
+  {
+   "id": "dual-blades",
+   "name": "Dual Blades",
+   "icon": "assets/icons/monster-hunter/weapons/dual-blades.webp"
+  },
+  {
+   "id": "hammer",
+   "name": "Hammer",
+   "icon": "assets/icons/monster-hunter/weapons/hammer.webp"
+  },
+  {
+   "id": "hunting-horn",
+   "name": "Hunting Horn",
+   "icon": "assets/icons/monster-hunter/weapons/hunting-horn.webp"
+  },
+  {
+   "id": "lance",
+   "name": "Lance",
+   "icon": "assets/icons/monster-hunter/weapons/lance.webp"
+  },
+  {
+   "id": "gunlance",
+   "name": "Gunlance",
+   "icon": "assets/icons/monster-hunter/weapons/gunlance.webp"
+  },
+  {
+   "id": "switch-axe",
+   "name": "Switch Axe",
+   "icon": "assets/icons/monster-hunter/weapons/switch-axe.webp"
+  },
+  {
+   "id": "charge-blade",
+   "name": "Charge Blade",
+   "icon": "assets/icons/monster-hunter/weapons/charge-blade.webp"
+  },
+  {
+   "id": "insect-glaive",
+   "name": "Insect Glaive",
+   "icon": "assets/icons/monster-hunter/weapons/insect-glaive.webp"
+  },
+  {
+   "id": "light-bowgun",
+   "name": "Light Bowgun",
+   "icon": "assets/icons/monster-hunter/weapons/light-bowgun.webp"
+  },
+  {
+   "id": "heavy-bowgun",
+   "name": "Heavy Bowgun",
+   "icon": "assets/icons/monster-hunter/weapons/heavy-bowgun.webp"
+  },
+  {
+   "id": "bow",
+   "name": "Bow",
+   "icon": "assets/icons/monster-hunter/weapons/bow.webp"
+  }
+ ]
+}

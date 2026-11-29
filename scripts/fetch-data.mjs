@@ -485,6 +485,45 @@ async function ffxiv() {
   return { files: { 'data/ffxiv/jobs.json': dataFile('https://github.com/kevlam1/loadout/tree/main/assets/icons/ffxiv', jobs, '21 combat jobs, Blue Mage, 8 crafters, 3 gatherers; role written in scripts/fetch-data.mjs') }, icons: [], iconDirs: [] }
 }
 
+// ---------- Monster Hunter: two MIT sets on GitHub (checked 2026-11-28, log entry 74) ----------
+// Weapon types: OthelloRhin/MHW_Icons_SVG, SVG/Weapons/<Type>/<Type>_Rank_NN.svg (12 rarity colors each; one is used).
+// Monsters: CrimsonNynja/monster-hunter-DB, monsters.json (337, across nine games); only large monsters are kept, each
+// with its icon from the newest game it appears in (icons/<file>). Role is the monster's type (Flying Wyvern...).
+const MH_GAME_ORDER = ['Monster Hunter Wilds', 'Monster Hunter Rise', 'Monster Hunter World', 'Monster Hunter Generations Ultimate', 'Monster Hunter 4 Ultimate', 'Monster Hunter 3 Ultimate', 'Monster Hunter Freedom Unite', 'Monster Hunter Stories 2', 'Monster Hunter Stories']
+const MH_WEAPONS = ['Great_Sword', 'Long_Sword', 'Sword_&_Shield', 'Dual_Blades', 'Hammer', 'Hunting_Horn', 'Lance', 'Gunlance', 'Switch_Axe', 'Charge_Blade', 'Insect_Glaive', 'Light_Bowgun', 'Heavy_Bowgun', 'Bow']
+async function monsterHunter() {
+  const svg = 'https://raw.githubusercontent.com/OthelloRhin/MHW_Icons_SVG/master/SVG/Weapons'
+  const db = 'https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master'
+  const weapons = MH_WEAPONS.map((w) => {
+    const name = w.replace(/_/g, ' ').replace(' & ', ' and ')
+    const id = slug(name)
+    return { id, name, icon: `assets/icons/monster-hunter/weapons/${id}.webp`, iconUrl: `${svg}/${encodeURIComponent(w)}/${encodeURIComponent(w)}_${w === 'Charge_Blade' ? 'rank' : 'Rank'}_06.svg` } // Charge Blade's files say "rank"
+  })
+  const { monsters } = await getJson(`${db}/monsters.json`)
+  // Some image names in monsters.json have no file (MHSWilds-Omega_Planetes_Icon.png), so only files that exist count.
+  const files = new Set((await getJson('https://api.github.com/repos/CrimsonNynja/monster-hunter-DB/contents/icons')).map((f) => f.name))
+  const seen = new Set()
+  const large = []
+  for (const m of monsters.filter((x) => x.isLarge && x.name)) {
+    const id = shortId(m.name)
+    if (seen.has(id)) continue
+    const newest = MH_GAME_ORDER.map((g) => m.games.find((x) => x.game === g && files.has(x.image))).find(Boolean)
+    seen.add(id)
+    large.push({ id, name: m.name, role: m.type && m.type !== '???' ? m.type.replace(/^Relicts$/, 'Relict') : 'Unknown', ...(newest ? { icon: `assets/icons/monster-hunter/monsters/${id}.webp`, iconUrl: `${db}/icons/${encodeURIComponent(newest.image)}` } : {}) })
+  }
+  large.sort((a, b) => a.name.localeCompare(b.name))
+  if (large.length < 200) throw new Error(`only ${large.length} large monsters`)
+  const strip = (list) => list.map(({ iconUrl, ...x }) => x)
+  return {
+    files: {
+      'data/monster-hunter/weapons.json': dataFile(svg, strip(weapons), 'the 14 weapon types; icon is the rank 6 color'),
+      'data/monster-hunter/monsters.json': dataFile(`${db}/monsters.json`, strip(large), 'large monsters across the series; role is the monster type; icon from the newest game'),
+    },
+    icons: [...weapons.map((w) => ({ url: w.iconUrl, out: out(w.icon), svg: true })), ...large.filter((m) => m.iconUrl).map((m) => ({ url: m.iconUrl, out: out(m.icon) }))],
+    iconDirs: ['assets/icons/monster-hunter/weapons', 'assets/icons/monster-hunter/monsters'],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1181,7 +1220,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv, 'monster-hunter': monsterHunter }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
