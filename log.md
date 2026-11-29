@@ -1654,6 +1654,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 74. Monster Hunter (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B53). Claude did it on its own.
+
+**What changed**
+- Monster Hunter is the 55th ready game, with 8 slots: my top 3 monsters as the headline, main weapon, where I hunt (Wilds, Rise, World...), and, folded away, Hunter Rank, second weapon, the monster I hate, my Palico's name, and how I hunt.
+- Both lists come from MIT-licensed sets on GitHub: the 14 weapon types from OthelloRhin's MHW_Icons_SVG (one rarity color of each), and 256 large monsters from CrimsonNynja's monster-hunter-DB, each with its icon from the newest game it's in.
+- Two surprises in the data: one weapon folder spells its files "rank" instead of "Rank", and some icon names in the monster list have no file. The script now reads the icon folder's file list and falls back to the next newest game's icon; only one monster has no icon at all.
+- The weapon icons are square, so like Elden Ring's they're kept out of the wide-picture rule.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+- My mistake: editing that rule with a shell command lost a backslash and broke the script (the editor, card and big-card checks all failed on it). Fixed with the Edit tool. That's the second time tonight, so regular expressions get edited with the Edit tool only.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

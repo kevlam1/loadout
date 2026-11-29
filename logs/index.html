@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 73 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 74 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">72</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">73</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -688,6 +688,7 @@
     <li><a href="#entry-71"><span class="n">71</span><span>Every Smash game, from one table</span></a></li>
     <li><a href="#entry-72"><span class="n">72</span><span>Honkai: Star Rail</span></a></li>
     <li><a href="#entry-73"><span class="n">73</span><span>FFXIV, with my icons</span></a></li>
+    <li><a href="#entry-74"><span class="n">74</span><span>Monster Hunter</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1928,6 +1929,21 @@
 <ul><li>FFXIV is the 54th ready game, with 8 slots: my 3 jobs (Main, Second, Alt) with icons, world, and, folded away, race, Grand Company, Free Company, ultimates cleared, what I do (raider, crafter, glamour, roleplay...), and favorite mount.</li><li>Nothing was downloaded. The job list is built from the icons I added to <code>assets/icons/ffxiv/</code>: 21 combat jobs, Blue Mage, 8 crafters and 3 gatherers. Each combat job's role (tank, healer, melee, ranged or caster) is written in the script; it wasn't checked against a source. The nine base classes are left out, since people main the job a class becomes.</li><li>The data file's source points to the icon folder in my repo on GitHub, because the tests want every source to be a link, and the credits row now names the job list too.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass, and all 7 browser scenarios pass. The speed check missed on its cold first run again (170 ms, the known E8 problem) and passed when run again.</li><li>Screenshots of a card at 1280 and 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-74">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-74-body">
+    <span class="num">74</span>
+    <span><span class="title">Monster Hunter</span><span class="sum">Claude made Monster Hunter ready with my top 3 of 256 monsters and the 14 weapon types, all with icons from two MIT sets.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-74-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (B53). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Monster Hunter is the 55th ready game, with 8 slots: my top 3 monsters as the headline, main weapon, where I hunt (Wilds, Rise, World...), and, folded away, Hunter Rank, second weapon, the monster I hate, my Palico's name, and how I hunt.</li><li>Both lists come from MIT-licensed sets on GitHub: the 14 weapon types from OthelloRhin's MHW_Icons_SVG (one rarity color of each), and 256 large monsters from CrimsonNynja's monster-hunter-DB, each with its icon from the newest game it's in.</li><li>Two surprises in the data: one weapon folder spells its files &quot;rank&quot; instead of &quot;Rank&quot;, and some icon names in the monster list have no file. The script now reads the icon folder's file list and falls back to the next newest game's icon; only one monster has no icon at all.</li><li>The weapon icons are square, so like Elden Ring's they're kept out of the wide-picture rule.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.</li><li>My mistake: editing that rule with a shell command lost a backslash and broke the script (the editor, card and big-card checks all failed on it). Fixed with the Edit tool. That's the second time tonight, so regular expressions get edited with the Edit tool only.</li></ul>
   </div></div></div>
 </article>
       </section>
