@@ -1,0 +1,504 @@
+{
+ "source": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz/avatars.json",
+ "note": "role is the specialty; attribute and rank (S or A) from avatars.json; names from locs.json (en)",
+ "checked": "2026-11-29",
+ "count": 62,
+ "items": [
+  {
+   "id": "alice",
+   "name": "Alice",
+   "role": "Anomaly",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/alice.webp"
+  },
+  {
+   "id": "anby",
+   "name": "Anby",
+   "role": "Stun",
+   "attribute": "Electric",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/anby.webp"
+  },
+  {
+   "id": "anton",
+   "name": "Anton",
+   "role": "Attack",
+   "attribute": "Electric",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/anton.webp"
+  },
+  {
+   "id": "aria",
+   "name": "Aria",
+   "role": "Anomaly",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/aria.webp"
+  },
+  {
+   "id": "astra-yao",
+   "name": "Astra Yao",
+   "role": "Support",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/astra-yao.webp"
+  },
+  {
+   "id": "banyue",
+   "name": "Banyue",
+   "role": "Rupture",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/banyue.webp"
+  },
+  {
+   "id": "ben",
+   "name": "Ben",
+   "role": "Defense",
+   "attribute": "Fire",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/ben.webp"
+  },
+  {
+   "id": "billy",
+   "name": "Billy",
+   "role": "Attack",
+   "attribute": "Physical",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/billy.webp"
+  },
+  {
+   "id": "burnice",
+   "name": "Burnice",
+   "role": "Anomaly",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/burnice.webp"
+  },
+  {
+   "id": "caesar",
+   "name": "Caesar",
+   "role": "Defense",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/caesar.webp"
+  },
+  {
+   "id": "cissia",
+   "name": "Cissia",
+   "role": "Attack",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/cissia.webp"
+  },
+  {
+   "id": "claret",
+   "name": "Claret",
+   "role": "Armorer",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/claret.webp"
+  },
+  {
+   "id": "corin",
+   "name": "Corin",
+   "role": "Attack",
+   "attribute": "Physical",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/corin.webp"
+  },
+  {
+   "id": "dialyn",
+   "name": "Dialyn",
+   "role": "Stun",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/dialyn.webp"
+  },
+  {
+   "id": "ellen",
+   "name": "Ellen",
+   "role": "Attack",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/ellen.webp"
+  },
+  {
+   "id": "evelyn",
+   "name": "Evelyn",
+   "role": "Attack",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/evelyn.webp"
+  },
+  {
+   "id": "grace",
+   "name": "Grace",
+   "role": "Anomaly",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/grace.webp"
+  },
+  {
+   "id": "harumasa",
+   "name": "Harumasa",
+   "role": "Attack",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/harumasa.webp"
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo",
+   "role": "Attack",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/hugo.webp"
+  },
+  {
+   "id": "jane",
+   "name": "Jane",
+   "role": "Anomaly",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/jane.webp"
+  },
+  {
+   "id": "ju-fufu",
+   "name": "Ju Fufu",
+   "role": "Stun",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/ju-fufu.webp"
+  },
+  {
+   "id": "koleda",
+   "name": "Koleda",
+   "role": "Stun",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/koleda.webp"
+  },
+  {
+   "id": "lighter",
+   "name": "Lighter",
+   "role": "Stun",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/lighter.webp"
+  },
+  {
+   "id": "lucia",
+   "name": "Lucia",
+   "role": "Support",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/lucia.webp"
+  },
+  {
+   "id": "lucy",
+   "name": "Lucy",
+   "role": "Support",
+   "attribute": "Fire",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/lucy.webp"
+  },
+  {
+   "id": "lycaon",
+   "name": "Lycaon",
+   "role": "Stun",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/lycaon.webp"
+  },
+  {
+   "id": "manato",
+   "name": "Manato",
+   "role": "Rupture",
+   "attribute": "Fire",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/manato.webp"
+  },
+  {
+   "id": "miyabi",
+   "name": "Miyabi",
+   "role": "Anomaly",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/miyabi.webp"
+  },
+  {
+   "id": "nangong-yu",
+   "name": "Nangong Yu",
+   "role": "Stun",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/nangong-yu.webp"
+  },
+  {
+   "id": "nekomata",
+   "name": "Nekomata",
+   "role": "Attack",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/nekomata.webp"
+  },
+  {
+   "id": "nicole",
+   "name": "Nicole",
+   "role": "Support",
+   "attribute": "Ether",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/nicole.webp"
+  },
+  {
+   "id": "norma",
+   "name": "Norma",
+   "role": "Stun",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/norma.webp"
+  },
+  {
+   "id": "orphie-magus",
+   "name": "Orphie & Magus",
+   "role": "Attack",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/orphie-magus.webp"
+  },
+  {
+   "id": "pan-yinhu",
+   "name": "Pan Yinhu",
+   "role": "Defense",
+   "attribute": "Physical",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/pan-yinhu.webp"
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix",
+   "role": "Anomaly",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/phoenix.webp"
+  },
+  {
+   "id": "piper",
+   "name": "Piper",
+   "role": "Anomaly",
+   "attribute": "Physical",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/piper.webp"
+  },
+  {
+   "id": "promeia",
+   "name": "Promeia",
+   "role": "Anomaly",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/promeia.webp"
+  },
+  {
+   "id": "pulchra",
+   "name": "Pulchra",
+   "role": "Stun",
+   "attribute": "Physical",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/pulchra.webp"
+  },
+  {
+   "id": "pyrois",
+   "name": "Pyrois",
+   "role": "Attack",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/pyrois.webp"
+  },
+  {
+   "id": "qingyi",
+   "name": "Qingyi",
+   "role": "Stun",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/qingyi.webp"
+  },
+  {
+   "id": "remielle",
+   "name": "Remielle",
+   "role": "Anomaly",
+   "attribute": "Lumen",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/remielle.webp"
+  },
+  {
+   "id": "rina",
+   "name": "Rina",
+   "role": "Support",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/rina.webp"
+  },
+  {
+   "id": "roxy",
+   "name": "Roxy",
+   "role": "Stun",
+   "attribute": "Wind",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/roxy.webp"
+  },
+  {
+   "id": "seed",
+   "name": "Seed",
+   "role": "Attack",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/seed.webp"
+  },
+  {
+   "id": "seth",
+   "name": "Seth",
+   "role": "Defense",
+   "attribute": "Electric",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/seth.webp"
+  },
+  {
+   "id": "severian",
+   "name": "Severian",
+   "role": "Attack",
+   "attribute": "Wind",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/severian.webp"
+  },
+  {
+   "id": "sigrid",
+   "name": "Sigrid",
+   "role": "Attack",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/sigrid.webp"
+  },
+  {
+   "id": "soldier-0-anby",
+   "name": "Soldier 0 - Anby",
+   "role": "Attack",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/soldier-0-anby.webp"
+  },
+  {
+   "id": "soldier-11",
+   "name": "Soldier 11",
+   "role": "Attack",
+   "attribute": "Fire",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/soldier-11.webp"
+  },
+  {
+   "id": "soukaku",
+   "name": "Soukaku",
+   "role": "Support",
+   "attribute": "Ice",
+   "rank": "A",
+   "icon": "assets/icons/zzz/agents/soukaku.webp"
+  },
+  {
+   "id": "starlight-billy",
+   "name": "Starlight - Billy",
+   "role": "Rupture",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/starlight-billy.webp"
+  },
+  {
+   "id": "sunna",
+   "name": "Sunna",
+   "role": "Support",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/sunna.webp"
+  },
+  {
+   "id": "trigger",
+   "name": "Trigger",
+   "role": "Stun",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/trigger.webp"
+  },
+  {
+   "id": "velina",
+   "name": "Velina",
+   "role": "Anomaly",
+   "attribute": "Wind",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/velina.webp"
+  },
+  {
+   "id": "vivian",
+   "name": "Vivian",
+   "role": "Anomaly",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/vivian.webp"
+  },
+  {
+   "id": "yanagi",
+   "name": "Yanagi",
+   "role": "Anomaly",
+   "attribute": "Electric",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/yanagi.webp"
+  },
+  {
+   "id": "ye-shunguang",
+   "name": "Ye Shunguang",
+   "role": "Attack",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/ye-shunguang.webp"
+  },
+  {
+   "id": "yidhari",
+   "name": "Yidhari",
+   "role": "Rupture",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/yidhari.webp"
+  },
+  {
+   "id": "yixuan",
+   "name": "Yixuan",
+   "role": "Rupture",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/yixuan.webp"
+  },
+  {
+   "id": "yuzuha",
+   "name": "Yuzuha",
+   "role": "Support",
+   "attribute": "Physical",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/yuzuha.webp"
+  },
+  {
+   "id": "zhao",
+   "name": "Zhao",
+   "role": "Defense",
+   "attribute": "Ice",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/zhao.webp"
+  },
+  {
+   "id": "zhu-yuan",
+   "name": "Zhu Yuan",
+   "role": "Attack",
+   "attribute": "Ether",
+   "rank": "S",
+   "icon": "assets/icons/zzz/agents/zhu-yuan.webp"
+  }
+ ]
+}

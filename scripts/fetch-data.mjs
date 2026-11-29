@@ -260,6 +260,29 @@ async function genshin() {
   }
 }
 
+// ---------- Zenless Zone Zero: Enka.Network's public data (store/zzz), checked 2026-11-28, log entry 62 ----------
+// avatars.json: ProfessionType (the specialty), ElementTypes (the last one is the base attribute), Rarity (4 = S, 3 = A),
+// CircleIcon; locs.json "en" maps the internal Name to the English one.
+const ZZZ_SPECIALTY = { Attack: 'Attack', Stun: 'Stun', Anomaly: 'Anomaly', Support: 'Support', Defense: 'Defense', Rupture: 'Rupture', Armorer: 'Armorer' }
+const ZZZ_ATTRIBUTE = { Elec: 'Electric', Physics: 'Physical', Fire: 'Fire', Ice: 'Ice', Ether: 'Ether', Wind: 'Wind', Lumen: 'Lumen' }
+async function zzz() {
+  const store = 'https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/zzz'
+  const avatars = await getJson(`${store}/avatars.json`)
+  const en = (await getJson(`${store}/locs.json`)).en
+  const agents = Object.values(avatars).map((a) => {
+    const name = en[a.Name]
+    if (!name || !a.CircleIcon || !ZZZ_SPECIALTY[a.ProfessionType]) return null
+    const id = slug(name)
+    return { id, name, role: ZZZ_SPECIALTY[a.ProfessionType], attribute: ZZZ_ATTRIBUTE[a.ElementTypes.at(-1)] ?? a.ElementTypes.at(-1), rank: a.Rarity === 4 ? 'S' : 'A', icon: `assets/icons/zzz/agents/${id}.webp`, iconUrl: `https://enka.network${a.CircleIcon}` }
+  }).filter(Boolean).sort((a, b) => a.name.localeCompare(b.name))
+  if (agents.length < 50) throw new Error(`only ${agents.length} agents`)
+  return {
+    files: { 'data/zzz/agents.json': dataFile(`${store}/avatars.json`, agents.map(({ iconUrl, ...a }) => a), 'role is the specialty; attribute and rank (S or A) from avatars.json; names from locs.json (en)') },
+    icons: agents.map((a) => ({ url: a.iconUrl, out: out(a.icon) })),
+    iconDirs: ['assets/icons/zzz/agents'],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -956,7 +979,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
