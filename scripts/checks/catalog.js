@@ -9,14 +9,14 @@
   try { localStorage.clear() } catch {}
 
   const tiles = $$('#games .g')
-  expect(tiles.length === 70, 'all 70 games show')
+  expect(tiles.length === 65, 'all 65 games show')
   // Counted from the page, so this keeps working as games become ready.
   const readyCount = $$('#games small.ready').length
   expect(readyCount >= 2, 'at least League and Valorant are ready')
   expect(tiles.slice(0, readyCount).every((t) => t.matches('a.g.ready')), 'the ready games come first, as links')
   expect(!tiles[readyCount].matches('a'), 'coming-soon games are not links')
   expect($$('#games a.g').length === readyCount, 'only ready games are links')
-  expect($('#chips .chip.on').textContent.startsWith('All') && $('#chips .chip.on .chip-count').textContent === '70', 'All is chosen and counts 70')
+  expect($('#chips .chip.on').textContent.startsWith('All') && $('#chips .chip.on .chip-count').textContent === '65', 'All is chosen and counts 65')
 
   type('ssbu')
   expect($$('#games .g').length === 1 && $('#games .g b').textContent === 'Smash Ultimate', 'a short label finds its game')
@@ -27,7 +27,7 @@
   expect($$('#chips .chip-count').every((c) => c.textContent === '0'), 'chip counts follow the search')
   type('')
   $$('#chips .chip')[3].click() // Fighting
-  expect($$('#games .g').length === 18, 'a category chip filters to 18 fighting games')
+  expect($$('#games .g').length === 16, 'a category chip filters to 16 fighting games')
   $$('#chips .chip')[0].click()
 
   expect(getComputedStyle($$('#games .dot.long')[0]).fontSize === '10px', 'four-letter badges use smaller text')

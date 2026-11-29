@@ -13,7 +13,7 @@ const root = fileURLToPath(new URL('..', import.meta.url))
 let checks = 0
 const check = (fn) => { fn(); checks++ }
 
-check(() => assert.equal(GAMES.length, 70, 'the prototype had 70 games'))
+check(() => assert.equal(GAMES.length, 65, 'the prototype had 70; Kevin removed 5 on 2026-11-28'))
 check(() => assert.equal(new Set(GAMES.map((g) => g.id)).size, GAMES.length, 'game ids are unique'))
 check(() => assert.equal(new Set(GAMES.map((g) => g.name)).size, GAMES.length, 'game names are unique'))
 check(() => assert.equal(new Set(CATEGORIES.map((c) => c.id)).size, CATEGORIES.length, 'category ids are unique'))
@@ -32,7 +32,7 @@ for (const c of CATEGORIES) check(() => assert.ok(GAMES.some((g) => g.category =
 
 // Counts per category, as in the prototype (checked when the catalog was moved, 2026-11-28).
 const counts = Object.fromEntries(CATEGORIES.map((c) => [c.id, GAMES.filter((g) => g.category === c.id).length]))
-check(() => assert.deepEqual(counts, { shooters: 13, 'moba-strategy': 14, fighting: 18, smash: 5, 'racing-sports': 6, 'rpg-coop-cozy': 14 }))
+check(() => assert.deepEqual(counts, { shooters: 13, 'moba-strategy': 14, fighting: 16, smash: 5, 'racing-sports': 3, 'rpg-coop-cozy': 14 }))
 
 check(() => assert.equal(gameById('lol').name, 'League of Legends'))
 check(() => assert.equal(gameByName('Valorant').id, 'valorant'))
@@ -56,9 +56,9 @@ check(() => assert.deepEqual(found('csgo'), ['cs2']))
 check(() => assert.deepEqual(found('melee'), ['ssbm']))
 check(() => assert.ok(found('pokemon').includes('pokemon-unite') && found('pokemon').includes('pokemon-vgc'), 'accents ignored: "pokemon" finds Pokémon'))
 check(() => assert.deepEqual(found('zzzzqq'), []))
-check(() => assert.equal(found('').length, 70, 'an empty search shows everything'))
+check(() => assert.equal(found('').length, 65, 'an empty search shows everything'))
 const order = ordered(GAMES)
-check(() => assert.equal(order.length, 70))
+check(() => assert.equal(order.length, 65))
 check(() => assert.deepEqual(order.slice(0, READY_IDS.length).map((g) => g.id).sort(), [...READY_IDS].sort(), 'ready games come first'))
 
 // ---------- ready games ----------
