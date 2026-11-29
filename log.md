@@ -1700,6 +1700,7 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 **Decisions**
 - Measure before changing: a fix that doesn't move the number gets undone, not kept.
+- Claude's mistake: an apostrophe in this entry's one-line summary broke the summaries script, and Claude's command chain still committed and pushed (an \`echo\` after the failing step reset it to success). The site wasn't affected, since that script isn't served, but \`/logs/\` lacked this entry until the next push fixed it. Commands now stop at the first failure before any commit.
 
 ---
 
