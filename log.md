@@ -1747,6 +1747,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 80. Uma Musume (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B61). Claude did it on its own.
+
+**What changed**
+- Uma Musume is the 60th ready game, with 7 slots: favorite running style as the headline (Front Runner, Pace Chaser, Late Surger or End Closer), favorite horse girls, and, folded away, favorite distance, support card, best race finish, version (Global or Japan), and how I play.
+- Wikipedia has no character list for the game, so the horse girls are typed in rather than picked; a picker waits for a source that allows copying. The running styles and distances are the game's own, not checked against a source.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
