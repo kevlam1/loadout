@@ -59,6 +59,11 @@ const EXPECTED = {
   'data/mvc/characters.json': 56, // 2026-11-28, MvC2 on Wikipedia, 28 Marvel and 28 Capcom
   'data/skullgirls/characters.json': 18, // 2026-11-28, named in Wikipedia's Characters section
   'data/melty-blood/characters.json': 22, // 2026-11-28, launch roster and free DLC, without Twi-Lumina
+  'data/ssb64/fighters.json': 12, // 2026-11-28, Wikipedia's series table (its totals row)
+  'data/ssbm/fighters.json': 26,
+  'data/ssbb/fighters.json': 39,
+  'data/ssb4/fighters.json': 58, // 51 + 7 DLC
+  'data/ssbu/fighters.json': 89, // 76 + 13 DLC
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
