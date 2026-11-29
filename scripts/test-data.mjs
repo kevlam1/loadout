@@ -55,6 +55,7 @@ const EXPECTED = {
   'data/elden-ring/classes.json': 10, // 2026-11-28, Elden Ring Fan API, the starting classes
   'data/elden-ring/weapons.json': 306, // 2026-11-28, base game
   'data/elden-ring/bosses.json': 103, // 2026-11-28, base game, first of each name
+  'data/brawlhalla/legends.json': 70, // 2026-11-28, Wikipedia's weapon matrix (the article says 70)
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
