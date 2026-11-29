@@ -524,6 +524,32 @@ async function monsterHunter() {
   }
 }
 
+// ---------- Animal Crossing: New Horizons: alexislours/ACNHAPI on GitHub (MIT, archived 2022), checked 2026-11-28 ----------
+// villagers.json (391, US English names, species, personality) with icons/villagers/<file-name>.png, and fish.json (80)
+// with icons/fish/<file-name>.png (log entry 79). The repo stopped in 2022, so villagers added later are missing.
+async function acnh() {
+  const repo = 'https://raw.githubusercontent.com/alexislours/ACNHAPI/master'
+  const cap = (s) => s.replace(/(^|[\s-])([a-z])/g, (_, a, b) => a + b.toUpperCase())
+  const villagers = Object.values(await getJson(`${repo}/villagers.json`)).map((v) => {
+    const name = v.name['name-USen']; const id = shortId(name)
+    return { id, name, role: v.species, personality: v.personality, icon: `assets/icons/animal-crossing/villagers/${id}.webp`, iconUrl: `${repo}/icons/villagers/${v['file-name']}.png` }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  const fish = Object.values(await getJson(`${repo}/fish.json`)).map((f) => {
+    const name = cap(f.name['name-USen']); const id = shortId(name)
+    return { id, name, icon: `assets/icons/animal-crossing/fish/${id}.webp`, iconUrl: `${repo}/icons/fish/${f['file-name']}.png` }
+  }).sort((a, b) => a.name.localeCompare(b.name))
+  if (villagers.length < 380 || fish.length !== 80) throw new Error(`${villagers.length} villagers, ${fish.length} fish`)
+  const strip = (list) => list.map(({ iconUrl, ...x }) => x)
+  return {
+    files: {
+      'data/animal-crossing/villagers.json': dataFile(`${repo}/villagers.json`, strip(villagers), 'US English names; role is the species; archived in 2022, so later villagers are missing'),
+      'data/animal-crossing/fish.json': dataFile(`${repo}/fish.json`, strip(fish), 'US English names'),
+    },
+    icons: [...villagers, ...fish].map((x) => ({ url: x.iconUrl, out: out(x.icon) })),
+    iconDirs: ['assets/icons/animal-crossing/villagers', 'assets/icons/animal-crossing/fish'],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1220,7 +1246,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv, 'monster-hunter': monsterHunter }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv, 'monster-hunter': monsterHunter, 'animal-crossing': acnh }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

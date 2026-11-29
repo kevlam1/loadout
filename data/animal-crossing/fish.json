@@ -1,0 +1,408 @@
+{
+ "source": "https://raw.githubusercontent.com/alexislours/ACNHAPI/master/fish.json",
+ "note": "US English names",
+ "checked": "2026-11-29",
+ "count": 80,
+ "items": [
+  {
+   "id": "anchovy",
+   "name": "Anchovy",
+   "icon": "assets/icons/animal-crossing/fish/anchovy.webp"
+  },
+  {
+   "id": "angelfish",
+   "name": "Angelfish",
+   "icon": "assets/icons/animal-crossing/fish/angelfish.webp"
+  },
+  {
+   "id": "arapaima",
+   "name": "Arapaima",
+   "icon": "assets/icons/animal-crossing/fish/arapaima.webp"
+  },
+  {
+   "id": "arowana",
+   "name": "Arowana",
+   "icon": "assets/icons/animal-crossing/fish/arowana.webp"
+  },
+  {
+   "id": "barred-knifejaw",
+   "name": "Barred Knifejaw",
+   "icon": "assets/icons/animal-crossing/fish/barred-knifejaw.webp"
+  },
+  {
+   "id": "barreleye",
+   "name": "Barreleye",
+   "icon": "assets/icons/animal-crossing/fish/barreleye.webp"
+  },
+  {
+   "id": "betta",
+   "name": "Betta",
+   "icon": "assets/icons/animal-crossing/fish/betta.webp"
+  },
+  {
+   "id": "bitterling",
+   "name": "Bitterling",
+   "icon": "assets/icons/animal-crossing/fish/bitterling.webp"
+  },
+  {
+   "id": "black-bass",
+   "name": "Black Bass",
+   "icon": "assets/icons/animal-crossing/fish/black-bass.webp"
+  },
+  {
+   "id": "blowfish",
+   "name": "Blowfish",
+   "icon": "assets/icons/animal-crossing/fish/blowfish.webp"
+  },
+  {
+   "id": "blue-marlin",
+   "name": "Blue Marlin",
+   "icon": "assets/icons/animal-crossing/fish/blue-marlin.webp"
+  },
+  {
+   "id": "bluegill",
+   "name": "Bluegill",
+   "icon": "assets/icons/animal-crossing/fish/bluegill.webp"
+  },
+  {
+   "id": "butterfly-fish",
+   "name": "Butterfly Fish",
+   "icon": "assets/icons/animal-crossing/fish/butterfly-fish.webp"
+  },
+  {
+   "id": "carp",
+   "name": "Carp",
+   "icon": "assets/icons/animal-crossing/fish/carp.webp"
+  },
+  {
+   "id": "catfish",
+   "name": "Catfish",
+   "icon": "assets/icons/animal-crossing/fish/catfish.webp"
+  },
+  {
+   "id": "char",
+   "name": "Char",
+   "icon": "assets/icons/animal-crossing/fish/char.webp"
+  },
+  {
+   "id": "cherry-salmon",
+   "name": "Cherry Salmon",
+   "icon": "assets/icons/animal-crossing/fish/cherry-salmon.webp"
+  },
+  {
+   "id": "clown-fish",
+   "name": "Clown Fish",
+   "icon": "assets/icons/animal-crossing/fish/clown-fish.webp"
+  },
+  {
+   "id": "coelacanth",
+   "name": "Coelacanth",
+   "icon": "assets/icons/animal-crossing/fish/coelacanth.webp"
+  },
+  {
+   "id": "crawfish",
+   "name": "Crawfish",
+   "icon": "assets/icons/animal-crossing/fish/crawfish.webp"
+  },
+  {
+   "id": "crucian-carp",
+   "name": "Crucian Carp",
+   "icon": "assets/icons/animal-crossing/fish/crucian-carp.webp"
+  },
+  {
+   "id": "dab",
+   "name": "Dab",
+   "icon": "assets/icons/animal-crossing/fish/dab.webp"
+  },
+  {
+   "id": "dace",
+   "name": "Dace",
+   "icon": "assets/icons/animal-crossing/fish/dace.webp"
+  },
+  {
+   "id": "dorado",
+   "name": "Dorado",
+   "icon": "assets/icons/animal-crossing/fish/dorado.webp"
+  },
+  {
+   "id": "football-fish",
+   "name": "Football Fish",
+   "icon": "assets/icons/animal-crossing/fish/football-fish.webp"
+  },
+  {
+   "id": "freshwater-goby",
+   "name": "Freshwater Goby",
+   "icon": "assets/icons/animal-crossing/fish/freshwater-goby.webp"
+  },
+  {
+   "id": "frog",
+   "name": "Frog",
+   "icon": "assets/icons/animal-crossing/fish/frog.webp"
+  },
+  {
+   "id": "gar",
+   "name": "Gar",
+   "icon": "assets/icons/animal-crossing/fish/gar.webp"
+  },
+  {
+   "id": "giant-snakehead",
+   "name": "Giant Snakehead",
+   "icon": "assets/icons/animal-crossing/fish/giant-snakehead.webp"
+  },
+  {
+   "id": "giant-trevally",
+   "name": "Giant Trevally",
+   "icon": "assets/icons/animal-crossing/fish/giant-trevally.webp"
+  },
+  {
+   "id": "golden-trout",
+   "name": "Golden Trout",
+   "icon": "assets/icons/animal-crossing/fish/golden-trout.webp"
+  },
+  {
+   "id": "goldfish",
+   "name": "Goldfish",
+   "icon": "assets/icons/animal-crossing/fish/goldfish.webp"
+  },
+  {
+   "id": "great-white-shark",
+   "name": "Great White Shark",
+   "icon": "assets/icons/animal-crossing/fish/great-white-shark.webp"
+  },
+  {
+   "id": "guppy",
+   "name": "Guppy",
+   "icon": "assets/icons/animal-crossing/fish/guppy.webp"
+  },
+  {
+   "id": "hammerhead-shark",
+   "name": "Hammerhead Shark",
+   "icon": "assets/icons/animal-crossing/fish/hammerhead-shark.webp"
+  },
+  {
+   "id": "horse-mackerel",
+   "name": "Horse Mackerel",
+   "icon": "assets/icons/animal-crossing/fish/horse-mackerel.webp"
+  },
+  {
+   "id": "killifish",
+   "name": "Killifish",
+   "icon": "assets/icons/animal-crossing/fish/killifish.webp"
+  },
+  {
+   "id": "king-salmon",
+   "name": "King Salmon",
+   "icon": "assets/icons/animal-crossing/fish/king-salmon.webp"
+  },
+  {
+   "id": "koi",
+   "name": "Koi",
+   "icon": "assets/icons/animal-crossing/fish/koi.webp"
+  },
+  {
+   "id": "loach",
+   "name": "Loach",
+   "icon": "assets/icons/animal-crossing/fish/loach.webp"
+  },
+  {
+   "id": "mahi-mahi",
+   "name": "Mahi-Mahi",
+   "icon": "assets/icons/animal-crossing/fish/mahi-mahi.webp"
+  },
+  {
+   "id": "mitten-crab",
+   "name": "Mitten Crab",
+   "icon": "assets/icons/animal-crossing/fish/mitten-crab.webp"
+  },
+  {
+   "id": "moray-eel",
+   "name": "Moray Eel",
+   "icon": "assets/icons/animal-crossing/fish/moray-eel.webp"
+  },
+  {
+   "id": "napoleonfish",
+   "name": "Napoleonfish",
+   "icon": "assets/icons/animal-crossing/fish/napoleonfish.webp"
+  },
+  {
+   "id": "neon-tetra",
+   "name": "Neon Tetra",
+   "icon": "assets/icons/animal-crossing/fish/neon-tetra.webp"
+  },
+  {
+   "id": "nibble-fish",
+   "name": "Nibble Fish",
+   "icon": "assets/icons/animal-crossing/fish/nibble-fish.webp"
+  },
+  {
+   "id": "oarfish",
+   "name": "Oarfish",
+   "icon": "assets/icons/animal-crossing/fish/oarfish.webp"
+  },
+  {
+   "id": "ocean-sunfish",
+   "name": "Ocean Sunfish",
+   "icon": "assets/icons/animal-crossing/fish/ocean-sunfish.webp"
+  },
+  {
+   "id": "olive-flounder",
+   "name": "Olive Flounder",
+   "icon": "assets/icons/animal-crossing/fish/olive-flounder.webp"
+  },
+  {
+   "id": "pale-chub",
+   "name": "Pale Chub",
+   "icon": "assets/icons/animal-crossing/fish/pale-chub.webp"
+  },
+  {
+   "id": "pike",
+   "name": "Pike",
+   "icon": "assets/icons/animal-crossing/fish/pike.webp"
+  },
+  {
+   "id": "piranha",
+   "name": "Piranha",
+   "icon": "assets/icons/animal-crossing/fish/piranha.webp"
+  },
+  {
+   "id": "pond-smelt",
+   "name": "Pond Smelt",
+   "icon": "assets/icons/animal-crossing/fish/pond-smelt.webp"
+  },
+  {
+   "id": "pop-eyed-goldfish",
+   "name": "Pop-Eyed Goldfish",
+   "icon": "assets/icons/animal-crossing/fish/pop-eyed-goldfish.webp"
+  },
+  {
+   "id": "puffer-fish",
+   "name": "Puffer Fish",
+   "icon": "assets/icons/animal-crossing/fish/puffer-fish.webp"
+  },
+  {
+   "id": "rainbowfish",
+   "name": "Rainbowfish",
+   "icon": "assets/icons/animal-crossing/fish/rainbowfish.webp"
+  },
+  {
+   "id": "ranchu-goldfish",
+   "name": "Ranchu Goldfish",
+   "icon": "assets/icons/animal-crossing/fish/ranchu-goldfish.webp"
+  },
+  {
+   "id": "ray",
+   "name": "Ray",
+   "icon": "assets/icons/animal-crossing/fish/ray.webp"
+  },
+  {
+   "id": "red-snapper",
+   "name": "Red Snapper",
+   "icon": "assets/icons/animal-crossing/fish/red-snapper.webp"
+  },
+  {
+   "id": "ribbon-eel",
+   "name": "Ribbon Eel",
+   "icon": "assets/icons/animal-crossing/fish/ribbon-eel.webp"
+  },
+  {
+   "id": "saddled-bichir",
+   "name": "Saddled Bichir",
+   "icon": "assets/icons/animal-crossing/fish/saddled-bichir.webp"
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon",
+   "icon": "assets/icons/animal-crossing/fish/salmon.webp"
+  },
+  {
+   "id": "saw-shark",
+   "name": "Saw Shark",
+   "icon": "assets/icons/animal-crossing/fish/saw-shark.webp"
+  },
+  {
+   "id": "sea-bass",
+   "name": "Sea Bass",
+   "icon": "assets/icons/animal-crossing/fish/sea-bass.webp"
+  },
+  {
+   "id": "sea-butterfly",
+   "name": "Sea Butterfly",
+   "icon": "assets/icons/animal-crossing/fish/sea-butterfly.webp"
+  },
+  {
+   "id": "sea-horse",
+   "name": "Sea Horse",
+   "icon": "assets/icons/animal-crossing/fish/sea-horse.webp"
+  },
+  {
+   "id": "snapping-turtle",
+   "name": "Snapping Turtle",
+   "icon": "assets/icons/animal-crossing/fish/snapping-turtle.webp"
+  },
+  {
+   "id": "soft-shelled-turtle",
+   "name": "Soft-Shelled Turtle",
+   "icon": "assets/icons/animal-crossing/fish/soft-shelled-turtle.webp"
+  },
+  {
+   "id": "squid",
+   "name": "Squid",
+   "icon": "assets/icons/animal-crossing/fish/squid.webp"
+  },
+  {
+   "id": "stringfish",
+   "name": "Stringfish",
+   "icon": "assets/icons/animal-crossing/fish/stringfish.webp"
+  },
+  {
+   "id": "sturgeon",
+   "name": "Sturgeon",
+   "icon": "assets/icons/animal-crossing/fish/sturgeon.webp"
+  },
+  {
+   "id": "suckerfish",
+   "name": "Suckerfish",
+   "icon": "assets/icons/animal-crossing/fish/suckerfish.webp"
+  },
+  {
+   "id": "surgeonfish",
+   "name": "Surgeonfish",
+   "icon": "assets/icons/animal-crossing/fish/surgeonfish.webp"
+  },
+  {
+   "id": "sweetfish",
+   "name": "Sweetfish",
+   "icon": "assets/icons/animal-crossing/fish/sweetfish.webp"
+  },
+  {
+   "id": "tadpole",
+   "name": "Tadpole",
+   "icon": "assets/icons/animal-crossing/fish/tadpole.webp"
+  },
+  {
+   "id": "tilapia",
+   "name": "Tilapia",
+   "icon": "assets/icons/animal-crossing/fish/tilapia.webp"
+  },
+  {
+   "id": "tuna",
+   "name": "Tuna",
+   "icon": "assets/icons/animal-crossing/fish/tuna.webp"
+  },
+  {
+   "id": "whale-shark",
+   "name": "Whale Shark",
+   "icon": "assets/icons/animal-crossing/fish/whale-shark.webp"
+  },
+  {
+   "id": "yellow-perch",
+   "name": "Yellow Perch",
+   "icon": "assets/icons/animal-crossing/fish/yellow-perch.webp"
+  },
+  {
+   "id": "zebra-turkeyfish",
+   "name": "Zebra Turkeyfish",
+   "icon": "assets/icons/animal-crossing/fish/zebra-turkeyfish.webp"
+  }
+ ]
+}

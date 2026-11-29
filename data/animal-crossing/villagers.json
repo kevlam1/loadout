@@ -1,0 +1,2745 @@
+{
+ "source": "https://raw.githubusercontent.com/alexislours/ACNHAPI/master/villagers.json",
+ "note": "US English names; role is the species; archived in 2022, so later villagers are missing",
+ "checked": "2026-11-29",
+ "count": 391,
+ "items": [
+  {
+   "id": "admiral",
+   "name": "Admiral",
+   "role": "Bird",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/admiral.webp"
+  },
+  {
+   "id": "agent-s",
+   "name": "Agent S",
+   "role": "Squirrel",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/agent-s.webp"
+  },
+  {
+   "id": "agnes",
+   "name": "Agnes",
+   "role": "Pig",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/agnes.webp"
+  },
+  {
+   "id": "al",
+   "name": "Al",
+   "role": "Gorilla",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/al.webp"
+  },
+  {
+   "id": "alfonso",
+   "name": "Alfonso",
+   "role": "Alligator",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/alfonso.webp"
+  },
+  {
+   "id": "alice",
+   "name": "Alice",
+   "role": "Koala",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/alice.webp"
+  },
+  {
+   "id": "alli",
+   "name": "Alli",
+   "role": "Alligator",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/alli.webp"
+  },
+  {
+   "id": "amelia",
+   "name": "Amelia",
+   "role": "Eagle",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/amelia.webp"
+  },
+  {
+   "id": "anabelle",
+   "name": "Anabelle",
+   "role": "Anteater",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/anabelle.webp"
+  },
+  {
+   "id": "anchovy",
+   "name": "Anchovy",
+   "role": "Bird",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/anchovy.webp"
+  },
+  {
+   "id": "angus",
+   "name": "Angus",
+   "role": "Bull",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/angus.webp"
+  },
+  {
+   "id": "anicotti",
+   "name": "Anicotti",
+   "role": "Mouse",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/anicotti.webp"
+  },
+  {
+   "id": "ankha",
+   "name": "Ankha",
+   "role": "Cat",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/ankha.webp"
+  },
+  {
+   "id": "annalisa",
+   "name": "Annalisa",
+   "role": "Anteater",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/annalisa.webp"
+  },
+  {
+   "id": "annalise",
+   "name": "Annalise",
+   "role": "Horse",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/annalise.webp"
+  },
+  {
+   "id": "antonio",
+   "name": "Antonio",
+   "role": "Anteater",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/antonio.webp"
+  },
+  {
+   "id": "apollo",
+   "name": "Apollo",
+   "role": "Eagle",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/apollo.webp"
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "role": "Hamster",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/apple.webp"
+  },
+  {
+   "id": "astrid",
+   "name": "Astrid",
+   "role": "Kangaroo",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/astrid.webp"
+  },
+  {
+   "id": "audie",
+   "name": "Audie",
+   "role": "Wolf",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/audie.webp"
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "role": "Penguin",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/aurora.webp"
+  },
+  {
+   "id": "ava",
+   "name": "Ava",
+   "role": "Chicken",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/ava.webp"
+  },
+  {
+   "id": "avery",
+   "name": "Avery",
+   "role": "Eagle",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/avery.webp"
+  },
+  {
+   "id": "axel",
+   "name": "Axel",
+   "role": "Elephant",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/axel.webp"
+  },
+  {
+   "id": "baabara",
+   "name": "Baabara",
+   "role": "Sheep",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/baabara.webp"
+  },
+  {
+   "id": "bam",
+   "name": "Bam",
+   "role": "Deer",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/bam.webp"
+  },
+  {
+   "id": "bangle",
+   "name": "Bangle",
+   "role": "Tiger",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bangle.webp"
+  },
+  {
+   "id": "barold",
+   "name": "Barold",
+   "role": "Cub",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/barold.webp"
+  },
+  {
+   "id": "bea",
+   "name": "Bea",
+   "role": "Dog",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/bea.webp"
+  },
+  {
+   "id": "beardo",
+   "name": "Beardo",
+   "role": "Bear",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/beardo.webp"
+  },
+  {
+   "id": "beau",
+   "name": "Beau",
+   "role": "Deer",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/beau.webp"
+  },
+  {
+   "id": "becky",
+   "name": "Becky",
+   "role": "Chicken",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/becky.webp"
+  },
+  {
+   "id": "bella",
+   "name": "Bella",
+   "role": "Mouse",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bella.webp"
+  },
+  {
+   "id": "benedict",
+   "name": "Benedict",
+   "role": "Chicken",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/benedict.webp"
+  },
+  {
+   "id": "benjamin",
+   "name": "Benjamin",
+   "role": "Dog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/benjamin.webp"
+  },
+  {
+   "id": "bertha",
+   "name": "Bertha",
+   "role": "Hippo",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/bertha.webp"
+  },
+  {
+   "id": "bettina",
+   "name": "Bettina",
+   "role": "Mouse",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/bettina.webp"
+  },
+  {
+   "id": "bianca",
+   "name": "Bianca",
+   "role": "Tiger",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bianca.webp"
+  },
+  {
+   "id": "biff",
+   "name": "Biff",
+   "role": "Hippo",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/biff.webp"
+  },
+  {
+   "id": "big-top",
+   "name": "Big Top",
+   "role": "Elephant",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/big-top.webp"
+  },
+  {
+   "id": "bill",
+   "name": "Bill",
+   "role": "Duck",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/bill.webp"
+  },
+  {
+   "id": "billy",
+   "name": "Billy",
+   "role": "Goat",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/billy.webp"
+  },
+  {
+   "id": "biskit",
+   "name": "Biskit",
+   "role": "Dog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/biskit.webp"
+  },
+  {
+   "id": "bitty",
+   "name": "Bitty",
+   "role": "Hippo",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/bitty.webp"
+  },
+  {
+   "id": "blaire",
+   "name": "Blaire",
+   "role": "Squirrel",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/blaire.webp"
+  },
+  {
+   "id": "blanche",
+   "name": "Blanche",
+   "role": "Ostrich",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/blanche.webp"
+  },
+  {
+   "id": "bluebear",
+   "name": "Bluebear",
+   "role": "Cub",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bluebear.webp"
+  },
+  {
+   "id": "bob",
+   "name": "Bob",
+   "role": "Cat",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/bob.webp"
+  },
+  {
+   "id": "bonbon",
+   "name": "Bonbon",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bonbon.webp"
+  },
+  {
+   "id": "bones",
+   "name": "Bones",
+   "role": "Dog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/bones.webp"
+  },
+  {
+   "id": "boomer",
+   "name": "Boomer",
+   "role": "Penguin",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/boomer.webp"
+  },
+  {
+   "id": "boone",
+   "name": "Boone",
+   "role": "Gorilla",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/boone.webp"
+  },
+  {
+   "id": "boots",
+   "name": "Boots",
+   "role": "Alligator",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/boots.webp"
+  },
+  {
+   "id": "boris",
+   "name": "Boris",
+   "role": "Pig",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/boris.webp"
+  },
+  {
+   "id": "boyd",
+   "name": "Boyd",
+   "role": "Gorilla",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/boyd.webp"
+  },
+  {
+   "id": "bree",
+   "name": "Bree",
+   "role": "Mouse",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/bree.webp"
+  },
+  {
+   "id": "broccolo",
+   "name": "Broccolo",
+   "role": "Mouse",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/broccolo.webp"
+  },
+  {
+   "id": "broffina",
+   "name": "Broffina",
+   "role": "Chicken",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/broffina.webp"
+  },
+  {
+   "id": "bruce",
+   "name": "Bruce",
+   "role": "Deer",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/bruce.webp"
+  },
+  {
+   "id": "bubbles",
+   "name": "Bubbles",
+   "role": "Hippo",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bubbles.webp"
+  },
+  {
+   "id": "buck",
+   "name": "Buck",
+   "role": "Horse",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/buck.webp"
+  },
+  {
+   "id": "bud",
+   "name": "Bud",
+   "role": "Lion",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/bud.webp"
+  },
+  {
+   "id": "bunnie",
+   "name": "Bunnie",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/bunnie.webp"
+  },
+  {
+   "id": "butch",
+   "name": "Butch",
+   "role": "Dog",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/butch.webp"
+  },
+  {
+   "id": "buzz",
+   "name": "Buzz",
+   "role": "Eagle",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/buzz.webp"
+  },
+  {
+   "id": "cally",
+   "name": "Cally",
+   "role": "Squirrel",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/cally.webp"
+  },
+  {
+   "id": "camofrog",
+   "name": "Camofrog",
+   "role": "Frog",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/camofrog.webp"
+  },
+  {
+   "id": "canberra",
+   "name": "Canberra",
+   "role": "Koala",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/canberra.webp"
+  },
+  {
+   "id": "candi",
+   "name": "Candi",
+   "role": "Mouse",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/candi.webp"
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/carmen.webp"
+  },
+  {
+   "id": "caroline",
+   "name": "Caroline",
+   "role": "Squirrel",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/caroline.webp"
+  },
+  {
+   "id": "carrie",
+   "name": "Carrie",
+   "role": "Kangaroo",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/carrie.webp"
+  },
+  {
+   "id": "cashmere",
+   "name": "Cashmere",
+   "role": "Sheep",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/cashmere.webp"
+  },
+  {
+   "id": "celia",
+   "name": "Celia",
+   "role": "Eagle",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/celia.webp"
+  },
+  {
+   "id": "cesar",
+   "name": "Cesar",
+   "role": "Gorilla",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/cesar.webp"
+  },
+  {
+   "id": "chadder",
+   "name": "Chadder",
+   "role": "Mouse",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/chadder.webp"
+  },
+  {
+   "id": "charlise",
+   "name": "Charlise",
+   "role": "Bear",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/charlise.webp"
+  },
+  {
+   "id": "cheri",
+   "name": "Cheri",
+   "role": "Cub",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/cheri.webp"
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry",
+   "role": "Dog",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/cherry.webp"
+  },
+  {
+   "id": "chester",
+   "name": "Chester",
+   "role": "Cub",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/chester.webp"
+  },
+  {
+   "id": "chevre",
+   "name": "Chevre",
+   "role": "Goat",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/chevre.webp"
+  },
+  {
+   "id": "chief",
+   "name": "Chief",
+   "role": "Wolf",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/chief.webp"
+  },
+  {
+   "id": "chops",
+   "name": "Chops",
+   "role": "Pig",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/chops.webp"
+  },
+  {
+   "id": "chow",
+   "name": "Chow",
+   "role": "Bear",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/chow.webp"
+  },
+  {
+   "id": "chrissy",
+   "name": "Chrissy",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/chrissy.webp"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "role": "Rabbit",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/claude.webp"
+  },
+  {
+   "id": "claudia",
+   "name": "Claudia",
+   "role": "Tiger",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/claudia.webp"
+  },
+  {
+   "id": "clay",
+   "name": "Clay",
+   "role": "Hamster",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/clay.webp"
+  },
+  {
+   "id": "cleo",
+   "name": "Cleo",
+   "role": "Horse",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/cleo.webp"
+  },
+  {
+   "id": "clyde",
+   "name": "Clyde",
+   "role": "Horse",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/clyde.webp"
+  },
+  {
+   "id": "coach",
+   "name": "Coach",
+   "role": "Bull",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/coach.webp"
+  },
+  {
+   "id": "cobb",
+   "name": "Cobb",
+   "role": "Pig",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/cobb.webp"
+  },
+  {
+   "id": "coco",
+   "name": "Coco",
+   "role": "Rabbit",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/coco.webp"
+  },
+  {
+   "id": "cole",
+   "name": "Cole",
+   "role": "Rabbit",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/cole.webp"
+  },
+  {
+   "id": "colton",
+   "name": "Colton",
+   "role": "Horse",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/colton.webp"
+  },
+  {
+   "id": "cookie",
+   "name": "Cookie",
+   "role": "Dog",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/cookie.webp"
+  },
+  {
+   "id": "cousteau",
+   "name": "Cousteau",
+   "role": "Frog",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/cousteau.webp"
+  },
+  {
+   "id": "cranston",
+   "name": "Cranston",
+   "role": "Ostrich",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/cranston.webp"
+  },
+  {
+   "id": "croque",
+   "name": "Croque",
+   "role": "Frog",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/croque.webp"
+  },
+  {
+   "id": "cube",
+   "name": "Cube",
+   "role": "Penguin",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/cube.webp"
+  },
+  {
+   "id": "curlos",
+   "name": "Curlos",
+   "role": "Sheep",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/curlos.webp"
+  },
+  {
+   "id": "curly",
+   "name": "Curly",
+   "role": "Pig",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/curly.webp"
+  },
+  {
+   "id": "curt",
+   "name": "Curt",
+   "role": "Bear",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/curt.webp"
+  },
+  {
+   "id": "cyd",
+   "name": "Cyd",
+   "role": "Elephant",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/cyd.webp"
+  },
+  {
+   "id": "cyrano",
+   "name": "Cyrano",
+   "role": "Anteater",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/cyrano.webp"
+  },
+  {
+   "id": "daisy",
+   "name": "Daisy",
+   "role": "Dog",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/daisy.webp"
+  },
+  {
+   "id": "deena",
+   "name": "Deena",
+   "role": "Duck",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/deena.webp"
+  },
+  {
+   "id": "deirdre",
+   "name": "Deirdre",
+   "role": "Deer",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/deirdre.webp"
+  },
+  {
+   "id": "del",
+   "name": "Del",
+   "role": "Alligator",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/del.webp"
+  },
+  {
+   "id": "deli",
+   "name": "Deli",
+   "role": "Monkey",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/deli.webp"
+  },
+  {
+   "id": "derwin",
+   "name": "Derwin",
+   "role": "Duck",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/derwin.webp"
+  },
+  {
+   "id": "diana",
+   "name": "Diana",
+   "role": "Deer",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/diana.webp"
+  },
+  {
+   "id": "diva",
+   "name": "Diva",
+   "role": "Frog",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/diva.webp"
+  },
+  {
+   "id": "dizzy",
+   "name": "Dizzy",
+   "role": "Elephant",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/dizzy.webp"
+  },
+  {
+   "id": "dobie",
+   "name": "Dobie",
+   "role": "Wolf",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/dobie.webp"
+  },
+  {
+   "id": "doc",
+   "name": "Doc",
+   "role": "Rabbit",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/doc.webp"
+  },
+  {
+   "id": "dom",
+   "name": "Dom",
+   "role": "Sheep",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/dom.webp"
+  },
+  {
+   "id": "dora",
+   "name": "Dora",
+   "role": "Mouse",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/dora.webp"
+  },
+  {
+   "id": "dotty",
+   "name": "Dotty",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/dotty.webp"
+  },
+  {
+   "id": "drago",
+   "name": "Drago",
+   "role": "Alligator",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/drago.webp"
+  },
+  {
+   "id": "drake",
+   "name": "Drake",
+   "role": "Duck",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/drake.webp"
+  },
+  {
+   "id": "drift",
+   "name": "Drift",
+   "role": "Frog",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/drift.webp"
+  },
+  {
+   "id": "ed",
+   "name": "Ed",
+   "role": "Horse",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/ed.webp"
+  },
+  {
+   "id": "egbert",
+   "name": "Egbert",
+   "role": "Chicken",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/egbert.webp"
+  },
+  {
+   "id": "elise",
+   "name": "Elise",
+   "role": "Monkey",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/elise.webp"
+  },
+  {
+   "id": "ellie",
+   "name": "Ellie",
+   "role": "Elephant",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/ellie.webp"
+  },
+  {
+   "id": "elmer",
+   "name": "Elmer",
+   "role": "Horse",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/elmer.webp"
+  },
+  {
+   "id": "eloise",
+   "name": "Eloise",
+   "role": "Elephant",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/eloise.webp"
+  },
+  {
+   "id": "elvis",
+   "name": "Elvis",
+   "role": "Lion",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/elvis.webp"
+  },
+  {
+   "id": "erik",
+   "name": "Erik",
+   "role": "Deer",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/erik.webp"
+  },
+  {
+   "id": "eugene",
+   "name": "Eugene",
+   "role": "Koala",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/eugene.webp"
+  },
+  {
+   "id": "eunice",
+   "name": "Eunice",
+   "role": "Sheep",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/eunice.webp"
+  },
+  {
+   "id": "fang",
+   "name": "Fang",
+   "role": "Wolf",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/fang.webp"
+  },
+  {
+   "id": "fauna",
+   "name": "Fauna",
+   "role": "Deer",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/fauna.webp"
+  },
+  {
+   "id": "felicity",
+   "name": "Felicity",
+   "role": "Cat",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/felicity.webp"
+  },
+  {
+   "id": "filbert",
+   "name": "Filbert",
+   "role": "Squirrel",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/filbert.webp"
+  },
+  {
+   "id": "flip",
+   "name": "Flip",
+   "role": "Monkey",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/flip.webp"
+  },
+  {
+   "id": "flo",
+   "name": "Flo",
+   "role": "Penguin",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/flo.webp"
+  },
+  {
+   "id": "flora",
+   "name": "Flora",
+   "role": "Ostrich",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/flora.webp"
+  },
+  {
+   "id": "flurry",
+   "name": "Flurry",
+   "role": "Hamster",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/flurry.webp"
+  },
+  {
+   "id": "francine",
+   "name": "Francine",
+   "role": "Rabbit",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/francine.webp"
+  },
+  {
+   "id": "frank",
+   "name": "Frank",
+   "role": "Eagle",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/frank.webp"
+  },
+  {
+   "id": "freckles",
+   "name": "Freckles",
+   "role": "Duck",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/freckles.webp"
+  },
+  {
+   "id": "freya",
+   "name": "Freya",
+   "role": "Wolf",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/freya.webp"
+  },
+  {
+   "id": "friga",
+   "name": "Friga",
+   "role": "Penguin",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/friga.webp"
+  },
+  {
+   "id": "frita",
+   "name": "Frita",
+   "role": "Sheep",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/frita.webp"
+  },
+  {
+   "id": "frobert",
+   "name": "Frobert",
+   "role": "Frog",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/frobert.webp"
+  },
+  {
+   "id": "fuchsia",
+   "name": "Fuchsia",
+   "role": "Deer",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/fuchsia.webp"
+  },
+  {
+   "id": "gabi",
+   "name": "Gabi",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/gabi.webp"
+  },
+  {
+   "id": "gala",
+   "name": "Gala",
+   "role": "Pig",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/gala.webp"
+  },
+  {
+   "id": "gaston",
+   "name": "Gaston",
+   "role": "Rabbit",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/gaston.webp"
+  },
+  {
+   "id": "gayle",
+   "name": "Gayle",
+   "role": "Alligator",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/gayle.webp"
+  },
+  {
+   "id": "genji",
+   "name": "Genji",
+   "role": "Rabbit",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/genji.webp"
+  },
+  {
+   "id": "gigi",
+   "name": "Gigi",
+   "role": "Frog",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/gigi.webp"
+  },
+  {
+   "id": "gladys",
+   "name": "Gladys",
+   "role": "Ostrich",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/gladys.webp"
+  },
+  {
+   "id": "gloria",
+   "name": "Gloria",
+   "role": "Duck",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/gloria.webp"
+  },
+  {
+   "id": "goldie",
+   "name": "Goldie",
+   "role": "Dog",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/goldie.webp"
+  },
+  {
+   "id": "gonzo",
+   "name": "Gonzo",
+   "role": "Koala",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/gonzo.webp"
+  },
+  {
+   "id": "goose",
+   "name": "Goose",
+   "role": "Chicken",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/goose.webp"
+  },
+  {
+   "id": "graham",
+   "name": "Graham",
+   "role": "Hamster",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/graham.webp"
+  },
+  {
+   "id": "greta",
+   "name": "Greta",
+   "role": "Mouse",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/greta.webp"
+  },
+  {
+   "id": "grizzly",
+   "name": "Grizzly",
+   "role": "Bear",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/grizzly.webp"
+  },
+  {
+   "id": "groucho",
+   "name": "Groucho",
+   "role": "Bear",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/groucho.webp"
+  },
+  {
+   "id": "gruff",
+   "name": "Gruff",
+   "role": "Goat",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/gruff.webp"
+  },
+  {
+   "id": "gwen",
+   "name": "Gwen",
+   "role": "Penguin",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/gwen.webp"
+  },
+  {
+   "id": "hamlet",
+   "name": "Hamlet",
+   "role": "Hamster",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/hamlet.webp"
+  },
+  {
+   "id": "hamphrey",
+   "name": "Hamphrey",
+   "role": "Hamster",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/hamphrey.webp"
+  },
+  {
+   "id": "hans",
+   "name": "Hans",
+   "role": "Gorilla",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/hans.webp"
+  },
+  {
+   "id": "harry",
+   "name": "Harry",
+   "role": "Hippo",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/harry.webp"
+  },
+  {
+   "id": "hazel",
+   "name": "Hazel",
+   "role": "Squirrel",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/hazel.webp"
+  },
+  {
+   "id": "henry",
+   "name": "Henry",
+   "role": "Frog",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/henry.webp"
+  },
+  {
+   "id": "hippeux",
+   "name": "Hippeux",
+   "role": "Hippo",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/hippeux.webp"
+  },
+  {
+   "id": "hopkins",
+   "name": "Hopkins",
+   "role": "Rabbit",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/hopkins.webp"
+  },
+  {
+   "id": "hopper",
+   "name": "Hopper",
+   "role": "Penguin",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/hopper.webp"
+  },
+  {
+   "id": "hornsby",
+   "name": "Hornsby",
+   "role": "Rhino",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/hornsby.webp"
+  },
+  {
+   "id": "huck",
+   "name": "Huck",
+   "role": "Frog",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/huck.webp"
+  },
+  {
+   "id": "hugh",
+   "name": "Hugh",
+   "role": "Pig",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/hugh.webp"
+  },
+  {
+   "id": "iggly",
+   "name": "Iggly",
+   "role": "Penguin",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/iggly.webp"
+  },
+  {
+   "id": "ike",
+   "name": "Ike",
+   "role": "Bear",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/ike.webp"
+  },
+  {
+   "id": "jacob",
+   "name": "Jacob",
+   "role": "Bird",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/jacob.webp"
+  },
+  {
+   "id": "jacques",
+   "name": "Jacques",
+   "role": "Bird",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/jacques.webp"
+  },
+  {
+   "id": "jambette",
+   "name": "Jambette",
+   "role": "Frog",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/jambette.webp"
+  },
+  {
+   "id": "jay",
+   "name": "Jay",
+   "role": "Bird",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/jay.webp"
+  },
+  {
+   "id": "jeremiah",
+   "name": "Jeremiah",
+   "role": "Frog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/jeremiah.webp"
+  },
+  {
+   "id": "jitters",
+   "name": "Jitters",
+   "role": "Bird",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/jitters.webp"
+  },
+  {
+   "id": "joey",
+   "name": "Joey",
+   "role": "Duck",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/joey.webp"
+  },
+  {
+   "id": "judy",
+   "name": "Judy",
+   "role": "Cub",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/judy.webp"
+  },
+  {
+   "id": "julia",
+   "name": "Julia",
+   "role": "Ostrich",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/julia.webp"
+  },
+  {
+   "id": "julian",
+   "name": "Julian",
+   "role": "Horse",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/julian.webp"
+  },
+  {
+   "id": "june",
+   "name": "June",
+   "role": "Cub",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/june.webp"
+  },
+  {
+   "id": "kabuki",
+   "name": "Kabuki",
+   "role": "Cat",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/kabuki.webp"
+  },
+  {
+   "id": "katt",
+   "name": "Katt",
+   "role": "Cat",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/katt.webp"
+  },
+  {
+   "id": "keaton",
+   "name": "Keaton",
+   "role": "Eagle",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/keaton.webp"
+  },
+  {
+   "id": "ken",
+   "name": "Ken",
+   "role": "Chicken",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/ken.webp"
+  },
+  {
+   "id": "ketchup",
+   "name": "Ketchup",
+   "role": "Duck",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/ketchup.webp"
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "role": "Pig",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/kevin.webp"
+  },
+  {
+   "id": "kid-cat",
+   "name": "Kid Cat",
+   "role": "Cat",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/kid-cat.webp"
+  },
+  {
+   "id": "kidd",
+   "name": "Kidd",
+   "role": "Goat",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/kidd.webp"
+  },
+  {
+   "id": "kiki",
+   "name": "Kiki",
+   "role": "Cat",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/kiki.webp"
+  },
+  {
+   "id": "kitt",
+   "name": "Kitt",
+   "role": "Kangaroo",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/kitt.webp"
+  },
+  {
+   "id": "kitty",
+   "name": "Kitty",
+   "role": "Cat",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/kitty.webp"
+  },
+  {
+   "id": "klaus",
+   "name": "Klaus",
+   "role": "Bear",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/klaus.webp"
+  },
+  {
+   "id": "knox",
+   "name": "Knox",
+   "role": "Chicken",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/knox.webp"
+  },
+  {
+   "id": "kody",
+   "name": "Kody",
+   "role": "Cub",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/kody.webp"
+  },
+  {
+   "id": "kyle",
+   "name": "Kyle",
+   "role": "Wolf",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/kyle.webp"
+  },
+  {
+   "id": "leonardo",
+   "name": "Leonardo",
+   "role": "Tiger",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/leonardo.webp"
+  },
+  {
+   "id": "leopold",
+   "name": "Leopold",
+   "role": "Lion",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/leopold.webp"
+  },
+  {
+   "id": "lily",
+   "name": "Lily",
+   "role": "Frog",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/lily.webp"
+  },
+  {
+   "id": "limberg",
+   "name": "Limberg",
+   "role": "Mouse",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/limberg.webp"
+  },
+  {
+   "id": "lionel",
+   "name": "Lionel",
+   "role": "Lion",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/lionel.webp"
+  },
+  {
+   "id": "lobo",
+   "name": "Lobo",
+   "role": "Wolf",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/lobo.webp"
+  },
+  {
+   "id": "lolly",
+   "name": "Lolly",
+   "role": "Cat",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/lolly.webp"
+  },
+  {
+   "id": "lopez",
+   "name": "Lopez",
+   "role": "Deer",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/lopez.webp"
+  },
+  {
+   "id": "louie",
+   "name": "Louie",
+   "role": "Gorilla",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/louie.webp"
+  },
+  {
+   "id": "lucha",
+   "name": "Lucha",
+   "role": "Bird",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/lucha.webp"
+  },
+  {
+   "id": "lucky",
+   "name": "Lucky",
+   "role": "Dog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/lucky.webp"
+  },
+  {
+   "id": "lucy",
+   "name": "Lucy",
+   "role": "Pig",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/lucy.webp"
+  },
+  {
+   "id": "lyman",
+   "name": "Lyman",
+   "role": "Koala",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/lyman.webp"
+  },
+  {
+   "id": "mac",
+   "name": "Mac",
+   "role": "Dog",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/mac.webp"
+  },
+  {
+   "id": "maddie",
+   "name": "Maddie",
+   "role": "Dog",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/maddie.webp"
+  },
+  {
+   "id": "maelle",
+   "name": "Maelle",
+   "role": "Duck",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/maelle.webp"
+  },
+  {
+   "id": "maggie",
+   "name": "Maggie",
+   "role": "Pig",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/maggie.webp"
+  },
+  {
+   "id": "mallary",
+   "name": "Mallary",
+   "role": "Duck",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/mallary.webp"
+  },
+  {
+   "id": "maple",
+   "name": "Maple",
+   "role": "Cub",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/maple.webp"
+  },
+  {
+   "id": "marcel",
+   "name": "Marcel",
+   "role": "Dog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/marcel.webp"
+  },
+  {
+   "id": "marcie",
+   "name": "Marcie",
+   "role": "Kangaroo",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/marcie.webp"
+  },
+  {
+   "id": "margie",
+   "name": "Margie",
+   "role": "Elephant",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/margie.webp"
+  },
+  {
+   "id": "marina",
+   "name": "Marina",
+   "role": "Octopus",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/marina.webp"
+  },
+  {
+   "id": "marshal",
+   "name": "Marshal",
+   "role": "Squirrel",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/marshal.webp"
+  },
+  {
+   "id": "mathilda",
+   "name": "Mathilda",
+   "role": "Kangaroo",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/mathilda.webp"
+  },
+  {
+   "id": "megan",
+   "name": "Megan",
+   "role": "Bear",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/megan.webp"
+  },
+  {
+   "id": "melba",
+   "name": "Melba",
+   "role": "Koala",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/melba.webp"
+  },
+  {
+   "id": "merengue",
+   "name": "Merengue",
+   "role": "Rhino",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/merengue.webp"
+  },
+  {
+   "id": "merry",
+   "name": "Merry",
+   "role": "Cat",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/merry.webp"
+  },
+  {
+   "id": "midge",
+   "name": "Midge",
+   "role": "Bird",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/midge.webp"
+  },
+  {
+   "id": "mint",
+   "name": "Mint",
+   "role": "Squirrel",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/mint.webp"
+  },
+  {
+   "id": "mira",
+   "name": "Mira",
+   "role": "Rabbit",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/mira.webp"
+  },
+  {
+   "id": "miranda",
+   "name": "Miranda",
+   "role": "Duck",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/miranda.webp"
+  },
+  {
+   "id": "mitzi",
+   "name": "Mitzi",
+   "role": "Cat",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/mitzi.webp"
+  },
+  {
+   "id": "moe",
+   "name": "Moe",
+   "role": "Cat",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/moe.webp"
+  },
+  {
+   "id": "molly",
+   "name": "Molly",
+   "role": "Duck",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/molly.webp"
+  },
+  {
+   "id": "monique",
+   "name": "Monique",
+   "role": "Cat",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/monique.webp"
+  },
+  {
+   "id": "monty",
+   "name": "Monty",
+   "role": "Monkey",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/monty.webp"
+  },
+  {
+   "id": "moose",
+   "name": "Moose",
+   "role": "Mouse",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/moose.webp"
+  },
+  {
+   "id": "mott",
+   "name": "Mott",
+   "role": "Lion",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/mott.webp"
+  },
+  {
+   "id": "muffy",
+   "name": "Muffy",
+   "role": "Sheep",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/muffy.webp"
+  },
+  {
+   "id": "murphy",
+   "name": "Murphy",
+   "role": "Cub",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/murphy.webp"
+  },
+  {
+   "id": "nan",
+   "name": "Nan",
+   "role": "Goat",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/nan.webp"
+  },
+  {
+   "id": "nana",
+   "name": "Nana",
+   "role": "Monkey",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/nana.webp"
+  },
+  {
+   "id": "naomi",
+   "name": "Naomi",
+   "role": "Cow",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/naomi.webp"
+  },
+  {
+   "id": "nate",
+   "name": "Nate",
+   "role": "Bear",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/nate.webp"
+  },
+  {
+   "id": "nibbles",
+   "name": "Nibbles",
+   "role": "Squirrel",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/nibbles.webp"
+  },
+  {
+   "id": "norma",
+   "name": "Norma",
+   "role": "Cow",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/norma.webp"
+  },
+  {
+   "id": "ohare",
+   "name": "O'Hare",
+   "role": "Rabbit",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/ohare.webp"
+  },
+  {
+   "id": "octavian",
+   "name": "Octavian",
+   "role": "Octopus",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/octavian.webp"
+  },
+  {
+   "id": "olaf",
+   "name": "Olaf",
+   "role": "Anteater",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/olaf.webp"
+  },
+  {
+   "id": "olive",
+   "name": "Olive",
+   "role": "Cub",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/olive.webp"
+  },
+  {
+   "id": "olivia",
+   "name": "Olivia",
+   "role": "Cat",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/olivia.webp"
+  },
+  {
+   "id": "opal",
+   "name": "Opal",
+   "role": "Elephant",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/opal.webp"
+  },
+  {
+   "id": "ozzie",
+   "name": "Ozzie",
+   "role": "Koala",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/ozzie.webp"
+  },
+  {
+   "id": "pancetti",
+   "name": "Pancetti",
+   "role": "Pig",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/pancetti.webp"
+  },
+  {
+   "id": "pango",
+   "name": "Pango",
+   "role": "Anteater",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/pango.webp"
+  },
+  {
+   "id": "paolo",
+   "name": "Paolo",
+   "role": "Elephant",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/paolo.webp"
+  },
+  {
+   "id": "papi",
+   "name": "Papi",
+   "role": "Horse",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/papi.webp"
+  },
+  {
+   "id": "pashmina",
+   "name": "Pashmina",
+   "role": "Goat",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/pashmina.webp"
+  },
+  {
+   "id": "pate",
+   "name": "Pate",
+   "role": "Duck",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/pate.webp"
+  },
+  {
+   "id": "patty",
+   "name": "Patty",
+   "role": "Cow",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/patty.webp"
+  },
+  {
+   "id": "paula",
+   "name": "Paula",
+   "role": "Bear",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/paula.webp"
+  },
+  {
+   "id": "peaches",
+   "name": "Peaches",
+   "role": "Horse",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/peaches.webp"
+  },
+  {
+   "id": "peanut",
+   "name": "Peanut",
+   "role": "Squirrel",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/peanut.webp"
+  },
+  {
+   "id": "pecan",
+   "name": "Pecan",
+   "role": "Squirrel",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/pecan.webp"
+  },
+  {
+   "id": "peck",
+   "name": "Peck",
+   "role": "Bird",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/peck.webp"
+  },
+  {
+   "id": "peewee",
+   "name": "Peewee",
+   "role": "Gorilla",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/peewee.webp"
+  },
+  {
+   "id": "peggy",
+   "name": "Peggy",
+   "role": "Pig",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/peggy.webp"
+  },
+  {
+   "id": "pekoe",
+   "name": "Pekoe",
+   "role": "Cub",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/pekoe.webp"
+  },
+  {
+   "id": "penelope",
+   "name": "Penelope",
+   "role": "Mouse",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/penelope.webp"
+  },
+  {
+   "id": "phil",
+   "name": "Phil",
+   "role": "Ostrich",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/phil.webp"
+  },
+  {
+   "id": "phoebe",
+   "name": "Phoebe",
+   "role": "Ostrich",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/phoebe.webp"
+  },
+  {
+   "id": "pierce",
+   "name": "Pierce",
+   "role": "Eagle",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/pierce.webp"
+  },
+  {
+   "id": "pietro",
+   "name": "Pietro",
+   "role": "Sheep",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/pietro.webp"
+  },
+  {
+   "id": "pinky",
+   "name": "Pinky",
+   "role": "Bear",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/pinky.webp"
+  },
+  {
+   "id": "piper",
+   "name": "Piper",
+   "role": "Bird",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/piper.webp"
+  },
+  {
+   "id": "pippy",
+   "name": "Pippy",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/pippy.webp"
+  },
+  {
+   "id": "plucky",
+   "name": "Plucky",
+   "role": "Chicken",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/plucky.webp"
+  },
+  {
+   "id": "pompom",
+   "name": "Pompom",
+   "role": "Duck",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/pompom.webp"
+  },
+  {
+   "id": "poncho",
+   "name": "Poncho",
+   "role": "Cub",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/poncho.webp"
+  },
+  {
+   "id": "poppy",
+   "name": "Poppy",
+   "role": "Squirrel",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/poppy.webp"
+  },
+  {
+   "id": "portia",
+   "name": "Portia",
+   "role": "Dog",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/portia.webp"
+  },
+  {
+   "id": "prince",
+   "name": "Prince",
+   "role": "Frog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/prince.webp"
+  },
+  {
+   "id": "puck",
+   "name": "Puck",
+   "role": "Penguin",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/puck.webp"
+  },
+  {
+   "id": "puddles",
+   "name": "Puddles",
+   "role": "Frog",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/puddles.webp"
+  },
+  {
+   "id": "pudge",
+   "name": "Pudge",
+   "role": "Cub",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/pudge.webp"
+  },
+  {
+   "id": "punchy",
+   "name": "Punchy",
+   "role": "Cat",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/punchy.webp"
+  },
+  {
+   "id": "purrl",
+   "name": "Purrl",
+   "role": "Cat",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/purrl.webp"
+  },
+  {
+   "id": "queenie",
+   "name": "Queenie",
+   "role": "Ostrich",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/queenie.webp"
+  },
+  {
+   "id": "quillson",
+   "name": "Quillson",
+   "role": "Duck",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/quillson.webp"
+  },
+  {
+   "id": "raddle",
+   "name": "Raddle",
+   "role": "Frog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/raddle.webp"
+  },
+  {
+   "id": "rasher",
+   "name": "Rasher",
+   "role": "Pig",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/rasher.webp"
+  },
+  {
+   "id": "raymond",
+   "name": "Raymond",
+   "role": "Cat",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/raymond.webp"
+  },
+  {
+   "id": "renee",
+   "name": "Renée",
+   "role": "Rhino",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/renee.webp"
+  },
+  {
+   "id": "reneigh",
+   "name": "Reneigh",
+   "role": "Horse",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/reneigh.webp"
+  },
+  {
+   "id": "rex",
+   "name": "Rex",
+   "role": "Lion",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/rex.webp"
+  },
+  {
+   "id": "rhonda",
+   "name": "Rhonda",
+   "role": "Rhino",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/rhonda.webp"
+  },
+  {
+   "id": "ribbot",
+   "name": "Ribbot",
+   "role": "Frog",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/ribbot.webp"
+  },
+  {
+   "id": "ricky",
+   "name": "Ricky",
+   "role": "Squirrel",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/ricky.webp"
+  },
+  {
+   "id": "rizzo",
+   "name": "Rizzo",
+   "role": "Mouse",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/rizzo.webp"
+  },
+  {
+   "id": "roald",
+   "name": "Roald",
+   "role": "Penguin",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/roald.webp"
+  },
+  {
+   "id": "robin",
+   "name": "Robin",
+   "role": "Bird",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/robin.webp"
+  },
+  {
+   "id": "rocco",
+   "name": "Rocco",
+   "role": "Hippo",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/rocco.webp"
+  },
+  {
+   "id": "rocket",
+   "name": "Rocket",
+   "role": "Gorilla",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/rocket.webp"
+  },
+  {
+   "id": "rod",
+   "name": "Rod",
+   "role": "Mouse",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/rod.webp"
+  },
+  {
+   "id": "rodeo",
+   "name": "Rodeo",
+   "role": "Bull",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/rodeo.webp"
+  },
+  {
+   "id": "rodney",
+   "name": "Rodney",
+   "role": "Hamster",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/rodney.webp"
+  },
+  {
+   "id": "rolf",
+   "name": "Rolf",
+   "role": "Tiger",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/rolf.webp"
+  },
+  {
+   "id": "rooney",
+   "name": "Rooney",
+   "role": "Kangaroo",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/rooney.webp"
+  },
+  {
+   "id": "rory",
+   "name": "Rory",
+   "role": "Lion",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/rory.webp"
+  },
+  {
+   "id": "roscoe",
+   "name": "Roscoe",
+   "role": "Horse",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/roscoe.webp"
+  },
+  {
+   "id": "rosie",
+   "name": "Rosie",
+   "role": "Cat",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/rosie.webp"
+  },
+  {
+   "id": "rowan",
+   "name": "Rowan",
+   "role": "Tiger",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/rowan.webp"
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "role": "Rabbit",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/ruby.webp"
+  },
+  {
+   "id": "rudy",
+   "name": "Rudy",
+   "role": "Cat",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/rudy.webp"
+  },
+  {
+   "id": "sally",
+   "name": "Sally",
+   "role": "Squirrel",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/sally.webp"
+  },
+  {
+   "id": "samson",
+   "name": "Samson",
+   "role": "Mouse",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/samson.webp"
+  },
+  {
+   "id": "sandy",
+   "name": "Sandy",
+   "role": "Ostrich",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/sandy.webp"
+  },
+  {
+   "id": "savannah",
+   "name": "Savannah",
+   "role": "Horse",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/savannah.webp"
+  },
+  {
+   "id": "scoot",
+   "name": "Scoot",
+   "role": "Duck",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/scoot.webp"
+  },
+  {
+   "id": "shari",
+   "name": "Shari",
+   "role": "Monkey",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/shari.webp"
+  },
+  {
+   "id": "sheldon",
+   "name": "Sheldon",
+   "role": "Squirrel",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/sheldon.webp"
+  },
+  {
+   "id": "shep",
+   "name": "Shep",
+   "role": "Dog",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/shep.webp"
+  },
+  {
+   "id": "sherb",
+   "name": "Sherb",
+   "role": "Goat",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/sherb.webp"
+  },
+  {
+   "id": "simon",
+   "name": "Simon",
+   "role": "Monkey",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/simon.webp"
+  },
+  {
+   "id": "skye",
+   "name": "Skye",
+   "role": "Wolf",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/skye.webp"
+  },
+  {
+   "id": "sly",
+   "name": "Sly",
+   "role": "Alligator",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/sly.webp"
+  },
+  {
+   "id": "snake",
+   "name": "Snake",
+   "role": "Rabbit",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/snake.webp"
+  },
+  {
+   "id": "snooty",
+   "name": "Snooty",
+   "role": "Anteater",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/snooty.webp"
+  },
+  {
+   "id": "soleil",
+   "name": "Soleil",
+   "role": "Hamster",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/soleil.webp"
+  },
+  {
+   "id": "sparro",
+   "name": "Sparro",
+   "role": "Bird",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/sparro.webp"
+  },
+  {
+   "id": "spike",
+   "name": "Spike",
+   "role": "Rhino",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/spike.webp"
+  },
+  {
+   "id": "spork",
+   "name": "Spork",
+   "role": "Pig",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/spork.webp"
+  },
+  {
+   "id": "sprinkle",
+   "name": "Sprinkle",
+   "role": "Penguin",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/sprinkle.webp"
+  },
+  {
+   "id": "sprocket",
+   "name": "Sprocket",
+   "role": "Ostrich",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/sprocket.webp"
+  },
+  {
+   "id": "static",
+   "name": "Static",
+   "role": "Squirrel",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/static.webp"
+  },
+  {
+   "id": "stella",
+   "name": "Stella",
+   "role": "Sheep",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/stella.webp"
+  },
+  {
+   "id": "sterling",
+   "name": "Sterling",
+   "role": "Eagle",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/sterling.webp"
+  },
+  {
+   "id": "stinky",
+   "name": "Stinky",
+   "role": "Cat",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/stinky.webp"
+  },
+  {
+   "id": "stitches",
+   "name": "Stitches",
+   "role": "Cub",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/stitches.webp"
+  },
+  {
+   "id": "stu",
+   "name": "Stu",
+   "role": "Bull",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/stu.webp"
+  },
+  {
+   "id": "sydney",
+   "name": "Sydney",
+   "role": "Koala",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/sydney.webp"
+  },
+  {
+   "id": "sylvana",
+   "name": "Sylvana",
+   "role": "Squirrel",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/sylvana.webp"
+  },
+  {
+   "id": "sylvia",
+   "name": "Sylvia",
+   "role": "Kangaroo",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/sylvia.webp"
+  },
+  {
+   "id": "t-bone",
+   "name": "T-Bone",
+   "role": "Bull",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/t-bone.webp"
+  },
+  {
+   "id": "tabby",
+   "name": "Tabby",
+   "role": "Cat",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/tabby.webp"
+  },
+  {
+   "id": "tad",
+   "name": "Tad",
+   "role": "Frog",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/tad.webp"
+  },
+  {
+   "id": "tammi",
+   "name": "Tammi",
+   "role": "Monkey",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/tammi.webp"
+  },
+  {
+   "id": "tammy",
+   "name": "Tammy",
+   "role": "Cub",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/tammy.webp"
+  },
+  {
+   "id": "tangy",
+   "name": "Tangy",
+   "role": "Cat",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/tangy.webp"
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "role": "Rhino",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/tank.webp"
+  },
+  {
+   "id": "tasha",
+   "name": "Tasha",
+   "role": "Squirrel",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/tasha.webp"
+  },
+  {
+   "id": "teddy",
+   "name": "Teddy",
+   "role": "Bear",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/teddy.webp"
+  },
+  {
+   "id": "tex",
+   "name": "Tex",
+   "role": "Penguin",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/tex.webp"
+  },
+  {
+   "id": "tia",
+   "name": "Tia",
+   "role": "Elephant",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/tia.webp"
+  },
+  {
+   "id": "tiffany",
+   "name": "Tiffany",
+   "role": "Rabbit",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/tiffany.webp"
+  },
+  {
+   "id": "timbra",
+   "name": "Timbra",
+   "role": "Sheep",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/timbra.webp"
+  },
+  {
+   "id": "tipper",
+   "name": "Tipper",
+   "role": "Cow",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/tipper.webp"
+  },
+  {
+   "id": "tom",
+   "name": "Tom",
+   "role": "Cat",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/tom.webp"
+  },
+  {
+   "id": "truffles",
+   "name": "Truffles",
+   "role": "Pig",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/truffles.webp"
+  },
+  {
+   "id": "tucker",
+   "name": "Tucker",
+   "role": "Elephant",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/tucker.webp"
+  },
+  {
+   "id": "tutu",
+   "name": "Tutu",
+   "role": "Bear",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/tutu.webp"
+  },
+  {
+   "id": "twiggy",
+   "name": "Twiggy",
+   "role": "Bird",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/twiggy.webp"
+  },
+  {
+   "id": "tybalt",
+   "name": "Tybalt",
+   "role": "Tiger",
+   "personality": "Jock",
+   "icon": "assets/icons/animal-crossing/villagers/tybalt.webp"
+  },
+  {
+   "id": "ursala",
+   "name": "Ursala",
+   "role": "Bear",
+   "personality": "Uchi",
+   "icon": "assets/icons/animal-crossing/villagers/ursala.webp"
+  },
+  {
+   "id": "velma",
+   "name": "Velma",
+   "role": "Goat",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/velma.webp"
+  },
+  {
+   "id": "vesta",
+   "name": "Vesta",
+   "role": "Sheep",
+   "personality": "Normal",
+   "icon": "assets/icons/animal-crossing/villagers/vesta.webp"
+  },
+  {
+   "id": "vic",
+   "name": "Vic",
+   "role": "Bull",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/vic.webp"
+  },
+  {
+   "id": "victoria",
+   "name": "Victoria",
+   "role": "Horse",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/victoria.webp"
+  },
+  {
+   "id": "violet",
+   "name": "Violet",
+   "role": "Gorilla",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/violet.webp"
+  },
+  {
+   "id": "vivian",
+   "name": "Vivian",
+   "role": "Wolf",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/vivian.webp"
+  },
+  {
+   "id": "vladimir",
+   "name": "Vladimir",
+   "role": "Cub",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/vladimir.webp"
+  },
+  {
+   "id": "wade",
+   "name": "Wade",
+   "role": "Penguin",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/wade.webp"
+  },
+  {
+   "id": "walker",
+   "name": "Walker",
+   "role": "Dog",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/walker.webp"
+  },
+  {
+   "id": "walt",
+   "name": "Walt",
+   "role": "Kangaroo",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/walt.webp"
+  },
+  {
+   "id": "wart-jr",
+   "name": "Wart Jr.",
+   "role": "Frog",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/wart-jr.webp"
+  },
+  {
+   "id": "weber",
+   "name": "Weber",
+   "role": "Duck",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/weber.webp"
+  },
+  {
+   "id": "wendy",
+   "name": "Wendy",
+   "role": "Sheep",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/wendy.webp"
+  },
+  {
+   "id": "whitney",
+   "name": "Whitney",
+   "role": "Wolf",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/whitney.webp"
+  },
+  {
+   "id": "willow",
+   "name": "Willow",
+   "role": "Sheep",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/willow.webp"
+  },
+  {
+   "id": "winnie",
+   "name": "Winnie",
+   "role": "Horse",
+   "personality": "Peppy",
+   "icon": "assets/icons/animal-crossing/villagers/winnie.webp"
+  },
+  {
+   "id": "wolfgang",
+   "name": "Wolfgang",
+   "role": "Wolf",
+   "personality": "Cranky",
+   "icon": "assets/icons/animal-crossing/villagers/wolfgang.webp"
+  },
+  {
+   "id": "yuka",
+   "name": "Yuka",
+   "role": "Koala",
+   "personality": "Snooty",
+   "icon": "assets/icons/animal-crossing/villagers/yuka.webp"
+  },
+  {
+   "id": "zell",
+   "name": "Zell",
+   "role": "Deer",
+   "personality": "Smug",
+   "icon": "assets/icons/animal-crossing/villagers/zell.webp"
+  },
+  {
+   "id": "zucker",
+   "name": "Zucker",
+   "role": "Octopus",
+   "personality": "Lazy",
+   "icon": "assets/icons/animal-crossing/villagers/zucker.webp"
+  }
+ ]
+}
