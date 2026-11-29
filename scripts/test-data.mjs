@@ -51,6 +51,7 @@ const EXPECTED = {
   'data/2xko/champions.json': 18, // 2026-11-28, Riot's champion gallery (Wikipedia's table had 15)
   'data/rivals-2/characters.json': 18, // 2026-11-28, without Burnette (out December 1) and Mina (2027)
   'data/genshin/characters.json': 124, // 2026-11-28, Enka.Network's avatars.json with both Travelers
+  'data/zzz/agents.json': 62, // 2026-11-28, Enka.Network's store/zzz/avatars.json
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
