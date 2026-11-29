@@ -52,6 +52,9 @@ const EXPECTED = {
   'data/rivals-2/characters.json': 18, // 2026-11-28, without Burnette (out December 1) and Mina (2027)
   'data/genshin/characters.json': 124, // 2026-11-28, Enka.Network's avatars.json with both Travelers
   'data/zzz/agents.json': 62, // 2026-11-28, Enka.Network's store/zzz/avatars.json
+  'data/elden-ring/classes.json': 10, // 2026-11-28, Elden Ring Fan API, the starting classes
+  'data/elden-ring/weapons.json': 306, // 2026-11-28, base game
+  'data/elden-ring/bosses.json': 103, // 2026-11-28, base game, first of each name
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites

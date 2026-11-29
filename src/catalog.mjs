@@ -78,7 +78,7 @@ export const GAMES = [
   { ...game('genshin', 'Genshin Impact', 'GI', '#5a8a9a', 'rpg-coop-cozy', true), status: 'ready' },
   game('hsr', 'Honkai: Star Rail', 'HSR', '#6a5a9a', 'rpg-coop-cozy', true),
   { ...game('zzz', 'Zenless Zone Zero', 'ZZZ', '#a0803a', 'rpg-coop-cozy', true), status: 'ready' },
-  game('elden-ring', 'Elden Ring', 'ER', '#8a7a4a', 'rpg-coop-cozy', false),
+  { ...game('elden-ring', 'Elden Ring', 'ER', '#8a7a4a', 'rpg-coop-cozy', false), status: 'ready' },
   game('minecraft', 'Minecraft', 'MINE', '#6a8a4a', 'rpg-coop-cozy', false),
   game('animal-crossing', 'Animal Crossing', 'AC', '#5a9a6a', 'rpg-coop-cozy', false),
   game('splatoon-3', 'Splatoon 3', 'SP3', '#a04a8a', 'rpg-coop-cozy', false),
