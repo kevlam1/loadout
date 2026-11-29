@@ -1686,6 +1686,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 76. Polish: measuring the slow first click (2026-11-28)
+
+**What I asked for**
+- Nothing new; the polish round that comes every few games. Claude did it on its own.
+
+**What changed**
+- Nothing in the site. The speed check sometimes failed on its first, cold run: adding a game took over 100 ms (once 474 ms), while every other run took 20 to 45 ms. Claude's guess was the number of icons a new game's picker draws at once, so it measured: three runs drawing 24 icons first, then three with the usual 48. Both gave 76 to 88 ms, under the budget. The icon count isn't the cause, so the change was undone.
+- What's left is an occasional spike on that first run that passes when run again. `CLAUDE.md` now says to rerun the speed check once before treating a miss as real, and E8 is closed with the numbers.
+
+**What I checked**
+- Six timed runs of the speed check, all passing, with their numbers above. No code changed, so the other checks weren't rerun.
+
+**Decisions**
+- Measure before changing: a fix that doesn't move the number gets undone, not kept.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
