@@ -341,6 +341,16 @@ async function brawlhalla() {
   return { files: { 'data/brawlhalla/legends.json': dataFile(`${url}#Playable_characters`, legends, 'role is the legend\'s two weapons, from the weapon matrix') }, icons: [], iconDirs: [] }
 }
 
+// ---------- Marvel vs. Capcom 2: Wikipedia's "Playable characters" (checked 2026-11-28, log entry 68) ----------
+// 56 names under the sub-headings Marvel and Capcom ("a roster of 56 playable characters"). MvC2 is the game players
+// mean by the catalog's "MVC2 & Collection", so its roster is the one used.
+async function mvc() {
+  const { url, items } = await wikiRoster('Marvel_vs._Capcom_2:_New_Age_of_Heroes', 'Playable_characters', 50)
+  const characters = items.map((c) => ({ id: shortId(c.name), name: c.name, role: c.heading }))
+  if (characters.length !== 56) throw new Error(`expected 56 characters, got ${characters.length}`)
+  return { files: { 'data/mvc/characters.json': dataFile(url, characters, 'MvC2\'s 56; role is Marvel or Capcom') }, icons: [], iconDirs: [] }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1037,7 +1047,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

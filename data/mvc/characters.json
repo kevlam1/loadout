@@ -1,0 +1,288 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom_2:_New_Age_of_Heroes#Playable_characters",
+ "note": "MvC2's 56; role is Marvel or Capcom",
+ "checked": "2026-11-29",
+ "count": 56,
+ "items": [
+  {
+   "id": "blackheart",
+   "name": "Blackheart",
+   "role": "Marvel"
+  },
+  {
+   "id": "cable",
+   "name": "Cable",
+   "role": "Marvel"
+  },
+  {
+   "id": "captain-america",
+   "name": "Captain America",
+   "role": "Marvel"
+  },
+  {
+   "id": "colossus",
+   "name": "Colossus",
+   "role": "Marvel"
+  },
+  {
+   "id": "cyclops",
+   "name": "Cyclops",
+   "role": "Marvel"
+  },
+  {
+   "id": "doctor-doom",
+   "name": "Doctor Doom",
+   "role": "Marvel"
+  },
+  {
+   "id": "gambit",
+   "name": "Gambit",
+   "role": "Marvel"
+  },
+  {
+   "id": "hulk",
+   "name": "Hulk",
+   "role": "Marvel"
+  },
+  {
+   "id": "iceman",
+   "name": "Iceman",
+   "role": "Marvel"
+  },
+  {
+   "id": "iron-man",
+   "name": "Iron Man",
+   "role": "Marvel"
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "role": "Marvel"
+  },
+  {
+   "id": "magneto",
+   "name": "Magneto",
+   "role": "Marvel"
+  },
+  {
+   "id": "marrow",
+   "name": "Marrow",
+   "role": "Marvel"
+  },
+  {
+   "id": "omega-red",
+   "name": "Omega Red",
+   "role": "Marvel"
+  },
+  {
+   "id": "psylocke",
+   "name": "Psylocke",
+   "role": "Marvel"
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "role": "Marvel"
+  },
+  {
+   "id": "sabretooth",
+   "name": "Sabretooth",
+   "role": "Marvel"
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel",
+   "role": "Marvel"
+  },
+  {
+   "id": "shuma-gorath",
+   "name": "Shuma-Gorath",
+   "role": "Marvel"
+  },
+  {
+   "id": "silver-samurai",
+   "name": "Silver Samurai",
+   "role": "Marvel"
+  },
+  {
+   "id": "spider-man",
+   "name": "Spider-Man",
+   "role": "Marvel"
+  },
+  {
+   "id": "spiral",
+   "name": "Spiral",
+   "role": "Marvel"
+  },
+  {
+   "id": "storm",
+   "name": "Storm",
+   "role": "Marvel"
+  },
+  {
+   "id": "thanos",
+   "name": "Thanos",
+   "role": "Marvel"
+  },
+  {
+   "id": "venom",
+   "name": "Venom",
+   "role": "Marvel"
+  },
+  {
+   "id": "war-machine",
+   "name": "War Machine",
+   "role": "Marvel"
+  },
+  {
+   "id": "wolverine",
+   "name": "Wolverine",
+   "role": "Marvel"
+  },
+  {
+   "id": "wolverine-with-bone-claws",
+   "name": "Wolverine (with bone claws)",
+   "role": "Marvel"
+  },
+  {
+   "id": "akuma",
+   "name": "Akuma",
+   "role": "Capcom"
+  },
+  {
+   "id": "amingo",
+   "name": "Amingo",
+   "role": "Capcom"
+  },
+  {
+   "id": "anakaris",
+   "name": "Anakaris",
+   "role": "Capcom"
+  },
+  {
+   "id": "bb-hood",
+   "name": "B.B. Hood",
+   "role": "Capcom"
+  },
+  {
+   "id": "cammy-white",
+   "name": "Cammy White",
+   "role": "Capcom"
+  },
+  {
+   "id": "captain-commando",
+   "name": "Captain Commando",
+   "role": "Capcom"
+  },
+  {
+   "id": "charlie",
+   "name": "Charlie",
+   "role": "Capcom"
+  },
+  {
+   "id": "chun-li",
+   "name": "Chun-Li",
+   "role": "Capcom"
+  },
+  {
+   "id": "dan-hibiki",
+   "name": "Dan Hibiki",
+   "role": "Capcom"
+  },
+  {
+   "id": "dhalsim",
+   "name": "Dhalsim",
+   "role": "Capcom"
+  },
+  {
+   "id": "felicia",
+   "name": "Felicia",
+   "role": "Capcom"
+  },
+  {
+   "id": "guile",
+   "name": "Guile",
+   "role": "Capcom"
+  },
+  {
+   "id": "hayato-kanzaki",
+   "name": "Hayato Kanzaki",
+   "role": "Capcom"
+  },
+  {
+   "id": "jill-valentine",
+   "name": "Jill Valentine",
+   "role": "Capcom"
+  },
+  {
+   "id": "jin-saotome",
+   "name": "Jin Saotome",
+   "role": "Capcom"
+  },
+  {
+   "id": "ken-masters",
+   "name": "Ken Masters",
+   "role": "Capcom"
+  },
+  {
+   "id": "m-bison",
+   "name": "M. Bison",
+   "role": "Capcom"
+  },
+  {
+   "id": "mega-man",
+   "name": "Mega Man",
+   "role": "Capcom"
+  },
+  {
+   "id": "morrigan-aensland",
+   "name": "Morrigan Aensland",
+   "role": "Capcom"
+  },
+  {
+   "id": "roll",
+   "name": "Roll",
+   "role": "Capcom"
+  },
+  {
+   "id": "ruby-heart",
+   "name": "Ruby Heart",
+   "role": "Capcom"
+  },
+  {
+   "id": "ryu",
+   "name": "Ryu",
+   "role": "Capcom"
+  },
+  {
+   "id": "sakura-kasugano",
+   "name": "Sakura Kasugano",
+   "role": "Capcom"
+  },
+  {
+   "id": "servbot",
+   "name": "Servbot",
+   "role": "Capcom"
+  },
+  {
+   "id": "sonson",
+   "name": "SonSon",
+   "role": "Capcom"
+  },
+  {
+   "id": "strider-hiryu",
+   "name": "Strider Hiryu",
+   "role": "Capcom"
+  },
+  {
+   "id": "tron-bonne",
+   "name": "Tron Bonne",
+   "role": "Capcom"
+  },
+  {
+   "id": "zangief",
+   "name": "Zangief",
+   "role": "Capcom"
+  }
+ ]
+}
