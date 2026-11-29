@@ -43,7 +43,7 @@ export const GAMES = [
   game('ssbb', 'Smash Brawl', 'SSBB', '#7a6a9a', 'smash', false),
   game('ssb64', 'Smash 64', '64', '#a07a30', 'smash', false),
   { ...game('rocket-league', 'Rocket League', 'RL', '#4a78a8', 'racing-sports', false), status: 'ready' },
-  game('mcsr', 'MCSR', 'MC', '#5a8a4a', 'rpg-coop-cozy', true),
+  { ...game('mcsr', 'MCSR', 'MC', '#5a8a4a', 'rpg-coop-cozy', true), status: 'ready' },
   game('war-thunder', 'War Thunder', 'WT', '#8a6a4a', 'rpg-coop-cozy', false),
   game('ffxiv', 'FFXIV', 'XIV', '#5a70a8', 'rpg-coop-cozy', false),
   game('monster-hunter', 'Monster Hunter', 'MH', '#a8683a', 'rpg-coop-cozy', false),
