@@ -431,6 +431,34 @@ async function smash() {
   }
 }
 
+// ---------- Honkai: Star Rail: Enka.Network's public data (store/hsr), checked 2026-11-28, log entry 72 ----------
+// avatars.json keeps name hashes as strings (honker_characters.json has them as numbers too big for JavaScript);
+// hsr.json "en" maps a hash to the English name. The Trailblazer has one entry per path and body; one is kept.
+// Mar-7th/StarRailRes (named in the to-do list) is AGPL-3.0, so it was not used.
+const HSR_ELEMENTS = { Ice: 'Ice', Fire: 'Fire', Physical: 'Physical', Thunder: 'Lightning', Wind: 'Wind', Quantum: 'Quantum', Imaginary: 'Imaginary' }
+const HSR_PATHS = { Knight: 'Preservation', Warrior: 'Destruction', Rogue: 'The Hunt', Mage: 'Erudition', Shaman: 'Harmony', Warlock: 'Nihility', Priest: 'Abundance', Memory: 'Remembrance', Elation: 'Elation' }
+async function hsr() {
+  const store = 'https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/hsr'
+  const avatars = await getJson(`${store}/avatars.json`)
+  const en = (await getJson(`${store}/hsr.json`)).en
+  const seen = new Set()
+  const characters = []
+  for (const a of Object.values(avatars)) {
+    const name = en[a.AvatarName?.Hash]
+    if (!name || !a.AvatarSideIconPath || seen.has(name)) continue
+    seen.add(name)
+    const id = slug(name)
+    characters.push({ id, name, role: HSR_ELEMENTS[a.Element] ?? a.Element, path: HSR_PATHS[a.AvatarBaseType] ?? a.AvatarBaseType, stars: a.Rarity === 5 ? 5 : 4, icon: `assets/icons/hsr/characters/${id}.webp`, iconUrl: `https://enka.network${a.AvatarSideIconPath}` })
+  }
+  characters.sort((a, b) => a.name.localeCompare(b.name))
+  if (characters.length < 60) throw new Error(`only ${characters.length} characters`)
+  return {
+    files: { 'data/hsr/characters.json': dataFile(`${store}/avatars.json`, characters.map(({ iconUrl, ...c }) => c), 'role is the element; path from AvatarBaseType; one Trailblazer; names from hsr.json (en)') },
+    icons: characters.map((c) => ({ url: c.iconUrl, out: out(c.icon) })),
+    iconDirs: ['assets/icons/hsr/characters'],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1127,7 +1155,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

@@ -1,0 +1,720 @@
+{
+ "source": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/hsr/avatars.json",
+ "note": "role is the element; path from AvatarBaseType; one Trailblazer; names from hsr.json (en)",
+ "checked": "2026-11-29",
+ "count": 89,
+ "items": [
+  {
+   "id": "acheron",
+   "name": "Acheron",
+   "role": "Lightning",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/acheron.webp"
+  },
+  {
+   "id": "aeon-aha",
+   "name": "Aeon ★ Aha",
+   "role": "Quantum",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/aeon-aha.webp"
+  },
+  {
+   "id": "aglaea",
+   "name": "Aglaea",
+   "role": "Lightning",
+   "path": "Remembrance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/aglaea.webp"
+  },
+  {
+   "id": "anaxa",
+   "name": "Anaxa",
+   "role": "Wind",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/anaxa.webp"
+  },
+  {
+   "id": "archer",
+   "name": "Archer",
+   "role": "Quantum",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/archer.webp"
+  },
+  {
+   "id": "argenti",
+   "name": "Argenti",
+   "role": "Physical",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/argenti.webp"
+  },
+  {
+   "id": "arlan",
+   "name": "Arlan",
+   "role": "Lightning",
+   "path": "Destruction",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/arlan.webp"
+  },
+  {
+   "id": "ashveil",
+   "name": "Ashveil",
+   "role": "Lightning",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/ashveil.webp"
+  },
+  {
+   "id": "asta",
+   "name": "Asta",
+   "role": "Fire",
+   "path": "Harmony",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/asta.webp"
+  },
+  {
+   "id": "aventurine",
+   "name": "Aventurine",
+   "role": "Imaginary",
+   "path": "Preservation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/aventurine.webp"
+  },
+  {
+   "id": "aventurine-waveflair",
+   "name": "Aventurine • Waveflair",
+   "role": "Quantum",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/aventurine-waveflair.webp"
+  },
+  {
+   "id": "bailu",
+   "name": "Bailu",
+   "role": "Lightning",
+   "path": "Abundance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/bailu.webp"
+  },
+  {
+   "id": "black-swan",
+   "name": "Black Swan",
+   "role": "Wind",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/black-swan.webp"
+  },
+  {
+   "id": "blade",
+   "name": "Blade",
+   "role": "Wind",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/blade.webp"
+  },
+  {
+   "id": "boothill",
+   "name": "Boothill",
+   "role": "Physical",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/boothill.webp"
+  },
+  {
+   "id": "bronya",
+   "name": "Bronya",
+   "role": "Wind",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/bronya.webp"
+  },
+  {
+   "id": "castorice",
+   "name": "Castorice",
+   "role": "Quantum",
+   "path": "Remembrance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/castorice.webp"
+  },
+  {
+   "id": "cerydra",
+   "name": "Cerydra",
+   "role": "Wind",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/cerydra.webp"
+  },
+  {
+   "id": "cipher",
+   "name": "Cipher",
+   "role": "Quantum",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/cipher.webp"
+  },
+  {
+   "id": "clara",
+   "name": "Clara",
+   "role": "Physical",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/clara.webp"
+  },
+  {
+   "id": "cyrene",
+   "name": "Cyrene",
+   "role": "Ice",
+   "path": "Remembrance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/cyrene.webp"
+  },
+  {
+   "id": "dan-heng",
+   "name": "Dan Heng",
+   "role": "Wind",
+   "path": "The Hunt",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/dan-heng.webp"
+  },
+  {
+   "id": "dan-heng-imbibitor-lunae",
+   "name": "Dan Heng • Imbibitor Lunae",
+   "role": "Imaginary",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/dan-heng-imbibitor-lunae.webp"
+  },
+  {
+   "id": "dan-heng-permansor-terrae",
+   "name": "Dan Heng • Permansor Terrae",
+   "role": "Physical",
+   "path": "Preservation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/dan-heng-permansor-terrae.webp"
+  },
+  {
+   "id": "dr-ratio",
+   "name": "Dr. Ratio",
+   "role": "Imaginary",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/dr-ratio.webp"
+  },
+  {
+   "id": "evanescia",
+   "name": "Evanescia",
+   "role": "Physical",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/evanescia.webp"
+  },
+  {
+   "id": "evernight",
+   "name": "Evernight",
+   "role": "Ice",
+   "path": "Remembrance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/evernight.webp"
+  },
+  {
+   "id": "feixiao",
+   "name": "Feixiao",
+   "role": "Wind",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/feixiao.webp"
+  },
+  {
+   "id": "firefly",
+   "name": "Firefly",
+   "role": "Fire",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/firefly.webp"
+  },
+  {
+   "id": "fu-xuan",
+   "name": "Fu Xuan",
+   "role": "Quantum",
+   "path": "Preservation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/fu-xuan.webp"
+  },
+  {
+   "id": "fugue",
+   "name": "Fugue",
+   "role": "Fire",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/fugue.webp"
+  },
+  {
+   "id": "gallagher",
+   "name": "Gallagher",
+   "role": "Fire",
+   "path": "Abundance",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/gallagher.webp"
+  },
+  {
+   "id": "gepard",
+   "name": "Gepard",
+   "role": "Ice",
+   "path": "Preservation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/gepard.webp"
+  },
+  {
+   "id": "gilgamesh",
+   "name": "Gilgamesh",
+   "role": "Lightning",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/gilgamesh.webp"
+  },
+  {
+   "id": "guinaifen",
+   "name": "Guinaifen",
+   "role": "Fire",
+   "path": "Nihility",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/guinaifen.webp"
+  },
+  {
+   "id": "hanya",
+   "name": "Hanya",
+   "role": "Physical",
+   "path": "Harmony",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/hanya.webp"
+  },
+  {
+   "id": "herta",
+   "name": "Herta",
+   "role": "Ice",
+   "path": "Erudition",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/herta.webp"
+  },
+  {
+   "id": "himeko",
+   "name": "Himeko",
+   "role": "Fire",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/himeko.webp"
+  },
+  {
+   "id": "himeko-nova",
+   "name": "Himeko • Nova",
+   "role": "Fire",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/himeko-nova.webp"
+  },
+  {
+   "id": "hook",
+   "name": "Hook",
+   "role": "Fire",
+   "path": "Destruction",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/hook.webp"
+  },
+  {
+   "id": "huohuo",
+   "name": "Huohuo",
+   "role": "Wind",
+   "path": "Abundance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/huohuo.webp"
+  },
+  {
+   "id": "hyacine",
+   "name": "Hyacine",
+   "role": "Wind",
+   "path": "Remembrance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/hyacine.webp"
+  },
+  {
+   "id": "hysilens",
+   "name": "Hysilens",
+   "role": "Physical",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/hysilens.webp"
+  },
+  {
+   "id": "jade",
+   "name": "Jade",
+   "role": "Quantum",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/jade.webp"
+  },
+  {
+   "id": "jiaoqiu",
+   "name": "Jiaoqiu",
+   "role": "Fire",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/jiaoqiu.webp"
+  },
+  {
+   "id": "jing-yuan",
+   "name": "Jing Yuan",
+   "role": "Lightning",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/jing-yuan.webp"
+  },
+  {
+   "id": "jingliu",
+   "name": "Jingliu",
+   "role": "Ice",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/jingliu.webp"
+  },
+  {
+   "id": "kafka",
+   "name": "Kafka",
+   "role": "Lightning",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/kafka.webp"
+  },
+  {
+   "id": "lingsha",
+   "name": "Lingsha",
+   "role": "Fire",
+   "path": "Abundance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/lingsha.webp"
+  },
+  {
+   "id": "luka",
+   "name": "Luka",
+   "role": "Physical",
+   "path": "Nihility",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/luka.webp"
+  },
+  {
+   "id": "luocha",
+   "name": "Luocha",
+   "role": "Imaginary",
+   "path": "Abundance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/luocha.webp"
+  },
+  {
+   "id": "lynx",
+   "name": "Lynx",
+   "role": "Quantum",
+   "path": "Abundance",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/lynx.webp"
+  },
+  {
+   "id": "march-7th",
+   "name": "March 7th",
+   "role": "Ice",
+   "path": "Preservation",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/march-7th.webp"
+  },
+  {
+   "id": "misha",
+   "name": "Misha",
+   "role": "Ice",
+   "path": "Destruction",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/misha.webp"
+  },
+  {
+   "id": "mortenax-blade",
+   "name": "Mortenax Blade",
+   "role": "Fire",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/mortenax-blade.webp"
+  },
+  {
+   "id": "moze",
+   "name": "Moze",
+   "role": "Lightning",
+   "path": "The Hunt",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/moze.webp"
+  },
+  {
+   "id": "mydei",
+   "name": "Mydei",
+   "role": "Imaginary",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/mydei.webp"
+  },
+  {
+   "id": "natasha",
+   "name": "Natasha",
+   "role": "Physical",
+   "path": "Abundance",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/natasha.webp"
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "role": "Ice",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/pearl.webp"
+  },
+  {
+   "id": "pela",
+   "name": "Pela",
+   "role": "Ice",
+   "path": "Nihility",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/pela.webp"
+  },
+  {
+   "id": "phainon",
+   "name": "Phainon",
+   "role": "Physical",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/phainon.webp"
+  },
+  {
+   "id": "qingque",
+   "name": "Qingque",
+   "role": "Quantum",
+   "path": "Erudition",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/qingque.webp"
+  },
+  {
+   "id": "rappa",
+   "name": "Rappa",
+   "role": "Imaginary",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/rappa.webp"
+  },
+  {
+   "id": "rin-tohsaka",
+   "name": "Rin Tohsaka",
+   "role": "Quantum",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/rin-tohsaka.webp"
+  },
+  {
+   "id": "robin",
+   "name": "Robin",
+   "role": "Physical",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/robin.webp"
+  },
+  {
+   "id": "robin-summeretto",
+   "name": "Robin • Summeretto",
+   "role": "Wind",
+   "path": "Remembrance",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/robin-summeretto.webp"
+  },
+  {
+   "id": "ruan-mei",
+   "name": "Ruan Mei",
+   "role": "Ice",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/ruan-mei.webp"
+  },
+  {
+   "id": "saber",
+   "name": "Saber",
+   "role": "Wind",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/saber.webp"
+  },
+  {
+   "id": "sampo",
+   "name": "Sampo",
+   "role": "Wind",
+   "path": "Nihility",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/sampo.webp"
+  },
+  {
+   "id": "seele",
+   "name": "Seele",
+   "role": "Quantum",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/seele.webp"
+  },
+  {
+   "id": "serval",
+   "name": "Serval",
+   "role": "Lightning",
+   "path": "Erudition",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/serval.webp"
+  },
+  {
+   "id": "silver-wolf",
+   "name": "Silver Wolf",
+   "role": "Quantum",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/silver-wolf.webp"
+  },
+  {
+   "id": "silver-wolf-lv999",
+   "name": "Silver Wolf LV.999",
+   "role": "Imaginary",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/silver-wolf-lv999.webp"
+  },
+  {
+   "id": "sparkle",
+   "name": "Sparkle",
+   "role": "Quantum",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/sparkle.webp"
+  },
+  {
+   "id": "sparxie",
+   "name": "Sparxie",
+   "role": "Fire",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/sparxie.webp"
+  },
+  {
+   "id": "sunday",
+   "name": "Sunday",
+   "role": "Imaginary",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/sunday.webp"
+  },
+  {
+   "id": "sushang",
+   "name": "Sushang",
+   "role": "Physical",
+   "path": "The Hunt",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/sushang.webp"
+  },
+  {
+   "id": "the-dahlia",
+   "name": "The Dahlia",
+   "role": "Fire",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/the-dahlia.webp"
+  },
+  {
+   "id": "the-herta",
+   "name": "The Herta",
+   "role": "Ice",
+   "path": "Erudition",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/the-herta.webp"
+  },
+  {
+   "id": "tingyun",
+   "name": "Tingyun",
+   "role": "Lightning",
+   "path": "Harmony",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/tingyun.webp"
+  },
+  {
+   "id": "topaz-numby",
+   "name": "Topaz & Numby",
+   "role": "Fire",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/topaz-numby.webp"
+  },
+  {
+   "id": "trailblazer",
+   "name": "Trailblazer",
+   "role": "Physical",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/trailblazer.webp"
+  },
+  {
+   "id": "tribbie",
+   "name": "Tribbie",
+   "role": "Quantum",
+   "path": "Harmony",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/tribbie.webp"
+  },
+  {
+   "id": "welt",
+   "name": "Welt",
+   "role": "Imaginary",
+   "path": "Nihility",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/welt.webp"
+  },
+  {
+   "id": "xueyi",
+   "name": "Xueyi",
+   "role": "Quantum",
+   "path": "Destruction",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/xueyi.webp"
+  },
+  {
+   "id": "yanqing",
+   "name": "Yanqing",
+   "role": "Ice",
+   "path": "The Hunt",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/yanqing.webp"
+  },
+  {
+   "id": "yao-guang",
+   "name": "Yao Guang",
+   "role": "Physical",
+   "path": "Elation",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/yao-guang.webp"
+  },
+  {
+   "id": "yukong",
+   "name": "Yukong",
+   "role": "Imaginary",
+   "path": "Harmony",
+   "stars": 4,
+   "icon": "assets/icons/hsr/characters/yukong.webp"
+  },
+  {
+   "id": "yunli",
+   "name": "Yunli",
+   "role": "Physical",
+   "path": "Destruction",
+   "stars": 5,
+   "icon": "assets/icons/hsr/characters/yunli.webp"
+  }
+ ]
+}
