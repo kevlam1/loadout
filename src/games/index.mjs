@@ -56,8 +56,9 @@ import ssb64 from './ssb64.mjs'
 import hsr from './hsr.mjs'
 import ffxiv from './ffxiv.mjs'
 import monsterHunter from './monster-hunter.mjs'
+import minecraft from './minecraft.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6, tekken8, mk1, ggst, dbfz, kofXv, gbvsr, fatalFury, vf5, uni2, twoXko, rivals2, genshin, zzz, eldenRing, rocketLeague, mcsr, brawlhalla, mvc, skullgirls, meltyBlood, ssbu, ssbm, ssb4, ssbb, ssb64, hsr, ffxiv, monsterHunter]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6, tekken8, mk1, ggst, dbfz, kofXv, gbvsr, fatalFury, vf5, uni2, twoXko, rivals2, genshin, zzz, eldenRing, rocketLeague, mcsr, brawlhalla, mvc, skullgirls, meltyBlood, ssbu, ssbm, ssb4, ssbb, ssb64, hsr, ffxiv, monsterHunter, minecraft]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))
