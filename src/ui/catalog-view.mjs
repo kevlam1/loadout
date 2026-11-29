@@ -25,7 +25,7 @@ export function readySentence(games = GAMES) {
   const rest = games.length - names.length
   const join = (list) => (list.length <= 1 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`)
   const lead = names.length > 4 ? `${names.length} games are ready, including ${join(names.slice(0, 4))}.` : `${join(names)} ${names.length === 1 ? 'is' : 'are'} ready.`
-  return `${lead} ${rest} more, from fighting games to every popular Smash, are on the way.`
+  return rest > 0 ? `${lead} ${rest} more ${rest === 1 ? 'is' : 'are'} on the way.` : lead // every Smash is ready now (entry 71)
 }
 
 export function setupCatalog({ search, chips, grid, lead }) {

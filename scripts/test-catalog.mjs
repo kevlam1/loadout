@@ -41,7 +41,7 @@ check(() => assert.equal(categoryLabel('smash'), 'Smash Bros'))
 
 // ---------- search and order on the home page grid (src/ui/catalog-view.mjs) ----------
 const { matches, ordered, readySentence } = await import('../src/ui/catalog-view.mjs')
-check(() => assert.equal(readySentence([{ name: 'A', status: 'ready' }, { name: 'B', status: 'soon' }]), 'A is ready. 1 more, from fighting games to every popular Smash, are on the way.'))
+check(() => assert.equal(readySentence([{ name: 'A', status: 'ready' }, { name: 'B', status: 'soon' }]), 'A is ready. 1 more is on the way.'))
 check(() => assert.match(readySentence([{ name: 'A', status: 'ready' }, { name: 'B', status: 'ready' }, { name: 'C', status: 'ready' }]), /^A, B and C are ready\./))
 check(() => assert.ok(readySentence().startsWith(READY_IDS.length > 4 ? `${READY_IDS.length} games are ready, including` : gameById(READY_IDS[0]).name), 'the home page counts or names the ready games'))
 check(() => assert.match(readySentence([1, 2, 3, 4, 5, 6].map((n) => ({ name: `G${n}`, status: 'ready' }))), /^6 games are ready, including G1, G2, G3 and G4./))
