@@ -48,7 +48,7 @@ export const GAMES = [
   { ...game('ffxiv', 'FFXIV', 'XIV', '#5a70a8', 'rpg-coop-cozy', false), status: 'ready' },
   { ...game('monster-hunter', 'Monster Hunter', 'MH', '#a8683a', 'rpg-coop-cozy', false), status: 'ready' },
   { ...game('stardew', 'Stardew Valley', 'SV', '#6a9a4a', 'rpg-coop-cozy', false), status: 'ready' },
-  game('uma-musume', 'Uma Musume', 'UM', '#b8607f', 'rpg-coop-cozy', false),
+  { ...game('uma-musume', 'Uma Musume', 'UM', '#b8607f', 'rpg-coop-cozy', false), status: 'ready' },
   { ...game('rivals-2', 'Rivals of Aether 2', 'RoA', '#4a7a9a', 'fighting', false), status: 'ready' },
   { ...game('brawlhalla', 'Brawlhalla', 'BH', '#9a6a3a', 'fighting', false), status: 'ready' },
   { ...game('mvc', 'Marvel vs. Capcom (MVC2 & Collection)', 'MVC', '#a04a50', 'fighting', false), status: 'ready' },
