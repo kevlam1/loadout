@@ -68,6 +68,8 @@ const EXPECTED = {
   'data/ffxiv/jobs.json': 33, // 2026-11-28, built from Kevin's icon set
   'data/monster-hunter/weapons.json': 14, // 2026-11-28, OthelloRhin/MHW_Icons_SVG
   'data/monster-hunter/monsters.json': 256, // 2026-11-28, CrimsonNynja/monster-hunter-DB, large monsters only
+  'data/animal-crossing/villagers.json': 391, // 2026-11-28, alexislours/ACNHAPI (archived 2022)
+  'data/animal-crossing/fish.json': 80,
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
