@@ -1,0 +1,118 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Melty_Blood:_Type_Lumina#Characters",
+ "note": "launch roster and free DLC (22); Twi-Lumina's three are left out until it is out",
+ "checked": "2026-11-29",
+ "count": 22,
+ "items": [
+  {
+   "id": "shiki-tohno",
+   "name": "Shiki Tohno",
+   "role": "Launch roster"
+  },
+  {
+   "id": "arcueid-brunestud",
+   "name": "Arcueid Brunestud",
+   "role": "Launch roster"
+  },
+  {
+   "id": "red-arcueid",
+   "name": "Red Arcueid",
+   "role": "Launch roster"
+  },
+  {
+   "id": "ciel",
+   "name": "Ciel",
+   "role": "Launch roster"
+  },
+  {
+   "id": "akiha-tohno",
+   "name": "Akiha Tohno",
+   "role": "Launch roster"
+  },
+  {
+   "id": "hisui",
+   "name": "Hisui",
+   "role": "Launch roster"
+  },
+  {
+   "id": "kohaku",
+   "name": "Kohaku",
+   "role": "Launch roster"
+  },
+  {
+   "id": "hisui-kohaku",
+   "name": "Hisui & Kohaku",
+   "role": "Launch roster"
+  },
+  {
+   "id": "noel",
+   "name": "Noel",
+   "role": "Launch roster"
+  },
+  {
+   "id": "vlov-arkhangel",
+   "name": "Vlov Arkhangel",
+   "role": "Launch roster"
+  },
+  {
+   "id": "michael-roa-valdamjong",
+   "name": "Michael Roa Valdamjong",
+   "role": "Launch roster"
+  },
+  {
+   "id": "kouma-kishima",
+   "name": "Kouma Kishima",
+   "role": "Launch roster"
+  },
+  {
+   "id": "miyako-arima",
+   "name": "Miyako Arima",
+   "role": "Launch roster"
+  },
+  {
+   "id": "saber",
+   "name": "Saber",
+   "role": "Launch roster"
+  },
+  {
+   "id": "dead-apostle-noel",
+   "name": "Dead Apostle Noel",
+   "role": "Free DLC"
+  },
+  {
+   "id": "aoko-aozaki",
+   "name": "Aoko Aozaki",
+   "role": "Free DLC"
+  },
+  {
+   "id": "powered-ciel",
+   "name": "Powered Ciel",
+   "role": "Free DLC"
+  },
+  {
+   "id": "mario-gallo-bestino",
+   "name": "Mario Gallo Bestino",
+   "role": "Free DLC"
+  },
+  {
+   "id": "neco-arc",
+   "name": "Neco-Arc",
+   "role": "Free DLC"
+  },
+  {
+   "id": "mash-kyrielight",
+   "name": "Mash Kyrielight",
+   "role": "Free DLC"
+  },
+  {
+   "id": "ushiwakamaru",
+   "name": "Ushiwakamaru",
+   "role": "Free DLC"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "name": "The Count of Monte Cristo",
+   "role": "Free DLC"
+  }
+ ]
+}

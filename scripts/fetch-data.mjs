@@ -374,6 +374,31 @@ async function skullgirls() {
   return { files: { 'data/skullgirls/characters.json': dataFile(`${url}#Characters`, characters, 'named in the section\'s prose; role is when they were added (Fukua was a free update)') }, icons: [], iconDirs: [] }
 }
 
+// ---------- Melty Blood: Type Lumina: Wikipedia's Characters section (checked 2026-11-28, log entry 70) ----------
+// Items read "Name (Voiced by: ...)". The first item starts with stray CSS and broken markup, so the name is
+// what comes after the last '">' or '}' and before " (Voiced". Groups follow the <dt> labels: launch (14), "Downloadable
+// content" (8), and "Twi-Lumina exclusive" (3, not out yet: left out). The article says 22 in all.
+async function meltyBlood() {
+  const url = 'https://en.wikipedia.org/wiki/Melty_Blood:_Type_Lumina'
+  const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+  if (!res.ok) throw new Error(`${res.status} for ${url}`)
+  const html = await res.text()
+  const start = html.indexOf('id="Characters"')
+  const sec = html.slice(start, html.indexOf('<h2', start + 10))
+  const text = (s) => s.replace(/<sup.*?<\/sup>/gs, '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
+  let group = 'Launch roster'
+  const characters = []
+  for (const m of sec.matchAll(/<dt[^>]*>(.*?)<\/dt>|<li[^>]*>(.*?)<\/li>/gs)) {
+    if (m[1] !== undefined) { group = /downloadable/i.test(m[1]) ? 'Free DLC' : /twi-lumina/i.test(m[1]) ? 'Twi-Lumina' : text(m[1]); continue }
+    const t = text(m[2]); const v = t.lastIndexOf(' (Voiced')
+    if (v < 0 || group === 'Twi-Lumina') continue
+    const name = t.slice(0, v).split(/">|\}/).pop().trim() // the first item ends a run of stray CSS: "...avoid-column} Shiki Tohno"
+    if (name && name.length <= 40) characters.push({ id: shortId(name), name, role: group })
+  }
+  if (characters.length !== 22) throw new Error(`expected 22 characters, got ${characters.length}`)
+  return { files: { 'data/melty-blood/characters.json': dataFile(`${url}#Characters`, characters, 'launch roster and free DLC (22); Twi-Lumina\'s three are left out until it is out') }, icons: [], iconDirs: [] }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1070,7 +1095,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
