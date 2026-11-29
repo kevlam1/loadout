@@ -1,0 +1,68 @@
+{
+ "source": "https://en.wikipedia.org/wiki/List_of_Super_Smash_Bros._series_characters#Playable_characters",
+ "note": "from the series table; role is the franchise; dlc = downloadable",
+ "checked": "2026-11-29",
+ "count": 12,
+ "items": [
+  {
+   "id": "captain-falcon",
+   "name": "Captain Falcon",
+   "role": "F-Zero"
+  },
+  {
+   "id": "donkey-kong",
+   "name": "Donkey Kong",
+   "role": "Donkey Kong"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "role": "Star Fox"
+  },
+  {
+   "id": "jigglypuff",
+   "name": "Jigglypuff",
+   "role": "Pokémon"
+  },
+  {
+   "id": "kirby",
+   "name": "Kirby",
+   "role": "Kirby"
+  },
+  {
+   "id": "link",
+   "name": "Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "luigi",
+   "name": "Luigi",
+   "role": "Mario"
+  },
+  {
+   "id": "mario",
+   "name": "Mario",
+   "role": "Mario"
+  },
+  {
+   "id": "ness",
+   "name": "Ness",
+   "role": "Mother/EarthBound"
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "role": "Pokémon"
+  },
+  {
+   "id": "samus",
+   "name": "Samus",
+   "role": "Metroid"
+  },
+  {
+   "id": "yoshi",
+   "name": "Yoshi",
+   "role": "Yoshi"
+  }
+ ]
+}

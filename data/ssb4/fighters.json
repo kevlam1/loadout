@@ -1,0 +1,305 @@
+{
+ "source": "https://en.wikipedia.org/wiki/List_of_Super_Smash_Bros._series_characters#Playable_characters",
+ "note": "from the series table; role is the franchise; dlc = downloadable",
+ "checked": "2026-11-29",
+ "count": 58,
+ "items": [
+  {
+   "id": "bayonetta",
+   "name": "Bayonetta",
+   "role": "Bayonetta",
+   "dlc": true
+  },
+  {
+   "id": "bowser",
+   "name": "Bowser",
+   "role": "Mario"
+  },
+  {
+   "id": "bowser-jr",
+   "name": "Bowser Jr.",
+   "role": "Mario"
+  },
+  {
+   "id": "captain-falcon",
+   "name": "Captain Falcon",
+   "role": "F-Zero"
+  },
+  {
+   "id": "charizard",
+   "name": "Charizard",
+   "role": "Pokémon"
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud",
+   "role": "Final Fantasy",
+   "dlc": true
+  },
+  {
+   "id": "corrin",
+   "name": "Corrin",
+   "role": "Fire Emblem",
+   "dlc": true
+  },
+  {
+   "id": "dark-pit",
+   "name": "Dark Pit",
+   "role": "Kid Icarus"
+  },
+  {
+   "id": "diddy-kong",
+   "name": "Diddy Kong",
+   "role": "Donkey Kong"
+  },
+  {
+   "id": "donkey-kong",
+   "name": "Donkey Kong",
+   "role": "Donkey Kong"
+  },
+  {
+   "id": "dr-mario",
+   "name": "Dr. Mario",
+   "role": "Mario"
+  },
+  {
+   "id": "duck-hunt",
+   "name": "Duck Hunt",
+   "role": "Duck Hunt"
+  },
+  {
+   "id": "falco",
+   "name": "Falco",
+   "role": "Star Fox"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "role": "Star Fox"
+  },
+  {
+   "id": "ganondorf",
+   "name": "Ganondorf",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "greninja",
+   "name": "Greninja",
+   "role": "Pokémon"
+  },
+  {
+   "id": "ike",
+   "name": "Ike",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "jigglypuff",
+   "name": "Jigglypuff",
+   "role": "Pokémon"
+  },
+  {
+   "id": "king-dedede",
+   "name": "King Dedede",
+   "role": "Kirby"
+  },
+  {
+   "id": "kirby",
+   "name": "Kirby",
+   "role": "Kirby"
+  },
+  {
+   "id": "link",
+   "name": "Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "little-mac",
+   "name": "Little Mac",
+   "role": "Punch-Out!!"
+  },
+  {
+   "id": "lucario",
+   "name": "Lucario",
+   "role": "Pokémon"
+  },
+  {
+   "id": "lucas",
+   "name": "Lucas",
+   "role": "Mother/EarthBound",
+   "dlc": true
+  },
+  {
+   "id": "lucina",
+   "name": "Lucina",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "luigi",
+   "name": "Luigi",
+   "role": "Mario"
+  },
+  {
+   "id": "mario",
+   "name": "Mario",
+   "role": "Mario"
+  },
+  {
+   "id": "marth",
+   "name": "Marth",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "mega-man",
+   "name": "Mega Man",
+   "role": "Mega Man"
+  },
+  {
+   "id": "meta-knight",
+   "name": "Meta Knight",
+   "role": "Kirby"
+  },
+  {
+   "id": "mewtwo",
+   "name": "Mewtwo",
+   "role": "Pokémon",
+   "dlc": true
+  },
+  {
+   "id": "mii-brawler",
+   "name": "Mii Brawler",
+   "role": "Mii"
+  },
+  {
+   "id": "mii-gunner",
+   "name": "Mii Gunner",
+   "role": "Mii"
+  },
+  {
+   "id": "mii-swordfighter",
+   "name": "Mii Swordfighter",
+   "role": "Mii"
+  },
+  {
+   "id": "mr-game-watch",
+   "name": "Mr. Game & Watch",
+   "role": "Game & Watch"
+  },
+  {
+   "id": "ness",
+   "name": "Ness",
+   "role": "Mother/EarthBound"
+  },
+  {
+   "id": "olimar",
+   "name": "Olimar",
+   "role": "Pikmin"
+  },
+  {
+   "id": "pac-man",
+   "name": "Pac-Man",
+   "role": "Pac-Man"
+  },
+  {
+   "id": "palutena",
+   "name": "Palutena",
+   "role": "Kid Icarus"
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "role": "Mario"
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "role": "Pokémon"
+  },
+  {
+   "id": "pit",
+   "name": "Pit",
+   "role": "Kid Icarus"
+  },
+  {
+   "id": "rob",
+   "name": "R.O.B.",
+   "role": "R.O.B."
+  },
+  {
+   "id": "robin",
+   "name": "Robin",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "rosalina-luma",
+   "name": "Rosalina & Luma",
+   "role": "Mario"
+  },
+  {
+   "id": "roy",
+   "name": "Roy",
+   "role": "Fire Emblem",
+   "dlc": true
+  },
+  {
+   "id": "ryu",
+   "name": "Ryu",
+   "role": "Street Fighter",
+   "dlc": true
+  },
+  {
+   "id": "samus",
+   "name": "Samus",
+   "role": "Metroid"
+  },
+  {
+   "id": "sheik",
+   "name": "Sheik",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "shulk",
+   "name": "Shulk",
+   "role": "Xenoblade"
+  },
+  {
+   "id": "sonic",
+   "name": "Sonic",
+   "role": "Sonic the Hedgehog"
+  },
+  {
+   "id": "toon-link",
+   "name": "Toon Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "villager",
+   "name": "Villager",
+   "role": "Animal Crossing"
+  },
+  {
+   "id": "wario",
+   "name": "Wario",
+   "role": "Wario"
+  },
+  {
+   "id": "wii-fit-trainer",
+   "name": "Wii Fit Trainer",
+   "role": "Wii Fit"
+  },
+  {
+   "id": "yoshi",
+   "name": "Yoshi",
+   "role": "Yoshi"
+  },
+  {
+   "id": "zelda",
+   "name": "Zelda",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "zero-suit-samus",
+   "name": "Zero Suit Samus",
+   "role": "Metroid"
+  }
+ ]
+}

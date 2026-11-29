@@ -1,0 +1,203 @@
+{
+ "source": "https://en.wikipedia.org/wiki/List_of_Super_Smash_Bros._series_characters#Playable_characters",
+ "note": "from the series table; role is the franchise; dlc = downloadable",
+ "checked": "2026-11-29",
+ "count": 39,
+ "items": [
+  {
+   "id": "bowser",
+   "name": "Bowser",
+   "role": "Mario"
+  },
+  {
+   "id": "captain-falcon",
+   "name": "Captain Falcon",
+   "role": "F-Zero"
+  },
+  {
+   "id": "charizard",
+   "name": "Charizard",
+   "role": "Pokémon"
+  },
+  {
+   "id": "diddy-kong",
+   "name": "Diddy Kong",
+   "role": "Donkey Kong"
+  },
+  {
+   "id": "donkey-kong",
+   "name": "Donkey Kong",
+   "role": "Donkey Kong"
+  },
+  {
+   "id": "falco",
+   "name": "Falco",
+   "role": "Star Fox"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "role": "Star Fox"
+  },
+  {
+   "id": "ganondorf",
+   "name": "Ganondorf",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "ice-climbers",
+   "name": "Ice Climbers",
+   "role": "Ice Climber"
+  },
+  {
+   "id": "ike",
+   "name": "Ike",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "ivysaur",
+   "name": "Ivysaur",
+   "role": "Pokémon"
+  },
+  {
+   "id": "jigglypuff",
+   "name": "Jigglypuff",
+   "role": "Pokémon"
+  },
+  {
+   "id": "king-dedede",
+   "name": "King Dedede",
+   "role": "Kirby"
+  },
+  {
+   "id": "kirby",
+   "name": "Kirby",
+   "role": "Kirby"
+  },
+  {
+   "id": "link",
+   "name": "Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "lucario",
+   "name": "Lucario",
+   "role": "Pokémon"
+  },
+  {
+   "id": "lucas",
+   "name": "Lucas",
+   "role": "Mother/EarthBound"
+  },
+  {
+   "id": "luigi",
+   "name": "Luigi",
+   "role": "Mario"
+  },
+  {
+   "id": "mario",
+   "name": "Mario",
+   "role": "Mario"
+  },
+  {
+   "id": "marth",
+   "name": "Marth",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "meta-knight",
+   "name": "Meta Knight",
+   "role": "Kirby"
+  },
+  {
+   "id": "mr-game-watch",
+   "name": "Mr. Game & Watch",
+   "role": "Game & Watch"
+  },
+  {
+   "id": "ness",
+   "name": "Ness",
+   "role": "Mother/EarthBound"
+  },
+  {
+   "id": "olimar",
+   "name": "Olimar",
+   "role": "Pikmin"
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "role": "Mario"
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "role": "Pokémon"
+  },
+  {
+   "id": "pit",
+   "name": "Pit",
+   "role": "Kid Icarus"
+  },
+  {
+   "id": "rob",
+   "name": "R.O.B.",
+   "role": "R.O.B."
+  },
+  {
+   "id": "samus",
+   "name": "Samus",
+   "role": "Metroid"
+  },
+  {
+   "id": "sheik",
+   "name": "Sheik",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "snake",
+   "name": "Snake",
+   "role": "Metal Gear"
+  },
+  {
+   "id": "sonic",
+   "name": "Sonic",
+   "role": "Sonic the Hedgehog"
+  },
+  {
+   "id": "squirtle",
+   "name": "Squirtle",
+   "role": "Pokémon"
+  },
+  {
+   "id": "toon-link",
+   "name": "Toon Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "wario",
+   "name": "Wario",
+   "role": "Wario"
+  },
+  {
+   "id": "wolf",
+   "name": "Wolf",
+   "role": "Star Fox"
+  },
+  {
+   "id": "yoshi",
+   "name": "Yoshi",
+   "role": "Yoshi"
+  },
+  {
+   "id": "zelda",
+   "name": "Zelda",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "zero-suit-samus",
+   "name": "Zero Suit Samus",
+   "role": "Metroid"
+  }
+ ]
+}

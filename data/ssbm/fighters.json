@@ -1,0 +1,138 @@
+{
+ "source": "https://en.wikipedia.org/wiki/List_of_Super_Smash_Bros._series_characters#Playable_characters",
+ "note": "from the series table; role is the franchise; dlc = downloadable",
+ "checked": "2026-11-29",
+ "count": 26,
+ "items": [
+  {
+   "id": "bowser",
+   "name": "Bowser",
+   "role": "Mario"
+  },
+  {
+   "id": "captain-falcon",
+   "name": "Captain Falcon",
+   "role": "F-Zero"
+  },
+  {
+   "id": "donkey-kong",
+   "name": "Donkey Kong",
+   "role": "Donkey Kong"
+  },
+  {
+   "id": "dr-mario",
+   "name": "Dr. Mario",
+   "role": "Mario"
+  },
+  {
+   "id": "falco",
+   "name": "Falco",
+   "role": "Star Fox"
+  },
+  {
+   "id": "fox",
+   "name": "Fox",
+   "role": "Star Fox"
+  },
+  {
+   "id": "ganondorf",
+   "name": "Ganondorf",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "ice-climbers",
+   "name": "Ice Climbers",
+   "role": "Ice Climber"
+  },
+  {
+   "id": "jigglypuff",
+   "name": "Jigglypuff",
+   "role": "Pokémon"
+  },
+  {
+   "id": "kirby",
+   "name": "Kirby",
+   "role": "Kirby"
+  },
+  {
+   "id": "link",
+   "name": "Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "luigi",
+   "name": "Luigi",
+   "role": "Mario"
+  },
+  {
+   "id": "mario",
+   "name": "Mario",
+   "role": "Mario"
+  },
+  {
+   "id": "marth",
+   "name": "Marth",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "mewtwo",
+   "name": "Mewtwo",
+   "role": "Pokémon"
+  },
+  {
+   "id": "mr-game-watch",
+   "name": "Mr. Game & Watch",
+   "role": "Game & Watch"
+  },
+  {
+   "id": "ness",
+   "name": "Ness",
+   "role": "Mother/EarthBound"
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "role": "Mario"
+  },
+  {
+   "id": "pichu",
+   "name": "Pichu",
+   "role": "Pokémon"
+  },
+  {
+   "id": "pikachu",
+   "name": "Pikachu",
+   "role": "Pokémon"
+  },
+  {
+   "id": "roy",
+   "name": "Roy",
+   "role": "Fire Emblem"
+  },
+  {
+   "id": "samus",
+   "name": "Samus",
+   "role": "Metroid"
+  },
+  {
+   "id": "sheik",
+   "name": "Sheik",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "yoshi",
+   "name": "Yoshi",
+   "role": "Yoshi"
+  },
+  {
+   "id": "young-link",
+   "name": "Young Link",
+   "role": "The Legend of Zelda"
+  },
+  {
+   "id": "zelda",
+   "name": "Zelda",
+   "role": "The Legend of Zelda"
+  }
+ ]
+}

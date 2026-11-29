@@ -399,6 +399,38 @@ async function meltyBlood() {
   return { files: { 'data/melty-blood/characters.json': dataFile(`${url}#Characters`, characters, 'launch roster and free DLC (22); Twi-Lumina\'s three are left out until it is out') }, icons: [], iconDirs: [] }
 }
 
+// ---------- Smash Bros: Wikipedia's "List of Super Smash Bros. series characters" (checked 2026-11-28, entry 71) ----------
+// One table, one row per fighter, one column per game: a pink cell (#FFE3E3) means not in that game, green means in
+// it, and a cell that says "DLC" means downloadable. Its totals row says 12, 26, 39, 51 (+7 DLC) and 76 (+13 DLC); the
+// script stops unless its counts match. The last column is the franchise (a rowspan, so it is carried down).
+const SMASH_GAMES = [['ssb64', 12], ['ssbm', 26], ['ssbb', 39], ['ssb4', 58], ['ssbu', 89]]
+async function smash() {
+  const url = 'https://en.wikipedia.org/wiki/List_of_Super_Smash_Bros._series_characters'
+  const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+  if (!res.ok) throw new Error(`${res.status} for ${url}`)
+  const table = (await res.text()).match(/<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>(.*?)<\/table>/s)?.[1]
+  if (!table) throw new Error('no fighter table')
+  const text = (s) => s.replace(/<sup.*?<\/sup>/gs, '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#160;/g, ' ').trim()
+  const lists = Object.fromEntries(SMASH_GAMES.map(([id]) => [id, []]))
+  let franchise = '', carry = 0
+  for (const [, row] of table.matchAll(/<tr[^>]*>(.*?)<\/tr>/gs)) {
+    const cells = [...row.matchAll(/<t[hd]([^>]*)>(.*?)<\/t[hd]>/gs)].map(([, attrs, inner]) => ({ attrs, bg: (attrs.match(/background:\s*([^;"]+)/) || [])[1] || '', text: text(inner) }))
+    if (cells.length < 6 || !cells.slice(1, 6).some((c) => c.bg)) continue // the header and totals rows
+    if (cells[6]) { franchise = cells[6].text; carry = Number(cells[6].attrs.match(/rowspan="(\d+)"/)?.[1] ?? 1) - 1 } else if (carry > 0) carry--
+    const name = cells[0].text
+    if (!name || name.length > 40) continue
+    cells.slice(1, 6).forEach((c, i) => {
+      if (!c.bg || c.bg.toUpperCase() === '#FFE3E3') return
+      lists[SMASH_GAMES[i][0]].push({ id: shortId(name), name, role: franchise, ...(/DLC|Downloadable/.test(c.text) ? { dlc: true } : {}) })
+    })
+  }
+  for (const [id, want] of SMASH_GAMES) if (lists[id].length !== want) throw new Error(`${id}: expected ${want} fighters, got ${lists[id].length}`)
+  return {
+    files: Object.fromEntries(SMASH_GAMES.map(([id]) => [`data/${id}/fighters.json`, dataFile(`${url}#Playable_characters`, lists[id], 'from the series table; role is the franchise; dlc = downloadable')])),
+    icons: [], iconDirs: [],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1095,7 +1127,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
