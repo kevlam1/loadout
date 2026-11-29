@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 71 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 72 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">70</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">71</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -686,6 +686,7 @@
     <li><a href="#entry-69"><span class="n">69</span><span>Skullgirls</span></a></li>
     <li><a href="#entry-70"><span class="n">70</span><span>Melty Blood: Type Lumina</span></a></li>
     <li><a href="#entry-71"><span class="n">71</span><span>Every Smash game, from one table</span></a></li>
+    <li><a href="#entry-72"><span class="n">72</span><span>Honkai: Star Rail</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1896,6 +1897,21 @@
 <ul><li>Smash Ultimate, Melee, Smash 4, Brawl and Smash 64 are ready, making 52 ready games. Wikipedia's &quot;List of Super Smash Bros. series characters&quot; has one table with a row per fighter and a column per game, so one fetch writes all five rosters: 12, 26, 39, 58 and 89 fighters, the totals the table itself gives, with each fighter's franchise and a DLC flag.</li><li>The five games share their slots through one file, <code>src/games/smash-common.mjs</code>: top 3 fighters, PR, controller, favorite stage and style. Ultimate adds GSP or Elite Smash, the main's costume number and a Mii Fighter moveset; Melee adds favorite tech and a Slippi code, and its controllers include notched and box.</li><li>The sample cards got their Smash games back, as planned from the prototype: Bob has Ultimate (Steve, Pikachu, Kazuya; Elite Smash, PR #12), and Mika has Melee (Falco, Marth, Fox; PR #4) and Genshin (Furina, Xiangling, Nahida; AR 60).</li><li>The home page said more games were coming &quot;from fighting games to every popular Smash&quot;. Every Smash is ready now, so it just says how many more are on the way.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files and all 7 browser scenarios pass. The first test run failed twice: Smash 4's name has brackets in it, which my pattern for marking games ready skipped, and the credits test wants every data file named in full. Both were fixed.</li><li>Screenshots of Bob's card on the Smash tile at 1280 and 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-72">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-72-body">
+    <span class="num">72</span>
+    <span><span class="title">Honkai: Star Rail</span><span class="sum">Claude made Honkai: Star Rail ready with 89 characters and their icons from Enka.Network, skipping an AGPL-licensed source.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-72-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (B50). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Honkai: Star Rail is the 53rd ready game, with 7 slots: my team of 4 with character icons, favorite path, Trailblaze Level, and, folded away, Memory of Chaos, favorite Light Cone, favorite character, and server.</li><li>The 89 characters, with element, path and icons, come from Enka.Network's data, like Genshin and ZZZ. The to-do list suggested Mar-7th/StarRailRes, but it's AGPL-3.0, so Claude used Enka instead. The Trailblazer has one entry per path and body in the data; the card keeps one.</li><li>One trap: one of Enka's files stores the name hashes as numbers too long for JavaScript, so every lookup missed. Its other file keeps them as text, and that one works.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. Screenshots of a card with a team of 4 at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>

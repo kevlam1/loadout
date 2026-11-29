@@ -109,7 +109,7 @@ Stock icons: check community repos of Smash stock icons; names only as the fallb
 
 RPG, co-op and cozy
 - [x] B49 (log entry 61; 8 slots, 124 characters with element and icons from Enka.Network; genshin.jmp.blue was down). Genshin Impact: top characters (team of 4), main element, Adventure Rank, Spiral Abyss stars, favorite region, favorite weapon, server. `genshin.jmp.blue` (genshin.dev) or Enka.Network assets.
-- [ ] B50. Honkai: Star Rail: team of 4, path and element icons, Trailblaze Level, Memory of Chaos, favorite Light Cone. `Mar-7th/StarRailRes`.
+- [x] B50 (log entry 72; 7 slots, 89 characters with icons from Enka.Network, not StarRailRes (AGPL). Left for its second pass: a Light Cone picker, path and element icons). Honkai: Star Rail: team of 4, path and element icons, Trailblaze Level, Memory of Chaos, favorite Light Cone. `Mar-7th/StarRailRes`.
 - [x] B51 (log entry 62; 8 slots, 62 agents with icons from Enka.Network; Bangboo typed in). Zenless Zone Zero: team of 3 agents, Bangboo, Inter-Knot level, Shiyu Defense.
 - [ ] B52. FFXIV: main job and other jobs (Kevin's icons in `assets/icons/ffxiv/`, roles Tank/Healer/DPS, crafters and gatherers too), data center and world, race and clan, Grand Company, favorite mount and minion (XIVAPI icons), ultimates cleared, Free Company.
 - [ ] B53. Monster Hunter: favorite weapon type (`OthelloRhin/MHW_Icons_SVG`, MIT: 168 weapon SVGs), **top 3 monsters** and the monster they hate (`CrimsonNynja/monster-hunter-DB`, MIT: monsters with icons across the series), which games they played, Hunter Rank, favorite armor set, palico name, playstyle. Make "which game" a slot so the monster list fits the game.

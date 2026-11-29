@@ -1623,6 +1623,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 72. Honkai: Star Rail (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B50). Claude did it on its own.
+
+**What changed**
+- Honkai: Star Rail is the 53rd ready game, with 7 slots: my team of 4 with character icons, favorite path, Trailblaze Level, and, folded away, Memory of Chaos, favorite Light Cone, favorite character, and server.
+- The 89 characters, with element, path and icons, come from Enka.Network's data, like Genshin and ZZZ. The to-do list suggested Mar-7th/StarRailRes, but it's AGPL-3.0, so Claude used Enka instead. The Trailblazer has one entry per path and body in the data; the card keeps one.
+- One trap: one of Enka's files stores the name hashes as numbers too long for JavaScript, so every lookup missed. Its other file keeps them as text, and that one works.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card with a team of 4 at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
