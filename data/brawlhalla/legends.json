@@ -1,0 +1,358 @@
+{
+ "source": "https://en.wikipedia.org/wiki/Brawlhalla#Playable_characters",
+ "note": "role is the legend's two weapons, from the weapon matrix",
+ "checked": "2026-11-29",
+ "count": 70,
+ "items": [
+  {
+   "id": "ada",
+   "name": "Ada",
+   "role": "Blasters and Spear"
+  },
+  {
+   "id": "arcadia",
+   "name": "Arcadia",
+   "role": "Greatsword and Spear"
+  },
+  {
+   "id": "artemis",
+   "name": "Artemis",
+   "role": "Lance and Scythe"
+  },
+  {
+   "id": "asuri",
+   "name": "Asuri",
+   "role": "Katars and Sword"
+  },
+  {
+   "id": "aurus",
+   "name": "Aurus",
+   "role": "Chakram and Spear"
+  },
+  {
+   "id": "azoth",
+   "name": "Azoth",
+   "role": "Axe and Bow"
+  },
+  {
+   "id": "barraza",
+   "name": "Barraza",
+   "role": "Axe and Blasters"
+  },
+  {
+   "id": "bodvar",
+   "name": "Bödvar",
+   "role": "Hammer and Sword"
+  },
+  {
+   "id": "brynn",
+   "name": "Brynn",
+   "role": "Axe and Spear"
+  },
+  {
+   "id": "caspian",
+   "name": "Caspian",
+   "role": "Gauntlets and Katars"
+  },
+  {
+   "id": "cassidy",
+   "name": "Cassidy",
+   "role": "Blasters and Hammer"
+  },
+  {
+   "id": "cross",
+   "name": "Cross",
+   "role": "Blasters and Gauntlets"
+  },
+  {
+   "id": "diana",
+   "name": "Diana",
+   "role": "Blasters and Bow"
+  },
+  {
+   "id": "dusk",
+   "name": "Dusk",
+   "role": "Orb and Spear"
+  },
+  {
+   "id": "ember",
+   "name": "Ember",
+   "role": "Bow and Katars"
+  },
+  {
+   "id": "ezio",
+   "name": "Ezio",
+   "role": "Orb and Sword"
+  },
+  {
+   "id": "fait",
+   "name": "Fait",
+   "role": "Orb and Scythe"
+  },
+  {
+   "id": "gnash",
+   "name": "Gnash",
+   "role": "Hammer and Spear"
+  },
+  {
+   "id": "hattori",
+   "name": "Hattori",
+   "role": "Spear and Sword"
+  },
+  {
+   "id": "imugi",
+   "name": "Imugi",
+   "role": "Axe and Greatsword"
+  },
+  {
+   "id": "isaiah",
+   "name": "Isaiah",
+   "role": "Blasters and Cannon"
+  },
+  {
+   "id": "jaeyun",
+   "name": "Jaeyun",
+   "role": "Greatsword and Sword"
+  },
+  {
+   "id": "jhala",
+   "name": "Jhala",
+   "role": "Axe and Sword"
+  },
+  {
+   "id": "jiro",
+   "name": "Jiro",
+   "role": "Scythe and Sword"
+  },
+  {
+   "id": "kaya",
+   "name": "Kaya",
+   "role": "Bow and Spear"
+  },
+  {
+   "id": "king-zuva",
+   "name": "King Zuva",
+   "role": "Boots and Hammer"
+  },
+  {
+   "id": "koji",
+   "name": "Koji",
+   "role": "Bow and Sword"
+  },
+  {
+   "id": "kor",
+   "name": "Kor",
+   "role": "Gauntlets and Hammer"
+  },
+  {
+   "id": "lady-vera",
+   "name": "Lady Vera",
+   "role": "Chakram and Scythe"
+  },
+  {
+   "id": "lin-fei",
+   "name": "Lin Fei",
+   "role": "Cannon and Katars"
+  },
+  {
+   "id": "loki",
+   "name": "Loki",
+   "role": "Katars and Scythe"
+  },
+  {
+   "id": "lord-vraxx",
+   "name": "Lord Vraxx",
+   "role": "Blasters and Lance"
+  },
+  {
+   "id": "lucien",
+   "name": "Lucien",
+   "role": "Blasters and Katars"
+  },
+  {
+   "id": "magyar",
+   "name": "Magyar",
+   "role": "Greatsword and Hammer"
+  },
+  {
+   "id": "mako",
+   "name": "Mako",
+   "role": "Greatsword and Katars"
+  },
+  {
+   "id": "mirage",
+   "name": "Mirage",
+   "role": "Scythe and Spear"
+  },
+  {
+   "id": "mordex",
+   "name": "Mordex",
+   "role": "Gauntlets and Scythe"
+  },
+  {
+   "id": "munin",
+   "name": "Munin",
+   "role": "Bow and Scythe"
+  },
+  {
+   "id": "nix",
+   "name": "Nix",
+   "role": "Blasters and Scythe"
+  },
+  {
+   "id": "onyx",
+   "name": "Onyx",
+   "role": "Cannon and Gauntlets"
+  },
+  {
+   "id": "orion",
+   "name": "Orion",
+   "role": "Lance and Spear"
+  },
+  {
+   "id": "petra",
+   "name": "Petra",
+   "role": "Gauntlets and Orb"
+  },
+  {
+   "id": "priya",
+   "name": "Priya",
+   "role": "Chakram and Sword"
+  },
+  {
+   "id": "qinghua-baobao",
+   "name": "Qinghua & Baobao",
+   "role": "Cannon and Orb"
+  },
+  {
+   "id": "queen-nai",
+   "name": "Queen Nai",
+   "role": "Katars and Spear"
+  },
+  {
+   "id": "ragnir",
+   "name": "Ragnir",
+   "role": "Axe and Katars"
+  },
+  {
+   "id": "ransom",
+   "name": "Ransom",
+   "role": "Bow and Chakram"
+  },
+  {
+   "id": "rayman",
+   "name": "Rayman",
+   "role": "Axe and Gauntlets"
+  },
+  {
+   "id": "red-raptor",
+   "name": "Red Raptor",
+   "role": "Boots and Orb"
+  },
+  {
+   "id": "reno",
+   "name": "Reno",
+   "role": "Blasters and Orb"
+  },
+  {
+   "id": "rupture",
+   "name": "Rupture",
+   "role": "Katars and Lance"
+  },
+  {
+   "id": "scarlet",
+   "name": "Scarlet",
+   "role": "Hammer and Lance"
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel",
+   "role": "Hammer and Katars"
+  },
+  {
+   "id": "seven",
+   "name": "Seven",
+   "role": "Cannon and Spear"
+  },
+  {
+   "id": "sidra",
+   "name": "Sidra",
+   "role": "Cannon and Sword"
+  },
+  {
+   "id": "sir-roland",
+   "name": "Sir Roland",
+   "role": "Lance and Sword"
+  },
+  {
+   "id": "teros",
+   "name": "Teros",
+   "role": "Axe and Hammer"
+  },
+  {
+   "id": "tezca",
+   "name": "Tezca",
+   "role": "Boots and Gauntlets"
+  },
+  {
+   "id": "thatch",
+   "name": "Thatch",
+   "role": "Blasters and Sword"
+  },
+  {
+   "id": "thea",
+   "name": "Thea",
+   "role": "Boots and Lance"
+  },
+  {
+   "id": "thor",
+   "name": "Thor",
+   "role": "Hammer and Orb"
+  },
+  {
+   "id": "ulgrim",
+   "name": "Ulgrim",
+   "role": "Axe and Lance"
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "role": "Gauntlets and Sword"
+  },
+  {
+   "id": "vector",
+   "name": "Vector",
+   "role": "Bow and Lance"
+  },
+  {
+   "id": "vivi",
+   "name": "Vivi",
+   "role": "Blasters and Boots"
+  },
+  {
+   "id": "volkov",
+   "name": "Volkov",
+   "role": "Axe and Scythe"
+  },
+  {
+   "id": "wu-shang",
+   "name": "Wu Shang",
+   "role": "Gauntlets and Spear"
+  },
+  {
+   "id": "xull",
+   "name": "Xull",
+   "role": "Axe and Cannon"
+  },
+  {
+   "id": "yumiko",
+   "name": "Yumiko",
+   "role": "Bow and Hammer"
+  },
+  {
+   "id": "zariel",
+   "name": "Zariel",
+   "role": "Bow and Gauntlets"
+  }
+ ]
+}

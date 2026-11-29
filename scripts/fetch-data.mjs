@@ -316,6 +316,31 @@ async function eldenRing() {
   }
 }
 
+// ---------- Brawlhalla: Wikipedia's "Playable characters" table (checked 2026-11-28, log entry 66) ----------
+// A weapon-by-weapon matrix: the cell in row A, column B names the legend who uses A and B ("/" or empty = nobody).
+// Brawlhalla is Ubisoft's, whose terms forbid scraping its sites, so nothing comes from them. The article says 70.
+async function brawlhalla() {
+  const url = 'https://en.wikipedia.org/wiki/Brawlhalla'
+  const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'user-agent': 'loadout-data-script' } })
+  if (!res.ok) throw new Error(`${res.status} for ${url}`)
+  const html = await res.text()
+  const start = html.indexOf('id="Playable_characters"')
+  const sec = html.slice(start, html.indexOf('<h2', start + 10))
+  const text = (s) => s.replace(/<sup.*?<\/sup>/gs, '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#160;|&nbsp;/g, ' ').trim()
+  const rows = [...sec.matchAll(/<tr[^>]*>(.*?)<\/tr>/gs)].map((m) => [...m[1].matchAll(/<t[hd][^>]*>(.*?)<\/t[hd]>/gs)].map((c) => text(c[1])))
+  const columns = rows[0].slice(1)
+  const legends = []
+  for (const row of rows.slice(1)) {
+    row.slice(1).forEach((cell, i) => {
+      if (!cell || cell === '/' || cell.length > 40) return
+      legends.push({ id: shortId(cell), name: cell, role: `${row[0]} and ${columns[i]}` })
+    })
+  }
+  legends.sort((a, b) => a.name.localeCompare(b.name))
+  if (legends.length !== 70) throw new Error(`expected 70 legends, got ${legends.length}`)
+  return { files: { 'data/brawlhalla/legends.json': dataFile(`${url}#Playable_characters`, legends, 'role is the legend\'s two weapons, from the weapon matrix') }, icons: [], iconDirs: [] }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -1012,7 +1037,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
