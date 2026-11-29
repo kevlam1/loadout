@@ -1671,6 +1671,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 75. Minecraft (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B57). Claude did it on its own.
+
+**What changed**
+- Minecraft is the 56th ready game, with 7 slots: how I play as the headline (survival, creative, hardcore, servers, modded or redstone), edition, and, folded away, favorite server, mob and block, build style, and playing since. Nothing was copied.
+- The to-do list suggested showing my player head from a skin service. Claude left it out: the page would have to call an outside site with the player's name, and the site never calls outside sources.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. The speed check's cold first run spiked to 474 ms once (the other runs: 21 to 42 ms) and passed twice when run again (79 and 89 ms on the cold run). It's the same E8 problem, a worse case this time.
+- Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

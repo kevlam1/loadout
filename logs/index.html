@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 74 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 75 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">73</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">74</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -689,6 +689,7 @@
     <li><a href="#entry-72"><span class="n">72</span><span>Honkai: Star Rail</span></a></li>
     <li><a href="#entry-73"><span class="n">73</span><span>FFXIV, with my icons</span></a></li>
     <li><a href="#entry-74"><span class="n">74</span><span>Monster Hunter</span></a></li>
+    <li><a href="#entry-75"><span class="n">75</span><span>Minecraft</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1944,6 +1945,21 @@
 <ul><li>Monster Hunter is the 55th ready game, with 8 slots: my top 3 monsters as the headline, main weapon, where I hunt (Wilds, Rise, World...), and, folded away, Hunter Rank, second weapon, the monster I hate, my Palico's name, and how I hunt.</li><li>Both lists come from MIT-licensed sets on GitHub: the 14 weapon types from OthelloRhin's MHW_Icons_SVG (one rarity color of each), and 256 large monsters from CrimsonNynja's monster-hunter-DB, each with its icon from the newest game it's in.</li><li>Two surprises in the data: one weapon folder spells its files &quot;rank&quot; instead of &quot;Rank&quot;, and some icon names in the monster list have no file. The script now reads the icon folder's file list and falls back to the next newest game's icon; only one monster has no icon at all.</li><li>The weapon icons are square, so like Elden Ring's they're kept out of the wide-picture rule.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.</li><li>My mistake: editing that rule with a shell command lost a backslash and broke the script (the editor, card and big-card checks all failed on it). Fixed with the Edit tool. That's the second time tonight, so regular expressions get edited with the Edit tool only.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-75">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-75-body">
+    <span class="num">75</span>
+    <span><span class="title">Minecraft</span><span class="sum">Claude made Minecraft ready with typed-in favorites, and left out a player-head picture that would have meant calling an outside service.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-75-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (B57). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Minecraft is the 56th ready game, with 7 slots: how I play as the headline (survival, creative, hardcore, servers, modded or redstone), edition, and, folded away, favorite server, mob and block, build style, and playing since. Nothing was copied.</li><li>The to-do list suggested showing my player head from a skin service. Claude left it out: the page would have to call an outside site with the player's name, and the site never calls outside sources.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. The speed check's cold first run spiked to 474 ms once (the other runs: 21 to 42 ms) and passed twice when run again (79 and 89 ms on the cold run). It's the same E8 problem, a worse case this time.</li><li>Screenshots of a card at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>
