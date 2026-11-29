@@ -1704,6 +1704,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 77. War Thunder (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B58). Claude did it on its own.
+
+**What changed**
+- War Thunder is the 57th ready game, with 8 slots: main nation as the headline, mode (Arcade, Realistic or Simulator), and, folded away, other nations I grind, top battle rating, favorite ground vehicle, aircraft and ship, and how I play. Nothing was copied; the ten nations and three modes are the game's own, not checked against a source.
+- Claude first made the nations a set of chips as the headline, and the catalog test caught it: a headline has to be a single choice or a top-N pick. So the main nation is the headline, and the other nations are chips.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

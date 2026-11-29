@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 76 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 77 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">75</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">76</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -691,6 +691,7 @@
     <li><a href="#entry-74"><span class="n">74</span><span>Monster Hunter</span></a></li>
     <li><a href="#entry-75"><span class="n">75</span><span>Minecraft</span></a></li>
     <li><a href="#entry-76"><span class="n">76</span><span>Polish: measuring the slow first click</span></a></li>
+    <li><a href="#entry-77"><span class="n">77</span><span>War Thunder</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1978,6 +1979,21 @@
 <ul><li>Six timed runs of the speed check, all passing, with their numbers above. No code changed, so the other checks weren't rerun.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Measure before changing: a fix that doesn't move the number gets undone, not kept.</li><li>Claude's mistake: an apostrophe in this entry's one-line summary broke the summaries script, and Claude's command chain still committed and pushed (an \<code>echo\</code> after the failing step reset it to success). The site wasn't affected, since that script isn't served, but \<code>/logs/\</code> lacked this entry until the next push fixed it. Commands now stop at the first failure before any commit.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-77">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-77-body">
+    <span class="num">77</span>
+    <span><span class="title">War Thunder</span><span class="sum">Claude made War Thunder ready with my main nation as the headline and the other nations as chips, all typed in.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-77-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (B58). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>War Thunder is the 57th ready game, with 8 slots: main nation as the headline, mode (Arcade, Realistic or Simulator), and, folded away, other nations I grind, top battle rating, favorite ground vehicle, aircraft and ship, and how I play. Nothing was copied; the ten nations and three modes are the game's own, not checked against a source.</li><li>Claude first made the nations a set of chips as the headline, and the catalog test caught it: a headline has to be a single choice or a top-N pick. So the main nation is the headline, and the other nations are chips.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>
