@@ -1718,6 +1718,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 78. Stardew Valley, and units on one line (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B59). Claude did it on its own.
+
+**What changed**
+- Stardew Valley is the 58th ready game, with 7 slots: spouse as the headline (the twelve marriage candidates, Krobus as a roommate, or still single), farm map, and, folded away, farm name, favorite villager, favorite crop, perfection, and how I play. Nothing was copied; the lists are the game's own as of 1.6, not checked against a source.
+- Design review: a number with a unit showed the unit on its own line, so perfection read "87" with a lone "%" under it. Units now sit on the number's line ("87%", "1,200 hours"), which also fixes TFT's top 4 rate and TF2's hours.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass (the editor, card and big-card ones again after the unit change). Screenshots of a card at 1280 and 390 px, before and after.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
