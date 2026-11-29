@@ -65,6 +65,7 @@ const EXPECTED = {
   'data/ssb4/fighters.json': 58, // 51 + 7 DLC
   'data/ssbu/fighters.json': 89, // 76 + 13 DLC
   'data/hsr/characters.json': 89, // 2026-11-28, Enka.Network's store/hsr/avatars.json, one Trailblazer
+  'data/ffxiv/jobs.json': 33, // 2026-11-28, built from Kevin's icon set
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
