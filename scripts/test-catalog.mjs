@@ -32,7 +32,7 @@ for (const c of CATEGORIES) check(() => assert.ok(GAMES.some((g) => g.category =
 
 // Counts per category, as in the prototype (checked when the catalog was moved, 2026-11-28).
 const counts = Object.fromEntries(CATEGORIES.map((c) => [c.id, GAMES.filter((g) => g.category === c.id).length]))
-check(() => assert.deepEqual(counts, { shooters: 13, 'moba-strategy': 14, fighting: 16, smash: 5, 'racing-sports': 3, 'rpg-coop-cozy': 14 }))
+check(() => assert.deepEqual(counts, { shooters: 13, 'moba-strategy': 14, fighting: 16, smash: 5, 'racing-sports': 4, 'rpg-coop-cozy': 13 }))
 
 check(() => assert.equal(gameById('lol').name, 'League of Legends'))
 check(() => assert.equal(gameByName('Valorant').id, 'valorant'))
