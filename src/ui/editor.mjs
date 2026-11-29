@@ -2,7 +2,7 @@
 // The draft is kept in this browser (localStorage, in try/catch: the editor works without it). Half-filled values stay
 // in the draft; the preview and the link use checkCard, which leaves out anything not complete or not valid.
 import { h, replace } from './dom.mjs'
-import { icon } from './slot-view.mjs'
+import { icon, isWide } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
 import { envFor, prefetch } from './data.mjs'
@@ -357,7 +357,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const search = h('input', { type: 'search', placeholder: `Search ${items.length}…`, 'aria-label': `Search for ${slot.label}`, autocomplete: 'off' })
     // A list with no pictures (chess openings) gets wider cells with the full name, instead of names cut off.
     const textOnly = items.length > 0 && !items.some((it) => it.icon)
-    const grid = h('div', { class: 'pk-grid' + (/weapons|maps/.test(slot.source) ? ' wide' : '') + (textOnly ? ' text' : '') })
+    const grid = h('div', { class: 'pk-grid' + (isWide(slot.source) ? ' wide' : '') + (textOnly ? ' text' : '') })
     const chipRow = roles.length > 1 && roles.length <= 12 ? h('div', { class: 'tog-row pk-roles' }) : null
     const mono = env.iconStyle(slot.source) === 'mono'
     const backdrop = env.iconStyle(slot.source) === 'backdrop'
@@ -374,7 +374,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       const tile = (it) => {
         const on = isOn(it.id)
         return h('button', { type: 'button', class: 'pk', 'aria-pressed': on ? 'true' : 'false', disabled: !on && isFull() ? true : null, title: it.name, on: { click: () => onPick(it.id) } },
-          icon(it.icon, { mono, backdrop, wide: /weapons|maps/.test(slot.source) }), h('span', null, it.name))
+          icon(it.icon, { mono, backdrop, wide: isWide(slot.source) }), h('span', null, it.name))
       }
       // Big lists draw in two parts: what fits on screen now, the rest when the browser is idle (at most 200 ms later), so
       // a click or keystroke never waits for 100+ icons (log entry 21). The second part used to come on the next frame,
@@ -408,7 +408,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   }
 
   function pickEditor(slot, value, set, head, clearBtn) {
-    const chosen = value ? h('div', { class: 'picked' }, icon(env.item(slot.source, value)?.icon, { mono: env.iconStyle(slot.source) === 'mono', backdrop: env.iconStyle(slot.source) === 'backdrop', wide: /weapons|maps/.test(slot.source) }), h('b', null, env.name(slot.source, value)), clearBtn) : null
+    const chosen = value ? h('div', { class: 'picked' }, icon(env.item(slot.source, value)?.icon, { mono: env.iconStyle(slot.source) === 'mono', backdrop: env.iconStyle(slot.source) === 'backdrop', wide: isWide(slot.source) }), h('b', null, env.name(slot.source, value)), clearBtn) : null
     const open = !value
     return h('div', null, head(), chosen,
       h('details', { class: 'pick-more', open }, h('summary', null, value ? 'Change' : 'Choose'),
