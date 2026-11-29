@@ -34,6 +34,5 @@ export default {
     { id: 'result', type: 'text', display: 'fav', label: 'Best tournament result', optional: true, max: 60, placeholder: 'Top 32 at a Regional' },
     { id: 'cp', type: 'number', label: 'Championship Points', optional: true, min: 0, max: 100000, integer: true },
     { id: 'region', type: 'choice', label: 'Favorite region', optional: true, options: REGIONS.map((r) => ({ id: r, name: cap(r) })) },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Random Battle is the purest test' },
   ],
 }

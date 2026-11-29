@@ -29,6 +29,5 @@ export default {
       { id: 'dive', name: 'Dive' }, { id: 'brawl', name: 'Brawl' }, { id: 'poke', name: 'Poke' }, { id: 'flank', name: 'Flanker' },
       { id: 'shotcaller', name: 'Shotcaller' }, { id: 'one-trick', name: 'One-trick' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Mercy mains carry harder than you think' },
   ],
 }

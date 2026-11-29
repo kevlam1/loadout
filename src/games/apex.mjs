@@ -27,6 +27,5 @@ export default {
       { id: 'battle-royale', name: 'Battle Royale' }, { id: 'ranked', name: 'Ranked' }, { id: 'mixtape', name: 'Mixtape' }, { id: 'tdm', name: 'Team Deathmatch' },
     ] },
     { id: 'map', type: 'text', display: 'fav', label: 'Favorite map', optional: true, max: 30, placeholder: 'Where you love to drop' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Third-partying is a strategy' },
   ],
 }

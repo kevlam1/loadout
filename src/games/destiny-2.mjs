@@ -30,6 +30,5 @@ export default {
       { id: 'nightfalls', name: 'Nightfalls' }, { id: 'strikes', name: 'Strikes' },
     ] },
     { id: 'clan', type: 'text', display: 'fav', label: 'Clan', optional: true, max: 40, placeholder: 'Your clan name' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Fashion is the true endgame' },
   ],
 }

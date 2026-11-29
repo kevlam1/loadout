@@ -20,6 +20,5 @@ export default {
       { id: 'heat', name: 'Heat abuser' }, { id: 'punisher', name: 'Punisher' }, { id: 'lab', name: 'Lab rat' },
     ] },
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Heat makes the game better' },
   ],
 }

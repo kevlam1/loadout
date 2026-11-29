@@ -22,6 +22,5 @@ export default {
       { id: 'rushdown', name: 'Rushdown' }, { id: 'zoner', name: 'Zoner' }, { id: 'grappler', name: 'Grappler' },
       { id: 'footsies', name: 'Footsies' }, { id: 'turtle', name: 'Turtle' }, { id: 'combo', name: 'Combo player' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Modern controls are real controls' },
   ],
 }

@@ -22,6 +22,5 @@ export default {
       { id: 'pubstomper', name: 'Pubstomper' }, { id: 'trader', name: 'Trader' }, { id: 'jumper', name: 'Rocket and sticky jumper' },
       { id: 'mvm', name: 'Mann vs. Machine' }, { id: 'trickstabber', name: 'Trickstabber' }, { id: 'fashion', name: 'Fashion' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Pyro takes more skill than you think' },
   ],
 }

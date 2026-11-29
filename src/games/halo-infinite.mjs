@@ -28,6 +28,5 @@ export default {
       { id: 'slayer', name: 'Slayer' }, { id: 'objective', name: 'Objective player' }, { id: 'sniper', name: 'Sniper' },
       { id: 'driver', name: 'Vehicle driver' }, { id: 'support', name: 'Callouts and support' }, { id: 'casual', name: 'Here for fun' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Fiesta is the best playlist' },
   ],
 }

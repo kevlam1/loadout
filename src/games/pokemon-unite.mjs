@@ -28,6 +28,5 @@ export default {
     { id: 'until-the-end', type: 'choice', label: 'Playing until the end?', optional: true, help: 'UNITE ends on March 23, 2027', options: [
       { id: 'yes', name: 'Until the very last match' }, { id: 'maybe', name: 'Probably' }, { id: 'stopped', name: 'Already said goodbye' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Zapdos decides every match' },
   ],
 }

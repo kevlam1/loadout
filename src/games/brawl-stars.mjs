@@ -32,6 +32,5 @@ export default {
       { id: 'ranked-grinder', name: 'Ranked grinder' }, { id: 'collector', name: 'Collector' },
     ] },
     { id: 'club', type: 'text', display: 'fav', label: 'Club', optional: true, max: 32, placeholder: 'Club name' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Showdown is the best mode' },
   ],
 }

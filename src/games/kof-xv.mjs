@@ -16,6 +16,5 @@ export default {
     ] },
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'favorite', type: 'pick', label: 'All-time favorite fighter', source: 'kof-xv/characters', optional: true },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Anchor wins the match' },
   ],
 }

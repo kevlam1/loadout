@@ -21,6 +21,5 @@ export default {
     ] },
     { id: 'costume', type: 'text', display: 'fav', label: 'Favorite costume', optional: true, max: 40, placeholder: 'The skin you always wear' },
     { id: 'map', type: 'text', display: 'fav', label: 'Favorite map', optional: true, max: 30, placeholder: 'Where you love to fight' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Triple support is fine' },
   ],
 }

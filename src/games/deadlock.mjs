@@ -20,6 +20,5 @@ export default {
     { id: 'item', type: 'text', display: 'fav', label: 'Favorite item', optional: true, max: 40, placeholder: 'The one you always buy' },
     { id: 'build', type: 'text', display: 'fav', label: 'Go-to build', optional: true, max: 60, placeholder: 'Spirit, gun or melee' },
     { id: 'since', type: 'text', display: 'fav', label: 'Playing since', optional: true, max: 30, placeholder: 'A month or a patch' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Melee builds are underrated' },
   ],
 }

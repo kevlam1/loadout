@@ -24,6 +24,5 @@ export default {
       { id: 'droner', name: 'Droner' }, { id: 'hard-breacher', name: 'Hard breacher' }, { id: 'spawn-peeker', name: 'Spawn peeker' },
       { id: 'flanker', name: 'Flanker' }, { id: 'utility', name: 'Utility first' }, { id: 'clutch', name: 'Clutch player' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Shields are fine actually' },
   ],
 }

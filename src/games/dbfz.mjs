@@ -15,6 +15,5 @@ export default {
     ] },
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'favorite', type: 'pick', label: 'Favorite to watch', source: 'dbfz/characters', optional: true, help: 'Who you love to see, even if you don\'t play them' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Anchor is the most important spot' },
   ],
 }

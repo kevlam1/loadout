@@ -24,6 +24,5 @@ export default {
     ] },
     { id: 'learning', type: 'pick', label: "Civ I'm learning", source: 'aoe2/civs', optional: true },
     { id: 'nemesis', type: 'pick', label: "Civ I can't stand", source: 'aoe2/civs', optional: true },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Trebuchets are the best unit' },
   ],
 }

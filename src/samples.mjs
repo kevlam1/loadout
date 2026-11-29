@@ -26,7 +26,6 @@ export const SAMPLES = {
           nemesis: 'blitzcrank',
           mastery: 412000,
           playstyle: ['shotcaller', 'team-player'],
-          'hot-take': 'Enchanters are harder than they look',
         },
       },
       {
@@ -71,7 +70,6 @@ export const SAMPLES = {
           map: 'icebox',
           learning: 'yoru',
           'team-role': ['entry', 'op-main'],
-          'hot-take': 'Duelists should entry. Every round.',
         },
       },
       {

@@ -23,6 +23,5 @@ export default {
     { id: 'agent', type: 'pick', label: 'Favorite agent', source: 'cs2/agents', optional: true },
     { id: 'map', type: 'text', display: 'fav', label: 'Favorite map', optional: true, max: 30, placeholder: 'Where you want to play' },
     { id: 'team', type: 'text', display: 'fav', label: 'Favorite pro team', optional: true, max: 40, placeholder: 'Who you cheer for at Majors' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Eco rounds win games' },
   ],
 }

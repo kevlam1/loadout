@@ -43,6 +43,5 @@ export default {
       { id: 'shotcaller', name: 'Shotcaller' }, { id: 'one-trick', name: 'One-trick' }, { id: 'team-player', name: 'Team player' },
       { id: 'tilt-proof', name: 'Tilt-proof' }, { id: 'late-game', name: 'Late-game scaler' }, { id: 'early-game', name: 'Early-game bully' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Yuumi is a real champion' },
   ],
 }

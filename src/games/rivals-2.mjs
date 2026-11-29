@@ -23,6 +23,5 @@ export default {
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'stage', type: 'text', display: 'fav', label: 'Favorite stage', optional: true, max: 40, placeholder: 'The one you always pick' },
     { id: 'since', type: 'text', display: 'fav', label: 'Playing since', optional: true, max: 30, placeholder: 'Rivals 1, the beta or launch' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Parry should come back to every platform fighter' },
   ],
 }

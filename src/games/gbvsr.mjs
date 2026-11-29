@@ -15,6 +15,5 @@ export default {
     { id: 'skybound', type: 'text', display: 'fav', label: 'Favorite Skybound Art', optional: true, max: 40, placeholder: 'Whose, and which one' },
     { id: 'rpg', type: 'choice', label: 'Also play the Granblue Fantasy RPG?', optional: true, options: [{ id: 'yes', name: 'Yes' }, { id: 'no', name: 'No' }, { id: 'used-to', name: 'I used to' }] },
     { id: 'favorite', type: 'pick', label: 'Favorite character in the story', source: 'gbvsr/characters', optional: true },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Lowain is top tier' },
   ],
 }

@@ -36,6 +36,5 @@ export default {
       { id: 'shotcaller', name: 'Shotcaller' }, { id: 'one-trick', name: 'One-trick' }, { id: 'team-player', name: 'Team player' },
       { id: 'on-the-go', name: 'Plays on the go' }, { id: 'tilt-proof', name: 'Tilt-proof' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Wild Rift Baron fights are better than PC' },
   ],
 }

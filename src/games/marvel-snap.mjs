@@ -29,6 +29,5 @@ export default {
     { id: 'deck', type: 'text', display: 'fav', label: 'Go-to deck', optional: true, max: 60, placeholder: 'Ongoing control' },
     { id: 'location', type: 'text', display: 'fav', label: 'Favorite location', optional: true, max: 40, placeholder: 'The one you hope to see' },
     { id: 'variant', type: 'text', display: 'fav', label: 'Favorite variant', optional: true, max: 60, placeholder: 'The art you show off' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Retreating is a skill' },
   ],
 }

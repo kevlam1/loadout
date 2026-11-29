@@ -26,6 +26,5 @@ export default {
       { id: 'turtle', name: 'Turtle' }, { id: 'harass', name: 'Harass' }, { id: 'micro', name: 'Micro god' },
     ] },
     { id: 'pro', type: 'text', display: 'fav', label: 'Favorite pro', optional: true, max: 30, placeholder: 'Who you love to watch' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Mech is underrated' },
   ],
 }

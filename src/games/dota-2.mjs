@@ -39,6 +39,5 @@ export default {
       { id: 'farmer', name: 'Farmer' }, { id: 'fighter', name: 'Early fighter' }, { id: 'ganker', name: 'Ganker' }, { id: 'warder', name: 'Ward master' },
       { id: 'shotcaller', name: 'Shotcaller' }, { id: 'stacker', name: 'Stacker' }, { id: 'turbo', name: 'Turbo player' }, { id: 'one-trick', name: 'One-trick' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Pos 5 is the hardest role' },
   ],
 }

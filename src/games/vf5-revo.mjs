@@ -18,6 +18,5 @@ export default {
     ] },
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'since', type: 'text', display: 'fav', label: 'Playing Virtua Fighter since', optional: true, max: 30, placeholder: 'A year or a version' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'VF is the purest 3D fighter' },
   ],
 }

@@ -17,6 +17,5 @@ export default {
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'favorite', type: 'pick', label: 'Favorite character in the story', source: 'uni2/characters', optional: true },
     { id: 'since', type: 'text', display: 'fav', label: 'Playing since', optional: true, max: 30, placeholder: 'Exe:Late, [st], [cl-r] or II' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'The GRD system is genius' },
   ],
 }

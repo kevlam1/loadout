@@ -33,6 +33,5 @@ export default {
     ] },
     { id: 'duo', type: 'text', display: 'fav', label: 'Double Up partner', optional: true, max: 32, placeholder: 'Their name' },
     { id: 'top4', type: 'number', label: 'Top 4 rate', optional: true, min: 0, max: 100, unit: '%' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Fast 8 is always right' },
   ],
 }

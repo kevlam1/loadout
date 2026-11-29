@@ -32,6 +32,5 @@ export default {
       { id: 'support', name: 'Support' }, { id: 'op-main', name: 'Op main' }, { id: 'clutch', name: 'Clutch player' }, { id: 'comms', name: 'Good comms' },
     ] },
     { id: 'crosshair', type: 'text', label: 'Crosshair code', optional: true, max: 120, placeholder: '0;P;c;5;h;0;m;1;0l;4;0o;2;0a;1;0f;0;1b;0' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'The Bucky is a sniper' },
   ],
 }

@@ -18,6 +18,5 @@ export default {
       { id: 'flanker', name: 'Portal flanker' }, { id: 'escape-artist', name: 'Escape artist' }, { id: 'trickshot', name: 'Trickshots through portals' },
       { id: 'closer', name: 'Portal closer' }, { id: 'no-portals', name: 'Who needs portals' },
     ] },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Portals win more fights than aim' },
   ],
 }

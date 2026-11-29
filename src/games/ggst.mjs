@@ -18,6 +18,5 @@ export default {
     ] },
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'lobby', type: 'text', display: 'fav', label: 'Lobby avatar', optional: true, max: 40, placeholder: 'How your avatar looks' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'The music is half the game' },
   ],
 }

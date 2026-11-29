@@ -23,6 +23,5 @@ export default {
       { id: 'fashion', name: 'Fashion' }, { id: 'squad-leader', name: 'Squad leader' }, { id: 'chill', name: 'Here for the vibes' },
     ] },
     { id: 'emote', type: 'text', display: 'fav', label: 'Favorite emote', optional: true, max: 40, placeholder: 'The one you always use' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Zero Build is the real game' },
   ],
 }

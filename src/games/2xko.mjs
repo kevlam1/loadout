@@ -34,6 +34,5 @@ export default {
     { id: 'partner', type: 'text', display: 'fav', label: 'Duo partner', optional: true, max: 32, placeholder: 'Who you queue with' },
     { id: 'combo', type: 'text', display: 'fav', label: 'Go-to combo', optional: true, max: 60, placeholder: 'Your bread and butter' },
     { id: 'wish', type: 'pick', label: 'League champion I want in 2XKO', source: 'lol/champions', optional: true },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Freestyle is still too strong' },
   ],
 }

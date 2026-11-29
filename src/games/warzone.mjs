@@ -18,6 +18,5 @@ export default {
     { id: 'kills', type: 'number', label: 'Kill record (one match)', optional: true, min: 0, max: 200, integer: true },
     { id: 'map', type: 'text', display: 'fav', label: 'Favorite map', optional: true, max: 30, placeholder: 'Where you love to drop' },
     { id: 'squad', type: 'text', display: 'fav', label: 'Squad', optional: true, max: 40, placeholder: 'Who you drop with' },
-    { id: 'hot-take', type: 'text', label: 'Hot take', optional: true, max: 80, placeholder: 'Resurgence is the best mode' },
   ],
 }
