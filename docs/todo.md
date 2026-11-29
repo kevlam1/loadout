@@ -16,7 +16,7 @@ Before building a game, write down in the log **every way a player of that game 
 - **What** they love: favorite item, weapon, skin, map, mode, deck, monster, mount, car, track, opening, team.
 - **Pride**: peak rank and current rank, a title, a badge, a personal best, a tournament result, hours or years played, mastery level, a rare achievement.
 - **Social**: who they duo with, their club/guild/clan/team, the server or region, "looking for" (duo, team, casual).
-- **Flavor**: a quote, a hot take ("most overrated champion"), a favorite moment, their most hated enemy/monster.
+- **Flavor**: a quote, a favorite moment, their most hated enemy/monster. (Kevin removed the hot take slot on 2026-11-28, log entry 60.)
 Not every prompt fits every game; pick what that game's players actually brag about. More slots are better than fewer, as long as the editor stays clear (optional slots start collapsed).
 
 ## Icons and pictures (Kevin, 2026-11-28)
@@ -47,13 +47,14 @@ Use icons and images that exist online for free: open-source repos, community AP
 - [x] A11 (log entry 16; the "Ready" / "Coming soon" labels came early in entry 13). **Catalog polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added; the game search matches short names too ("lol", "val", "ssbu").
 
 ## Part B: one game per round (League and Valorant are in A6)
+**Next, Kevin's order (2026-11-28): B49 Genshin, B51 ZZZ, B54 Elden Ring, B55 Rocket League, B56 MCSR, then back to B38.**
 Each line: candidate slots, then data/icon sources **to check** (not verified yet). Run the expression question anyway; these are starting points.
 
 MOBA and strategy
 - [x] B1 (log entry 17; 12 slots. Left for its second pass: augments, which are 1,604 entries across modes in CommunityDragon's data, and Hyper Roll ranks, which could not be confirmed). TFT: favorite traits, favorite comp (text), favorite augment, Little Legend, arena skin, rank + peak, Double Up partner. CommunityDragon TFT data (traits, champions, augments, companions).
 - [x] B2 (log entry 18; 10 slots. Left for its second pass: Wild Rift items, and rank emblems once a source is found; Master/Grandmaster divisions are unclear in Riot's own pages). Wild Rift: top 3 champions, lane, rank (its own tiers), favorite item. Check whether Data Dragon icons match its roster; official site for the roster.
 - [x] B3 (log entry 19; 10 slots. Left for its second pass: couriers and wards, Valve's own medal and attribute wording once a readable Valve page is found). Dota 2: top 3 heroes, position 1-5, rank medal + MMR, favorite item, favorite courier/ward (text). `odota/dotaconstants` (heroes, items) and Dota's CDN images.
-- [ ] B4 BLOCKED (log entry 20): smite2.com builds its god list with scripts after the page loads, and the only data behind it is Hi-Rez's internal content API, which was not probed (the permission check refused it as unauthorized access, rightly). Needs a public source: a fan wiki that allows reading, or Kevin's OK to type the gods from the in-game list. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.
+- [ ] B4 (Kevin, 2026-11-28: continue; find a wiki or source whose robots.txt and terms allow reading, else type the gods in) (log entry 20): smite2.com builds its god list with scripts after the page loads, and the only data behind it is Hi-Rez's internal content API, which was not probed (the permission check refused it as unauthorized access, rightly). Needs a public source: a fan wiki that allows reading, or Kevin's OK to type the gods from the in-game list. Smite 2: top 3 gods, role (Solo/Jungle/Mid/Carry/Support), pantheon, rank, favorite item.
 - [x] B5 (log entry 20; 9 slots; ranked classes unconfirmed so the rank is text; UNITE ends March 23, 2027). Pokémon Unite: top 3 Pokémon, role (Attacker/Defender/Supporter/Speedster/All-Rounder), lane, rank, held items. PokéAPI sprites (`PokeAPI/sprites`).
 - [x] B6 (log entry 22; 9 slots. Left for its second pass: tower troops and Path of Legends league names, once checked; the card data names stop at 2023, newer cards are named from file names). Clash Royale: current deck of 8 (card picks), favorite card, trophies/arena, best season finish, clan. RoyaleAPI's `cr-api-assets` / `cr-api-data`.
 - [x] B7 (log entry 23; 10 slots. Left for its second pass: favorite gadget and star power, which the CDN and BrawlAPI also have, and favorite skin). Brawl Stars: top 3 brawlers, trophies, favorite mode, favorite skin, club. Brawlify / BrawlAPI assets.
@@ -97,8 +98,6 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [ ] B39. Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
 - [ ] B40. Skullgirls: team of one to three, assists.
 - [ ] B41. Melty Blood: Type Lumina.
-- [ ] B42. Killer Instinct.
-- [ ] B43. Tekken 7.
 
 Smash Bros (shared roster code where the games overlap; costumes/alts as a slot; tag, local PR, favorite stage, controller: GameCube/Pro/joycon/box)
 - [ ] B44. Smash Ultimate: fighters with alt costume number, Elite Smash, PR, favorite stage, Mii fighter moveset (text).
@@ -127,13 +126,9 @@ RPG, co-op and cozy
 Racing and sports
 - [ ] B63. Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.
 - [ ] B64. Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
-- [ ] B65. iRacing: license class per category (colored badges drawn by us), iRating, favorite series and car, team.
-- [ ] B66. EA FC: favorite club (crest or colors), division, Ultimate Team favorite player, formation.
-- [ ] B67. Madden: favorite team, mode, favorite playbook.
 - [ ] B68. Fall Guys: crowns, favorite round, favorite costume.
 
 ## Part C: the card and the site (between games when a game is blocked, then after Part B)
-- [ ] C1. "Who I play with": up to 5 friends, each a link to their own card (validated) with a name and the games you play together.
 - [ ] C2. Playstyle and availability: tags (Casual, Ranked grinder, Tournament, Lore nerd, Completionist...), time zone and usual play times (no exact location), voice chat yes/no, languages, "looking for".
 - [ ] C3. Platforms and setup: PC/PlayStation/Xbox/Switch/mobile icons, input device, "my setup" (mouse, keyboard, controller, headset as text).
 - [ ] C4. Card themes: accent colors from the palette, a background pattern, per card, kept in the link.
@@ -142,7 +137,7 @@ Racing and sports
 - [ ] C7. Game order on the card, and hide a game from the card without deleting it.
 - [ ] C8. Sample gallery: 6 to 10 made-up cards (clearly labeled) showing different kinds of players, linked from the home page.
 - [ ] C9. "Hall of fame": up to 3 proud moments or achievements (text plus game).
-- [ ] C10. "Currently playing" and "all-time favorite game" on the card.
+- [ ] C10. "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)
 - [ ] C11. Compare two cards side by side (paste two links): games in common, shared mains.
 - [ ] C12. Editor quality: undo (also for removing a game, which has no confirm today), keyboard shortcuts (`/` to search, Esc to close), recently picked items first, drag to reorder picks with a mouse (buttons work today), "Start from a sample card".
 - [ ] C13. Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
@@ -156,6 +151,8 @@ Racing and sports
 
 ## Part D: second pass on every game (after Part B)
 - [ ] D1. For each ready game, ask the expression question again with fresh eyes, add at least two new slots, and better icons where they exist. One game per round; add a line here for each game as you start it.
+- [ ] D2. Apex Legends with the API key Kevin gave (2026-11-28, `.env` APEX_API_KEY): read the API's terms first; if it allows a fetch script, use it for legend names (no EA art unless its terms say so). Only `scripts/fetch-data.mjs` reads the key; never in the page.
+- [ ] D3. Destiny 2 with the Bungie API key Kevin gave (2026-11-28, `.env` BUNGIE_API_KEY): read Bungie's API terms, then fetch exotic and raid names from the manifest in `scripts/fetch-data.mjs` and turn those typed slots into pickers. The key never reaches the page.
 
 ## Part E: UI and polish (mix one in every 5 rounds)
 - [x] E1 (log entry 21; `scripts/checks/speed.js` keeps measuring it). Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
@@ -167,12 +164,9 @@ Racing and sports
 - [x] E6 (log entry 34). Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.
 
 ## Part F: keep this list full
-- [ ] F1. **Whenever fewer than 20 items are open, spend one round brainstorming at least 15 new ideas** (new slots, new games beyond the catalog, card features, UI ideas, fun extras) and add them to the right part. Never finish a night with an empty list.
+- [ ] F1. Whenever fewer than 20 items are open, spend one round brainstorming new card features, UI ideas and fun extras, and add them to the right part.
 
 ## Needs Kevin (do not start alone)
-- Destiny 2 exotics and raids (B19): the names are in Bungie's manifest, which needs a free API key from bungie.net/en/Application (a secret, so it stays in `.env` and only the fetch script uses it). Options: Kevin makes a key, or keep exotics and raids typed in.
-- Deadlock hero list (B17): deadlock-api.com's data API (api.deadlock-api.com/v1/assets, MIT code) is built for apps to use, but its robots.txt disallows everything except its docs, and deadlock.wiki blocks ClaudeBot. Options: Kevin reads the API's docs and decides whether app use is welcome despite robots.txt, or keep Deadlock typed in.
-- EA games (Apex Legends B14, and later Battlefield, EA Sports FC, Madden, The Sims...): EA's robots.txt reserves all its content, "on any other platforms" too, against web scraping and data mining without written permission. So their legends, weapons, maps and art are typed in, not copied. Options: keep them typed in, or Kevin decides a short hand-checked list of names (no art) is fine.
-- Marvel Snap card and location lists (B12): Marvel Snap Zone's robots.txt disallows its card endpoint (`/getinfo/`) for all robots and blocks AI crawlers, so it is out. snap.fan's terms say "Automated scraping is discouraged; contact us if you'd like bulk access to card data." Options: Kevin emails snap.fan for bulk access, or OK to keep Marvel Snap typed-in only.
-- Smite 2 (B4): a source for the god list. The official page builds it with scripts and its data API is internal. Options: a wiki that allows reading, or OK to type the gods from the in-game list.
+- Deadlock hero list (B17): deadlock-api.com's data API (api.deadlock-api.com/v1/assets, MIT code) is built for apps to use, but its robots.txt disallows everything except its docs, and deadlock.wiki blocks ClaudeBot. Options: Kevin reads the API's docs and decides whether app use is welcome despite robots.txt, or keep Deadlock typed in. Kevin pointed to github.com/deadlock-api/openapi-clients (2026-11-28); those clients call the same api.deadlock-api.com host, whose robots.txt disallows it, so this still needs Kevin's explicit OK to use it despite robots.txt.
+- EA games (Apex Legends B14, Battlefield, The Sims...): EA's robots.txt reserves its content against scraping, so their names and art are typed in. Kevin removed EA FC and Madden (2026-11-28). Kevin gave an Apex API key (in `.env` as APEX_API_KEY): see D2.
 - Accounts, username search, Supabase, Next.js, any npm package, anything paid, a custom domain.
