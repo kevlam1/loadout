@@ -1545,6 +1545,24 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 67. Polish: teams of 4, long names, square weapon art (2026-11-28)
+
+**What I asked for**
+- Nothing new; this is the polish round that comes every few games. Claude did it on its own.
+
+**What changed**
+- On a card, top picks are a grid of tiles at least 84 px wide, so a team of 4 (Genshin) wrapped 3+1. They're now at least 68 px, and 4 fit in one row on a phone and on a desktop.
+- Names in those tiles were cut to one line ("Sangonomiya ..."). They now wrap to two lines and hyphenate long words.
+- The page drew every list with "weapons" in its name as wide pictures, because Valorant's and CS2's guns are wide. Elden Ring's weapon art is square, so it shrank into a thin strip. One shared rule now leaves Elden Ring out, used by both the card and the editor (it was copied in four places).
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass, the speed check included. Screenshots of a card with a Genshin team of 4 and Elden Ring weapons at 1280 and 390 px.
+
+**Decisions**
+- The speed check's cold first run (E8) stays on the list: it passed this time, but it has failed before with and without new games.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

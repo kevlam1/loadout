@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  67: 'In a polish round, Claude fit a team of 4 on one row, let long names wrap, and drew Elden Ring weapons square instead of as thin strips.',
   66: 'Claude made Brawlhalla ready with its 70 legends and their weapon pairs, read from a weapon-by-weapon table on Wikipedia.',
   65: 'Claude made MCSR ready with the speedrun category as its headline, which finished the five games I asked for.',
   64: 'Claude made Rocket League ready with the hitbox as its headline and typed-in ranks, and moved it to Racing & sports.',
