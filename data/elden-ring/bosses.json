@@ -1,0 +1,620 @@
+{
+ "source": "https://eldenring.fanapis.com/api/bosses",
+ "note": "base game; role is the region; first of each name",
+ "checked": "2026-11-29",
+ "count": 103,
+ "items": [
+  {
+   "id": "abductor-virgins",
+   "name": "Abductor Virgins",
+   "role": "Mount Gelmir"
+  },
+  {
+   "id": "adan-thief-of-fire",
+   "name": "Adan, Thief of Fire",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/adan-thief-of-fire.webp"
+  },
+  {
+   "id": "alabaster-lord",
+   "name": "Alabaster Lord",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/alabaster-lord.webp"
+  },
+  {
+   "id": "alecto-black-knife-ringleader",
+   "name": "Alecto, Black Knife Ringleader",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/alecto-black-knife-ringleader.webp"
+  },
+  {
+   "id": "ancestor-spirit",
+   "name": "Ancestor Spirit",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/ancestor-spirit.webp"
+  },
+  {
+   "id": "ancient-dragon-lansseax",
+   "name": "Ancient Dragon Lansseax",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/ancient-dragon-lansseax.webp"
+  },
+  {
+   "id": "ancient-hero-of-zamor",
+   "name": "Ancient Hero of Zamor",
+   "role": "Weeping Peninsula",
+   "icon": "assets/icons/elden-ring/bosses/ancient-hero-of-zamor.webp"
+  },
+  {
+   "id": "astel-stars-of-darkness",
+   "name": "Astel, Stars of Darkness",
+   "role": "Consecrated Snowfield",
+   "icon": "assets/icons/elden-ring/bosses/astel-stars-of-darkness.webp"
+  },
+  {
+   "id": "beast-clergyman",
+   "name": "Beast Clergyman",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/beast-clergyman.webp"
+  },
+  {
+   "id": "beast-of-farum-azula",
+   "name": "Beast of Farum Azula",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/beast-of-farum-azula.webp"
+  },
+  {
+   "id": "beastman-of-farum-azula",
+   "name": "Beastman of Farum Azula",
+   "role": "Dragonbarrow",
+   "icon": "assets/icons/elden-ring/bosses/beastman-of-farum-azula.webp"
+  },
+  {
+   "id": "bell-bearing-hunter",
+   "name": "Bell Bearing Hunter",
+   "role": "Dragonbarrow",
+   "icon": "assets/icons/elden-ring/bosses/bell-bearing-hunter.webp"
+  },
+  {
+   "id": "black-blade-kindred",
+   "name": "Black Blade Kindred",
+   "role": "Dragonbarrow",
+   "icon": "assets/icons/elden-ring/bosses/black-blade-kindred.webp"
+  },
+  {
+   "id": "black-knife-assassin",
+   "name": "Black Knife Assassin",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/black-knife-assassin.webp"
+  },
+  {
+   "id": "bloodhound-knight-darriwil",
+   "name": "Bloodhound Knight Darriwil",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/bloodhound-knight-darriwil.webp"
+  },
+  {
+   "id": "borealis-the-freezing-fog",
+   "name": "Borealis the Freezing Fog",
+   "role": "Mountaintops of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/borealis-the-freezing-fog.webp"
+  },
+  {
+   "id": "burial-tree-watchdog",
+   "name": "Burial Tree Watchdog",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/burial-tree-watchdog.webp"
+  },
+  {
+   "id": "cemetery-shade",
+   "name": "Cemetery Shade",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/cemetery-shade.webp"
+  },
+  {
+   "id": "cleanrot-knight",
+   "name": "Cleanrot Knight",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/cleanrot-knight.webp"
+  },
+  {
+   "id": "commander-niall",
+   "name": "Commander Niall",
+   "role": "Mountaintop of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/commander-niall.webp"
+  },
+  {
+   "id": "commander-oneil",
+   "name": "Commander O'neil",
+   "role": "Caelid"
+  },
+  {
+   "id": "crucible-knight",
+   "name": "Crucible Knight",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/crucible-knight.webp"
+  },
+  {
+   "id": "crucible-knight-ordovis",
+   "name": "Crucible Knight Ordovis",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/crucible-knight-ordovis.webp"
+  },
+  {
+   "id": "crystalians",
+   "name": "Crystalians",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/crystalians.webp"
+  },
+  {
+   "id": "death-rite-bird",
+   "name": "Death Rite Bird",
+   "role": "Mountaintops of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/death-rite-bird.webp"
+  },
+  {
+   "id": "deathbird",
+   "name": "Deathbird",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/deathbird.webp"
+  },
+  {
+   "id": "decaying-ekzykes",
+   "name": "Decaying Ekzykes",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/decaying-ekzykes.webp"
+  },
+  {
+   "id": "demi-human-chief",
+   "name": "Demi-human Chief",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/demi-human-chief.webp"
+  },
+  {
+   "id": "demi-human-queen-maggie",
+   "name": "Demi-human Queen Maggie",
+   "role": "Mount Gelmir"
+  },
+  {
+   "id": "demi-human-queen-margot",
+   "name": "Demi-human Queen Margot",
+   "role": "Mount Gelmir"
+  },
+  {
+   "id": "divine-bridge-golem",
+   "name": "Divine Bridge Golem",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/divine-bridge-golem.webp"
+  },
+  {
+   "id": "draconic-tree-sentinel",
+   "name": "Draconic Tree Sentinel",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/draconic-tree-sentinel.webp"
+  },
+  {
+   "id": "dragonkin-soldier",
+   "name": "Dragonkin Soldier",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/dragonkin-soldier.webp"
+  },
+  {
+   "id": "dragonkin-soldier-of-nokstella",
+   "name": "Dragonkin Soldier of Nokstella",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/dragonkin-soldier-of-nokstella.webp"
+  },
+  {
+   "id": "dragonlord-placidusax",
+   "name": "Dragonlord Placidusax",
+   "role": "Mountaintops of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/dragonlord-placidusax.webp"
+  },
+  {
+   "id": "elden-beast",
+   "name": "Elden Beast",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/elden-beast.webp"
+  },
+  {
+   "id": "elemer-of-the-briar",
+   "name": "Elemer of the Briar",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/elemer-of-the-briar.webp"
+  },
+  {
+   "id": "erdtree-avatar",
+   "name": "Erdtree Avatar",
+   "role": "Liunia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/erdtree-avatar.webp"
+  },
+  {
+   "id": "esgar-priest-of-blood",
+   "name": "Esgar, Priest of Blood",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/esgar-priest-of-blood.webp"
+  },
+  {
+   "id": "fallingstar-beast",
+   "name": "Fallingstar Beast",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/fallingstar-beast.webp"
+  },
+  {
+   "id": "fell-twins",
+   "name": "Fell Twins",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/fell-twins.webp"
+  },
+  {
+   "id": "fias-champions",
+   "name": "Fia's Champions",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/fias-champions.webp"
+  },
+  {
+   "id": "fire-giant",
+   "name": "Fire Giant",
+   "role": "Mountaintops of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/fire-giant.webp"
+  },
+  {
+   "id": "flying-dragon-agheel",
+   "name": "Flying Dragon Agheel",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/flying-dragon-agheel.webp"
+  },
+  {
+   "id": "flying-dragon-greyll",
+   "name": "Flying Dragon Greyll",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/flying-dragon-greyll.webp"
+  },
+  {
+   "id": "frenzied-duelist",
+   "name": "Frenzied Duelist",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/frenzied-duelist.webp"
+  },
+  {
+   "id": "glintstone-dragon-adula",
+   "name": "Glintstone Dragon Adula",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/glintstone-dragon-adula.webp"
+  },
+  {
+   "id": "glintstone-dragon-smarag",
+   "name": "Glintstone Dragon Smarag",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/glintstone-dragon-smarag.webp"
+  },
+  {
+   "id": "god-devouring-serpent",
+   "name": "God-devouring Serpent",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/god-devouring-serpent.webp"
+  },
+  {
+   "id": "godefroy-the-grafted",
+   "name": "Godefroy the Grafted",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/godefroy-the-grafted.webp"
+  },
+  {
+   "id": "godfrey-the-grafted",
+   "name": "Godfrey the Grafted",
+   "role": "Altus Plateau"
+  },
+  {
+   "id": "godfrey-first-elden-lord-golden-shade",
+   "name": "Godfrey, First Elden Lord (golden Shade)",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/godfrey-first-elden-lord-golden-shade.webp"
+  },
+  {
+   "id": "godfrey-first-elden-lord-hoarah-loux",
+   "name": "Godfrey, First Elden Lord (hoarah Loux)",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/godfrey-first-elden-lord-hoarah-loux.webp"
+  },
+  {
+   "id": "godrick-the-grafted",
+   "name": "Godrick the Grafted",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/godrick-the-grafted.webp"
+  },
+  {
+   "id": "godskin-apostle",
+   "name": "Godskin Apostle",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/godskin-apostle.webp"
+  },
+  {
+   "id": "godskin-apostle-and-godskin-noble",
+   "name": "Godskin Apostle and Godskin Noble",
+   "role": "Mountaintops of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/godskin-apostle-and-godskin-noble.webp"
+  },
+  {
+   "id": "godskin-duo",
+   "name": "Godskin Duo",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/godskin-duo.webp"
+  },
+  {
+   "id": "godskin-noble",
+   "name": "Godskin Noble",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/godskin-noble.webp"
+  },
+  {
+   "id": "grafted-scion",
+   "name": "Grafted Scion",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/grafted-scion.webp"
+  },
+  {
+   "id": "great-wyrm-theodorix",
+   "name": "Great Wyrm Theodorix",
+   "role": "Mountaintops of the Giants",
+   "icon": "assets/icons/elden-ring/bosses/great-wyrm-theodorix.webp"
+  },
+  {
+   "id": "guardian-golem",
+   "name": "Guardian Golem",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/guardian-golem.webp"
+  },
+  {
+   "id": "hoarah-loux-warrior",
+   "name": "Hoarah Loux, Warrior",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/hoarah-loux-warrior.webp"
+  },
+  {
+   "id": "kindred-of-rot",
+   "name": "Kindred of Rot",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/kindred-of-rot.webp"
+  },
+  {
+   "id": "leonine-misbegotten",
+   "name": "Leonine Misbegotten",
+   "role": "Weeping Peninsula",
+   "icon": "assets/icons/elden-ring/bosses/leonine-misbegotten.webp"
+  },
+  {
+   "id": "lichdragon-fortissax",
+   "name": "Lichdragon Fortissax",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/lichdragon-fortissax.webp"
+  },
+  {
+   "id": "lion-guardian",
+   "name": "Lion Guardian",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/lion-guardian.webp"
+  },
+  {
+   "id": "mad-pumpkin-head",
+   "name": "Mad Pumpkin Head",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/mad-pumpkin-head.webp"
+  },
+  {
+   "id": "magma-wyrm",
+   "name": "Magma Wyrm",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/magma-wyrm.webp"
+  },
+  {
+   "id": "magma-wyrm-makar",
+   "name": "Magma Wyrm Makar",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/magma-wyrm-makar.webp"
+  },
+  {
+   "id": "malenia-blade-of-miquella",
+   "name": "Malenia, Blade of Miquella",
+   "role": "Consecrated Snowfield",
+   "icon": "assets/icons/elden-ring/bosses/malenia-blade-of-miquella.webp"
+  },
+  {
+   "id": "maliketh-the-black-blade",
+   "name": "Maliketh, the Black Blade",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/maliketh-the-black-blade.webp"
+  },
+  {
+   "id": "mimic-tear",
+   "name": "Mimic Tear",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/mimic-tear.webp"
+  },
+  {
+   "id": "miranda-the-blighted-bloom",
+   "name": "Miranda the Blighted Bloom",
+   "role": "Weeping Peninsula",
+   "icon": "assets/icons/elden-ring/bosses/miranda-the-blighted-bloom.webp"
+  },
+  {
+   "id": "misbegotten-crusader",
+   "name": "Misbegotten Crusader",
+   "role": "Mountaintops of the Giants"
+  },
+  {
+   "id": "mohg-lord-of-blood",
+   "name": "Mohg, Lord of Blood",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/mohg-lord-of-blood.webp"
+  },
+  {
+   "id": "mohg-the-omen",
+   "name": "Mohg, the Omen",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/mohg-the-omen.webp"
+  },
+  {
+   "id": "necromancer-garris",
+   "name": "Necromancer Garris",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/necromancer-garris.webp"
+  },
+  {
+   "id": "nights-cavalry",
+   "name": "Night's Cavalry",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/nights-cavalry.webp"
+  },
+  {
+   "id": "nox-swordstress-nox-priest",
+   "name": "Nox Swordstress & Nox Priest",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/nox-swordstress-nox-priest.webp"
+  },
+  {
+   "id": "omenkiller",
+   "name": "Omenkiller",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/omenkiller.webp"
+  },
+  {
+   "id": "onyx-lord",
+   "name": "Onyx Lord",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/onyx-lord.webp"
+  },
+  {
+   "id": "perfumer-tricia",
+   "name": "Perfumer Tricia",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/perfumer-tricia.webp"
+  },
+  {
+   "id": "pumpkin-head",
+   "name": "Pumpkin Head",
+   "role": "Weeping Peninsula",
+   "icon": "assets/icons/elden-ring/bosses/pumpkin-head.webp"
+  },
+  {
+   "id": "putrid-grave-warden-duelist",
+   "name": "Putrid Grave Warden Duelist",
+   "role": "Consecrated Snowfield",
+   "icon": "assets/icons/elden-ring/bosses/putrid-grave-warden-duelist.webp"
+  },
+  {
+   "id": "putrid-tree-spirit",
+   "name": "Putrid Tree Spirit",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/putrid-tree-spirit.webp"
+  },
+  {
+   "id": "radagon-of-the-golden-order",
+   "name": "Radagon of the Golden Order",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/radagon-of-the-golden-order.webp"
+  },
+  {
+   "id": "red-wolf-of-radagon",
+   "name": "Red Wolf of Radagon",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/red-wolf-of-radagon.webp"
+  },
+  {
+   "id": "red-wolf-of-the-champion",
+   "name": "Red Wolf of the Champion",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/red-wolf-of-the-champion.webp"
+  },
+  {
+   "id": "regal-ancestor-spirit",
+   "name": "Regal Ancestor Spirit",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/regal-ancestor-spirit.webp"
+  },
+  {
+   "id": "royal-knight-loretta",
+   "name": "Royal Knight Loretta",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/royal-knight-loretta.webp"
+  },
+  {
+   "id": "royal-revenant",
+   "name": "Royal Revenant",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/royal-revenant.webp"
+  },
+  {
+   "id": "runebear",
+   "name": "Runebear",
+   "role": "Weeping Peninsula",
+   "icon": "assets/icons/elden-ring/bosses/runebear.webp"
+  },
+  {
+   "id": "rykard-lord-of-blasphemy",
+   "name": "Rykard, Lord of Blasphemy",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/rykard-lord-of-blasphemy.webp"
+  },
+  {
+   "id": "scaly-misbegotten",
+   "name": "Scaly Misbegotten",
+   "role": "Weeping Peninsula",
+   "icon": "assets/icons/elden-ring/bosses/scaly-misbegotten.webp"
+  },
+  {
+   "id": "sir-gideon-ofnir-the-all-knowing",
+   "name": "Sir Gideon Ofnir, the All-knowing",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/sir-gideon-ofnir-the-all-knowing.webp"
+  },
+  {
+   "id": "soldier-of-godrick",
+   "name": "Soldier of Godrick",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/soldier-of-godrick.webp"
+  },
+  {
+   "id": "spirit-caller-snail",
+   "name": "Spirit-caller Snail",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/spirit-caller-snail.webp"
+  },
+  {
+   "id": "starscourge-radahn",
+   "name": "Starscourge Radahn",
+   "role": "Caelid",
+   "icon": "assets/icons/elden-ring/bosses/starscourge-radahn.webp"
+  },
+  {
+   "id": "tibia-mariner",
+   "name": "Tibia Mariner",
+   "role": "Liurnia of the Lakes",
+   "icon": "assets/icons/elden-ring/bosses/tibia-mariner.webp"
+  },
+  {
+   "id": "tree-sentinel",
+   "name": "Tree Sentinel",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/tree-sentinel.webp"
+  },
+  {
+   "id": "ulcerated-tree-spirit",
+   "name": "Ulcerated Tree Spirit",
+   "role": "Mount Gelmir",
+   "icon": "assets/icons/elden-ring/bosses/ulcerated-tree-spirit.webp"
+  },
+  {
+   "id": "valiant-gargoyle",
+   "name": "Valiant Gargoyle",
+   "role": "Limgrave",
+   "icon": "assets/icons/elden-ring/bosses/valiant-gargoyle.webp"
+  },
+  {
+   "id": "wormface",
+   "name": "Wormface",
+   "role": "Altus Plateau",
+   "icon": "assets/icons/elden-ring/bosses/wormface.webp"
+  }
+ ]
+}

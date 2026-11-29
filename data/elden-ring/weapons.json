@@ -1,0 +1,1845 @@
+{
+ "source": "https://eldenring.fanapis.com/api/weapons",
+ "note": "base game; role is the weapon type",
+ "checked": "2026-11-29",
+ "count": 306,
+ "items": [
+  {
+   "id": "academy-glintstone-staff",
+   "name": "Academy Glintstone Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/academy-glintstone-staff.webp"
+  },
+  {
+   "id": "alabaster-lords-sword",
+   "name": "Alabaster Lord's Sword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/alabaster-lords-sword.webp"
+  },
+  {
+   "id": "albinauric-bow",
+   "name": "Albinauric Bow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/albinauric-bow.webp"
+  },
+  {
+   "id": "albinauric-staff",
+   "name": "Albinauric Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/albinauric-staff.webp"
+  },
+  {
+   "id": "antspur-rapier",
+   "name": "Antspur Rapier",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/antspur-rapier.webp"
+  },
+  {
+   "id": "arbalest",
+   "name": "Arbalest",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/arbalest.webp"
+  },
+  {
+   "id": "astrologers-staff",
+   "name": "Astrologer's Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/astrologers-staff.webp"
+  },
+  {
+   "id": "axe-of-godfrey",
+   "name": "Axe of Godfrey",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/axe-of-godfrey.webp"
+  },
+  {
+   "id": "axe-of-godrick",
+   "name": "Axe of Godrick",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/axe-of-godrick.webp"
+  },
+  {
+   "id": "azurs-glintstone-staff",
+   "name": "Azur's Glintstone Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/azurs-glintstone-staff.webp"
+  },
+  {
+   "id": "banished-knights-greatsword",
+   "name": "Banished Knight's Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/banished-knights-greatsword.webp"
+  },
+  {
+   "id": "banished-knights-halberd",
+   "name": "Banished Knight's Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/banished-knights-halberd.webp"
+  },
+  {
+   "id": "bastard-sword",
+   "name": "Bastard Sword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/bastard-sword.webp"
+  },
+  {
+   "id": "bastards-stars",
+   "name": "Bastard's Stars",
+   "role": "Flail",
+   "icon": "assets/icons/elden-ring/weapons/bastards-stars.webp"
+  },
+  {
+   "id": "battle-axe",
+   "name": "Battle Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/battle-axe.webp"
+  },
+  {
+   "id": "battle-hammer",
+   "name": "Battle Hammer",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/battle-hammer.webp"
+  },
+  {
+   "id": "beast-repellent-torch",
+   "name": "Beast-repellent Torch",
+   "role": "Torch",
+   "icon": "assets/icons/elden-ring/weapons/beast-repellent-torch.webp"
+  },
+  {
+   "id": "beastclaw-greathammer",
+   "name": "Beastclaw Greathammer",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/beastclaw-greathammer.webp"
+  },
+  {
+   "id": "beastmans-cleaver",
+   "name": "Beastman's Cleaver",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/beastmans-cleaver.webp"
+  },
+  {
+   "id": "beastmans-curved-sword",
+   "name": "Beastman's Curved Sword",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/beastmans-curved-sword.webp"
+  },
+  {
+   "id": "black-bow",
+   "name": "Black Bow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/black-bow.webp"
+  },
+  {
+   "id": "black-knife",
+   "name": "Black Knife",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/black-knife.webp"
+  },
+  {
+   "id": "blade-of-calling",
+   "name": "Blade of Calling",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/blade-of-calling.webp"
+  },
+  {
+   "id": "blasphemous-blade",
+   "name": "Blasphemous Blade",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/blasphemous-blade.webp"
+  },
+  {
+   "id": "bloodhound-claws",
+   "name": "Bloodhound Claws",
+   "role": "Claw",
+   "icon": "assets/icons/elden-ring/weapons/bloodhound-claws.webp"
+  },
+  {
+   "id": "bloodhounds-fang",
+   "name": "Bloodhound's Fang",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/bloodhounds-fang.webp"
+  },
+  {
+   "id": "bloodstained-dagger",
+   "name": "Bloodstained Dagger",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/bloodstained-dagger.webp"
+  },
+  {
+   "id": "bloody-helice",
+   "name": "Bloody Helice",
+   "role": "Heavy Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/bloody-helice.webp"
+  },
+  {
+   "id": "bolt-of-gransax",
+   "name": "Bolt of Gransax",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/bolt-of-gransax.webp"
+  },
+  {
+   "id": "brick-hammer",
+   "name": "Brick Hammer",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/brick-hammer.webp"
+  },
+  {
+   "id": "broadsword",
+   "name": "Broadsword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/broadsword.webp"
+  },
+  {
+   "id": "butchering-knife",
+   "name": "Butchering Knife",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/butchering-knife.webp"
+  },
+  {
+   "id": "caestus",
+   "name": "Caestus",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/caestus.webp"
+  },
+  {
+   "id": "cane-sword",
+   "name": "Cane Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/cane-sword.webp"
+  },
+  {
+   "id": "carian-glintblade-staff",
+   "name": "Carian Glintblade Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/carian-glintblade-staff.webp"
+  },
+  {
+   "id": "carian-glintstone-staff",
+   "name": "Carian Glintstone Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/carian-glintstone-staff.webp"
+  },
+  {
+   "id": "carian-knights-sword",
+   "name": "Carian Knight's Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/carian-knights-sword.webp"
+  },
+  {
+   "id": "carian-regal-scepter",
+   "name": "Carian Regal Scepter",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/carian-regal-scepter.webp"
+  },
+  {
+   "id": "celebrants-cleaver",
+   "name": "Celebrant's Cleaver",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/celebrants-cleaver.webp"
+  },
+  {
+   "id": "celebrants-rib-rake",
+   "name": "Celebrant's Rib-rake",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/celebrants-rib-rake.webp"
+  },
+  {
+   "id": "celebrants-sickle",
+   "name": "Celebrant's Sickle",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/celebrants-sickle.webp"
+  },
+  {
+   "id": "celebrants-skull",
+   "name": "Celebrant's Skull",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/celebrants-skull.webp"
+  },
+  {
+   "id": "chainlink-flail",
+   "name": "Chainlink Flail",
+   "role": "Flail",
+   "icon": "assets/icons/elden-ring/weapons/chainlink-flail.webp"
+  },
+  {
+   "id": "cinquedea",
+   "name": "Cinquedea",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/cinquedea.webp"
+  },
+  {
+   "id": "cipher-pata",
+   "name": "Cipher Pata",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/cipher-pata.webp"
+  },
+  {
+   "id": "clawmark-seal",
+   "name": "Clawmark Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/clawmark-seal.webp"
+  },
+  {
+   "id": "claymans-harpoon",
+   "name": "Clayman's Harpoon",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/claymans-harpoon.webp"
+  },
+  {
+   "id": "claymore",
+   "name": "Claymore",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/claymore.webp"
+  },
+  {
+   "id": "cleanrot-knights-sword",
+   "name": "Cleanrot Knight's Sword",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/cleanrot-knights-sword.webp"
+  },
+  {
+   "id": "cleanrot-spear",
+   "name": "Cleanrot Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/cleanrot-spear.webp"
+  },
+  {
+   "id": "clinging-bone",
+   "name": "Clinging Bone",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/clinging-bone.webp"
+  },
+  {
+   "id": "club",
+   "name": "Club",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/club.webp"
+  },
+  {
+   "id": "coded-sword",
+   "name": "Coded Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/coded-sword.webp"
+  },
+  {
+   "id": "commanders-standard",
+   "name": "Commander's Standard",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/commanders-standard.webp"
+  },
+  {
+   "id": "composite-bow",
+   "name": "Composite Bow",
+   "role": "Light Bow",
+   "icon": "assets/icons/elden-ring/weapons/composite-bow.webp"
+  },
+  {
+   "id": "cranial-vessel-candlestand",
+   "name": "Cranial Vessel Candlestand",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/cranial-vessel-candlestand.webp"
+  },
+  {
+   "id": "crepuss-black-key-crossbow",
+   "name": "Crepus's Black-key Crossbow",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/crepuss-black-key-crossbow.webp"
+  },
+  {
+   "id": "crescent-moon-axe",
+   "name": "Crescent Moon Axe",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/crescent-moon-axe.webp"
+  },
+  {
+   "id": "cross-naginata",
+   "name": "Cross-naginata",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/cross-naginata.webp"
+  },
+  {
+   "id": "crystal-knife",
+   "name": "Crystal Knife",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/crystal-knife.webp"
+  },
+  {
+   "id": "crystal-spear",
+   "name": "Crystal Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/crystal-spear.webp"
+  },
+  {
+   "id": "crystal-staff",
+   "name": "Crystal Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/crystal-staff.webp"
+  },
+  {
+   "id": "crystal-sword",
+   "name": "Crystal Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/crystal-sword.webp"
+  },
+  {
+   "id": "curved-club",
+   "name": "Curved Club",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/curved-club.webp"
+  },
+  {
+   "id": "curved-great-club",
+   "name": "Curved Great Club",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/curved-great-club.webp"
+  },
+  {
+   "id": "dagger",
+   "name": "Dagger",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/dagger.webp"
+  },
+  {
+   "id": "dark-moon-greatsword",
+   "name": "Dark Moon Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/dark-moon-greatsword.webp"
+  },
+  {
+   "id": "death-ritual-spear",
+   "name": "Death Ritual Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/death-ritual-spear.webp"
+  },
+  {
+   "id": "deaths-poker",
+   "name": "Death's Poker",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/deaths-poker.webp"
+  },
+  {
+   "id": "demi-human-queens-staff",
+   "name": "Demi-human Queen's Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/demi-human-queens-staff.webp"
+  },
+  {
+   "id": "devourers-scepter",
+   "name": "Devourer's Scepter",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/devourers-scepter.webp"
+  },
+  {
+   "id": "diggers-staff",
+   "name": "Digger's Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/diggers-staff.webp"
+  },
+  {
+   "id": "dismounter",
+   "name": "Dismounter",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/dismounter.webp"
+  },
+  {
+   "id": "dragon-communion-seal",
+   "name": "Dragon Communion Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/dragon-communion-seal.webp"
+  },
+  {
+   "id": "dragon-greatclaw",
+   "name": "Dragon Greatclaw",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/dragon-greatclaw.webp"
+  },
+  {
+   "id": "dragon-halberd",
+   "name": "Dragon Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/dragon-halberd.webp"
+  },
+  {
+   "id": "dragon-kings-cragblade",
+   "name": "Dragon King's Cragblade",
+   "role": "Heavy Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/dragon-kings-cragblade.webp"
+  },
+  {
+   "id": "dragonscale-blade",
+   "name": "Dragonscale Blade",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/dragonscale-blade.webp"
+  },
+  {
+   "id": "duelist-greataxe",
+   "name": "Duelist Greataxe",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/duelist-greataxe.webp"
+  },
+  {
+   "id": "eclipse-shotel",
+   "name": "Eclipse Shotel",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/eclipse-shotel.webp"
+  },
+  {
+   "id": "eleonoras-poleblade",
+   "name": "Eleonora's Poleblade",
+   "role": "Twinblade",
+   "icon": "assets/icons/elden-ring/weapons/eleonoras-poleblade.webp"
+  },
+  {
+   "id": "envoys-greathorn",
+   "name": "Envoy's Greathorn",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/envoys-greathorn.webp"
+  },
+  {
+   "id": "envoys-horn",
+   "name": "Envoy's Horn",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/envoys-horn.webp"
+  },
+  {
+   "id": "envoys-long-horn",
+   "name": "Envoy's Long Horn",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/envoys-long-horn.webp"
+  },
+  {
+   "id": "erdsteel-dagger",
+   "name": "Erdsteel Dagger",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/erdsteel-dagger.webp"
+  },
+  {
+   "id": "erdtree-bow",
+   "name": "Erdtree Bow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/erdtree-bow.webp"
+  },
+  {
+   "id": "erdtree-greatbow",
+   "name": "Erdtree Greatbow",
+   "role": "Greatbow",
+   "icon": "assets/icons/elden-ring/weapons/erdtree-greatbow.webp"
+  },
+  {
+   "id": "erdtree-seal",
+   "name": "Erdtree Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/erdtree-seal.webp"
+  },
+  {
+   "id": "estoc",
+   "name": "Estoc",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/estoc.webp"
+  },
+  {
+   "id": "executioners-greataxe",
+   "name": "Executioner's Greataxe",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/executioners-greataxe.webp"
+  },
+  {
+   "id": "falchion",
+   "name": "Falchion",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/falchion.webp"
+  },
+  {
+   "id": "fallingstar-beast-jaw",
+   "name": "Fallingstar Beast Jaw",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/fallingstar-beast-jaw.webp"
+  },
+  {
+   "id": "family-heads",
+   "name": "Family Heads",
+   "role": "Flail",
+   "icon": "assets/icons/elden-ring/weapons/family-heads.webp"
+  },
+  {
+   "id": "finger-seal",
+   "name": "Finger Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/finger-seal.webp"
+  },
+  {
+   "id": "flail",
+   "name": "Flail",
+   "role": "Flail",
+   "icon": "assets/icons/elden-ring/weapons/flail.webp"
+  },
+  {
+   "id": "flamberge",
+   "name": "Flamberge",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/flamberge.webp"
+  },
+  {
+   "id": "flowing-curved-sword",
+   "name": "Flowing Curved Sword",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/flowing-curved-sword.webp"
+  },
+  {
+   "id": "forked-greatsword",
+   "name": "Forked Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/forked-greatsword.webp"
+  },
+  {
+   "id": "forked-hatchet",
+   "name": "Forked Hatchet",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/forked-hatchet.webp"
+  },
+  {
+   "id": "frenzied-flame-seal",
+   "name": "Frenzied Flame Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/frenzied-flame-seal.webp"
+  },
+  {
+   "id": "frozen-needle",
+   "name": "Frozen Needle",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/frozen-needle.webp"
+  },
+  {
+   "id": "full-moon-crossbow",
+   "name": "Full Moon Crossbow",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/full-moon-crossbow.webp"
+  },
+  {
+   "id": "gargoyles-black-axe",
+   "name": "Gargoyle's Black Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-black-axe.webp"
+  },
+  {
+   "id": "gargoyles-black-blades",
+   "name": "Gargoyle's Black Blades",
+   "role": "Twinblade",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-black-blades.webp"
+  },
+  {
+   "id": "gargoyles-black-halberd",
+   "name": "Gargoyle's Black Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-black-halberd.webp"
+  },
+  {
+   "id": "gargoyles-blackblade",
+   "name": "Gargoyle's Blackblade",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-blackblade.webp"
+  },
+  {
+   "id": "gargoyles-great-axe",
+   "name": "Gargoyle's Great Axe",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-great-axe.webp"
+  },
+  {
+   "id": "gargoyles-greatsword",
+   "name": "Gargoyle's Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-greatsword.webp"
+  },
+  {
+   "id": "gargoyles-halberd",
+   "name": "Gargoyle's Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-halberd.webp"
+  },
+  {
+   "id": "gargoyles-twinblade",
+   "name": "Gargoyle's Twinblade",
+   "role": "Twinblade",
+   "icon": "assets/icons/elden-ring/weapons/gargoyles-twinblade.webp"
+  },
+  {
+   "id": "gelmir-glintstone-staff",
+   "name": "Gelmir Glintstone Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/gelmir-glintstone-staff.webp"
+  },
+  {
+   "id": "ghizas-wheel",
+   "name": "Ghiza's Wheel",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/ghizas-wheel.webp"
+  },
+  {
+   "id": "ghostflame-torch",
+   "name": "Ghostflame Torch",
+   "role": "Torch",
+   "icon": "assets/icons/elden-ring/weapons/ghostflame-torch.webp"
+  },
+  {
+   "id": "giant-crusher",
+   "name": "Giant-crusher",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/giant-crusher.webp"
+  },
+  {
+   "id": "giants-red-braid",
+   "name": "Giant's Red Braid",
+   "role": "Whip",
+   "icon": "assets/icons/elden-ring/weapons/giants-red-braid.webp"
+  },
+  {
+   "id": "giants-seal",
+   "name": "Giant's Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/giants-seal.webp"
+  },
+  {
+   "id": "glaive",
+   "name": "Glaive",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/glaive.webp"
+  },
+  {
+   "id": "glintstone-kris",
+   "name": "Glintstone Kris",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/glintstone-kris.webp"
+  },
+  {
+   "id": "glintstone-staff",
+   "name": "Glintstone Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/glintstone-staff.webp"
+  },
+  {
+   "id": "godskin-peeler",
+   "name": "Godskin Peeler",
+   "role": "Twinblade",
+   "icon": "assets/icons/elden-ring/weapons/godskin-peeler.webp"
+  },
+  {
+   "id": "godskin-stitcher",
+   "name": "Godskin Stitcher",
+   "role": "Heavy Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/godskin-stitcher.webp"
+  },
+  {
+   "id": "godslayers-greatsword",
+   "name": "Godslayer's Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/godslayers-greatsword.webp"
+  },
+  {
+   "id": "godslayers-seal",
+   "name": "Godslayer's Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/godslayers-seal.webp"
+  },
+  {
+   "id": "golden-epitaph",
+   "name": "Golden Epitaph",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/golden-epitaph.webp"
+  },
+  {
+   "id": "golden-halberd",
+   "name": "Golden Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/golden-halberd.webp"
+  },
+  {
+   "id": "golden-order-greatsword",
+   "name": "Golden Order Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/golden-order-greatsword.webp"
+  },
+  {
+   "id": "golden-order-seal",
+   "name": "Golden Order Seal",
+   "role": "Sacred Seal",
+   "icon": "assets/icons/elden-ring/weapons/golden-order-seal.webp"
+  },
+  {
+   "id": "golem-greatbow",
+   "name": "Golem Greatbow",
+   "role": "Greatbow",
+   "icon": "assets/icons/elden-ring/weapons/golem-greatbow.webp"
+  },
+  {
+   "id": "golems-halberd",
+   "name": "Golem's Halberd",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/golems-halberd.webp"
+  },
+  {
+   "id": "grafted-blade-greatsword",
+   "name": "Grafted Blade Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/grafted-blade-greatsword.webp"
+  },
+  {
+   "id": "grafted-dragon",
+   "name": "Grafted Dragon",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/grafted-dragon.webp"
+  },
+  {
+   "id": "grave-scythe",
+   "name": "Grave Scythe",
+   "role": "Reaper",
+   "icon": "assets/icons/elden-ring/weapons/grave-scythe.webp"
+  },
+  {
+   "id": "great-club",
+   "name": "Great Club",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/great-club.webp"
+  },
+  {
+   "id": "great-epee",
+   "name": "Great Épée",
+   "role": "Heavy Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/great-epee.webp"
+  },
+  {
+   "id": "great-knife",
+   "name": "Great Knife",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/great-knife.webp"
+  },
+  {
+   "id": "great-mace",
+   "name": "Great Mace",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/great-mace.webp"
+  },
+  {
+   "id": "great-omenkiller-cleaver",
+   "name": "Great Omenkiller Cleaver",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/great-omenkiller-cleaver.webp"
+  },
+  {
+   "id": "great-stars",
+   "name": "Great Stars",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/great-stars.webp"
+  },
+  {
+   "id": "greataxe",
+   "name": "Greataxe",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/greataxe.webp"
+  },
+  {
+   "id": "greatbow",
+   "name": "Greatbow",
+   "role": "Greatbow",
+   "icon": "assets/icons/elden-ring/weapons/greatbow.webp"
+  },
+  {
+   "id": "greathorn-hammer",
+   "name": "Greathorn Hammer",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/greathorn-hammer.webp"
+  },
+  {
+   "id": "greatsword",
+   "name": "Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/greatsword.webp"
+  },
+  {
+   "id": "grossmesser",
+   "name": "Grossmesser",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/grossmesser.webp"
+  },
+  {
+   "id": "guardians-swordspear",
+   "name": "Guardian's Swordspear",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/guardians-swordspear.webp"
+  },
+  {
+   "id": "halberd",
+   "name": "Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/halberd.webp"
+  },
+  {
+   "id": "halo-scythe",
+   "name": "Halo Scythe",
+   "role": "Reaper",
+   "icon": "assets/icons/elden-ring/weapons/halo-scythe.webp"
+  },
+  {
+   "id": "hammer",
+   "name": "Hammer",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/hammer.webp"
+  },
+  {
+   "id": "hand-axe",
+   "name": "Hand Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/hand-axe.webp"
+  },
+  {
+   "id": "hand-ballista",
+   "name": "Hand Ballista",
+   "role": "Ballista",
+   "icon": "assets/icons/elden-ring/weapons/hand-ballista.webp"
+  },
+  {
+   "id": "hand-of-malenia",
+   "name": "Hand of Malenia",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/hand-of-malenia.webp"
+  },
+  {
+   "id": "harp-bow",
+   "name": "Harp Bow",
+   "role": "Light Bow",
+   "icon": "assets/icons/elden-ring/weapons/harp-bow.webp"
+  },
+  {
+   "id": "heavy-crossbow",
+   "name": "Heavy Crossbow",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/heavy-crossbow.webp"
+  },
+  {
+   "id": "helphens-steeple",
+   "name": "Helphen's Steeple",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/helphens-steeple.webp"
+  },
+  {
+   "id": "highland-axe",
+   "name": "Highland Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/highland-axe.webp"
+  },
+  {
+   "id": "hookclaws",
+   "name": "Hookclaws",
+   "role": "Claw",
+   "icon": "assets/icons/elden-ring/weapons/hookclaws.webp"
+  },
+  {
+   "id": "horn-bow",
+   "name": "Horn Bow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/horn-bow.webp"
+  },
+  {
+   "id": "hoslows-petal-whip",
+   "name": "Hoslow's Petal Whip",
+   "role": "Whip",
+   "icon": "assets/icons/elden-ring/weapons/hoslows-petal-whip.webp"
+  },
+  {
+   "id": "icerind-hatchet",
+   "name": "Icerind Hatchet",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/icerind-hatchet.webp"
+  },
+  {
+   "id": "inquisitors-girandole",
+   "name": "Inquisitor's Girandole",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/inquisitors-girandole.webp"
+  },
+  {
+   "id": "iron-ball",
+   "name": "Iron Ball",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/iron-ball.webp"
+  },
+  {
+   "id": "iron-cleaver",
+   "name": "Iron Cleaver",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/iron-cleaver.webp"
+  },
+  {
+   "id": "iron-greatsword",
+   "name": "Iron Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/iron-greatsword.webp"
+  },
+  {
+   "id": "iron-spear",
+   "name": "Iron Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/iron-spear.webp"
+  },
+  {
+   "id": "ivory-sickle",
+   "name": "Ivory Sickle",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/ivory-sickle.webp"
+  },
+  {
+   "id": "jar-cannon",
+   "name": "Jar Cannon",
+   "role": "Ballista",
+   "icon": "assets/icons/elden-ring/weapons/jar-cannon.webp"
+  },
+  {
+   "id": "jawbone-axe",
+   "name": "Jawbone Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/jawbone-axe.webp"
+  },
+  {
+   "id": "katar",
+   "name": "Katar",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/katar.webp"
+  },
+  {
+   "id": "knights-greatsword",
+   "name": "Knight's Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/knights-greatsword.webp"
+  },
+  {
+   "id": "lance",
+   "name": "Lance",
+   "role": "Great Spear",
+   "icon": "assets/icons/elden-ring/weapons/lance.webp"
+  },
+  {
+   "id": "large-club",
+   "name": "Large Club",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/large-club.webp"
+  },
+  {
+   "id": "lazuli-glintstone-sword",
+   "name": "Lazuli Glintstone Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/lazuli-glintstone-sword.webp"
+  },
+  {
+   "id": "light-crossbow",
+   "name": "Light Crossbow",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/light-crossbow.webp"
+  },
+  {
+   "id": "lion-greatbow",
+   "name": "Lion Greatbow",
+   "role": "Greatbow",
+   "icon": "assets/icons/elden-ring/weapons/lion-greatbow.webp"
+  },
+  {
+   "id": "longbow",
+   "name": "Longbow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/longbow.webp"
+  },
+  {
+   "id": "longhaft-axe",
+   "name": "Longhaft Axe",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/longhaft-axe.webp"
+  },
+  {
+   "id": "longsword",
+   "name": "Longsword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/longsword.webp"
+  },
+  {
+   "id": "lordsworns-greatsword",
+   "name": "Lordsworn's Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/lordsworns-greatsword.webp"
+  },
+  {
+   "id": "lordsworns-straight-sword",
+   "name": "Lordsworn's Straight Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/lordsworns-straight-sword.webp"
+  },
+  {
+   "id": "lorettas-war-sickle",
+   "name": "Loretta's War Sickle",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/lorettas-war-sickle.webp"
+  },
+  {
+   "id": "lucerne",
+   "name": "Lucerne",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/lucerne.webp"
+  },
+  {
+   "id": "lusats-glintstone-staff",
+   "name": "Lusat's Glintstone Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/lusats-glintstone-staff.webp"
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/mace.webp"
+  },
+  {
+   "id": "magma-blade",
+   "name": "Magma Blade",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/magma-blade.webp"
+  },
+  {
+   "id": "magma-whip-candlestick",
+   "name": "Magma Whip Candlestick",
+   "role": "Whip",
+   "icon": "assets/icons/elden-ring/weapons/magma-whip-candlestick.webp"
+  },
+  {
+   "id": "magma-wyrms-scalesword",
+   "name": "Magma Wyrm's Scalesword",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/magma-wyrms-scalesword.webp"
+  },
+  {
+   "id": "malikeths-black-blade",
+   "name": "Maliketh's Black Blade",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/malikeths-black-blade.webp"
+  },
+  {
+   "id": "mantis-blade",
+   "name": "Mantis Blade",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/mantis-blade.webp"
+  },
+  {
+   "id": "marais-executioners-sword",
+   "name": "Marais Executioner's Sword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/marais-executioners-sword.webp"
+  },
+  {
+   "id": "marikas-hammer",
+   "name": "Marika's Hammer",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/marikas-hammer.webp"
+  },
+  {
+   "id": "meteoric-ore-blade",
+   "name": "Meteoric Ore Blade",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/meteoric-ore-blade.webp"
+  },
+  {
+   "id": "meteorite-staff",
+   "name": "Meteorite Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/meteorite-staff.webp"
+  },
+  {
+   "id": "miquellan-knights-sword",
+   "name": "Miquellan Knight's Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/miquellan-knights-sword.webp"
+  },
+  {
+   "id": "misbegotten-shortbow",
+   "name": "Misbegotten Shortbow",
+   "role": "Light Bow",
+   "icon": "assets/icons/elden-ring/weapons/misbegotten-shortbow.webp"
+  },
+  {
+   "id": "misericorde",
+   "name": "Miséricorde",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/misericorde.webp"
+  },
+  {
+   "id": "mohgwyns-sacred-spear",
+   "name": "Mohgwyn's Sacred Spear",
+   "role": "Great Spear",
+   "icon": "assets/icons/elden-ring/weapons/mohgwyns-sacred-spear.webp"
+  },
+  {
+   "id": "monks-flameblade",
+   "name": "Monk's Flameblade",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/monks-flameblade.webp"
+  },
+  {
+   "id": "monks-flamemace",
+   "name": "Monk's Flamemace",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/monks-flamemace.webp"
+  },
+  {
+   "id": "moonveil",
+   "name": "Moonveil",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/moonveil.webp"
+  },
+  {
+   "id": "morgotts-cursed-sword",
+   "name": "Morgott's Cursed Sword",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/morgotts-cursed-sword.webp"
+  },
+  {
+   "id": "morning-star",
+   "name": "Morning Star",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/morning-star.webp"
+  },
+  {
+   "id": "nagakiba",
+   "name": "Nagakiba",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/nagakiba.webp"
+  },
+  {
+   "id": "nightrider-flail",
+   "name": "Nightrider Flail",
+   "role": "Flail",
+   "icon": "assets/icons/elden-ring/weapons/nightrider-flail.webp"
+  },
+  {
+   "id": "nightrider-glaive",
+   "name": "Nightrider Glaive",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/nightrider-glaive.webp"
+  },
+  {
+   "id": "nobles-estoc",
+   "name": "Noble's Estoc",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/nobles-estoc.webp"
+  },
+  {
+   "id": "nobles-slender-sword",
+   "name": "Noble's Slender Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/nobles-slender-sword.webp"
+  },
+  {
+   "id": "nox-flowing-hammer",
+   "name": "Nox Flowing Hammer",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/nox-flowing-hammer.webp"
+  },
+  {
+   "id": "nox-flowing-sword",
+   "name": "Nox Flowing Sword",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/nox-flowing-sword.webp"
+  },
+  {
+   "id": "omen-cleaver",
+   "name": "Omen Cleaver",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/omen-cleaver.webp"
+  },
+  {
+   "id": "onyx-lords-greatsword",
+   "name": "Onyx Lord's Greatsword",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/onyx-lords-greatsword.webp"
+  },
+  {
+   "id": "ordoviss-greatsword",
+   "name": "Ordovis's Greatsword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/ordoviss-greatsword.webp"
+  },
+  {
+   "id": "ornamental-straight-sword",
+   "name": "Ornamental Straight Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/ornamental-straight-sword.webp"
+  },
+  {
+   "id": "parrying-dagger",
+   "name": "Parrying Dagger",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/parrying-dagger.webp"
+  },
+  {
+   "id": "partisan",
+   "name": "Partisan",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/partisan.webp"
+  },
+  {
+   "id": "pests-glaive",
+   "name": "Pest's Glaive",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/pests-glaive.webp"
+  },
+  {
+   "id": "pickaxe",
+   "name": "Pickaxe",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/pickaxe.webp"
+  },
+  {
+   "id": "pike",
+   "name": "Pike",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/pike.webp"
+  },
+  {
+   "id": "prelates-inferno-crozier",
+   "name": "Prelate's Inferno Crozier",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/prelates-inferno-crozier.webp"
+  },
+  {
+   "id": "prince-of-deaths-star",
+   "name": "Prince of Death's Star",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/prince-of-deaths-star.webp"
+  },
+  {
+   "id": "pulley-bow",
+   "name": "Pulley Bow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/pulley-bow.webp"
+  },
+  {
+   "id": "pulley-crossbow",
+   "name": "Pulley Crossbow",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/pulley-crossbow.webp"
+  },
+  {
+   "id": "rapier",
+   "name": "Rapier",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/rapier.webp"
+  },
+  {
+   "id": "raptor-talons",
+   "name": "Raptor Talons",
+   "role": "Claw",
+   "icon": "assets/icons/elden-ring/weapons/raptor-talons.webp"
+  },
+  {
+   "id": "red-branch-shortbow",
+   "name": "Red Branch Shortbow",
+   "role": "Light Bow",
+   "icon": "assets/icons/elden-ring/weapons/red-branch-shortbow.webp"
+  },
+  {
+   "id": "reduvia",
+   "name": "Reduvia",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/reduvia.webp"
+  },
+  {
+   "id": "regalia-of-eochaid",
+   "name": "Regalia of Eochaid",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/regalia-of-eochaid.webp"
+  },
+  {
+   "id": "ringed-finger",
+   "name": "Ringed Finger",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/ringed-finger.webp"
+  },
+  {
+   "id": "ripple-blade",
+   "name": "Ripple Blade",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/ripple-blade.webp"
+  },
+  {
+   "id": "ripple-crescent-halberd",
+   "name": "Ripple Crescent Halberd",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/ripple-crescent-halberd.webp"
+  },
+  {
+   "id": "rivers-of-blood",
+   "name": "Rivers of Blood",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/rivers-of-blood.webp"
+  },
+  {
+   "id": "rogiers-rapier",
+   "name": "Rogier's Rapier",
+   "role": "Thrusting Sword",
+   "icon": "assets/icons/elden-ring/weapons/rogiers-rapier.webp"
+  },
+  {
+   "id": "rosus-axe",
+   "name": "Rosus' Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/rosus-axe.webp"
+  },
+  {
+   "id": "rotten-battle-hammer",
+   "name": "Rotten Battle Hammer",
+   "role": "Warhammer",
+   "icon": "assets/icons/elden-ring/weapons/rotten-battle-hammer.webp"
+  },
+  {
+   "id": "rotten-crystal-spear",
+   "name": "Rotten Crystal Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/rotten-crystal-spear.webp"
+  },
+  {
+   "id": "rotten-crystal-staff",
+   "name": "Rotten Crystal Staff",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/rotten-crystal-staff.webp"
+  },
+  {
+   "id": "rotten-crystal-sword",
+   "name": "Rotten Crystal Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/rotten-crystal-sword.webp"
+  },
+  {
+   "id": "rotten-greataxe",
+   "name": "Rotten Greataxe",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/rotten-greataxe.webp"
+  },
+  {
+   "id": "rotten-staff",
+   "name": "Rotten Staff",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/rotten-staff.webp"
+  },
+  {
+   "id": "royal-greatsword",
+   "name": "Royal Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/royal-greatsword.webp"
+  },
+  {
+   "id": "ruins-greatsword",
+   "name": "Ruins Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/ruins-greatsword.webp"
+  },
+  {
+   "id": "rusted-anchor",
+   "name": "Rusted Anchor",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/rusted-anchor.webp"
+  },
+  {
+   "id": "sacred-relic-sword",
+   "name": "Sacred Relic Sword",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/sacred-relic-sword.webp"
+  },
+  {
+   "id": "sacrificial-axe",
+   "name": "Sacrificial Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/sacrificial-axe.webp"
+  },
+  {
+   "id": "scavengers-curved-sword",
+   "name": "Scavenger's Curved Sword",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/scavengers-curved-sword.webp"
+  },
+  {
+   "id": "scepter-of-the-all-knowing",
+   "name": "Scepter of the All-knowing",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/scepter-of-the-all-knowing.webp"
+  },
+  {
+   "id": "scimitar",
+   "name": "Scimitar",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/scimitar.webp"
+  },
+  {
+   "id": "scorpions-stinger",
+   "name": "Scorpion's Stinger",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/scorpions-stinger.webp"
+  },
+  {
+   "id": "scythe",
+   "name": "Scythe",
+   "role": "Reaper",
+   "icon": "assets/icons/elden-ring/weapons/scythe.webp"
+  },
+  {
+   "id": "sentrys-torch",
+   "name": "Sentry's Torch",
+   "role": "Torch",
+   "icon": "assets/icons/elden-ring/weapons/sentrys-torch.webp"
+  },
+  {
+   "id": "serpent-bow",
+   "name": "Serpent Bow",
+   "role": "Bow",
+   "icon": "assets/icons/elden-ring/weapons/serpent-bow.webp"
+  },
+  {
+   "id": "serpent-gods-curved-sword",
+   "name": "Serpent-god's Curved Sword",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/serpent-gods-curved-sword.webp"
+  },
+  {
+   "id": "serpent-hunter",
+   "name": "Serpent-hunter",
+   "role": "Great Spear",
+   "icon": "assets/icons/elden-ring/weapons/serpent-hunter.webp"
+  },
+  {
+   "id": "serpentbone-blade",
+   "name": "Serpentbone Blade",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/serpentbone-blade.webp"
+  },
+  {
+   "id": "shamshir",
+   "name": "Shamshir",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/shamshir.webp"
+  },
+  {
+   "id": "short-spear",
+   "name": "Short Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/short-spear.webp"
+  },
+  {
+   "id": "short-sword",
+   "name": "Short Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/short-sword.webp"
+  },
+  {
+   "id": "shortbow",
+   "name": "Shortbow",
+   "role": "Light Bow",
+   "icon": "assets/icons/elden-ring/weapons/shortbow.webp"
+  },
+  {
+   "id": "shotel",
+   "name": "Shotel",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/shotel.webp"
+  },
+  {
+   "id": "silurias-tree",
+   "name": "Siluria's Tree",
+   "role": "Great Spear",
+   "icon": "assets/icons/elden-ring/weapons/silurias-tree.webp"
+  },
+  {
+   "id": "soldiers-crossbow",
+   "name": "Soldier's Crossbow",
+   "role": "Crossbow",
+   "icon": "assets/icons/elden-ring/weapons/soldiers-crossbow.webp"
+  },
+  {
+   "id": "spear",
+   "name": "Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/spear.webp"
+  },
+  {
+   "id": "spiked-caestus",
+   "name": "Spiked Caestus",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/spiked-caestus.webp"
+  },
+  {
+   "id": "spiked-club",
+   "name": "Spiked Club",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/spiked-club.webp"
+  },
+  {
+   "id": "spiked-spear",
+   "name": "Spiked Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/spiked-spear.webp"
+  },
+  {
+   "id": "st-trinas-torch",
+   "name": "St. Trina's Torch",
+   "role": "Torch",
+   "icon": "assets/icons/elden-ring/weapons/st-trinas-torch.webp"
+  },
+  {
+   "id": "staff-of-loss",
+   "name": "Staff of Loss",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/staff-of-loss.webp"
+  },
+  {
+   "id": "staff-of-the-avatar",
+   "name": "Staff of the Avatar",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/staff-of-the-avatar.webp"
+  },
+  {
+   "id": "staff-of-the-guilty",
+   "name": "Staff of the Guilty",
+   "role": "Glintstone Staff",
+   "icon": "assets/icons/elden-ring/weapons/staff-of-the-guilty.webp"
+  },
+  {
+   "id": "star-fist",
+   "name": "Star Fist",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/star-fist.webp"
+  },
+  {
+   "id": "starscourge-greatsword",
+   "name": "Starscourge Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/starscourge-greatsword.webp"
+  },
+  {
+   "id": "steel-wire-torch",
+   "name": "Steel-wire Torch",
+   "role": "Torch",
+   "icon": "assets/icons/elden-ring/weapons/steel-wire-torch.webp"
+  },
+  {
+   "id": "stone-club",
+   "name": "Stone Club",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/stone-club.webp"
+  },
+  {
+   "id": "stormhawk-axe",
+   "name": "Stormhawk Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/stormhawk-axe.webp"
+  },
+  {
+   "id": "sword-of-milos",
+   "name": "Sword of Milos",
+   "role": "Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/sword-of-milos.webp"
+  },
+  {
+   "id": "sword-of-night-and-flame",
+   "name": "Sword of Night and Flame",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/sword-of-night-and-flame.webp"
+  },
+  {
+   "id": "sword-of-st-trina",
+   "name": "Sword of St Trina",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/sword-of-st-trina.webp"
+  },
+  {
+   "id": "thorned-whip",
+   "name": "Thorned Whip",
+   "role": "Whip",
+   "icon": "assets/icons/elden-ring/weapons/thorned-whip.webp"
+  },
+  {
+   "id": "torch",
+   "name": "Torch",
+   "role": "Torch",
+   "icon": "assets/icons/elden-ring/weapons/torch.webp"
+  },
+  {
+   "id": "torchpole",
+   "name": "Torchpole",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/torchpole.webp"
+  },
+  {
+   "id": "treespear",
+   "name": "Treespear",
+   "role": "Great Spear",
+   "icon": "assets/icons/elden-ring/weapons/treespear.webp"
+  },
+  {
+   "id": "troll-knights-sword",
+   "name": "Troll Knight's Sword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/troll-knights-sword.webp"
+  },
+  {
+   "id": "trolls-golden-sword",
+   "name": "Troll's Golden Sword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/trolls-golden-sword.webp"
+  },
+  {
+   "id": "trolls-hammer",
+   "name": "Troll's Hammer",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/trolls-hammer.webp"
+  },
+  {
+   "id": "twinblade",
+   "name": "Twinblade",
+   "role": "Twinblade",
+   "icon": "assets/icons/elden-ring/weapons/twinblade.webp"
+  },
+  {
+   "id": "twinned-knight-swords",
+   "name": "Twinned Knight Swords",
+   "role": "Twinblade",
+   "icon": "assets/icons/elden-ring/weapons/twinned-knight-swords.webp"
+  },
+  {
+   "id": "uchigatana",
+   "name": "Uchigatana",
+   "role": "Katana",
+   "icon": "assets/icons/elden-ring/weapons/uchigatana.webp"
+  },
+  {
+   "id": "urumi",
+   "name": "Urumi",
+   "role": "Whip",
+   "icon": "assets/icons/elden-ring/weapons/urumi.webp"
+  },
+  {
+   "id": "varres-bouquet",
+   "name": "Varré's Bouquet",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/varres-bouquet.webp"
+  },
+  {
+   "id": "venomous-fang",
+   "name": "Venomous Fang",
+   "role": "Claw",
+   "icon": "assets/icons/elden-ring/weapons/venomous-fang.webp"
+  },
+  {
+   "id": "veterans-prosthesis",
+   "name": "Veteran's Prosthesis",
+   "role": "Fist",
+   "icon": "assets/icons/elden-ring/weapons/veterans-prosthesis.webp"
+  },
+  {
+   "id": "vulgar-militia-saw",
+   "name": "Vulgar Militia Saw",
+   "role": "Halberd",
+   "icon": "assets/icons/elden-ring/weapons/vulgar-militia-saw.webp"
+  },
+  {
+   "id": "vulgar-militia-shotel",
+   "name": "Vulgar Militia Shotel",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/vulgar-militia-shotel.webp"
+  },
+  {
+   "id": "vykes-war-spear",
+   "name": "Vyke's War Spear",
+   "role": "Great Spear",
+   "icon": "assets/icons/elden-ring/weapons/vykes-war-spear.webp"
+  },
+  {
+   "id": "wakizashi",
+   "name": "Wakizashi",
+   "role": "Dagger",
+   "icon": "assets/icons/elden-ring/weapons/wakizashi.webp"
+  },
+  {
+   "id": "warhawks-talon",
+   "name": "Warhawk's Talon",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/warhawks-talon.webp"
+  },
+  {
+   "id": "warped-axe",
+   "name": "Warped Axe",
+   "role": "Axe",
+   "icon": "assets/icons/elden-ring/weapons/warped-axe.webp"
+  },
+  {
+   "id": "warpick",
+   "name": "Warpick",
+   "role": "Hammer",
+   "icon": "assets/icons/elden-ring/weapons/warpick.webp"
+  },
+  {
+   "id": "watchdogs-greatsword",
+   "name": "Watchdog's Greatsword",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/watchdogs-greatsword.webp"
+  },
+  {
+   "id": "watchdogs-staff",
+   "name": "Watchdog's Staff",
+   "role": "Colossal Weapon",
+   "icon": "assets/icons/elden-ring/weapons/watchdogs-staff.webp"
+  },
+  {
+   "id": "weathered-straight-sword",
+   "name": "Weathered Straight Sword",
+   "role": "Straight Sword",
+   "icon": "assets/icons/elden-ring/weapons/weathered-straight-sword.webp"
+  },
+  {
+   "id": "whip",
+   "name": "Whip",
+   "role": "Whip",
+   "icon": "assets/icons/elden-ring/weapons/whip.webp"
+  },
+  {
+   "id": "wing-of-astel",
+   "name": "Wing of Astel",
+   "role": "Curved Sword",
+   "icon": "assets/icons/elden-ring/weapons/wing-of-astel.webp"
+  },
+  {
+   "id": "winged-greathorn",
+   "name": "Winged Greathorn",
+   "role": "Greataxe",
+   "icon": "assets/icons/elden-ring/weapons/winged-greathorn.webp"
+  },
+  {
+   "id": "winged-scythe",
+   "name": "Winged Scythe",
+   "role": "Reaper",
+   "icon": "assets/icons/elden-ring/weapons/winged-scythe.webp"
+  },
+  {
+   "id": "winged-spear",
+   "name": "Winged Spear",
+   "role": "Spear",
+   "icon": "assets/icons/elden-ring/weapons/winged-spear.webp"
+  },
+  {
+   "id": "zamor-curved-sword",
+   "name": "Zamor Curved Sword",
+   "role": "Curved Greatsword",
+   "icon": "assets/icons/elden-ring/weapons/zamor-curved-sword.webp"
+  },
+  {
+   "id": "zweihander",
+   "name": "Zweihander",
+   "role": "Colossal Sword",
+   "icon": "assets/icons/elden-ring/weapons/zweihander.webp"
+  }
+ ],
+ "iconStyle": "backdrop"
+}

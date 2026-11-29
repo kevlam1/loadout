@@ -283,6 +283,39 @@ async function zzz() {
   }
 }
 
+// ---------- Elden Ring: the Elden Ring Fan API, eldenring.fanapis.com (github.com/deliton/eldenring-api) ----------
+// Checked 2026-11-28, log entry 63: no robots.txt (404), no license file in the repo. Base game only (no DLC items).
+// /api/classes has 14 entries: the 10 starting classes plus a second Warrior and three that aren't starting classes,
+// so only the 10 are kept. Bosses repeat a few names (two phases or places); the first of each name is kept.
+// The API capitalizes every word ("Rivers Of Blood"); the game writes small words in lower case.
+const erName = (s) => s.trim().replace(/(?<=\s)(Of|The|And|In|On|To|A|For|With)(?=\s)/g, (w) => w.toLowerCase())
+const ER_CLASSES = ['Vagabond', 'Warrior', 'Hero', 'Bandit', 'Astrologer', 'Prophet', 'Samurai', 'Prisoner', 'Confessor', 'Wretch']
+async function eldenRing() {
+  const api = 'https://eldenring.fanapis.com/api'
+  const all = async (kind) => { const out = []; for (let page = 0; page < 10; page++) { const { data } = await getJson(`${api}/${kind}?limit=100&page=${page}`); out.push(...data); if (data.length < 100) break } return out }
+  const seen = new Set()
+  const pick = (kind, list, extra) => list.filter((x) => x.name?.trim() && !seen.has(kind + shortId(x.name.trim())) && seen.add(kind + shortId(x.name.trim()))).map((x) => {
+    const id = shortId(x.name.trim())
+    return { id, name: erName(x.name), ...extra(x), ...(x.image ? { icon: `assets/icons/elden-ring/${kind}/${id}.webp`, iconUrl: x.image } : {}) }
+  })
+  const classes = pick('classes', (await all('classes')).filter((c) => ER_CLASSES.includes(c.name)), () => ({}))
+  if (classes.length !== 10) throw new Error(`expected 10 classes, got ${classes.length}`)
+  const weapons = pick('weapons', await all('weapons'), (w) => ({ role: w.category || 'Other' }))
+  const bosses = pick('bosses', await all('bosses'), (b) => ({ role: b.region || 'Other' }))
+  if (weapons.length < 250 || bosses.length < 90) throw new Error(`only ${weapons.length} weapons, ${bosses.length} bosses`)
+  const strip = (list) => list.map(({ iconUrl, ...x }) => x).sort((a, b) => a.name.localeCompare(b.name))
+  const icons = (list, opts) => list.filter((x) => x.iconUrl).map((x) => ({ url: x.iconUrl, out: out(x.icon), ...opts }))
+  return {
+    files: {
+      'data/elden-ring/classes.json': dataFile(`${api}/classes`, strip(classes), 'the 10 starting classes only'),
+      'data/elden-ring/weapons.json': { ...dataFile(`${api}/weapons`, strip(weapons), 'base game; role is the weapon type'), iconStyle: 'backdrop' }, // pale thin blades vanish on a dark card
+      'data/elden-ring/bosses.json': dataFile(`${api}/bosses`, strip(bosses), 'base game; role is the region; first of each name'),
+    },
+    icons: [...icons(classes, { trim: true }), ...icons(weapons), ...icons(bosses, { cover: true })],
+    iconDirs: ['assets/icons/elden-ring/classes', 'assets/icons/elden-ring/weapons', 'assets/icons/elden-ring/bosses'],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -979,7 +1012,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

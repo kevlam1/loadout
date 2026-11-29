@@ -1,0 +1,58 @@
+{
+ "source": "https://eldenring.fanapis.com/api/classes",
+ "note": "the 10 starting classes only",
+ "checked": "2026-11-29",
+ "count": 10,
+ "items": [
+  {
+   "id": "astrologer",
+   "name": "Astrologer",
+   "icon": "assets/icons/elden-ring/classes/astrologer.webp"
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "icon": "assets/icons/elden-ring/classes/bandit.webp"
+  },
+  {
+   "id": "confessor",
+   "name": "Confessor",
+   "icon": "assets/icons/elden-ring/classes/confessor.webp"
+  },
+  {
+   "id": "hero",
+   "name": "Hero",
+   "icon": "assets/icons/elden-ring/classes/hero.webp"
+  },
+  {
+   "id": "prisoner",
+   "name": "Prisoner",
+   "icon": "assets/icons/elden-ring/classes/prisoner.webp"
+  },
+  {
+   "id": "prophet",
+   "name": "Prophet",
+   "icon": "assets/icons/elden-ring/classes/prophet.webp"
+  },
+  {
+   "id": "samurai",
+   "name": "Samurai",
+   "icon": "assets/icons/elden-ring/classes/samurai.webp"
+  },
+  {
+   "id": "vagabond",
+   "name": "Vagabond",
+   "icon": "assets/icons/elden-ring/classes/vagabond.webp"
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "icon": "assets/icons/elden-ring/classes/warrior.webp"
+  },
+  {
+   "id": "wretch",
+   "name": "Wretch",
+   "icon": "assets/icons/elden-ring/classes/wretch.webp"
+  }
+ ]
+}
