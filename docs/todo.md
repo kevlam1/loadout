@@ -108,7 +108,7 @@ Smash Bros (shared roster code where the games overlap; costumes/alts as a slot;
 Stock icons: check community repos of Smash stock icons; names only as the fallback.
 
 RPG, co-op and cozy
-- [ ] B49. Genshin Impact: top characters (team of 4), main element, Adventure Rank, Spiral Abyss stars, favorite region, favorite weapon, server. `genshin.jmp.blue` (genshin.dev) or Enka.Network assets.
+- [x] B49 (log entry 61; 8 slots, 124 characters with element and icons from Enka.Network; genshin.jmp.blue was down). Genshin Impact: top characters (team of 4), main element, Adventure Rank, Spiral Abyss stars, favorite region, favorite weapon, server. `genshin.jmp.blue` (genshin.dev) or Enka.Network assets.
 - [ ] B50. Honkai: Star Rail: team of 4, path and element icons, Trailblaze Level, Memory of Chaos, favorite Light Cone. `Mar-7th/StarRailRes`.
 - [ ] B51. Zenless Zone Zero: team of 3 agents, Bangboo, Inter-Knot level, Shiyu Defense.
 - [ ] B52. FFXIV: main job and other jobs (Kevin's icons in `assets/icons/ffxiv/`, roles Tank/Healer/DPS, crafters and gatherers too), data center and world, race and clan, Grand Company, favorite mount and minion (XIVAPI icons), ultimates cleared, Free Company.
@@ -159,6 +159,7 @@ Racing and sports
 - [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [x] E3 (log entry 46; the hero has one main button and two example cards; the name lookup that could only find the samples is gone until accounts). Empty states and first-time help: a new visitor knows what to do within 5 seconds.
 - [x] E7 (log entry 58; plain buttons for Wild Rift, Overwatch 2, Halo Infinite and 2XKO). Rank tiers without pictures (2XKO, entry 57) show as small text buttons about 30 px tall: under the 44 px touch target, and smaller than the choice buttons right above them. Give icon-less tiers the choice button's size and type; check Halo and every rank slot after.
+- [ ] E8. The speed check fails on its first, cold run: adding a game takes 100-122 ms in a fresh browser (the other runs take 25-45 ms). It failed the same way without Genshin, so it was already there. The list is loaded by then; the time goes into building the first picker. Also: a team of 4 (Genshin) wraps 3+1 on the card, and long names like "Sangonomiya Kokomi" get cut off.
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
 - [x] E6 (log entry 34). Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.

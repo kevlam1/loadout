@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  61: 'Claude made Genshin Impact ready with 124 characters and their icons from Enka.Network, and found the speed check was already failing on its first cold run.',
   60: 'I trimmed the hot take slot, a few planned features and five games, set the next five games, and handed over two API keys that stay in a gitignored file.',
   59: 'Claude made Rivals of Aether II ready with the 18 characters already out, reading past a broken list item on Wikipedia and holding back two that aren\'t released yet.',
   58: 'In a polish round, Claude gave rank tiers without emblems the same buttons as every other choice, so they are no longer tiny tiles.',

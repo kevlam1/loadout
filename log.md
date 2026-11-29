@@ -1443,6 +1443,22 @@ A profile site that works like a resume for your gaming personality. It is mostl
 **Decisions**
 - Accounts with Supabase wait until the site is done. Claude agreed it's the right order.
 
+## 61. Genshin Impact (2026-11-28)
+
+**What I asked for**
+- Genshin first, from my new list of five. Claude did it on its own, in the lighter style I asked for.
+
+**What changed**
+- Genshin Impact is the 39th ready game, with 8 slots: my team of 4 (Main DPS, Sub DPS, Support, Sustain) with character icons, favorite element, Adventure Rank, and, folded away, Spiral Abyss stars, favorite character, server, how I play, and favorite region.
+- The genshin.dev API from the to-do list was down (a 521 error), so the 124 characters, their elements and their icons come from Enka.Network's public data on GitHub. enka.network's robots.txt has no rules. Both Travelers are in, as Aether and Lumine.
+
+**What I checked**
+- All 6 test files and 6 of the 7 browser scenarios pass, plus a Genshin card at 1280 and 390 px.
+- The speed check fails on its first, cold run: adding a game takes 100 to 122 ms instead of under 100. With the Genshin changes set aside, it failed the same way once (111 ms), so it was already there. Claude tried downloading the lists one at a time, which didn't help, so it undid that. It's on the to-do list as E8.
+
+**Decisions**
+- On the card, a team of 4 wraps 3+1 and "Sangonomiya Kokomi" gets cut off. Those go to the next polish round (E8).
+
 ---
 
 ## Where AI misread me, or I had to correct course
