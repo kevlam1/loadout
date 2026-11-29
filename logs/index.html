@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 62 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 63 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -614,7 +614,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">61</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Saturday 28 November <span class="count">62</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-2"><span class="n">2</span><span>Dropping the Riot API for community data</span></a></li>
     <li><a href="#entry-3"><span class="n">3</span><span>Planning for Claude to work on its own</span></a></li>
@@ -677,6 +677,7 @@
     <li><a href="#entry-60"><span class="n">60</span><span>Trimming the list, and two API keys</span></a></li>
     <li><a href="#entry-61"><span class="n">61</span><span>Genshin Impact</span></a></li>
     <li><a href="#entry-62"><span class="n">62</span><span>Zenless Zone Zero</span></a></li>
+    <li><a href="#entry-63"><span class="n">63</span><span>Elden Ring</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -1744,6 +1745,23 @@
 <ul><li>Zenless Zone Zero is the 40th ready game, with 8 slots: my squad of 3 agents with their round icons, Inter-Knot Level, and, folded away, favorite attribute, Bangboo, Shiyu Defense, favorite agent, favorite faction, and server.</li><li>The 62 agents, with specialty, attribute, S or A rank and icons, come from the same Enka.Network data as Genshin. Bangboo are typed in, because Enka has no Bangboo list.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files and all 7 browser scenarios pass, the speed check included this time. Screenshots of a card at 1280 and 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-63">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-63-body">
+    <span class="num">63</span>
+    <span><span class="title">Elden Ring</span><span class="sum">Claude made Elden Ring ready with 306 weapons, 10 classes and 103 bosses with pictures from a fan API, fixing its capitalization on the way.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-63-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Elden Ring, third on my list. Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Elden Ring is the 41st ready game, with 9 slots: my 3 weapons (Main, Off-hand, Backup), starting class, rune level, and, folded away, build, favorite boss, the boss I hate most, New Game+ cycle, the ending I chose, and how I play.</li><li>306 weapons by type, the 10 starting classes and 103 bosses by region, all with pictures, come from the Elden Ring Fan API (eldenring.fanapis.com, no robots.txt). It covers the base game only. Its class list had 14 entries, a second Warrior and three that aren't starting classes, so only the 10 real ones are kept.</li><li>The API capitalizes every word (&quot;Rivers Of Blood&quot;), so the script writes small words in lower case, like the game does (&quot;Rivers of Blood&quot;, &quot;Malenia, Blade of Miquella&quot;). Claude's first try lost a backslash on the way into the file and changed nothing; the test output showed it.</li><li>The weapon pictures are pale and thin, so they get the light backdrop CS2's guns use.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass and the browser scenarios pass, except the speed check's known first-run problem (E8). The catalog scenario failed again on its count before the grid had finished drawing, so it now waits for the count to settle; it passes.</li><li>Screenshots of a card at 1280 and 390 px.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The weapon pictures are wide strips with a thin blade in the middle. They're readable, but the next polish round should crop them (E8).</li></ul>
   </div></div></div>
 </article>
       </section>

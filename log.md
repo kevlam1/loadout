@@ -1475,6 +1475,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 63. Elden Ring (2026-11-28)
+
+**What I asked for**
+- Elden Ring, third on my list. Claude did it on its own.
+
+**What changed**
+- Elden Ring is the 41st ready game, with 9 slots: my 3 weapons (Main, Off-hand, Backup), starting class, rune level, and, folded away, build, favorite boss, the boss I hate most, New Game+ cycle, the ending I chose, and how I play.
+- 306 weapons by type, the 10 starting classes and 103 bosses by region, all with pictures, come from the Elden Ring Fan API (eldenring.fanapis.com, no robots.txt). It covers the base game only. Its class list had 14 entries, a second Warrior and three that aren't starting classes, so only the 10 real ones are kept.
+- The API capitalizes every word ("Rivers Of Blood"), so the script writes small words in lower case, like the game does ("Rivers of Blood", "Malenia, Blade of Miquella"). Claude's first try lost a backslash on the way into the file and changed nothing; the test output showed it.
+- The weapon pictures are pale and thin, so they get the light backdrop CS2's guns use.
+
+**What I checked**
+- All 6 test files pass and the browser scenarios pass, except the speed check's known first-run problem (E8). The catalog scenario failed again on its count before the grid had finished drawing, so it now waits for the count to settle; it passes.
+- Screenshots of a card at 1280 and 390 px.
+
+**Decisions**
+- The weapon pictures are wide strips with a thin blade in the middle. They're readable, but the next polish round should crop them (E8).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
