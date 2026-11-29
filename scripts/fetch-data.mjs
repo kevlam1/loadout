@@ -230,6 +230,36 @@ async function wildRift() {
   }
 }
 
+// ---------- Genshin Impact: Enka.Network's public data (github.com/EnkaNetwork/API-docs) ----------
+// store/gi/avatars.json (element, weapon, icon path, name hash) and locs.json (names), checked 2026-11-28, log entry 61.
+// enka.network's robots.txt has no rules. genshin.jmp.blue (genshin.dev) was down (521) that day. Costume variants
+// ("10000005-504") are the Traveler per element; the two base Travelers are kept as Aether and Lumine.
+const GI_ELEMENTS = { Ice: 'Cryo', Fire: 'Pyro', Water: 'Hydro', Wind: 'Anemo', Electric: 'Electro', Rock: 'Geo', Grass: 'Dendro' }
+const GI_WEAPONS = { WEAPON_SWORD_ONE_HAND: 'Sword', WEAPON_CLAYMORE: 'Claymore', WEAPON_POLE: 'Polearm', WEAPON_BOW: 'Bow', WEAPON_CATALYST: 'Catalyst' }
+async function genshin() {
+  const store = 'https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/gi'
+  const avatars = await getJson(`${store}/avatars.json`)
+  const en = (await getJson(`${store}/locs.json`)).en
+  const characters = []
+  for (const [key, a] of Object.entries(avatars)) {
+    if (key.includes('-')) continue
+    const traveler = key === '10000005' ? 'Aether' : key === '10000007' ? 'Lumine' : null
+    const name = traveler ?? en[a.NameTextMapHash]
+    if (!name || !a.SideIconName) continue
+    const element = GI_ELEMENTS[a.Element]
+    if (!traveler && !element) continue // no element: not a playable character
+    const id = slug(name)
+    characters.push({ id, name, role: traveler ? 'Traveler' : element, weapon: GI_WEAPONS[a.WeaponType] ?? null, ...(a.QualityType === 'QUALITY_ORANGE' ? { stars: 5 } : { stars: 4 }), icon: `assets/icons/genshin/characters/${id}.webp`, iconUrl: `https://enka.network${a.SideIconName.replace('_Side_', '_')}` })
+  }
+  characters.sort((a, b) => a.name.localeCompare(b.name))
+  if (characters.length < 100) throw new Error(`only ${characters.length} characters`)
+  return {
+    files: { 'data/genshin/characters.json': dataFile(`${store}/avatars.json`, characters.map(({ iconUrl, ...c }) => c), 'role is the element (Traveler for Aether and Lumine); names from locs.json (en)') },
+    icons: characters.map((c) => ({ url: c.iconUrl, out: out(c.icon) })),
+    iconDirs: ['assets/icons/genshin/characters'],
+  }
+}
+
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
 // 2xko.riotgames.com/en-us/champions/ (robots.txt: "Allow: /", checked 2026-11-28, log entry 57) is the same Riot
 // page kit as Wild Rift's: a champion grid in __NEXT_DATA__. Wikipedia's table stopped at 15 (no Lux, Samira or Sett),
@@ -926,7 +956,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2 }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

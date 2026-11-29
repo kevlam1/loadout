@@ -1,0 +1,1000 @@
+{
+ "source": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/master/store/gi/avatars.json",
+ "note": "role is the element (Traveler for Aether and Lumine); names from locs.json (en)",
+ "checked": "2026-11-29",
+ "count": 124,
+ "items": [
+  {
+   "id": "aether",
+   "name": "Aether",
+   "role": "Traveler",
+   "weapon": null,
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/aether.webp"
+  },
+  {
+   "id": "aino",
+   "name": "Aino",
+   "role": "Hydro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/aino.webp"
+  },
+  {
+   "id": "albedo",
+   "name": "Albedo",
+   "role": "Geo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/albedo.webp"
+  },
+  {
+   "id": "alhaitham",
+   "name": "Alhaitham",
+   "role": "Dendro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/alhaitham.webp"
+  },
+  {
+   "id": "aloy",
+   "name": "Aloy",
+   "role": "Cryo",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/aloy.webp"
+  },
+  {
+   "id": "alyosha",
+   "name": "Alyosha",
+   "role": "Electro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/alyosha.webp"
+  },
+  {
+   "id": "amber",
+   "name": "Amber",
+   "role": "Pyro",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/amber.webp"
+  },
+  {
+   "id": "arataki-itto",
+   "name": "Arataki Itto",
+   "role": "Geo",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/arataki-itto.webp"
+  },
+  {
+   "id": "arlecchino",
+   "name": "Arlecchino",
+   "role": "Pyro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/arlecchino.webp"
+  },
+  {
+   "id": "baizhu",
+   "name": "Baizhu",
+   "role": "Dendro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/baizhu.webp"
+  },
+  {
+   "id": "barbara",
+   "name": "Barbara",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/barbara.webp"
+  },
+  {
+   "id": "beidou",
+   "name": "Beidou",
+   "role": "Electro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/beidou.webp"
+  },
+  {
+   "id": "bennett",
+   "name": "Bennett",
+   "role": "Pyro",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/bennett.webp"
+  },
+  {
+   "id": "candace",
+   "name": "Candace",
+   "role": "Hydro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/candace.webp"
+  },
+  {
+   "id": "charlotte",
+   "name": "Charlotte",
+   "role": "Cryo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/charlotte.webp"
+  },
+  {
+   "id": "chasca",
+   "name": "Chasca",
+   "role": "Anemo",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/chasca.webp"
+  },
+  {
+   "id": "chevreuse",
+   "name": "Chevreuse",
+   "role": "Pyro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/chevreuse.webp"
+  },
+  {
+   "id": "chiori",
+   "name": "Chiori",
+   "role": "Geo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/chiori.webp"
+  },
+  {
+   "id": "chongyun",
+   "name": "Chongyun",
+   "role": "Cryo",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/chongyun.webp"
+  },
+  {
+   "id": "citlali",
+   "name": "Citlali",
+   "role": "Cryo",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/citlali.webp"
+  },
+  {
+   "id": "clorinde",
+   "name": "Clorinde",
+   "role": "Electro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/clorinde.webp"
+  },
+  {
+   "id": "collei",
+   "name": "Collei",
+   "role": "Dendro",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/collei.webp"
+  },
+  {
+   "id": "columbina",
+   "name": "Columbina",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/columbina.webp"
+  },
+  {
+   "id": "cyno",
+   "name": "Cyno",
+   "role": "Electro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/cyno.webp"
+  },
+  {
+   "id": "dahlia",
+   "name": "Dahlia",
+   "role": "Hydro",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/dahlia.webp"
+  },
+  {
+   "id": "dehya",
+   "name": "Dehya",
+   "role": "Pyro",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/dehya.webp"
+  },
+  {
+   "id": "diluc",
+   "name": "Diluc",
+   "role": "Pyro",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/diluc.webp"
+  },
+  {
+   "id": "diona",
+   "name": "Diona",
+   "role": "Cryo",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/diona.webp"
+  },
+  {
+   "id": "dori",
+   "name": "Dori",
+   "role": "Electro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/dori.webp"
+  },
+  {
+   "id": "durin",
+   "name": "Durin",
+   "role": "Pyro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/durin.webp"
+  },
+  {
+   "id": "emilie",
+   "name": "Emilie",
+   "role": "Dendro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/emilie.webp"
+  },
+  {
+   "id": "escoffier",
+   "name": "Escoffier",
+   "role": "Cryo",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/escoffier.webp"
+  },
+  {
+   "id": "eula",
+   "name": "Eula",
+   "role": "Cryo",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/eula.webp"
+  },
+  {
+   "id": "faruzan",
+   "name": "Faruzan",
+   "role": "Anemo",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/faruzan.webp"
+  },
+  {
+   "id": "fischl",
+   "name": "Fischl",
+   "role": "Electro",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/fischl.webp"
+  },
+  {
+   "id": "flins",
+   "name": "Flins",
+   "role": "Electro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/flins.webp"
+  },
+  {
+   "id": "freminet",
+   "name": "Freminet",
+   "role": "Cryo",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/freminet.webp"
+  },
+  {
+   "id": "furina",
+   "name": "Furina",
+   "role": "Hydro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/furina.webp"
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "role": "Pyro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/gaming.webp"
+  },
+  {
+   "id": "ganyu",
+   "name": "Ganyu",
+   "role": "Cryo",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/ganyu.webp"
+  },
+  {
+   "id": "gorou",
+   "name": "Gorou",
+   "role": "Geo",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/gorou.webp"
+  },
+  {
+   "id": "hu-tao",
+   "name": "Hu Tao",
+   "role": "Pyro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/hu-tao.webp"
+  },
+  {
+   "id": "iansan",
+   "name": "Iansan",
+   "role": "Electro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/iansan.webp"
+  },
+  {
+   "id": "ifa",
+   "name": "Ifa",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/ifa.webp"
+  },
+  {
+   "id": "illuga",
+   "name": "Illuga",
+   "role": "Geo",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/illuga.webp"
+  },
+  {
+   "id": "ineffa",
+   "name": "Ineffa",
+   "role": "Electro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/ineffa.webp"
+  },
+  {
+   "id": "jahoda",
+   "name": "Jahoda",
+   "role": "Anemo",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/jahoda.webp"
+  },
+  {
+   "id": "jean",
+   "name": "Jean",
+   "role": "Anemo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/jean.webp"
+  },
+  {
+   "id": "kachina",
+   "name": "Kachina",
+   "role": "Geo",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/kachina.webp"
+  },
+  {
+   "id": "kaedehara-kazuha",
+   "name": "Kaedehara Kazuha",
+   "role": "Anemo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/kaedehara-kazuha.webp"
+  },
+  {
+   "id": "kaeya",
+   "name": "Kaeya",
+   "role": "Cryo",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/kaeya.webp"
+  },
+  {
+   "id": "kamisato-ayaka",
+   "name": "Kamisato Ayaka",
+   "role": "Cryo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/kamisato-ayaka.webp"
+  },
+  {
+   "id": "kamisato-ayato",
+   "name": "Kamisato Ayato",
+   "role": "Hydro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/kamisato-ayato.webp"
+  },
+  {
+   "id": "kaveh",
+   "name": "Kaveh",
+   "role": "Dendro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/kaveh.webp"
+  },
+  {
+   "id": "keqing",
+   "name": "Keqing",
+   "role": "Electro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/keqing.webp"
+  },
+  {
+   "id": "kinich",
+   "name": "Kinich",
+   "role": "Dendro",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/kinich.webp"
+  },
+  {
+   "id": "kirara",
+   "name": "Kirara",
+   "role": "Dendro",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/kirara.webp"
+  },
+  {
+   "id": "klee",
+   "name": "Klee",
+   "role": "Pyro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/klee.webp"
+  },
+  {
+   "id": "kujou-sara",
+   "name": "Kujou Sara",
+   "role": "Electro",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/kujou-sara.webp"
+  },
+  {
+   "id": "kuki-shinobu",
+   "name": "Kuki Shinobu",
+   "role": "Electro",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/kuki-shinobu.webp"
+  },
+  {
+   "id": "lan-yan",
+   "name": "Lan Yan",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/lan-yan.webp"
+  },
+  {
+   "id": "lauma",
+   "name": "Lauma",
+   "role": "Dendro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/lauma.webp"
+  },
+  {
+   "id": "layla",
+   "name": "Layla",
+   "role": "Cryo",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/layla.webp"
+  },
+  {
+   "id": "linnea",
+   "name": "Linnea",
+   "role": "Geo",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/linnea.webp"
+  },
+  {
+   "id": "lisa",
+   "name": "Lisa",
+   "role": "Electro",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/lisa.webp"
+  },
+  {
+   "id": "lohen",
+   "name": "Lohen",
+   "role": "Cryo",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/lohen.webp"
+  },
+  {
+   "id": "lumine",
+   "name": "Lumine",
+   "role": "Traveler",
+   "weapon": null,
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/lumine.webp"
+  },
+  {
+   "id": "lynette",
+   "name": "Lynette",
+   "role": "Anemo",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/lynette.webp"
+  },
+  {
+   "id": "lyney",
+   "name": "Lyney",
+   "role": "Pyro",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/lyney.webp"
+  },
+  {
+   "id": "mavuika",
+   "name": "Mavuika",
+   "role": "Pyro",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/mavuika.webp"
+  },
+  {
+   "id": "mika",
+   "name": "Mika",
+   "role": "Cryo",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/mika.webp"
+  },
+  {
+   "id": "mitya",
+   "name": "Mitya",
+   "role": "Electro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/mitya.webp"
+  },
+  {
+   "id": "mona",
+   "name": "Mona",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/mona.webp"
+  },
+  {
+   "id": "mualani",
+   "name": "Mualani",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/mualani.webp"
+  },
+  {
+   "id": "nahida",
+   "name": "Nahida",
+   "role": "Dendro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/nahida.webp"
+  },
+  {
+   "id": "navia",
+   "name": "Navia",
+   "role": "Geo",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/navia.webp"
+  },
+  {
+   "id": "nefer",
+   "name": "Nefer",
+   "role": "Dendro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/nefer.webp"
+  },
+  {
+   "id": "neuvillette",
+   "name": "Neuvillette",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/neuvillette.webp"
+  },
+  {
+   "id": "nicole",
+   "name": "Nicole",
+   "role": "Pyro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/nicole.webp"
+  },
+  {
+   "id": "nilou",
+   "name": "Nilou",
+   "role": "Hydro",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/nilou.webp"
+  },
+  {
+   "id": "ningguang",
+   "name": "Ningguang",
+   "role": "Geo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/ningguang.webp"
+  },
+  {
+   "id": "noelle",
+   "name": "Noelle",
+   "role": "Geo",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/noelle.webp"
+  },
+  {
+   "id": "odette",
+   "name": "Odette",
+   "role": "Cryo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/odette.webp"
+  },
+  {
+   "id": "ororon",
+   "name": "Ororon",
+   "role": "Electro",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/ororon.webp"
+  },
+  {
+   "id": "prune",
+   "name": "Prune",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/prune.webp"
+  },
+  {
+   "id": "qiqi",
+   "name": "Qiqi",
+   "role": "Cryo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/qiqi.webp"
+  },
+  {
+   "id": "raiden-shogun",
+   "name": "Raiden Shogun",
+   "role": "Electro",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/raiden-shogun.webp"
+  },
+  {
+   "id": "razor",
+   "name": "Razor",
+   "role": "Electro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/razor.webp"
+  },
+  {
+   "id": "rosaria",
+   "name": "Rosaria",
+   "role": "Cryo",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/rosaria.webp"
+  },
+  {
+   "id": "sandrone",
+   "name": "Sandrone",
+   "role": "Cryo",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/sandrone.webp"
+  },
+  {
+   "id": "sangonomiya-kokomi",
+   "name": "Sangonomiya Kokomi",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/sangonomiya-kokomi.webp"
+  },
+  {
+   "id": "sayu",
+   "name": "Sayu",
+   "role": "Anemo",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/sayu.webp"
+  },
+  {
+   "id": "sethos",
+   "name": "Sethos",
+   "role": "Electro",
+   "weapon": "Bow",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/sethos.webp"
+  },
+  {
+   "id": "shenhe",
+   "name": "Shenhe",
+   "role": "Cryo",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/shenhe.webp"
+  },
+  {
+   "id": "shikanoin-heizou",
+   "name": "Shikanoin Heizou",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/shikanoin-heizou.webp"
+  },
+  {
+   "id": "sigewinne",
+   "name": "Sigewinne",
+   "role": "Hydro",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/sigewinne.webp"
+  },
+  {
+   "id": "skirk",
+   "name": "Skirk",
+   "role": "Cryo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/skirk.webp"
+  },
+  {
+   "id": "sucrose",
+   "name": "Sucrose",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/sucrose.webp"
+  },
+  {
+   "id": "tartaglia",
+   "name": "Tartaglia",
+   "role": "Hydro",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/tartaglia.webp"
+  },
+  {
+   "id": "thoma",
+   "name": "Thoma",
+   "role": "Pyro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/thoma.webp"
+  },
+  {
+   "id": "tighnari",
+   "name": "Tighnari",
+   "role": "Dendro",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/tighnari.webp"
+  },
+  {
+   "id": "valeriy",
+   "name": "Valeriy",
+   "role": "Electro",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/valeriy.webp"
+  },
+  {
+   "id": "varesa",
+   "name": "Varesa",
+   "role": "Electro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/varesa.webp"
+  },
+  {
+   "id": "varka",
+   "name": "Varka",
+   "role": "Anemo",
+   "weapon": "Claymore",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/varka.webp"
+  },
+  {
+   "id": "venti",
+   "name": "Venti",
+   "role": "Anemo",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/venti.webp"
+  },
+  {
+   "id": "vesna",
+   "name": "Vesna",
+   "role": "Anemo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/vesna.webp"
+  },
+  {
+   "id": "vodyanitsa",
+   "name": "Vodyanitsa",
+   "role": "Hydro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/vodyanitsa.webp"
+  },
+  {
+   "id": "wanderer",
+   "name": "Wanderer",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/wanderer.webp"
+  },
+  {
+   "id": "wriothesley",
+   "name": "Wriothesley",
+   "role": "Cryo",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/wriothesley.webp"
+  },
+  {
+   "id": "xiangling",
+   "name": "Xiangling",
+   "role": "Pyro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/xiangling.webp"
+  },
+  {
+   "id": "xianyun",
+   "name": "Xianyun",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/xianyun.webp"
+  },
+  {
+   "id": "xiao",
+   "name": "Xiao",
+   "role": "Anemo",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/xiao.webp"
+  },
+  {
+   "id": "xilonen",
+   "name": "Xilonen",
+   "role": "Geo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/xilonen.webp"
+  },
+  {
+   "id": "xingqiu",
+   "name": "Xingqiu",
+   "role": "Hydro",
+   "weapon": "Sword",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/xingqiu.webp"
+  },
+  {
+   "id": "xinyan",
+   "name": "Xinyan",
+   "role": "Pyro",
+   "weapon": "Claymore",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/xinyan.webp"
+  },
+  {
+   "id": "yae-miko",
+   "name": "Yae Miko",
+   "role": "Electro",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/yae-miko.webp"
+  },
+  {
+   "id": "yanfei",
+   "name": "Yanfei",
+   "role": "Pyro",
+   "weapon": "Catalyst",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/yanfei.webp"
+  },
+  {
+   "id": "yaoyao",
+   "name": "Yaoyao",
+   "role": "Dendro",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/yaoyao.webp"
+  },
+  {
+   "id": "yelan",
+   "name": "Yelan",
+   "role": "Hydro",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/yelan.webp"
+  },
+  {
+   "id": "yoimiya",
+   "name": "Yoimiya",
+   "role": "Pyro",
+   "weapon": "Bow",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/yoimiya.webp"
+  },
+  {
+   "id": "yumemizuki-mizuki",
+   "name": "Yumemizuki Mizuki",
+   "role": "Anemo",
+   "weapon": "Catalyst",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/yumemizuki-mizuki.webp"
+  },
+  {
+   "id": "yun-jin",
+   "name": "Yun Jin",
+   "role": "Geo",
+   "weapon": "Polearm",
+   "stars": 4,
+   "icon": "assets/icons/genshin/characters/yun-jin.webp"
+  },
+  {
+   "id": "zhongli",
+   "name": "Zhongli",
+   "role": "Geo",
+   "weapon": "Polearm",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/zhongli.webp"
+  },
+  {
+   "id": "zibai",
+   "name": "Zibai",
+   "role": "Geo",
+   "weapon": "Sword",
+   "stars": 5,
+   "icon": "assets/icons/genshin/characters/zibai.webp"
+  }
+ ]
+}
