@@ -7,8 +7,8 @@ import { describeValue, DEFAULT_DIVISIONS } from '../slots.mjs'
 // An icon. mono icons (white or pale art) are drawn as a mask filled with the text color, so they show in both themes.
 // Icons are decorative here: the name is always written next to them, so alt is empty.
 // backdrop: a data file with iconStyle 'backdrop' (dark art, like Counter-Strike's guns) gets a light backdrop in dark mode.
-// Gun and map pictures are wide (Valorant, CS2); Elden Ring's weapon art is square, so it is not (entry 67).
-export const isWide = (source) => /weapons|maps/.test(source) && !source.startsWith('elden-ring/')
+// Gun and map pictures are wide (Valorant, CS2); Elden Ring's and Monster Hunter's weapon art is square, so it is not (entries 67, 74).
+export const isWide = (source) => /weapons|maps/.test(source) && !/^(elden-ring|monster-hunter)\//.test(source)
 
 export function icon(src, { mono = false, wide = false, cls = '', backdrop = false } = {}) {
   if (!src) return null
