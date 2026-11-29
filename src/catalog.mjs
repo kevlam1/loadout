@@ -51,7 +51,7 @@ export const GAMES = [
   game('uma-musume', 'Uma Musume', 'UM', '#b8607f', 'rpg-coop-cozy', false),
   { ...game('rivals-2', 'Rivals of Aether 2', 'RoA', '#4a7a9a', 'fighting', false), status: 'ready' },
   { ...game('brawlhalla', 'Brawlhalla', 'BH', '#9a6a3a', 'fighting', false), status: 'ready' },
-  game('mvc', 'Marvel vs. Capcom (MVC2 & Collection)', 'MVC', '#a04a50', 'fighting', false),
+  { ...game('mvc', 'Marvel vs. Capcom (MVC2 & Collection)', 'MVC', '#a04a50', 'fighting', false), status: 'ready' },
   game('skullgirls', 'Skullgirls', 'SG', '#8a4a7a', 'fighting', false),
   game('melty-blood', 'Melty Blood: Type Lumina', 'MB', '#6a5a8a', 'fighting', false),
   { ...game('overwatch-2', 'Overwatch 2', 'OW', '#c0763a', 'shooters', false), status: 'ready' },

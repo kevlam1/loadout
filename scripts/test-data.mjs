@@ -56,6 +56,7 @@ const EXPECTED = {
   'data/elden-ring/weapons.json': 306, // 2026-11-28, base game
   'data/elden-ring/bosses.json': 103, // 2026-11-28, base game, first of each name
   'data/brawlhalla/legends.json': 70, // 2026-11-28, Wikipedia's weapon matrix (the article says 70)
+  'data/mvc/characters.json': 56, // 2026-11-28, MvC2 on Wikipedia, 28 Marvel and 28 Capcom
   'data/valorant/agents.json': 30, // 2026-11-28
   'data/valorant/weapons.json': 21, // 2026-11-28, Melee included
   'data/valorant/maps.json': 13, // 2026-11-28, maps with bomb sites
