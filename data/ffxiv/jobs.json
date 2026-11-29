@@ -1,0 +1,206 @@
+{
+ "source": "https://github.com/kevlam1/loadout/tree/main/assets/icons/ffxiv",
+ "note": "21 combat jobs, Blue Mage, 8 crafters, 3 gatherers; role written in scripts/fetch-data.mjs",
+ "checked": "2026-11-29",
+ "count": 33,
+ "items": [
+  {
+   "id": "astrologian",
+   "name": "Astrologian",
+   "role": "Healer",
+   "icon": "assets/icons/ffxiv/jobs/astrologian.png"
+  },
+  {
+   "id": "bard",
+   "name": "Bard",
+   "role": "Ranged DPS",
+   "icon": "assets/icons/ffxiv/jobs/bard.png"
+  },
+  {
+   "id": "black-mage",
+   "name": "Black Mage",
+   "role": "Caster DPS",
+   "icon": "assets/icons/ffxiv/jobs/black-mage.png"
+  },
+  {
+   "id": "dancer",
+   "name": "Dancer",
+   "role": "Ranged DPS",
+   "icon": "assets/icons/ffxiv/jobs/dancer.png"
+  },
+  {
+   "id": "dark-knight",
+   "name": "Dark Knight",
+   "role": "Tank",
+   "icon": "assets/icons/ffxiv/jobs/dark-knight.png"
+  },
+  {
+   "id": "dragoon",
+   "name": "Dragoon",
+   "role": "Melee DPS",
+   "icon": "assets/icons/ffxiv/jobs/dragoon.png"
+  },
+  {
+   "id": "gunbreaker",
+   "name": "Gunbreaker",
+   "role": "Tank",
+   "icon": "assets/icons/ffxiv/jobs/gunbreaker.png"
+  },
+  {
+   "id": "machinist",
+   "name": "Machinist",
+   "role": "Ranged DPS",
+   "icon": "assets/icons/ffxiv/jobs/machinist.png"
+  },
+  {
+   "id": "monk",
+   "name": "Monk",
+   "role": "Melee DPS",
+   "icon": "assets/icons/ffxiv/jobs/monk.png"
+  },
+  {
+   "id": "ninja",
+   "name": "Ninja",
+   "role": "Melee DPS",
+   "icon": "assets/icons/ffxiv/jobs/ninja.png"
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "role": "Tank",
+   "icon": "assets/icons/ffxiv/jobs/paladin.png"
+  },
+  {
+   "id": "pictomancer",
+   "name": "Pictomancer",
+   "role": "Caster DPS",
+   "icon": "assets/icons/ffxiv/jobs/pictomancer.png"
+  },
+  {
+   "id": "reaper",
+   "name": "Reaper",
+   "role": "Melee DPS",
+   "icon": "assets/icons/ffxiv/jobs/reaper.png"
+  },
+  {
+   "id": "red-mage",
+   "name": "Red Mage",
+   "role": "Caster DPS",
+   "icon": "assets/icons/ffxiv/jobs/red-mage.png"
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "role": "Healer",
+   "icon": "assets/icons/ffxiv/jobs/sage.png"
+  },
+  {
+   "id": "samurai",
+   "name": "Samurai",
+   "role": "Melee DPS",
+   "icon": "assets/icons/ffxiv/jobs/samurai.png"
+  },
+  {
+   "id": "scholar",
+   "name": "Scholar",
+   "role": "Healer",
+   "icon": "assets/icons/ffxiv/jobs/scholar.png"
+  },
+  {
+   "id": "summoner",
+   "name": "Summoner",
+   "role": "Caster DPS",
+   "icon": "assets/icons/ffxiv/jobs/summoner.png"
+  },
+  {
+   "id": "viper",
+   "name": "Viper",
+   "role": "Melee DPS",
+   "icon": "assets/icons/ffxiv/jobs/viper.png"
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "role": "Tank",
+   "icon": "assets/icons/ffxiv/jobs/warrior.png"
+  },
+  {
+   "id": "white-mage",
+   "name": "White Mage",
+   "role": "Healer",
+   "icon": "assets/icons/ffxiv/jobs/white-mage.png"
+  },
+  {
+   "id": "blue-mage",
+   "name": "Blue Mage",
+   "role": "Limited job",
+   "icon": "assets/icons/ffxiv/limited/blue-mage.png"
+  },
+  {
+   "id": "alchemist",
+   "name": "Alchemist",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/alchemist.png"
+  },
+  {
+   "id": "armorer",
+   "name": "Armorer",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/armorer.png"
+  },
+  {
+   "id": "blacksmith",
+   "name": "Blacksmith",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/blacksmith.png"
+  },
+  {
+   "id": "carpenter",
+   "name": "Carpenter",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/carpenter.png"
+  },
+  {
+   "id": "culinarian",
+   "name": "Culinarian",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/culinarian.png"
+  },
+  {
+   "id": "goldsmith",
+   "name": "Goldsmith",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/goldsmith.png"
+  },
+  {
+   "id": "leatherworker",
+   "name": "Leatherworker",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/leatherworker.png"
+  },
+  {
+   "id": "weaver",
+   "name": "Weaver",
+   "role": "Crafter",
+   "icon": "assets/icons/ffxiv/crafters/weaver.png"
+  },
+  {
+   "id": "botanist",
+   "name": "Botanist",
+   "role": "Gatherer",
+   "icon": "assets/icons/ffxiv/gatherers/botanist.png"
+  },
+  {
+   "id": "fisher",
+   "name": "Fisher",
+   "role": "Gatherer",
+   "icon": "assets/icons/ffxiv/gatherers/fisher.png"
+  },
+  {
+   "id": "miner",
+   "name": "Miner",
+   "role": "Gatherer",
+   "icon": "assets/icons/ffxiv/gatherers/miner.png"
+  }
+ ]
+}

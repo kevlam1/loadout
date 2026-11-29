@@ -6,7 +6,7 @@
 // Add a game: write one async function below that returns { files: { path: content }, icons: [{ url, out }], iconDirs }
 // and add it to FETCHERS. Icons for slot options written by hand in src/games/<id>.mjs (rank tiers, positions, roles)
 // are downloaded here too, so every icon comes from one script.
-import { writeFile, mkdir, rm, readFile } from 'node:fs/promises'
+import { writeFile, mkdir, rm, readFile, readdir } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { shrinkIcons } from './lib/icons.mjs'
@@ -457,6 +457,32 @@ async function hsr() {
     icons: characters.map((c) => ({ url: c.iconUrl, out: out(c.icon) })),
     iconDirs: ['assets/icons/hsr/characters'],
   }
+}
+
+// ---------- FFXIV: Kevin's icon set in assets/icons/ffxiv/ (log entry 72's next round, entry 73) ----------
+// Nothing is downloaded: the list is built from the icon files Kevin added (76 px PNGs, source not recorded), with each
+// job's role written here (the game's role split; not checked against a source). The nine base classes (Gladiator...)
+// are left out, since players main the job a class becomes.
+const XIV_ROLES = {
+  Tank: ['paladin', 'warrior', 'dark-knight', 'gunbreaker'],
+  Healer: ['white-mage', 'scholar', 'astrologian', 'sage'],
+  'Melee DPS': ['monk', 'dragoon', 'ninja', 'samurai', 'reaper', 'viper'],
+  'Ranged DPS': ['bard', 'machinist', 'dancer'],
+  'Caster DPS': ['black-mage', 'summoner', 'red-mage', 'pictomancer'],
+}
+async function ffxiv() {
+  const dir = 'assets/icons/ffxiv'
+  const files = async (sub) => (await readdir(out(`${dir}/${sub}`))).filter((f) => f.endsWith('.png')).map((f) => f.slice(0, -4))
+  const title = (id) => id.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ')
+  const entry = (sub, id, role) => ({ id, name: title(id), role, icon: `${dir}/${sub}/${id}.png` })
+  const roleOf = (id) => Object.entries(XIV_ROLES).find(([, ids]) => ids.includes(id))?.[0]
+  const jobs = []
+  for (const id of await files('jobs')) { if (!roleOf(id)) throw new Error(`no role for ${id}`); jobs.push(entry('jobs', id, roleOf(id))) }
+  for (const id of await files('limited')) jobs.push(entry('limited', id, 'Limited job'))
+  for (const id of await files('crafters')) jobs.push(entry('crafters', id, 'Crafter'))
+  for (const id of await files('gatherers')) jobs.push(entry('gatherers', id, 'Gatherer'))
+  if (jobs.length !== 33) throw new Error(`expected 33 jobs, got ${jobs.length}`)
+  return { files: { 'data/ffxiv/jobs.json': dataFile('https://github.com/kevlam1/loadout/tree/main/assets/icons/ffxiv', jobs, '21 combat jobs, Blue Mage, 8 crafters, 3 gatherers; role written in scripts/fetch-data.mjs') }, icons: [], iconDirs: [] }
 }
 
 // ---------- 2XKO: the official site (Riot's "Legal Jibber Jabber" policy) ----------
@@ -1155,7 +1181,7 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr }
+const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }
