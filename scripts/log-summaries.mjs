@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  73: 'Claude made FFXIV ready with a job list built from the icons I added, so nothing had to be downloaded.',
   72: 'Claude made Honkai: Star Rail ready with 89 characters and their icons from Enka.Network, skipping an AGPL-licensed source.',
   71: 'Claude made all five Smash games ready from one Wikipedia table with shared slots, and gave Bob and Mika their Smash games back.',
   70: 'Claude made Melty Blood: Type Lumina ready with its 22 released fighters, reading past a broken first list item on Wikipedia.',

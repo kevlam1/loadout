@@ -1638,6 +1638,22 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 73. FFXIV, with my icons (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B52). Claude did it on its own.
+
+**What changed**
+- FFXIV is the 54th ready game, with 8 slots: my 3 jobs (Main, Second, Alt) with icons, world, and, folded away, race, Grand Company, Free Company, ultimates cleared, what I do (raider, crafter, glamour, roleplay...), and favorite mount.
+- Nothing was downloaded. The job list is built from the icons I added to `assets/icons/ffxiv/`: 21 combat jobs, Blue Mage, 8 crafters and 3 gatherers. Each combat job's role (tank, healer, melee, ranged or caster) is written in the script; it wasn't checked against a source. The nine base classes are left out, since people main the job a class becomes.
+- The data file's source points to the icon folder in my repo on GitHub, because the tests want every source to be a link, and the credits row now names the job list too.
+
+**What I checked**
+- All 6 test files pass, and all 7 browser scenarios pass. The speed check missed on its cold first run again (170 ms, the known E8 problem) and passed when run again.
+- Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
