@@ -1563,6 +1563,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 68. Marvel vs. Capcom 2 (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B39). Claude did it on its own.
+
+**What changed**
+- Marvel vs. Capcom is the 45th ready game, with 6 slots: my team of 3 (Point, Mid, Anchor) as the headline, the assists I run, and, folded away, where I play (MvC2, the Fighting Collection, UMvC3 or an arcade cabinet), style, go-to combo, and favorite to watch.
+- The roster is Marvel vs. Capcom 2's 56 characters from Wikipedia, 28 Marvel and 28 Capcom, the number the article gives. The other games in Capcom's Fighting Collection are left for a later pass.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

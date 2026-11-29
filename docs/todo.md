@@ -95,7 +95,7 @@ Fighting (shared slots: main + subs, control type, rank, tag, tournament results
 - [x] B36 (log entry 57; 8 slots, 18 champions from Riot's 2XKO site with League's icons, 6 Fuses and 10 tiers from Riot's patch notes. Left for its second pass: rank divisions and emblems from a checked source). 2XKO: duo of champions (point and assist), fuse type, rank (Riot policy).
 - [x] B37 (log entry 59; 8 slots, 18 released characters from Wikipedia, Burnette joins on a refetch after December 1, Mina when she has a date. Left for its second pass: rank tiers and stage list from a checked source). Rivals of Aether 2.
 - [x] B38 (log entry 66; 7 slots, 70 legends with their weapon pairs from Wikipedia's weapon matrix. Left for its second pass: ranked tiers from a checked source, legend icons from a source that allows it). Brawlhalla: legends, weapons pair, rank + elo, favorite skin.
-- [ ] B39. Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
+- [x] B39 (log entry 68; 6 slots, MvC2's 56 characters from Wikipedia, team as Point/Mid/Anchor, assists typed in. Left for its second pass: the other games in the Fighting Collection). Marvel vs. Capcom (MVC2 and Collection): team of three, assist types.
 - [ ] B40. Skullgirls: team of one to three, assists.
 - [ ] B41. Melty Blood: Type Lumina.
 
