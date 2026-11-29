@@ -121,7 +121,7 @@ RPG, co-op and cozy
 - [x] B59 (log entry 78; 7 slots, nothing copied: spouse as the headline, farm map, perfection %. Left for its second pass: villager portraits if the wiki's license allows). Stardew Valley: spouse, favorite villager, farm type, favorite crop, perfection %. Check the Stardew wiki's license for portraits.
 - [x] B60 (log entry 79; 7 slots, 391 villagers and 80 fish with icons from ACNHAPI (MIT, archived 2022). Left for its second pass: villagers added after 2022, from a source that allows it). Animal Crossing: dreamie villagers (pick from the list with icons), island name, native fruit, hemisphere, favorite fish. `alexislours/ACNHAPI` or similar.
 - [x] B61 (log entry 80; 7 slots, nothing copied: running style as the headline, horse girls typed in because Wikipedia has no character list. Left for its second pass: a character picker from a source that allows it). Uma Musume: favorite horse girls, favorite support card, best race finish.
-- [ ] B62. Splatoon 3: main weapon, sub/special, rank (X rank power), favorite mode, Splatfest team. Check Leanny's or Inkipedia's assets.
+- [x] B62 (log entry 81; 7 slots, nothing copied: weapon class as the headline, weapon and rank typed in. Left for its second pass: a weapon picker with icons from a source that allows it). Splatoon 3: main weapon, sub/special, rank (X rank power), favorite mode, Splatfest team. Check Leanny's or Inkipedia's assets.
 
 Racing and sports
 - [ ] B63. Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.

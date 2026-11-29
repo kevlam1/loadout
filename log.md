@@ -1761,6 +1761,19 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 81. Splatoon 3 (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B62). Claude did it on its own.
+
+**What changed**
+- Splatoon 3 is the 61st ready game, with 7 slots: weapon class as the headline (the eleven classes, Shooter to Splatana), main weapon, and, folded away, rank or X Power, favorite mode (including Salmon Run and Tableturf), a Splatfest team I'm proud of, Salmon Run title, and how I play. Nothing was copied; the classes and modes are the game's own, not checked against a source.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
