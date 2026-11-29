@@ -1577,6 +1577,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 69. Skullgirls (2026-11-28)
+
+**What I asked for**
+- Nothing new; next on the list (B40). Claude did it on its own.
+
+**What changed**
+- Skullgirls is the 46th ready game, with 6 slots: my team of one to three (Point, Mid, Anchor) as the headline, team size (solo, duo or trio), and, folded away, assists, style, go-to combo, and favorite in the story.
+- Wikipedia's Characters section has no list, only sentences naming the 18 fighters: the first eight, the five crowdfunded DLC plus Fukua, and the four from the Season 1 Pass. So the names are written into the script by group, and it stops if any of them stops appearing in that section.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
