@@ -50,6 +50,16 @@ export const SAMPLES = {
           style: ['rushdown'],
         },
       },
+      {
+        id: 'ssbu',
+        ign: 'BOB',
+        values: {
+          mains: [{ id: 'steve', role: 'Main' }, { id: 'pikachu', role: 'Secondary' }, { id: 'kazuya', role: 'Pocket' }],
+          gsp: 'Elite Smash',
+          pr: '#12',
+          controller: 'pro',
+        },
+      },
     ],
   },
   mika: {
@@ -78,6 +88,24 @@ export const SAMPLES = {
           mains: [{ id: 'jin-kazama', role: 'Main' }, { id: 'marshall-law', role: 'Secondary' }, { id: 'reina', role: 'Pocket' }],
           rank: 'Emperor',
           style: ['aggressive', 'mix-up'],
+        },
+      },
+      {
+        id: 'ssbm',
+        ign: 'MIKA',
+        values: {
+          mains: [{ id: 'falco', role: 'Main' }, { id: 'marth', role: 'Secondary' }, { id: 'fox', role: 'Pocket' }],
+          pr: '#4',
+          controller: 'notched',
+          tech: 'Shine',
+        },
+      },
+      {
+        id: 'genshin',
+        values: {
+          team: [{ id: 'furina', role: 'Main DPS' }, { id: 'xiangling', role: 'Sub DPS' }, { id: 'nahida', role: 'Support' }],
+          element: 'hydro',
+          ar: 60,
         },
       },
     ],
