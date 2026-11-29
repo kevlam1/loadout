@@ -8,6 +8,8 @@
   const type = (text) => { const s = $('#gs'); s.value = text; s.dispatchEvent(new Event('input')) }
   try { localStorage.clear() } catch {}
 
+  // The grid can still be drawing its last tiles; wait until the count stops changing (it failed twice, entry 63).
+  for (let n = -1, i = 0; i < 40 && n !== $$('#games .g').length; i++) { n = $$('#games .g').length; await wait(50) }
   const tiles = $$('#games .g')
   expect(tiles.length === 65, 'all 65 games show')
   // Counted from the page, so this keeps working as games become ready.
