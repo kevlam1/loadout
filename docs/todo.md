@@ -47,7 +47,7 @@ Use icons and images that exist online for free: open-source repos, community AP
 - [x] A11 (log entry 16; the "Ready" / "Coming soon" labels came early in entry 13). **Catalog polish**: ready games first with a "Ready" chip, "coming soon" greyed, clicking a ready game opens the editor with it added; the game search matches short names too ("lol", "val", "ssbu").
 
 ## Part B: one game per round (League and Valorant are in A6)
-**Next, Kevin's order (2026-11-28): B49 Genshin, B51 ZZZ, B54 Elden Ring, B55 Rocket League, B56 MCSR, then back to B38.**
+Kevin's five (B49 Genshin, B51 ZZZ, B54 Elden Ring, B55 Rocket League, B56 MCSR) are done (entries 61 to 65); back to B38.
 Each line: candidate slots, then data/icon sources **to check** (not verified yet). Run the expression question anyway; these are starting points.
 
 MOBA and strategy
@@ -115,7 +115,7 @@ RPG, co-op and cozy
 - [ ] B53. Monster Hunter: favorite weapon type (`OthelloRhin/MHW_Icons_SVG`, MIT: 168 weapon SVGs), **top 3 monsters** and the monster they hate (`CrimsonNynja/monster-hunter-DB`, MIT: monsters with icons across the series), which games they played, Hunter Rank, favorite armor set, palico name, playstyle. Make "which game" a slot so the monster list fits the game.
 - [x] B54 (log entry 63; 9 slots: 306 weapons, 10 classes, 103 bosses with pictures from the Elden Ring Fan API, base game only. Left for its second pass: DLC weapons and bosses, a checked endings list). Elden Ring: starting class, favorite weapon, build (stats as text), favorite boss and most hated boss, ending chosen, NG+ count. `eldenring.fanapis.com`.
 - [x] B55 (log entry 64; 8 slots, nothing copied: hitbox as the headline, ranks per playlist typed in; moved to Racing & sports. Left for its second pass: a checked rank list with emblems, a car list from a source that allows it). Rocket League: rank per playlist, favorite car, decal, goal explosion, title, platform. Check a free item list.
-- [ ] B56. MCSR (Minecraft speedrunning): category, personal best, ranked elo, seed type, favorite split strategy.
+- [x] B56 (log entry 65; 7 slots, nothing copied: category as the headline, PB, Ranked elo. Left for its second pass: categories and Ranked tiers checked against speedrun.com and mcsrranked.com). MCSR (Minecraft speedrunning): category, personal best, ranked elo, seed type, favorite split strategy.
 - [ ] B57. Minecraft: favorite mode, server, favorite mob, favorite block, build style; Java username shown as a head (check a free skin-head service such as mc-heads, privacy: only if the user types it).
 - [ ] B58. War Thunder: nations (flag icons), favorite vehicle per branch (ground/air/naval), battle rating, mode (AB/RB/SB).
 - [ ] B59. Stardew Valley: spouse, favorite villager, farm type, favorite crop, perfection %. Check the Stardew wiki's license for portraits.

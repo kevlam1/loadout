@@ -1510,6 +1510,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 65. MCSR (2026-11-28)
+
+**What I asked for**
+- MCSR, the last of my five. Claude did it on its own.
+
+**What changed**
+- MCSR is the 43rd ready game, with 7 slots: main category as the headline (Any% random seed, Any% set seed, All Advancements, MCSR Ranked or something else), personal best, and, folded away, MCSR Ranked elo, version, favorite split strategy, what I'm strongest at (overworld, bastions, blind travel...), and my speedrun.com name.
+- Nothing was copied. The categories are the common ones, not checked against speedrun.com this round.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+**Decisions**
+- That's all five games I asked for (entries 61 to 65). The list goes back to Brawlhalla (B38).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
