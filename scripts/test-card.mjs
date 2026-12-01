@@ -49,6 +49,8 @@ const full = {
   voice: 'sometimes',
   langs: ['English', 'Tiếng Việt'],
   looking: ['duo', 'friends'],
+  inputs: ['mkb', 'controller'],
+  setup: 'Viper V2, Wooting 60HE, HD 6XX',
   games: [
     { id: 'lol', values: { 'solo-rank': { tier: 'gold', division: 0, points: 72, peak: { tier: 'master' } }, mains: [{ id: 'thresh', role: 'Main' }, { id: 'karma', role: 'Pocket' }, { id: 'nunu-willump' }], position: 'support', 'hot-take': 'Yuumi is <b>fine</b> & "balanced"' } },
     { id: 'valorant', values: { agents: [{ id: 'kayo' }, { id: 'sage' }], hours: 640 } },
@@ -99,6 +101,13 @@ check(() => assert.deepEqual(withName({ langs: ['English', 'english'] }).card.la
 check(() => assert.equal(withName({ langs: Array(LIMITS.langs + 1).fill('a').map((a, i) => a + i) }).ok, false))
 check(() => assert.equal(withName({ langs: ['x'.repeat(LIMITS.lang + 1)] }).ok, false))
 check(() => assert.equal(withName({ langs: ['<script>'] }).card.langs[0], '<script>', 'kept as plain text; the page never parses it as HTML'))
+// Inputs and setup (entry 88).
+check(() => assert.deepEqual(withName({ inputs: ['wheel', 'mkb'] }).card.inputs, ['mkb', 'wheel'], 'inputs in a fixed order'))
+check(() => assert.equal(withName({ inputs: ['joystick'] }).ok, false))
+check(() => assert.equal(withName({ setup: 'x'.repeat(LIMITS.setup) }).ok, true))
+check(() => assert.equal(withName({ setup: 'x'.repeat(LIMITS.setup + 1) }).ok, false))
+check(() => assert.equal(withName({ setup: 'mouse‮' }).ok, false, 'direction override in the setup'))
+check(() => assert.deepEqual(withName({ setup: '' }).card, { name: 'Bob', games: [] }, 'an empty setup is left out'))
 check(() => assert.equal(withName({ years: 0 }).card.years, 0))
 check(() => assert.equal(withName({ years: 61 }).ok, false))
 check(() => assert.equal(withName({ years: 2.5 }).ok, false))

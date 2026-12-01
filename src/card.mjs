@@ -6,7 +6,8 @@
 //     games: [{ id: 'lol', ign?: 'Bob#NA1', values: { mains: [...], ... } }] }
 // In a link it is compact JSON, base64url-encoded, after "#card=" (the part after # never reaches a server):
 //   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, w: [when], z: tz, vc: voice, l: [langs], lf: [looking],
-//     g: [[gameId, { slotId: encodedValue }, ign?]] }   (w, z, vc, l and lf were added 2026-12-01, entry 87)
+//     i: [inputs], s: setup, g: [[gameId, { slotId: encodedValue }, ign?]] }
+//   (w, z, vc, l and lf were added 2026-12-01, entry 87; i and s in entry 88)
 // (ign, the in-game name, was added 2026-11-28 as an optional third item, so links without it still read.)
 //
 // env (given by the page or the tests):
@@ -20,7 +21,12 @@
 import { checkValue, encodeValue, decodeValue, cleanText, ID_PATTERN } from './slots.mjs'
 
 export const CARD_VERSION = 1
-export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, langs: 4, lang: 20, link: 12000 }
+export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, langs: 4, lang: 20, setup: 80, link: 12000 }
+// What they play with, and their gear in a line (entry 88).
+export const INPUTS = [
+  { id: 'mkb', name: 'Mouse and keyboard' }, { id: 'controller', name: 'Controller' }, { id: 'stick', name: 'Fight stick or leverless' },
+  { id: 'touch', name: 'Touch' }, { id: 'wheel', name: 'Wheel' },
+]
 // Playstyle and availability (entry 87): when they play, a UTC offset (never a place), voice chat, languages, and what
 // they're looking for. Each is optional, and a link without them reads as before.
 export const WHEN = [
@@ -86,7 +92,12 @@ function checkProfile(input, problems) {
     if (v.length) out[key] = set.map((s) => s.id).filter((id) => v.includes(id))
     return true
   }
-  if (!fromSet('when', WHEN, 'when') || !fromSet('looking', LOOKING, 'looking for')) return null
+  if (!fromSet('when', WHEN, 'when') || !fromSet('looking', LOOKING, 'looking for') || !fromSet('inputs', INPUTS, 'inputs')) return null
+  if (input.setup !== undefined && input.setup !== '') {
+    const setup = cleanText(input.setup, LIMITS.setup)
+    if (!setup) { problems.push(`setup: up to ${LIMITS.setup} characters, no control characters`); return null }
+    out.setup = setup
+  }
   if (input.tz !== undefined) {
     if (!isTimeZone(input.tz)) { problems.push('time zone: a UTC offset in 15-minute steps'); return null }
     out.tz = input.tz
@@ -172,6 +183,8 @@ export function encodeCard(card, env) {
   if (card.voice) compact.vc = card.voice
   if (card.langs?.length) compact.l = card.langs
   if (card.looking?.length) compact.lf = card.looking
+  if (card.inputs?.length) compact.i = card.inputs
+  if (card.setup) compact.s = card.setup
   if (card.games.length) {
     compact.g = card.games.map((g) => {
       const def = env.game(g.id)
@@ -205,6 +218,8 @@ export function decodeCard(text, env) {
     if (own(compact, 'vc')) input.voice = compact.vc
     if (own(compact, 'l')) input.langs = compact.l
     if (own(compact, 'lf')) input.looking = compact.lf
+    if (own(compact, 'i')) input.inputs = compact.i
+    if (own(compact, 's')) input.setup = compact.s
     return checkCardWith(input, env, (slot, raw) => decodeValue(slot, raw, env))
   } catch (err) {
     return { ok: false, problems: ['could not read the link'] }
