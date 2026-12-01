@@ -4,6 +4,7 @@ import { h, replace, initial } from './dom.mjs'
 import { renderGameDetail, headlineOf } from './slot-view.mjs'
 import { PLATFORMS, WHEN, LOOKING, INPUTS, tzLabel } from '../card.mjs'
 import { shareBlock } from './share.mjs'
+import { saveImageButton, withImageButton } from './card-image.mjs'
 
 const line = (label, text) => h('p', { class: 'platforms' }, h('span', { class: 'label' }, label), text)
 const names = (set, ids) => ids.map((id) => set.find((o) => o.id === id)?.name ?? id)
@@ -40,7 +41,7 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
     ]),
     // The setup line can be long ("Viper V2, Wooting 60HE, HD 6XX"), so it gets the full width under the facts.
     card.setup ? line('Setup', card.setup) : null,
-    link ? shareBlock(() => link).el : null)
+    link ? withImageButton(shareBlock(() => link).el, saveImageButton(() => ({ card, env }))) : null)
 
   // With one game this panel would only repeat the first main shown right below it, so it needs two or more.
   const mainsPanel = games.filter(({ g }) => heads.get(g.id).main).length >= 2

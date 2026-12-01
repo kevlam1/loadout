@@ -27,6 +27,10 @@
   expect(copied === location.href, 'Copy card link copies this exact link')
   expect($('#cp').textContent === 'Link copied', 'the button says it worked')
   expect(/Your link is [\d,]+ characters/.test($('#profile .share-info').textContent), 'the link length is shown')
+  // "Save as image" (entry 90) draws the card and starts a download; the status line says so.
+  $('#profile .save-image button').click()
+  for (let i = 0; i < 60 && !/Saved/.test($('#profile .save-image .share-status').textContent); i++) await wait(50)
+  expect(/Saved/.test($('#profile .save-image .share-status').textContent), 'Save as image draws and downloads the card')
   // ...and when every way of copying is blocked, the link is shown to copy by hand.
   Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async () => { throw new Error('blocked') } } })
   const realExec = document.execCommand

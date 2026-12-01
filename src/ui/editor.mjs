@@ -5,6 +5,7 @@ import { h, replace } from './dom.mjs'
 import { icon, isWide } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
+import { saveImageButton, withImageButton } from './card-image.mjs'
 import { envFor, prefetch } from './data.mjs'
 import { checkCard, encodeCard, LIMITS, PLATFORMS, WHEN, VOICE, LOOKING, INPUTS, ACCENTS, isTimeZone, tzLabel } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
@@ -526,7 +527,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     h('div', { class: 'ed-head' }, h('h2', null, 'Make your card'), h('p', { class: 'lead' }, 'Fill in what you like. Your card updates as you go, and it stays in this browser.')),
     h('div', { class: 'ed-grid' },
       h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), gamesBox, addRow)),
-      h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, share.el, previewBox))))
+      h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, withImageButton(share.el, saveImageButton(() => { const r = checkCard(draftToCard(draft), env); return r.ok ? { card: r.card, env } : null })), previewBox))))
   drawPreview()
   // Snappy adding: fetch the ready games' lists in idle time, so "Add a game" rarely waits on the network.
   const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 400))
