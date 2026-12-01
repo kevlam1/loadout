@@ -15,6 +15,8 @@ export const SAMPLES = {
     voice: 'yes',
     langs: ['English'],
     looking: ['duo'],
+    inputs: ['mkb', 'controller'],
+    setup: 'Viper V2, Wooting 60HE, Pro Controller',
     games: [
       {
         id: 'lol',

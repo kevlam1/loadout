@@ -2,7 +2,7 @@
 // counts, copy link), "Mains across games", the game tiles, and the chosen game's detail.
 import { h, replace, initial } from './dom.mjs'
 import { renderGameDetail, headlineOf } from './slot-view.mjs'
-import { PLATFORMS, WHEN, LOOKING, tzLabel } from '../card.mjs'
+import { PLATFORMS, WHEN, LOOKING, INPUTS, tzLabel } from '../card.mjs'
 import { shareBlock } from './share.mjs'
 
 const line = (label, text) => h('p', { class: 'platforms' }, h('span', { class: 'label' }, label), text)
@@ -33,7 +33,10 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
       card.voice ? line('Voice chat', { yes: 'Yes', sometimes: 'Sometimes', no: 'No' }[card.voice]) : null,
       card.langs?.length ? line('Speaks', card.langs.join(' · ')) : null,
       card.looking?.length ? line('Looking for', names(LOOKING, card.looking).join(' · ')) : null,
+      card.inputs?.length ? line('Plays with', names(INPUTS, card.inputs).join(' · ')) : null,
     ]),
+    // The setup line can be long ("Viper V2, Wooting 60HE, HD 6XX"), so it gets the full width under the facts.
+    card.setup ? line('Setup', card.setup) : null,
     link ? shareBlock(() => link).el : null)
 
   // With one game this panel would only repeat the first main shown right below it, so it needs two or more.

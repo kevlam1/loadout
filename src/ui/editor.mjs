@@ -6,7 +6,7 @@ import { icon, isWide } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
 import { envFor, prefetch } from './data.mjs'
-import { checkCard, encodeCard, LIMITS, PLATFORMS, WHEN, VOICE, LOOKING, isTimeZone, tzLabel } from '../card.mjs'
+import { checkCard, encodeCard, LIMITS, PLATFORMS, WHEN, VOICE, LOOKING, INPUTS, isTimeZone, tzLabel } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
 import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
 import { matches } from './catalog-view.mjs'
@@ -32,11 +32,13 @@ function loadDraft() {
         voice: VOICE.some((v) => v.id === d.voice) ? d.voice : '',
         langs: Array.isArray(d.langs) ? d.langs.filter((t) => typeof t === 'string').slice(0, LIMITS.langs) : [],
         looking: Array.isArray(d.looking) ? d.looking.filter((x) => LOOKING.some((l) => l.id === x)) : [],
+        inputs: Array.isArray(d.inputs) ? d.inputs.filter((x) => INPUTS.some((l) => l.id === x)) : [],
+        setup: typeof d.setup === 'string' ? d.setup : '',
         games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values } })) : [],
       }
     }
   } catch { /* storage blocked or damaged: start fresh */ }
-  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], games: [] }
+  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', games: [] }
 }
 function saveDraft(draft) {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(draft)) } catch { /* storage blocked: the editor still works */ }
@@ -54,6 +56,8 @@ function draftToCard(d) {
   if (d.voice) card.voice = d.voice
   if (d.langs.length) card.langs = d.langs
   if (d.looking.length) card.looking = d.looking
+  if (d.inputs.length) card.inputs = d.inputs
+  if (d.setup.trim()) card.setup = d.setup
   return card
 }
 
@@ -155,10 +159,13 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   })
 
   // ----- when and how they play (entry 87): folded away, like a game's optional slots -----
-  // The fold's "2 of 5" pill follows what is filled in.
+  // The fold's "2 of 7" pill follows what is filled in.
   const pill = h('span', { class: 'count-pill' })
-  const playFilled = () => [draft.when.length, draft.tz !== undefined, draft.voice, draft.langs.length, draft.looking.length].filter(Boolean).length
-  function updatePill() { const n = playFilled(); pill.textContent = n ? `${n} of 5` : '5 more' }
+  const playFilled = () => [draft.when.length, draft.tz !== undefined, draft.voice, draft.langs.length, draft.looking.length, draft.inputs.length, draft.setup.trim()].filter(Boolean).length
+  function updatePill() { const n = playFilled(); pill.textContent = n ? `${n} of 7` : '7 more' }
+  const setupInput = h('input', { type: 'text', maxlength: LIMITS.setup * 2, placeholder: 'Viper V2, Wooting 60HE, HD 6XX' })
+  setupInput.value = draft.setup
+  setupInput.addEventListener('input', () => { draft.setup = setupInput.value; updatePill(); changed() })
   // A row of toggles over a fixed set, for "when" and "looking for" (many) and voice chat (one).
   function setRow(label, set, get, put, single = false) {
     const row = h('div', { class: 'tog-row', role: single ? 'radiogroup' : 'group', 'aria-label': label })
@@ -199,7 +206,9 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     h('div', { class: 'field narrow' }, field('Time zone', tzSelect)),
     setRow('Voice chat', VOICE, () => draft.voice, (v) => { draft.voice = v }, true),
     field('Languages', langInput), langList,
-    setRow('Looking for', LOOKING, () => draft.looking, (v) => { draft.looking = v }))
+    setRow('Looking for', LOOKING, () => draft.looking, (v) => { draft.looking = v }),
+    setRow('I play with', INPUTS, () => draft.inputs, (v) => { draft.inputs = v }),
+    field('My setup', setupInput, counted(setupInput, LIMITS.setup)))
 
   const profile = h('section', { class: 'ed-section' },
     h('h3', null, 'About you'),
