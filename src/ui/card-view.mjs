@@ -2,8 +2,12 @@
 // counts, copy link), "Mains across games", the game tiles, and the chosen game's detail.
 import { h, replace, initial } from './dom.mjs'
 import { renderGameDetail, headlineOf } from './slot-view.mjs'
-import { PLATFORMS } from '../card.mjs'
+import { PLATFORMS, WHEN, LOOKING, tzLabel } from '../card.mjs'
 import { shareBlock } from './share.mjs'
+
+const line = (label, text) => h('p', { class: 'platforms' }, h('span', { class: 'label' }, label), text)
+const names = (set, ids) => ids.map((id) => set.find((o) => o.id === id)?.name ?? id)
+const facts = (lines) => { const shown = lines.filter(Boolean); return shown.length ? h('div', { class: 'facts' }, shown) : null }
 
 // card: a checked card. options: { active: game id, warnings: [], onSelect: (id) => void,
 // link: the card's full link for the share block (src/ui/share.mjs); leave it out to show no share block
@@ -21,7 +25,15 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
     h('div', { class: 'counts' },
       h('div', null, h('b', null, String(games.length)), h('span', null, games.length === 1 ? 'Game' : 'Games')),
       card.years !== undefined ? h('div', null, h('b', null, String(card.years)), h('span', null, card.years === 1 ? 'Year gaming' : 'Years gaming')) : null),
-    platformNames.length ? h('p', { class: 'platforms' }, h('span', { class: 'label' }, 'Plays on'), platformNames.join(' · ')) : null,
+    facts([
+      platformNames.length ? line('Plays on', platformNames.join(' · ')) : null,
+      // When and how they play (entry 87): short facts, two to a row so the share button stays in reach.
+      card.when?.length ? line('Usually plays', names(WHEN, card.when).join(' · ')) : null,
+      card.tz !== undefined ? line('Time zone', tzLabel(card.tz)) : null,
+      card.voice ? line('Voice chat', { yes: 'Yes', sometimes: 'Sometimes', no: 'No' }[card.voice]) : null,
+      card.langs?.length ? line('Speaks', card.langs.join(' · ')) : null,
+      card.looking?.length ? line('Looking for', names(LOOKING, card.looking).join(' · ')) : null,
+    ]),
     link ? shareBlock(() => link).el : null)
 
   // With one game this panel would only repeat the first main shown right below it, so it needs two or more.

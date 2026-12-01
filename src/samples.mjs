@@ -10,6 +10,11 @@ export const SAMPLES = {
     tags: ['Support main', 'Ranked grinder', 'Casual Smash'],
     platforms: ['pc', 'switch'],
     years: 9,
+    when: ['evenings', 'weekends'],
+    tz: -480,
+    voice: 'yes',
+    langs: ['English'],
+    looking: ['duo'],
     games: [
       {
         id: 'lol',

@@ -6,7 +6,7 @@ import { icon, isWide } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
 import { envFor, prefetch } from './data.mjs'
-import { checkCard, encodeCard, LIMITS, PLATFORMS } from '../card.mjs'
+import { checkCard, encodeCard, LIMITS, PLATFORMS, WHEN, VOICE, LOOKING, isTimeZone, tzLabel } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
 import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
 import { matches } from './catalog-view.mjs'
@@ -27,11 +27,16 @@ function loadDraft() {
         tags: Array.isArray(d.tags) ? d.tags.filter((t) => typeof t === 'string').slice(0, LIMITS.tags) : [],
         platforms: Array.isArray(d.platforms) ? d.platforms.filter((p) => PLATFORMS.some((x) => x.id === p)) : [],
         years: Number.isInteger(d.years) ? d.years : undefined,
+        when: Array.isArray(d.when) ? d.when.filter((x) => WHEN.some((w) => w.id === x)) : [],
+        tz: isTimeZone(d.tz) ? d.tz : undefined,
+        voice: VOICE.some((v) => v.id === d.voice) ? d.voice : '',
+        langs: Array.isArray(d.langs) ? d.langs.filter((t) => typeof t === 'string').slice(0, LIMITS.langs) : [],
+        looking: Array.isArray(d.looking) ? d.looking.filter((x) => LOOKING.some((l) => l.id === x)) : [],
         games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values } })) : [],
       }
     }
   } catch { /* storage blocked or damaged: start fresh */ }
-  return { name: '', bio: '', tags: [], platforms: [], years: undefined, games: [] }
+  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], games: [] }
 }
 function saveDraft(draft) {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(draft)) } catch { /* storage blocked: the editor still works */ }
@@ -44,6 +49,11 @@ function draftToCard(d) {
   if (d.tags.length) card.tags = d.tags
   if (d.platforms.length) card.platforms = d.platforms
   if (d.years !== undefined) card.years = d.years
+  if (d.when.length) card.when = d.when
+  if (d.tz !== undefined) card.tz = d.tz
+  if (d.voice) card.voice = d.voice
+  if (d.langs.length) card.langs = d.langs
+  if (d.looking.length) card.looking = d.looking
   return card
 }
 
@@ -144,13 +154,61 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     changed()
   })
 
+  // ----- when and how they play (entry 87): folded away, like a game's optional slots -----
+  // The fold's "2 of 5" pill follows what is filled in.
+  const pill = h('span', { class: 'count-pill' })
+  const playFilled = () => [draft.when.length, draft.tz !== undefined, draft.voice, draft.langs.length, draft.looking.length].filter(Boolean).length
+  function updatePill() { const n = playFilled(); pill.textContent = n ? `${n} of 5` : '5 more' }
+  // A row of toggles over a fixed set, for "when" and "looking for" (many) and voice chat (one).
+  function setRow(label, set, get, put, single = false) {
+    const row = h('div', { class: 'tog-row', role: single ? 'radiogroup' : 'group', 'aria-label': label })
+    const draw = () => replace(row, set.map((o) => {
+      const on = single ? get() === o.id : get().includes(o.id)
+      return toggle(o.name, on, () => {
+        put(single ? (on ? '' : o.id) : on ? get().filter((x) => x !== o.id) : [...get(), o.id])
+        draw(); updatePill(); changed()
+      })
+    }))
+    draw()
+    return h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, label)), row)
+  }
+  const tzSelect = h('select', { 'aria-label': 'Time zone' }, h('option', { value: '' }, 'Not shown'),
+    Array.from({ length: (840 + 720) / 15 + 1 }, (_, i) => -720 + i * 15).filter((m) => m % 60 === 0 || [210, 270, 330, 345, 390, 525, 570, 630, -210, -150].includes(m))
+      .map((m) => h('option', { value: String(m) }, tzLabel(m))))
+  tzSelect.value = draft.tz === undefined ? '' : String(draft.tz)
+  tzSelect.addEventListener('change', () => { draft.tz = tzSelect.value === '' ? undefined : Number(tzSelect.value); updatePill(); changed() })
+  const langInput = h('input', { type: 'text', maxlength: LIMITS.lang, placeholder: 'Type a language and press Enter' })
+  const langList = h('div', { class: 'tag-edit' })
+  function drawLangs() {
+    replace(langList, draft.langs.map((t, i) => h('span', { class: 'tag-chip' }, t, h('button', { type: 'button', 'aria-label': `Remove language ${t}`, on: { click: () => { draft.langs.splice(i, 1); drawLangs(); changed() } } }, '×'))))
+    langInput.disabled = draft.langs.length >= LIMITS.langs
+    updatePill()
+  }
+  langInput.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ',') return
+    e.preventDefault()
+    const t = langInput.value.trim().replace(/\s+/g, ' ')
+    if (t && textLength(t) <= LIMITS.lang && !draft.langs.some((x) => x.toLowerCase() === t.toLowerCase()) && draft.langs.length < LIMITS.langs) { draft.langs.push(t); drawLangs(); changed() }
+    langInput.value = ''
+  })
+  drawLangs()
+  updatePill()
+  const playstyle = h('details', { class: 'more', open: playFilled() > 0 },
+    h('summary', null, 'When and how I play', pill),
+    setRow('When I play', WHEN, () => draft.when, (v) => { draft.when = v }),
+    h('div', { class: 'field narrow' }, field('Time zone', tzSelect)),
+    setRow('Voice chat', VOICE, () => draft.voice, (v) => { draft.voice = v }, true),
+    field('Languages', langInput), langList,
+    setRow('Looking for', LOOKING, () => draft.looking, (v) => { draft.looking = v }))
+
   const profile = h('section', { class: 'ed-section' },
     h('h3', null, 'About you'),
     field('Display name', nameInput, counted(nameInput, LIMITS.name)),
     field('Bio', bioInput, counted(bioInput, LIMITS.bio)),
     field('Tags', tagInput), tagList,
     h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Plays on')), platformRow),
-    h('div', { class: 'field narrow' }, field('Years gaming', yearsInput)))
+    h('div', { class: 'field narrow' }, field('Years gaming', yearsInput)),
+    playstyle)
 
   // ----- games -----
   const gamesBox = h('div', { class: 'ed-games' })
