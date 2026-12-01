@@ -72,7 +72,7 @@ export const GAMES = [
   { ...game('hearthstone', 'Hearthstone', 'HS', '#9a6a3a', 'moba-strategy', false), status: 'ready' },
   { ...game('marvel-snap', 'Marvel Snap', 'SNP', '#7a4a8a', 'moba-strategy', false), status: 'ready' },
   { ...game('pokemon-vgc', 'Pokémon (VGC & Showdown)', 'PKM', '#b0504a', 'moba-strategy', false), status: 'ready' },
-  game('mk8dx', 'Mario Kart 8 Deluxe', 'MK8', '#c0503a', 'racing-sports', false),
+  { ...game('mk8dx', 'Mario Kart 8 Deluxe', 'MK8', '#c0503a', 'racing-sports', false), status: 'ready' },
   game('gt7', 'Gran Turismo 7', 'GT7', '#4a5a8a', 'racing-sports', false),
   game('fall-guys', 'Fall Guys', 'FG', '#c06a8a', 'racing-sports', false),
   { ...game('genshin', 'Genshin Impact', 'GI', '#5a8a9a', 'rpg-coop-cozy', true), status: 'ready' },
