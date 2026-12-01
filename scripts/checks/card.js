@@ -8,7 +8,8 @@
   const b64 = (obj) => btoa(unescape(encodeURIComponent(JSON.stringify(obj)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
 
   $('.tu').click() // Bob
-  await wait(1200)
+  // Wait for the card itself, not a fixed time: a cold start sometimes took longer than 1.2 s (entries 88 and 91).
+  for (let i = 0; i < 80 && !($('#profile .side h3') && !$('#profile').hidden); i++) await wait(50)
   expect(location.hash.startsWith('#card=') && !$('#profile').hidden, 'looking up Bob opens his card')
   expect($('#profile .side h3').textContent === 'Bob', 'it is Bob')
   const { SAMPLES } = await import('/src/samples.mjs')
