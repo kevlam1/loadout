@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  88: 'Claude added what I play with and a one-line setup to the card.',
   87: 'Claude added when and how I play to the card: play times, a time zone, voice chat, languages and what I\'m looking for.',
   86: 'Claude made Smite 2 ready with gods typed in, which makes all 64 games in the catalog ready.',
   85: 'In a polish round, Claude took the "Ready" badge off 63 of 64 game tiles, so only the one coming soon is labeled.',

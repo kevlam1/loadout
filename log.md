@@ -1869,6 +1869,22 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 88. What I play with, and my setup (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C3). Claude did it on its own.
+
+**What changed**
+- A card can now say what I play with (mouse and keyboard, controller, fight stick or leverless, touch, wheel) and my setup in a line, like "Viper V2, Wooting 60HE, HD 6XX". Platforms were already on the card.
+- In the editor both are in the "When and how I play" fold, now counting to 7. On the card, "Plays with" joins the short facts, and the setup line gets the full width under them, since it can be long. Bob's sample shows both.
+- They travel in the link and are checked like the rest: known options only, and a setup line of up to 80 characters with no control or direction-override characters.
+
+**What I checked**
+- All 6 test files pass, with new checks for the two fields (2,100 card checks). All 7 browser scenarios pass; the card scenario failed once on its 1280 px light run, reading an element that wasn't there yet, and passed twice when run again.
+- Screenshot of Bob's side panel at 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

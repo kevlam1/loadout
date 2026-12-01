@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 87 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 88 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">6</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">7</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -707,6 +707,7 @@
     <li><a href="#entry-85"><span class="n">85</span><span>Polish: no more &quot;Ready&quot; on every tile</span></a></li>
     <li><a href="#entry-86"><span class="n">86</span><span>Smite 2, and every game is ready</span></a></li>
     <li><a href="#entry-87"><span class="n">87</span><span>When and how I play, on the card</span></a></li>
+    <li><a href="#entry-88"><span class="n">88</span><span>What I play with, and my setup</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2164,6 +2165,21 @@
 <ul><li>All 6 test files pass, including new card checks (a full round trip, bad time zones, unknown options, repeated languages, too many languages; 2,094 checks). All 7 browser scenarios pass.</li><li>Screenshots of the editor's new fold at 390 px and Bob's card at 1280 and 390 px, light and dark.</li><li>Design review: my first version stacked six labeled lines down the side panel and pushed &quot;Copy card link&quot; far down; now they're two to a row. The fold's counter didn't change as I picked things; it does now.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>The playstyle tags in C2 were left as they are: the card's free tags already cover them.</li><li>Claude's mistake, again: the apostrophe in &quot;I'm&quot; in this entry's one-line summary broke the summaries script, and the push went through anyway. Claude had started its commit commands with <code>set -e</code> after entry 76, but in this shell that didn't stop the chain. The site wasn't affected, and <code>/logs/</code> lacked this entry until the fix. Claude checked that the logs generator does fail on a broken file (exit code 1), and now runs the build, tests, commit and push as one unbroken chain that stops at the first failure.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-88">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-88-body">
+    <span class="num">88</span>
+    <span><span class="title">What I play with, and my setup</span><span class="sum">Claude added what I play with and a one-line setup to the card.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-88-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C3). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A card can now say what I play with (mouse and keyboard, controller, fight stick or leverless, touch, wheel) and my setup in a line, like &quot;Viper V2, Wooting 60HE, HD 6XX&quot;. Platforms were already on the card.</li><li>In the editor both are in the &quot;When and how I play&quot; fold, now counting to 7. On the card, &quot;Plays with&quot; joins the short facts, and the setup line gets the full width under them, since it can be long. Bob's sample shows both.</li><li>They travel in the link and are checked like the rest: known options only, and a setup line of up to 80 characters with no control or direction-override characters.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass, with new checks for the two fields (2,100 card checks). All 7 browser scenarios pass; the card scenario failed once on its 1280 px light run, reading an element that wasn't there yet, and passed twice when run again.</li><li>Screenshot of Bob's side panel at 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>

@@ -129,7 +129,7 @@ Racing and sports
 
 ## Part C: the card and the site (between games when a game is blocked, then after Part B)
 - [x] C2 (log entry 87; when, time zone as a UTC offset, voice chat, languages, looking for; playstyle tags were already the free tags). Playstyle and availability: tags (Casual, Ranked grinder, Tournament, Lore nerd, Completionist...), time zone and usual play times (no exact location), voice chat yes/no, languages, "looking for".
-- [ ] C3. Platforms and setup: PC/PlayStation/Xbox/Switch/mobile icons, input device, "my setup" (mouse, keyboard, controller, headset as text).
+- [x] C3 (log entry 88; what I play with and a setup line; platforms were already there. Left for later: platform icons). Platforms and setup: PC/PlayStation/Xbox/Switch/mobile icons, input device, "my setup" (mouse, keyboard, controller, headset as text).
 - [ ] C4. Card themes: accent colors from the palette, a background pattern, per card, kept in the link.
 - [ ] C5. "Save as image": draw the card onto a canvas and download a PNG (no packages); copied icons in `assets/` make this possible.
 - [ ] C6. Pin up to 3 headline mains shown at the top of the card across games; a one-line "player summary" made from the slots ("Support main, Diamond, plays Thresh and Sage").
