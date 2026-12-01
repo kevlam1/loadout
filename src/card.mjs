@@ -7,7 +7,7 @@
 // In a link it is compact JSON, base64url-encoded, after "#card=" (the part after # never reaches a server):
 //   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, w: [when], z: tz, vc: voice, l: [langs], lf: [looking],
 //     i: [inputs], s: setup, g: [[gameId, { slotId: encodedValue }, ign?]] }
-//   (w, z, vc, l and lf were added 2026-12-01, entry 87; i and s in entry 88)
+//   (w, z, vc, l and lf were added 2026-12-01, entry 87; i and s in entry 88; a, the accent color, in entry 89)
 // (ign, the in-game name, was added 2026-11-28 as an optional third item, so links without it still read.)
 //
 // env (given by the page or the tests):
@@ -22,6 +22,11 @@ import { checkValue, encodeValue, decodeValue, cleanText, ID_PATTERN } from './s
 
 export const CARD_VERSION = 1
 export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, langs: 4, lang: 20, setup: 80, link: 12000 }
+// The card's accent color (entry 89); green is the default and is never stored. The colors themselves are in index.html.
+export const ACCENTS = [
+  { id: 'green', name: 'Green' }, { id: 'blue', name: 'Blue' }, { id: 'plum', name: 'Plum' },
+  { id: 'rust', name: 'Rust' }, { id: 'gold', name: 'Gold' }, { id: 'rose', name: 'Rose' },
+]
 // What they play with, and their gear in a line (entry 88).
 export const INPUTS = [
   { id: 'mkb', name: 'Mouse and keyboard' }, { id: 'controller', name: 'Controller' }, { id: 'stick', name: 'Fight stick or leverless' },
@@ -93,6 +98,10 @@ function checkProfile(input, problems) {
     return true
   }
   if (!fromSet('when', WHEN, 'when') || !fromSet('looking', LOOKING, 'looking for') || !fromSet('inputs', INPUTS, 'inputs')) return null
+  if (input.accent !== undefined && input.accent !== 'green') {
+    if (!ACCENTS.some((a) => a.id === input.accent)) { problems.push('accent: one of the card colors'); return null }
+    out.accent = input.accent
+  }
   if (input.setup !== undefined && input.setup !== '') {
     const setup = cleanText(input.setup, LIMITS.setup)
     if (!setup) { problems.push(`setup: up to ${LIMITS.setup} characters, no control characters`); return null }
@@ -185,6 +194,7 @@ export function encodeCard(card, env) {
   if (card.looking?.length) compact.lf = card.looking
   if (card.inputs?.length) compact.i = card.inputs
   if (card.setup) compact.s = card.setup
+  if (card.accent) compact.a = card.accent
   if (card.games.length) {
     compact.g = card.games.map((g) => {
       const def = env.game(g.id)
@@ -220,6 +230,7 @@ export function decodeCard(text, env) {
     if (own(compact, 'lf')) input.looking = compact.lf
     if (own(compact, 'i')) input.inputs = compact.i
     if (own(compact, 's')) input.setup = compact.s
+    if (own(compact, 'a')) input.accent = compact.a
     return checkCardWith(input, env, (slot, raw) => decodeValue(slot, raw, env))
   } catch (err) {
     return { ok: false, problems: ['could not read the link'] }

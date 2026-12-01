@@ -51,6 +51,7 @@ const full = {
   looking: ['duo', 'friends'],
   inputs: ['mkb', 'controller'],
   setup: 'Viper V2, Wooting 60HE, HD 6XX',
+  accent: 'plum',
   games: [
     { id: 'lol', values: { 'solo-rank': { tier: 'gold', division: 0, points: 72, peak: { tier: 'master' } }, mains: [{ id: 'thresh', role: 'Main' }, { id: 'karma', role: 'Pocket' }, { id: 'nunu-willump' }], position: 'support', 'hot-take': 'Yuumi is <b>fine</b> & "balanced"' } },
     { id: 'valorant', values: { agents: [{ id: 'kayo' }, { id: 'sage' }], hours: 640 } },
@@ -101,6 +102,10 @@ check(() => assert.deepEqual(withName({ langs: ['English', 'english'] }).card.la
 check(() => assert.equal(withName({ langs: Array(LIMITS.langs + 1).fill('a').map((a, i) => a + i) }).ok, false))
 check(() => assert.equal(withName({ langs: ['x'.repeat(LIMITS.lang + 1)] }).ok, false))
 check(() => assert.equal(withName({ langs: ['<script>'] }).card.langs[0], '<script>', 'kept as plain text; the page never parses it as HTML'))
+// Accent color (entry 89): green is the default and is left out; anything unknown fails.
+check(() => assert.deepEqual(withName({ accent: 'green' }).card, { name: 'Bob', games: [] }, 'the default accent is not stored'))
+check(() => assert.equal(withName({ accent: 'blue' }).card.accent, 'blue'))
+for (const bad of ['neon', '#ff00ff', 'url(x)', '', 3]) check(() => assert.equal(withName({ accent: bad }).ok, false, `accent ${bad}`))
 // Inputs and setup (entry 88).
 check(() => assert.deepEqual(withName({ inputs: ['wheel', 'mkb'] }).card.inputs, ['mkb', 'wheel'], 'inputs in a fixed order'))
 check(() => assert.equal(withName({ inputs: ['joystick'] }).ok, false))
