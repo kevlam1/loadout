@@ -36,7 +36,7 @@ function loadDraft() {
         inputs: Array.isArray(d.inputs) ? d.inputs.filter((x) => INPUTS.some((l) => l.id === x)) : [],
         setup: typeof d.setup === 'string' ? d.setup : '',
         accent: ACCENTS.some((a) => a.id === d.accent) ? d.accent : 'green',
-        games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values } })) : [],
+        games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values }, ...(g.off === true ? { off: true } : {}) })) : [],
       }
     }
   } catch { /* storage blocked or damaged: start fresh */ }
@@ -48,7 +48,8 @@ function saveDraft(draft) {
 
 // The draft as a card for checkCard: empty fields left out.
 function draftToCard(d) {
-  const card = { name: d.name, games: d.games.map((g) => ({ id: g.id, ...(g.ign.trim() ? { ign: g.ign } : {}), values: g.values })) }
+  // Hidden games (off) stay in the draft only: they never reach the card or its link (entry 91).
+  const card = { name: d.name, games: d.games.filter((g) => !g.off).map((g) => ({ id: g.id, ...(g.ign.trim() ? { ign: g.ign } : {}), values: g.values })) }
   if (d.bio.trim()) card.bio = d.bio
   if (d.tags.length) card.tags = d.tags
   if (d.platforms.length) card.platforms = d.platforms
@@ -295,20 +296,27 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const remove = h('button', { type: 'button', class: 'link-btn danger', on: { click: () => {
       draft.games.splice(index, 1); activePreview = null; drawGames(); changed()
     } } }, `Remove ${def.name.length <= 24 ? def.name : 'this game'}`) // the full name, not the tile label ("Remove FZ" was unclear)
+    // Order and hiding (entry 91). The order here is the order on the card, so the first games lead the card and its
+    // "Mains across games". A hidden game stays in this draft but is left out of the card and its link.
+    const move = (to) => { const [g] = draft.games.splice(index, 1); draft.games.splice(to, 0, g); activePreview = null; drawGames(game.id); changed() }
+    const up = h('button', { type: 'button', class: 'icon-btn', 'aria-label': `Move ${def.name} up`, disabled: index === 0 ? true : null, on: { click: () => move(index - 1) } }, '↑')
+    const down = h('button', { type: 'button', class: 'icon-btn', 'aria-label': `Move ${def.name} down`, disabled: index === draft.games.length - 1 ? true : null, on: { click: () => move(index + 1) } }, '↓')
+    const hide = h('button', { type: 'button', class: 'link-btn', on: { click: () => { game.off = !game.off; drawGames(game.id); changed() } } }, game.off ? 'Show on my card' : 'Hide from my card')
     const set = (slot) => (value) => {
       if (value === undefined) delete game.values[slot.id]
       else game.values[slot.id] = value
       changed()
     }
-    return h('details', { class: 'ed-game', open, 'data-game': game.id },
-      h('summary', null, h('span', { class: 'dot' + (def.short.length >= 4 ? ' long' : ''), style: { background: def.color } }, def.short), h('b', null, def.name)),
+    return h('details', { class: 'ed-game' + (game.off ? ' off' : ''), open, 'data-game': game.id },
+      h('summary', null, h('span', { class: 'dot' + (def.short.length >= 4 ? ' long' : ''), style: { background: def.color } }, def.short), h('b', null, def.name),
+        game.off ? h('span', { class: 'count-pill' }, 'Hidden') : null),
       h('div', { class: 'ed-game-body' },
         field('In-game name', ign, counted(ign, LIMITS.ign)),
         required.map((s) => slotEditor(s, game.values[s.id], set(s))),
         optional.length ? h('details', { class: 'more', open: filledOptional > 0 },
           h('summary', null, 'More about you', h('span', { class: 'count-pill' }, filledOptional ? `${filledOptional} of ${optional.length}` : `${optional.length} more`)),
           optional.map((s) => slotEditor(s, game.values[s.id], set(s)))) : null,
-        h('div', { class: 'ed-game-foot' }, remove)))
+        h('div', { class: 'ed-game-foot' }, draft.games.length > 1 ? h('span', { class: 'order' }, up, down) : null, hide, remove)))
   }
 
   // ----- one slot -----
