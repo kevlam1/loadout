@@ -1774,6 +1774,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 82. Mario Kart 8 Deluxe (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (B63). Claude did it on its own, picking up where it stopped when my usage limit ran out.
+
+**What changed**
+- Mario Kart 8 Deluxe is the 62nd ready game, with 6 slots: weight class as the headline (light, medium or heavy), my combo (racer, kart, wheels and glider in one line), and, folded away, VR rating, favorite track, the item I hope for, and how I race.
+- Wikipedia's article names racers in passing but has no full list, so the combo is typed in; pickers wait for a source that allows copying.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

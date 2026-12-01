@@ -124,7 +124,7 @@ RPG, co-op and cozy
 - [x] B62 (log entry 81; 7 slots, nothing copied: weapon class as the headline, weapon and rank typed in. Left for its second pass: a weapon picker with icons from a source that allows it). Splatoon 3: main weapon, sub/special, rank (X rank power), favorite mode, Splatfest team. Check Leanny's or Inkipedia's assets.
 
 Racing and sports
-- [ ] B63. Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.
+- [x] B63 (log entry 82; 6 slots, nothing copied: weight class as the headline, the combo typed in. Left for its second pass: racer, kart, wheel and glider pickers from a source that allows it). Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.
 - [ ] B64. Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
 - [ ] B68. Fall Guys: crowns, favorite round, favorite costume.
 
