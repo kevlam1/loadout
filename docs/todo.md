@@ -125,7 +125,7 @@ RPG, co-op and cozy
 
 Racing and sports
 - [x] B63 (log entry 82; 6 slots, nothing copied: weight class as the headline, the combo typed in. Left for its second pass: racer, kart, wheel and glider pickers from a source that allows it). Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.
-- [ ] B64. Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
+- [x] B64 (log entry 83; 7 slots, nothing copied: Driver and Sportsmanship Rating as stats, cars and tracks typed in. Left for its second pass: a car list from a source that allows it). Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
 - [ ] B68. Fall Guys: crowns, favorite round, favorite costume.
 
 ## Part C: the card and the site (between games when a game is blocked, then after Part B)

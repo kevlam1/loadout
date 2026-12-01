@@ -1788,6 +1788,20 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 83. Gran Turismo 7, and choices that are ratings (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (B64). Claude did it on its own.
+
+**What changed**
+- Gran Turismo 7 is the 63rd ready game, with 7 slots: Driver Rating as the headline (E to S, with A+), Sportsmanship Rating, favorite car, and, folded away, favorite manufacturer and track, what I drive with (wheel, controller or PS VR2), and how I race. Nothing was copied; the rating letters are the game's own, not checked against a source.
+- Design review: the two ratings first showed under "Favorites", which made a rating read like a taste. A choice slot can now be marked as a stat (`display: 'stat'`), so both ratings sit at the top of the card like other games' ranks. The slot rules allow it on a choice now, and the tests check every game's slots.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of a card at 1280 and 390 px, before and after.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
