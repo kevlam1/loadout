@@ -16,7 +16,8 @@
   const readyCount = $$('#games a.g.ready').length
   expect(readyCount >= 2, 'at least League and Valorant are ready')
   expect(tiles.slice(0, readyCount).every((t) => t.matches('a.g.ready')), 'the ready games come first, as links')
-  expect(!tiles[readyCount].matches('a'), 'coming-soon games are not links')
+  // Every game is ready since Smite 2 (entry 86); if one is ever coming soon again, it must not be a link.
+  expect(!tiles[readyCount] || !tiles[readyCount].matches('a'), 'coming-soon games are not links')
   expect($$('#games a.g').length === readyCount, 'only ready games are links')
   expect($('#chips .chip.on').textContent.startsWith('All') && $('#chips .chip.on .chip-count').textContent === '64', 'All is chosen and counts 64')
 

@@ -64,8 +64,9 @@ import umaMusume from './uma-musume.mjs'
 import splatoon3 from './splatoon-3.mjs'
 import mk8dx from './mk8dx.mjs'
 import gt7 from './gt7.mjs'
+import smite2 from './smite-2.mjs'
 
-const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6, tekken8, mk1, ggst, dbfz, kofXv, gbvsr, fatalFury, vf5, uni2, twoXko, rivals2, genshin, zzz, eldenRing, rocketLeague, mcsr, brawlhalla, mvc, skullgirls, meltyBlood, ssbu, ssbm, ssb4, ssbb, ssb64, hsr, ffxiv, monsterHunter, minecraft, warThunder, stardew, animalCrossing, umaMusume, splatoon3, mk8dx, gt7]
+const DEFS = [lol, valorant, tft, wildRift, dota, pokemonUnite, clashRoyale, brawlStars, chess, aoe2, sc2, hearthstone, marvelSnap, pokemonVgc, apex, marvelRivals, overwatch, deadlock, r6siege, destiny2, tf2, cs2, fortnite, warzone, haloInfinite, splitgate, sf6, tekken8, mk1, ggst, dbfz, kofXv, gbvsr, fatalFury, vf5, uni2, twoXko, rivals2, genshin, zzz, eldenRing, rocketLeague, mcsr, brawlhalla, mvc, skullgirls, meltyBlood, ssbu, ssbm, ssb4, ssbb, ssb64, hsr, ffxiv, monsterHunter, minecraft, warThunder, stardew, animalCrossing, umaMusume, splatoon3, mk8dx, gt7, smite2]
 
 export const READY_IDS = DEFS.map((d) => d.id)
 const merged = new Map(DEFS.map((d) => [d.id, { ...gameById(d.id), ...d }]))

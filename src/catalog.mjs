@@ -62,7 +62,7 @@ export const GAMES = [
   // Renamed 2026-11-28 (log entry 44): splitgate.com now calls the game "SPLITGATE: Arena Reloaded"; the id stays.
   { ...game('splitgate-2', 'Splitgate: Arena Reloaded', 'SG', '#4a80a0', 'shooters', false), status: 'ready' },
   { ...game('dota-2', 'Dota 2', 'DOTA', '#a04a3a', 'moba-strategy', true), status: 'ready' },
-  game('smite-2', 'Smite 2', 'SM2', '#a08a3a', 'moba-strategy', false),
+  { ...game('smite-2', 'Smite 2', 'SM2', '#a08a3a', 'moba-strategy', false), status: 'ready' },
   { ...game('pokemon-unite', 'Pokémon Unite', 'PU', '#c0883a', 'moba-strategy', false), status: 'ready' },
   { ...game('wild-rift', 'Wild Rift', 'WR', '#4a7a9a', 'moba-strategy', false), status: 'ready' },
   { ...game('clash-royale', 'Clash Royale', 'CR', '#4a68a8', 'moba-strategy', true), status: 'ready' },
