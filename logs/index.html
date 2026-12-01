@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 88 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 89 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">7</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">8</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -708,6 +708,7 @@
     <li><a href="#entry-86"><span class="n">86</span><span>Smite 2, and every game is ready</span></a></li>
     <li><a href="#entry-87"><span class="n">87</span><span>When and how I play, on the card</span></a></li>
     <li><a href="#entry-88"><span class="n">88</span><span>What I play with, and my setup</span></a></li>
+    <li><a href="#entry-89"><span class="n">89</span><span>A color for my card</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2180,6 +2181,23 @@
 <ul><li>A card can now say what I play with (mouse and keyboard, controller, fight stick or leverless, touch, wheel) and my setup in a line, like &quot;Viper V2, Wooting 60HE, HD 6XX&quot;. Platforms were already on the card.</li><li>In the editor both are in the &quot;When and how I play&quot; fold, now counting to 7. On the card, &quot;Plays with&quot; joins the short facts, and the setup line gets the full width under them, since it can be long. Bob's sample shows both.</li><li>They travel in the link and are checked like the rest: known options only, and a setup line of up to 80 characters with no control or direction-override characters.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass, with new checks for the two fields (2,100 card checks). All 7 browser scenarios pass; the card scenario failed once on its 1280 px light run, reading an element that wasn't there yet, and passed twice when run again.</li><li>Screenshot of Bob's side panel at 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-89">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-89-body">
+    <span class="num">89</span>
+    <span><span class="title">A color for my card</span><span class="sum">Claude let a card pick one of six calm accent colors, kept in the link, and made Mika rose.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-89-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C4). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A card can now have its own accent color: green (the site's own, and the default), blue, plum, rust, gold or rose. It recolors only that card (the copy button, the selected game tile, the avatar, peak ranks), in light and dark mode, and travels in the link. Each color has a darker shade for light mode, so text in it stays readable, and a lighter one for dark mode. All of them stay calm, in line with the design tokens.</li><li>In the editor it's a row of swatches under &quot;Years gaming&quot;, and the preview changes as I pick. Mika's sample card is rose, so visitors see it.</li><li>The color is checked like everything else: only the six names are allowed, so a link can't slip in a CSS value. Green is never stored, so existing links are unchanged.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass, with new checks for the color (2,107 card checks), and all 7 browser scenarios pass. I checked that Mika's card actually picks up rose (#9a3f55 in light mode, #db8ca0 in dark).</li><li>Screenshots of Mika's card at 1280 px and of the editor's swatches at 390 px in dark mode.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>No background pattern: a color is enough to make a card feel like mine, and a pattern would fight the icons.</li></ul>
   </div></div></div>
 </article>
       </section>

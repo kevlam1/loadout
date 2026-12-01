@@ -1885,6 +1885,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 89. A color for my card (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C4). Claude did it on its own.
+
+**What changed**
+- A card can now have its own accent color: green (the site's own, and the default), blue, plum, rust, gold or rose. It recolors only that card (the copy button, the selected game tile, the avatar, peak ranks), in light and dark mode, and travels in the link. Each color has a darker shade for light mode, so text in it stays readable, and a lighter one for dark mode. All of them stay calm, in line with the design tokens.
+- In the editor it's a row of swatches under "Years gaming", and the preview changes as I pick. Mika's sample card is rose, so visitors see it.
+- The color is checked like everything else: only the six names are allowed, so a link can't slip in a CSS value. Green is never stored, so existing links are unchanged.
+
+**What I checked**
+- All 6 test files pass, with new checks for the color (2,107 card checks), and all 7 browser scenarios pass. I checked that Mika's card actually picks up rose (#9a3f55 in light mode, #db8ca0 in dark).
+- Screenshots of Mika's card at 1280 px and of the editor's swatches at 390 px in dark mode.
+
+**Decisions**
+- No background pattern: a color is enough to make a card feel like mine, and a pattern would fight the icons.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
