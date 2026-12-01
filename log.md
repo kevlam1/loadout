@@ -1815,6 +1815,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 85. Polish: no more "Ready" on every tile (2026-12-01)
+
+**What I asked for**
+- Nothing new; the polish round that comes every few games. Claude did it on its own.
+
+**What changed**
+- Design review of the home page: with 63 of 64 games ready, every game tile carried a green "Ready" badge, so the badge no longer told anyone anything and made the grid busier. Ready tiles now show just the game and "Add to my card →"; only a game that isn't ready gets a label ("Coming soon"). The badge's unused style was removed too.
+- The catalog scenario used to count ready games by that badge; it now counts the tiles that are links.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. Screenshots of the game grid at 1280 and 390 px, before and after.
+
+**Decisions**
+- Removing beats adding: the label now marks the exception, not the rule.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

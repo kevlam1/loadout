@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  85: 'In a polish round, Claude took the "Ready" badge off 63 of 64 game tiles, so only the one coming soon is labeled.',
   84: 'I had Claude remove Fall Guys, so the catalog is down to 64 games.',
   83: 'Claude made Gran Turismo 7 ready and let a choice show as a stat, so my Driver and Sportsmanship Ratings sit at the top of the card.',
   82: 'Claude made Mario Kart 8 Deluxe ready with my weight class as the headline and my kart combo typed in.',

@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 84 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 85 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,11 +699,12 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">3</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">4</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
     <li><a href="#entry-84"><span class="n">84</span><span>Fall Guys removed</span></a></li>
+    <li><a href="#entry-85"><span class="n">85</span><span>Polish: no more &quot;Ready&quot; on every tile</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2112,6 +2113,23 @@
 <ul><li>Fall Guys is out of the catalog and the to-do list, and the game file Claude had just written was deleted before anything was committed. The catalog has 64 games now, and &quot;Racing &amp; sports&quot; has 3. The tests, the catalog scenario and <code>CLAUDE.md</code> were updated to match.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass, and the catalog, card, big-card and editor scenarios pass.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-85">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-85-body">
+    <span class="num">85</span>
+    <span><span class="title">Polish: no more &quot;Ready&quot; on every tile</span><span class="sum">In a polish round, Claude took the &quot;Ready&quot; badge off 63 of 64 game tiles, so only the one coming soon is labeled.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-85-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; the polish round that comes every few games. Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Design review of the home page: with 63 of 64 games ready, every game tile carried a green &quot;Ready&quot; badge, so the badge no longer told anyone anything and made the grid busier. Ready tiles now show just the game and &quot;Add to my card →&quot;; only a game that isn't ready gets a label (&quot;Coming soon&quot;). The badge's unused style was removed too.</li><li>The catalog scenario used to count ready games by that badge; it now counts the tiles that are links.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. Screenshots of the game grid at 1280 and 390 px, before and after.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Removing beats adding: the label now marks the exception, not the rule.</li></ul>
   </div></div></div>
 </article>
       </section>
