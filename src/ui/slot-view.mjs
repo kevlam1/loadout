@@ -76,15 +76,16 @@ const quoteBlock = (slot, value) => h('figure', { class: 'quote' }, h('figcaptio
 // ---------- a whole game ----------
 export function renderGameDetail(def, game, env) {
   const filled = def.slots.filter((s) => game.values[s.id] !== undefined)
-  const stats = filled.filter((s) => s.type === 'rank' || s.type === 'number' || (s.type === 'text' && s.display === 'stat'))
+  // A choice can be a stat too (display: 'stat', like Gran Turismo's Driver Rating letters; entry 83).
+  const stats = filled.filter((s) => s.type === 'rank' || s.type === 'number' || ((s.type === 'text' || s.type === 'choice') && s.display === 'stat'))
   const lists = filled.filter((s) => s.type === 'multi-pick')
   // A typed name (display: 'fav', like a main legend or a favorite card) sits with the picked favorites, not as a quote.
-  const favs = filled.filter((s) => s.type === 'pick' || s.type === 'choice' || (s.type === 'text' && s.display === 'fav'))
+  const favs = filled.filter((s) => s.type === 'pick' || (s.type === 'choice' && s.display !== 'stat') || (s.type === 'text' && s.display === 'fav'))
   const chips = filled.filter((s) => s.type === 'chips')
   const texts = filled.filter((s) => s.type === 'text' && !s.display)
   const value = (s) => game.values[s.id]
   const parts = []
-  if (stats.length) parts.push(h('div', { class: 'stats' }, stats.map((s) => (s.type === 'rank' ? rankStat(s, value(s)) : s.type === 'text' ? textStat(s, value(s)) : numberStat(s, value(s), env)))))
+  if (stats.length) parts.push(h('div', { class: 'stats' }, stats.map((s) => (s.type === 'rank' ? rankStat(s, value(s)) : s.type === 'text' ? textStat(s, value(s)) : s.type === 'choice' ? textStat(s, optionOf(s, value(s))?.name ?? value(s)) : numberStat(s, value(s), env)))))
   // Two columns: who they play (top-N lists, then tags) on the left, favorites on the right, so the columns balance.
   const favBlock = () => h('div', { class: 'block' }, h('h4', null, 'Favorites'), h('div', { class: 'favs' }, favs.map((s) => favRow(s, value(s), env))))
   if (lists.length) {

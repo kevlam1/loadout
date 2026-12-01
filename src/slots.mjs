@@ -82,7 +82,7 @@ export function checkSlotDef(slot, knownSources = null) {
     if (!Number.isInteger(slot.max) || slot.max < 1 || slot.max > (slot.options?.length ?? 0)) p('max must be at least 1 and at most the number of options')
   }
   if (slot.type === 'text' && (!Number.isInteger(slot.max) || slot.max < 1 || slot.max > MAX_TEXT)) p(`max must be 1 to ${MAX_TEXT}`)
-  if (slot.display !== undefined && !(slot.type === 'text' && (slot.display === 'stat' || slot.display === 'fav'))) p('display must be "stat" or "fav", on a text slot')
+  if (slot.display !== undefined && !((slot.type === 'text' && (slot.display === 'stat' || slot.display === 'fav')) || (slot.type === 'choice' && slot.display === 'stat'))) p('display must be "stat" or "fav" on a text slot, or "stat" on a choice')
   if (slot.type === 'number') {
     if (typeof slot.min !== 'number' || typeof slot.max !== 'number' || !(slot.min < slot.max)) p('needs min below max')
   }
