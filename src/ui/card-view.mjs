@@ -13,6 +13,9 @@ const facts = (lines) => { const shown = lines.filter(Boolean); return shown.len
 // link: the card's full link for the share block (src/ui/share.mjs); leave it out to show no share block
 // (the editor's preview has its own) }
 export function renderCard(container, card, env, { active, warnings = [], onSelect, link = null } = {}) {
+  // The card's accent color (entry 89) recolors only this card: buttons, selected tiles, chips.
+  if (card.accent) container.dataset.accent = card.accent
+  else delete container.dataset.accent
   const games = card.games.map((g) => ({ g, def: env.game(g.id) })).filter((x) => x.def)
   const current = games.find((x) => x.g.id === active) ?? games[0]
   const heads = new Map(games.map(({ g, def }) => [g.id, headlineOf(def, g, env)]))

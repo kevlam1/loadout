@@ -6,7 +6,7 @@ import { icon, isWide } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
 import { envFor, prefetch } from './data.mjs'
-import { checkCard, encodeCard, LIMITS, PLATFORMS, WHEN, VOICE, LOOKING, INPUTS, isTimeZone, tzLabel } from '../card.mjs'
+import { checkCard, encodeCard, LIMITS, PLATFORMS, WHEN, VOICE, LOOKING, INPUTS, ACCENTS, isTimeZone, tzLabel } from '../card.mjs'
 import { textLength, DEFAULT_DIVISIONS } from '../slots.mjs'
 import { readyGames, gameDef, READY_IDS } from '../games/index.mjs'
 import { matches } from './catalog-view.mjs'
@@ -34,11 +34,12 @@ function loadDraft() {
         looking: Array.isArray(d.looking) ? d.looking.filter((x) => LOOKING.some((l) => l.id === x)) : [],
         inputs: Array.isArray(d.inputs) ? d.inputs.filter((x) => INPUTS.some((l) => l.id === x)) : [],
         setup: typeof d.setup === 'string' ? d.setup : '',
+        accent: ACCENTS.some((a) => a.id === d.accent) ? d.accent : 'green',
         games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values } })) : [],
       }
     }
   } catch { /* storage blocked or damaged: start fresh */ }
-  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', games: [] }
+  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', accent: 'green', games: [] }
 }
 function saveDraft(draft) {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(draft)) } catch { /* storage blocked: the editor still works */ }
@@ -58,6 +59,7 @@ function draftToCard(d) {
   if (d.looking.length) card.looking = d.looking
   if (d.inputs.length) card.inputs = d.inputs
   if (d.setup.trim()) card.setup = d.setup
+  if (d.accent !== 'green') card.accent = d.accent
   return card
 }
 
@@ -210,6 +212,16 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     setRow('I play with', INPUTS, () => draft.inputs, (v) => { draft.inputs = v }),
     field('My setup', setupInput, counted(setupInput, LIMITS.setup)))
 
+  // Card color (entry 89): one choice; each swatch shows its own color in both themes via data-accent.
+  const accentRow = h('div', { class: 'tog-row', role: 'radiogroup', 'aria-label': 'Card color' })
+  function drawAccents() {
+    replace(accentRow, ACCENTS.map((a) => h('button', {
+      type: 'button', class: 'tog', role: 'radio', 'aria-checked': draft.accent === a.id ? 'true' : 'false',
+      on: { click: () => { draft.accent = a.id; drawAccents(); changed() } },
+    }, h('span', { class: 'swatch', ...(a.id === 'green' ? {} : { 'data-accent': a.id }), 'aria-hidden': 'true' }), a.name)))
+  }
+  drawAccents()
+
   const profile = h('section', { class: 'ed-section' },
     h('h3', null, 'About you'),
     field('Display name', nameInput, counted(nameInput, LIMITS.name)),
@@ -217,6 +229,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     field('Tags', tagInput), tagList,
     h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Plays on')), platformRow),
     h('div', { class: 'field narrow' }, field('Years gaming', yearsInput)),
+    h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Card color')), accentRow),
     playstyle)
 
   // ----- games -----

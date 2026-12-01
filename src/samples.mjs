@@ -75,6 +75,7 @@ export const SAMPLES = {
     tags: ['Tournament regular', 'Rushdown', 'Lore nerd'],
     platforms: ['pc'],
     years: 11,
+    accent: 'rose',
     games: [
       {
         id: 'valorant',
