@@ -1802,6 +1802,19 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 84. Fall Guys removed (2026-12-01)
+
+**What I asked for**
+- I asked Claude to remove Fall Guys, while it was in the middle of building it.
+
+**What changed**
+- Fall Guys is out of the catalog and the to-do list, and the game file Claude had just written was deleted before anything was committed. The catalog has 64 games now, and "Racing & sports" has 3. The tests, the catalog scenario and `CLAUDE.md` were updated to match.
+
+**What I checked**
+- All 6 test files pass, and the catalog, card, big-card and editor scenarios pass.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
