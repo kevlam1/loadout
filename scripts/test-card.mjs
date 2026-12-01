@@ -44,6 +44,11 @@ const full = {
   tags: ['Support main', 'Ranked grinder'],
   platforms: ['pc', 'switch'],
   years: 12,
+  when: ['evenings', 'weekends'],
+  tz: 330,
+  voice: 'sometimes',
+  langs: ['English', 'Tiếng Việt'],
+  looking: ['duo', 'friends'],
   games: [
     { id: 'lol', values: { 'solo-rank': { tier: 'gold', division: 0, points: 72, peak: { tier: 'master' } }, mains: [{ id: 'thresh', role: 'Main' }, { id: 'karma', role: 'Pocket' }, { id: 'nunu-willump' }], position: 'support', 'hot-take': 'Yuumi is <b>fine</b> & "balanced"' } },
     { id: 'valorant', values: { agents: [{ id: 'kayo' }, { id: 'sage' }], hours: 640 } },
@@ -80,6 +85,20 @@ check(() => assert.equal(withName({ tags: [''] }).ok, false))
 check(() => assert.deepEqual(withName({ platforms: ['switch', 'pc'] }).card.platforms, ['pc', 'switch'], 'platforms in a fixed order'))
 check(() => assert.equal(withName({ platforms: ['pc', 'pc'] }).ok, false))
 check(() => assert.equal(withName({ platforms: ['stadia'] }).ok, false))
+// Playstyle and availability (entry 87).
+check(() => assert.deepEqual(withName({ when: ['weekends', 'mornings'] }).card.when, ['mornings', 'weekends'], 'when in a fixed order'))
+check(() => assert.equal(withName({ when: ['always'] }).ok, false))
+check(() => assert.equal(withName({ when: ['evenings', 'evenings'] }).ok, false))
+check(() => assert.equal(withName({ looking: ['love'] }).ok, false))
+check(() => assert.equal(withName({ tz: -720 }).card.tz, -720))
+check(() => assert.equal(withName({ tz: 840 }).card.tz, 840))
+check(() => assert.equal(withName({ tz: 345 }).card.tz, 345, 'Nepal, +5:45'))
+for (const bad of [841, -721, 7, 1.5, '60', null]) check(() => assert.equal(withName({ tz: bad }).ok, false, `tz ${bad}`))
+check(() => assert.equal(withName({ voice: 'maybe' }).ok, false))
+check(() => assert.deepEqual(withName({ langs: ['English', 'english'] }).card.langs, ['English'], 'repeated languages are merged'))
+check(() => assert.equal(withName({ langs: Array(LIMITS.langs + 1).fill('a').map((a, i) => a + i) }).ok, false))
+check(() => assert.equal(withName({ langs: ['x'.repeat(LIMITS.lang + 1)] }).ok, false))
+check(() => assert.equal(withName({ langs: ['<script>'] }).card.langs[0], '<script>', 'kept as plain text; the page never parses it as HTML'))
 check(() => assert.equal(withName({ years: 0 }).card.years, 0))
 check(() => assert.equal(withName({ years: 61 }).ok, false))
 check(() => assert.equal(withName({ years: 2.5 }).ok, false))

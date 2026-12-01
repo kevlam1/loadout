@@ -2,9 +2,11 @@
 // No browser code here (TextEncoder, btoa and atob exist in Node too), so scripts/test-card.mjs tests it in Node.
 //
 // A card in memory:
-//   { name, bio?, tags?, platforms?, years?, games: [{ id: 'lol', ign?: 'Bob#NA1', values: { mains: [...], ... } }] }
+//   { name, bio?, tags?, platforms?, years?, when?, tz?, voice?, langs?, looking?,
+//     games: [{ id: 'lol', ign?: 'Bob#NA1', values: { mains: [...], ... } }] }
 // In a link it is compact JSON, base64url-encoded, after "#card=" (the part after # never reaches a server):
-//   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, g: [[gameId, { slotId: encodedValue }, ign?]] }
+//   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, w: [when], z: tz, vc: voice, l: [langs], lf: [looking],
+//     g: [[gameId, { slotId: encodedValue }, ign?]] }   (w, z, vc, l and lf were added 2026-12-01, entry 87)
 // (ign, the in-game name, was added 2026-11-28 as an optional third item, so links without it still read.)
 //
 // env (given by the page or the tests):
@@ -18,7 +20,21 @@
 import { checkValue, encodeValue, decodeValue, cleanText, ID_PATTERN } from './slots.mjs'
 
 export const CARD_VERSION = 1
-export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, link: 12000 }
+export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, langs: 4, lang: 20, link: 12000 }
+// Playstyle and availability (entry 87): when they play, a UTC offset (never a place), voice chat, languages, and what
+// they're looking for. Each is optional, and a link without them reads as before.
+export const WHEN = [
+  { id: 'mornings', name: 'Mornings' }, { id: 'afternoons', name: 'Afternoons' }, { id: 'evenings', name: 'Evenings' },
+  { id: 'late-nights', name: 'Late nights' }, { id: 'weekends', name: 'Weekends' },
+]
+export const VOICE = [{ id: 'yes', name: 'Voice chat on' }, { id: 'sometimes', name: 'Voice chat sometimes' }, { id: 'no', name: 'No voice chat' }]
+export const LOOKING = [
+  { id: 'duo', name: 'A duo partner' }, { id: 'team', name: 'A team' }, { id: 'friends', name: 'Friends to play with' },
+  { id: 'coaching', name: 'Coaching' }, { id: 'scrims', name: 'Scrims' },
+]
+// Minutes from UTC, in steps of 15 (India is +330, Nepal +345), from UTC-12 to UTC+14.
+export const isTimeZone = (m) => Number.isInteger(m) && m >= -720 && m <= 840 && m % 15 === 0
+export const tzLabel = (m) => `UTC${m < 0 ? '−' : '+'}${Math.floor(Math.abs(m) / 60)}${Math.abs(m) % 60 ? ':' + String(Math.abs(m) % 60).padStart(2, '0') : ''}`
 export const PLATFORMS = [
   { id: 'pc', name: 'PC' },
   { id: 'playstation', name: 'PlayStation' },
@@ -61,6 +77,33 @@ function checkProfile(input, problems) {
   if (input.years !== undefined) {
     if (!Number.isInteger(input.years) || input.years < 0 || input.years > LIMITS.years) { problems.push(`years: 0 to ${LIMITS.years}`); return null }
     out.years = input.years
+  }
+  // A list from a fixed set: known ids, each once, kept in the set's order.
+  const fromSet = (key, set, label) => {
+    if (input[key] === undefined) return true
+    const v = input[key]
+    if (!Array.isArray(v) || !v.every((x) => set.some((s) => s.id === x)) || new Set(v).size !== v.length) { problems.push(`${label}: known options, each once`); return false }
+    if (v.length) out[key] = set.map((s) => s.id).filter((id) => v.includes(id))
+    return true
+  }
+  if (!fromSet('when', WHEN, 'when') || !fromSet('looking', LOOKING, 'looking for')) return null
+  if (input.tz !== undefined) {
+    if (!isTimeZone(input.tz)) { problems.push('time zone: a UTC offset in 15-minute steps'); return null }
+    out.tz = input.tz
+  }
+  if (input.voice !== undefined) {
+    if (!VOICE.some((x) => x.id === input.voice)) { problems.push('voice: yes, sometimes or no'); return null }
+    out.voice = input.voice
+  }
+  if (input.langs !== undefined) {
+    if (!Array.isArray(input.langs) || input.langs.length > LIMITS.langs) { problems.push(`languages: up to ${LIMITS.langs}`); return null }
+    const langs = []
+    for (const l of input.langs) {
+      const lang = cleanText(l, LIMITS.lang)
+      if (!lang) { problems.push(`languages: each 1 to ${LIMITS.lang} characters`); return null }
+      if (!langs.some((x) => x.toLowerCase() === lang.toLowerCase())) langs.push(lang)
+    }
+    if (langs.length) out.langs = langs
   }
   return out
 }
@@ -124,6 +167,11 @@ export function encodeCard(card, env) {
   if (card.tags?.length) compact.t = card.tags
   if (card.platforms?.length) compact.p = card.platforms
   if (card.years !== undefined) compact.y = card.years
+  if (card.when?.length) compact.w = card.when
+  if (card.tz !== undefined) compact.z = card.tz
+  if (card.voice) compact.vc = card.voice
+  if (card.langs?.length) compact.l = card.langs
+  if (card.looking?.length) compact.lf = card.looking
   if (card.games.length) {
     compact.g = card.games.map((g) => {
       const def = env.game(g.id)
@@ -152,6 +200,11 @@ export function decodeCard(text, env) {
     if (own(compact, 't')) input.tags = compact.t
     if (own(compact, 'p')) input.platforms = compact.p
     if (own(compact, 'y')) input.years = compact.y
+    if (own(compact, 'w')) input.when = compact.w
+    if (own(compact, 'z')) input.tz = compact.z
+    if (own(compact, 'vc')) input.voice = compact.vc
+    if (own(compact, 'l')) input.langs = compact.l
+    if (own(compact, 'lf')) input.looking = compact.lf
     return checkCardWith(input, env, (slot, raw) => decodeValue(slot, raw, env))
   } catch (err) {
     return { ok: false, problems: ['could not read the link'] }
