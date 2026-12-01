@@ -1848,6 +1848,26 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 87. When and how I play, on the card (2026-12-01)
+
+**What I asked for**
+- Nothing new; with every game ready, the list moved on to card features (C2). Claude did it on its own.
+
+**What changed**
+- A card can now say when and how I play: when I usually play (mornings to weekends), my time zone, voice chat (yes, sometimes or no), up to four languages, and what I'm looking for (a duo partner, a team, friends, coaching, scrims). The time zone is only a UTC offset, never a place.
+- In the editor they're in a folded "When and how I play" section under "About you", with a counter like the games' folds ("2 of 5"). On the card they sit in the side panel, two short facts to a row, so the share button stays in reach. Bob's sample card has them, so visitors see them.
+- They travel in the card link like everything else, and each is checked: known options only, a UTC offset in 15-minute steps, and languages up to 20 characters each, kept as plain text. Old links without them still open.
+
+**What I checked**
+- All 6 test files pass, including new card checks (a full round trip, bad time zones, unknown options, repeated languages, too many languages; 2,094 checks). All 7 browser scenarios pass.
+- Screenshots of the editor's new fold at 390 px and Bob's card at 1280 and 390 px, light and dark.
+- Design review: my first version stacked six labeled lines down the side panel and pushed "Copy card link" far down; now they're two to a row. The fold's counter didn't change as I picked things; it does now.
+
+**Decisions**
+- The playstyle tags in C2 were left as they are: the card's free tags already cover them.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
