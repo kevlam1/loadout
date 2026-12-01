@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 86 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 87 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,13 +699,14 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">5</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">6</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
     <li><a href="#entry-84"><span class="n">84</span><span>Fall Guys removed</span></a></li>
     <li><a href="#entry-85"><span class="n">85</span><span>Polish: no more &quot;Ready&quot; on every tile</span></a></li>
     <li><a href="#entry-86"><span class="n">86</span><span>Smite 2, and every game is ready</span></a></li>
+    <li><a href="#entry-87"><span class="n">87</span><span>When and how I play, on the card</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2146,6 +2147,23 @@
 <ul><li>Smite 2 is the 64th ready game, which makes every game in the catalog ready. It has 7 slots: main role as the headline (Solo, Jungle, Mid, Carry or Support), top gods, and, folded away, ranked, favorite pantheon, favorite item, favorite mode, and whether I played Smite 1.</li><li>The gods are typed in. smite2.com builds its god list with scripts from an internal API (entry 20), and Wikipedia's &quot;Smite_2&quot; page redirects to the first game's article, whose god table is Smite 1's roster, so using it would offer gods that aren't in Smite 2. The roles and pantheons are the game's own, not checked against a source.</li><li>The home page now says &quot;64 games are ready&quot;, with no &quot;on the way&quot; part. The catalog scenario assumed at least one game would be coming soon and crashed on that; it now allows none.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files and all 7 browser scenarios pass. The speed check's cold first run hit 101 ms once and passed when run again, the known pattern from entry 76.</li><li>Screenshots of a card at 1280 and 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-87">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-87-body">
+    <span class="num">87</span>
+    <span><span class="title">When and how I play, on the card</span><span class="sum">Claude added when and how I play to the card: play times, a time zone, voice chat, languages and what I'm looking for.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-87-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; with every game ready, the list moved on to card features (C2). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A card can now say when and how I play: when I usually play (mornings to weekends), my time zone, voice chat (yes, sometimes or no), up to four languages, and what I'm looking for (a duo partner, a team, friends, coaching, scrims). The time zone is only a UTC offset, never a place.</li><li>In the editor they're in a folded &quot;When and how I play&quot; section under &quot;About you&quot;, with a counter like the games' folds (&quot;2 of 5&quot;). On the card they sit in the side panel, two short facts to a row, so the share button stays in reach. Bob's sample card has them, so visitors see them.</li><li>They travel in the card link like everything else, and each is checked: known options only, a UTC offset in 15-minute steps, and languages up to 20 characters each, kept as plain text. Old links without them still open.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass, including new card checks (a full round trip, bad time zones, unknown options, repeated languages, too many languages; 2,094 checks). All 7 browser scenarios pass.</li><li>Screenshots of the editor's new fold at 390 px and Bob's card at 1280 and 390 px, light and dark.</li><li>Design review: my first version stacked six labeled lines down the side panel and pushed &quot;Copy card link&quot; far down; now they're two to a row. The fold's counter didn't change as I picked things; it does now.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>The playstyle tags in C2 were left as they are: the card's free tags already cover them.</li><li>Claude's mistake, again: the apostrophe in &quot;I'm&quot; in this entry's one-line summary broke the summaries script, and the push went through anyway. Claude had started its commit commands with <code>set -e</code> after entry 76, but in this shell that didn't stop the chain. The site wasn't affected, and <code>/logs/</code> lacked this entry until the fix. Claude checked that the logs generator does fail on a broken file (exit code 1), and now runs the build, tests, commit and push as one unbroken chain that stops at the first failure.</li></ul>
   </div></div></div>
 </article>
       </section>

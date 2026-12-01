@@ -1865,6 +1865,7 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 **Decisions**
 - The playstyle tags in C2 were left as they are: the card's free tags already cover them.
+- Claude's mistake, again: the apostrophe in "I'm" in this entry's one-line summary broke the summaries script, and the push went through anyway. Claude had started its commit commands with `set -e` after entry 76, but in this shell that didn't stop the chain. The site wasn't affected, and `/logs/` lacked this entry until the fix. Claude checked that the logs generator does fail on a broken file (exit code 1), and now runs the build, tests, commit and push as one unbroken chain that stops at the first failure.
 
 ---
 
