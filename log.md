@@ -16,7 +16,7 @@ A profile site that works like a resume for your gaming personality. It is mostl
 - [ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags
 - [ ] Recovery codes, CAPTCHA and rate limits before real people sign up
 - [ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)
-- [ ] Character rosters for the fighting and Smash games
+- [x] Character rosters for the fighting and Smash games (entries 45 to 71; every fighting and Smash game has one)
 - [ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data
 - [ ] A "verified" badge for linked accounts
 - [ ] More API-backed games, one at a time
@@ -1829,6 +1829,22 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 **Decisions**
 - Removing beats adding: the label now marks the exception, not the rule.
+
+---
+
+## 86. Smite 2, and every game is ready (2026-12-01)
+
+**What I asked for**
+- Back in entry 60 I said to continue Smite 2. Claude did it on its own; it was the last game that wasn't ready.
+
+**What changed**
+- Smite 2 is the 64th ready game, which makes every game in the catalog ready. It has 7 slots: main role as the headline (Solo, Jungle, Mid, Carry or Support), top gods, and, folded away, ranked, favorite pantheon, favorite item, favorite mode, and whether I played Smite 1.
+- The gods are typed in. smite2.com builds its god list with scripts from an internal API (entry 20), and Wikipedia's "Smite_2" page redirects to the first game's article, whose god table is Smite 1's roster, so using it would offer gods that aren't in Smite 2. The roles and pantheons are the game's own, not checked against a source.
+- The home page now says "64 games are ready", with no "on the way" part. The catalog scenario assumed at least one game would be coming soon and crashed on that; it now allows none.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. The speed check's cold first run hit 101 ms once and passed when run again, the known pattern from entry 76.
+- Screenshots of a card at 1280 and 390 px.
 
 ---
 

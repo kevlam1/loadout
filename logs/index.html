@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 85 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 86 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,12 +699,13 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">4</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">5</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
     <li><a href="#entry-84"><span class="n">84</span><span>Fall Guys removed</span></a></li>
     <li><a href="#entry-85"><span class="n">85</span><span>Polish: no more &quot;Ready&quot; on every tile</span></a></li>
+    <li><a href="#entry-86"><span class="n">86</span><span>Smite 2, and every game is ready</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -719,7 +720,7 @@
 
       <section class="setout"><h2>What I set out to build</h2><p>A profile site that works like a resume for your gaming personality. It is mostly a personal &quot;card&quot; site, much less a win/loss tracker, and more about what a person is based on their games and who they play. People sign up, link their in-game accounts per game, pick their mains, and others look them up by their Loadout username, never their in-game name. This is an extra artifact, outside the five the class requires.</p>
 <p><strong>Planned features</strong> (checked off as they land, with the log entry; dropped items stay on the list, marked dropped)</p>
-<ul><li>[x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)</li><li>[ ] Card-by-link (entry 3): build my card in the browser (games, typed-in ranks, mains from real rosters) and share it with a link, no accounts. The steps are in <code>docs/todo.md</code></li><li>[ ] Port the prototype to Next.js: landing, search, profile at <code>/u/[username]</code>, game catalog with chips and search</li><li>[ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags</li><li>[ ] Recovery codes, CAPTCHA and rate limits before real people sign up</li><li>[ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)</li><li>[ ] Character rosters for the fighting and Smash games</li><li>[ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data</li><li>[ ] A &quot;verified&quot; badge for linked accounts</li><li>[ ] More API-backed games, one at a time</li><li>[ ] Light and dark mode with a manual toggle, on phone and desktop</li></ul></section>
+<ul><li>[x] A visual prototype page with search, profiles for two sample users and the game catalog (before this log, in the first commits)</li><li>[ ] Card-by-link (entry 3): build my card in the browser (games, typed-in ranks, mains from real rosters) and share it with a link, no accounts. The steps are in <code>docs/todo.md</code></li><li>[ ] Port the prototype to Next.js: landing, search, profile at <code>/u/[username]</code>, game catalog with chips and search</li><li>[ ] Sign up and log in with a username and password (Supabase Auth), pick a username, edit bio and tags</li><li>[ ] Recovery codes, CAPTCHA and rate limits before real people sign up</li><li>[ ] Link a game with a manual form, and a mains picker with roles (Main, Secondary, Pocket, Favorite)</li><li>[x] Character rosters for the fighting and Smash games (entries 45 to 71; every fighting and Smash game has one)</li><li>[ ] Dropped (entry 2): League of Legends and Valorant stats from the Riot API. Ranks are typed in, and champion and agent lists come from community data</li><li>[ ] A &quot;verified&quot; badge for linked accounts</li><li>[ ] More API-backed games, one at a time</li><li>[ ] Light and dark mode with a manual toggle, on phone and desktop</li></ul></section>
 
       <section aria-labelledby="build-title">
         <h2 class="group-title" id="build-title">The build</h2>
@@ -2130,6 +2131,21 @@
 <ul><li>All 6 test files and all 7 browser scenarios pass. Screenshots of the game grid at 1280 and 390 px, before and after.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Removing beats adding: the label now marks the exception, not the rule.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-86">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-86-body">
+    <span class="num">86</span>
+    <span><span class="title">Smite 2, and every game is ready</span><span class="sum">Claude made Smite 2 ready with gods typed in, which makes all 64 games in the catalog ready.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-86-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Back in entry 60 I said to continue Smite 2. Claude did it on its own; it was the last game that wasn't ready.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Smite 2 is the 64th ready game, which makes every game in the catalog ready. It has 7 slots: main role as the headline (Solo, Jungle, Mid, Carry or Support), top gods, and, folded away, ranked, favorite pantheon, favorite item, favorite mode, and whether I played Smite 1.</li><li>The gods are typed in. smite2.com builds its god list with scripts from an internal API (entry 20), and Wikipedia's &quot;Smite_2&quot; page redirects to the first game's article, whose god table is Smite 1's roster, so using it would offer gods that aren't in Smite 2. The roles and pantheons are the game's own, not checked against a source.</li><li>The home page now says &quot;64 games are ready&quot;, with no &quot;on the way&quot; part. The catalog scenario assumed at least one game would be coming soon and crashed on that; it now allows none.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. The speed check's cold first run hit 101 ms once and passed when run again, the known pattern from entry 76.</li><li>Screenshots of a card at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>
