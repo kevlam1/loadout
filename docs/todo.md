@@ -132,8 +132,8 @@ Racing and sports
 - [x] C3 (log entry 88; what I play with and a setup line; platforms were already there. Left for later: platform icons). Platforms and setup: PC/PlayStation/Xbox/Switch/mobile icons, input device, "my setup" (mouse, keyboard, controller, headset as text).
 - [x] C4 (log entry 89; six accent colors kept in the link; no background pattern, on purpose). Card themes: accent colors from the palette, a background pattern, per card, kept in the link.
 - [x] C5 (log entry 90; a 1200 x 630 summary, light palette with the card's accent, on the card and in the editor). "Save as image": draw the card onto a canvas and download a PNG (no packages); copied icons in `assets/` make this possible.
-- [ ] C6. Pin up to 3 headline mains shown at the top of the card across games; a one-line "player summary" made from the slots ("Support main, Diamond, plays Thresh and Sage").
-- [ ] C7. Game order on the card, and hide a game from the card without deleting it.
+- [x] C6 (log entry 91; folded into C7: the card already shows each game's main in "Mains across games", in game order, so ordering the games is the pin. The auto summary line was left out: the side panel and tiles already say it). Pin up to 3 headline mains shown at the top of the card across games; a one-line "player summary" made from the slots ("Support main, Diamond, plays Thresh and Sage").
+- [x] C7 (log entry 91; up and down buttons per game, and "Hide from my card" keeps a game in the draft only). Game order on the card, and hide a game from the card without deleting it.
 - [ ] C8. Sample gallery: 6 to 10 made-up cards (clearly labeled) showing different kinds of players, linked from the home page.
 - [ ] C9. "Hall of fame": up to 3 proud moments or achievements (text plus game).
 - [ ] C10. "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)

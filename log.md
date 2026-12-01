@@ -1919,6 +1919,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 91. Game order, and hiding a game (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C6 and C7). Claude did it on its own.
+
+**What changed**
+- Each game in the editor has ↑ and ↓ buttons now. The order there is the order on my card, so the games I put first lead the card and its "Mains across games" row.
+- "Hide from my card" keeps a game in my draft (marked "Hidden", greyed out) but leaves it out of the card and its link, so I can take a game off without losing what I filled in. "Show on my card" brings it back. Nothing about it is in the link, so the card format didn't change.
+- C6 (pin up to 3 mains) was folded into this: the card already shows each game's main in game order, so ordering the games is the pin. The one-line auto summary was left out, since the side panel and the game tiles already say it.
+- The card scenario waited a fixed 1.2 seconds for Bob's card to open, and on a slow cold start it failed twice in two rounds. It now waits until the card is actually there, up to 4 seconds.
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. In the browser, moving Valorant up turned lol, valorant, chess into valorant, lol, chess; hiding Chess left the preview with only Valorant and League, and the draft kept Chess marked hidden.
+- Screenshot of a hidden game in the editor at 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
