@@ -11,14 +11,14 @@
   // The grid can still be drawing its last tiles; wait until the count stops changing (it failed twice, entry 63).
   for (let n = -1, i = 0; i < 40 && n !== $$('#games .g').length; i++) { n = $$('#games .g').length; await wait(50) }
   const tiles = $$('#games .g')
-  expect(tiles.length === 65, 'all 65 games show')
+  expect(tiles.length === 64, 'all 64 games show')
   // Counted from the page, so this keeps working as games become ready.
   const readyCount = $$('#games small.ready').length
   expect(readyCount >= 2, 'at least League and Valorant are ready')
   expect(tiles.slice(0, readyCount).every((t) => t.matches('a.g.ready')), 'the ready games come first, as links')
   expect(!tiles[readyCount].matches('a'), 'coming-soon games are not links')
   expect($$('#games a.g').length === readyCount, 'only ready games are links')
-  expect($('#chips .chip.on').textContent.startsWith('All') && $('#chips .chip.on .chip-count').textContent === '65', 'All is chosen and counts 65')
+  expect($('#chips .chip.on').textContent.startsWith('All') && $('#chips .chip.on .chip-count').textContent === '64', 'All is chosen and counts 64')
 
   type('ssbu')
   expect($$('#games .g').length === 1 && $('#games .g b').textContent === 'Smash Ultimate', 'a short label finds its game')

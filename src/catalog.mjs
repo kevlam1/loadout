@@ -74,7 +74,6 @@ export const GAMES = [
   { ...game('pokemon-vgc', 'Pokémon (VGC & Showdown)', 'PKM', '#b0504a', 'moba-strategy', false), status: 'ready' },
   { ...game('mk8dx', 'Mario Kart 8 Deluxe', 'MK8', '#c0503a', 'racing-sports', false), status: 'ready' },
   { ...game('gt7', 'Gran Turismo 7', 'GT7', '#4a5a8a', 'racing-sports', false), status: 'ready' },
-  game('fall-guys', 'Fall Guys', 'FG', '#c06a8a', 'racing-sports', false),
   { ...game('genshin', 'Genshin Impact', 'GI', '#5a8a9a', 'rpg-coop-cozy', true), status: 'ready' },
   { ...game('hsr', 'Honkai: Star Rail', 'HSR', '#6a5a9a', 'rpg-coop-cozy', true), status: 'ready' },
   { ...game('zzz', 'Zenless Zone Zero', 'ZZZ', '#a0803a', 'rpg-coop-cozy', true), status: 'ready' },
