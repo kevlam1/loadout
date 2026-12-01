@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 89 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 90 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">8</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">9</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -709,6 +709,7 @@
     <li><a href="#entry-87"><span class="n">87</span><span>When and how I play, on the card</span></a></li>
     <li><a href="#entry-88"><span class="n">88</span><span>What I play with, and my setup</span></a></li>
     <li><a href="#entry-89"><span class="n">89</span><span>A color for my card</span></a></li>
+    <li><a href="#entry-90"><span class="n">90</span><span>Save my card as a picture</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2198,6 +2199,21 @@
 <ul><li>All 6 test files pass, with new checks for the color (2,107 card checks), and all 7 browser scenarios pass. I checked that Mika's card actually picks up rose (#9a3f55 in light mode, #db8ca0 in dark).</li><li>Screenshots of Mika's card at 1280 px and of the editor's swatches at 390 px in dark mode.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>No background pattern: a color is enough to make a card feel like mine, and a pattern would fight the icons.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-90">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-90-body">
+    <span class="num">90</span>
+    <span><span class="title">Save my card as a picture</span><span class="sum">Claude added Save as image, which draws my card as a 1200 by 630 picture with no packages.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-90-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C5). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A &quot;Save as image&quot; button, next to &quot;Copy card link&quot; and &quot;Share…&quot; on a card and in the editor, downloads a PNG of my card. It's drawn by our own code on a canvas, with no packages: 1200 by 630 (the usual size for a shared picture), with my initial and name in my card's color, my bio, up to six games, each with its main's icon and rank, my tags as chips, and the site's address. It always uses the light colors with my accent, so it looks the same wherever I post it. The icons are the site's own copies, which is what lets the browser save the picture.</li><li>Design review: Genshin's line first read &quot;Furina · Furina · Xiangling&quot;, repeating the main; it doesn't now. The bottom of the picture was empty, so the tags went there. The button first sat below the link-length note, apart from the other buttons; now it's right under &quot;Share…&quot;.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files and all 7 browser scenarios pass. The card scenario now clicks &quot;Save as image&quot; on Bob's card and waits for &quot;Saved&quot;.</li><li>I drew Mika's and Bob's pictures in the browser and looked at them, and checked the button's place in the side panel at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>

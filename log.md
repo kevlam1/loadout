@@ -1904,6 +1904,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 90. Save my card as a picture (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C5). Claude did it on its own.
+
+**What changed**
+- A "Save as image" button, next to "Copy card link" and "Share…" on a card and in the editor, downloads a PNG of my card. It's drawn by our own code on a canvas, with no packages: 1200 by 630 (the usual size for a shared picture), with my initial and name in my card's color, my bio, up to six games, each with its main's icon and rank, my tags as chips, and the site's address. It always uses the light colors with my accent, so it looks the same wherever I post it. The icons are the site's own copies, which is what lets the browser save the picture.
+- Design review: Genshin's line first read "Furina · Furina · Xiangling", repeating the main; it doesn't now. The bottom of the picture was empty, so the tags went there. The button first sat below the link-length note, apart from the other buttons; now it's right under "Share…".
+
+**What I checked**
+- All 6 test files and all 7 browser scenarios pass. The card scenario now clicks "Save as image" on Bob's card and waits for "Saved".
+- I drew Mika's and Bob's pictures in the browser and looked at them, and checked the button's place in the side panel at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
