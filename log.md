@@ -2141,10 +2141,32 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 105. Looking for official game icons (2026-12-01)
+
+**What I asked for**
+- I told Claude the badges should show each game's official icon or logo, not a character from the game. I picked Steam and Wikipedia as sources, then square app icons in high quality, and said to keep the character pictures until the real icons arrive.
+
+**What changed**
+- Nothing on the site yet. Claude checked sources:
+  - SteamGridDB's robots.txt blocks ClaudeBot by name, so it's out.
+  - Steam's store pages are allowed, but the official square app icon there is only 32 x 32 pixels. The bigger one is listed only by Steam's Web API, whose robots.txt disallows everything.
+  - Steam's wide library logo (640 x 360) is sharp but is a wordmark that can't be read in a small square.
+  - Apple's App Store search has 512 px icons, but its robots.txt disallows /search.
+
+**What I checked**
+- Nothing was saved from any of these.
+
+**Decisions**
+- Waiting on me: Steam's 32 px icons (soft on phones), or I save the official icons myself and Claude wires them up.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
 - Entry 35: Claude did it again in a smaller way. It read robots.txt on deadlock-api.com but not on its separate data host, fetched the hero list, and only then found that host disallows it. It deleted the copy, and the rule now says to check the exact host.
+- Entry 103: I asked for icons for each game, and Claude used a character from each game (Ahri, Jett) when I meant the game's official icon or logo.
+- Entry 105: Claude broke the robots.txt rule again. It printed Apple's robots.txt in the same command that ran 64 App Store searches, so the searches ran before it saw "Disallow: /search*". Nothing was saved. The lesson: read robots.txt in its own step, before any other request to that host.
 
 ---
 

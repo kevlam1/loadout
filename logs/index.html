@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 104 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 105 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">23</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">24</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -724,6 +724,7 @@
     <li><a href="#entry-102"><span class="n">102</span><span>Trimming the to-do list, and game icons next</span></a></li>
     <li><a href="#entry-103"><span class="n">103</span><span>Game icons on the badges</span></a></li>
     <li><a href="#entry-104"><span class="n">104</span><span>Destiny 2 pickers from Bungie's API, and Apex on hold</span></a></li>
+    <li><a href="#entry-105"><span class="n">105</span><span>Looking for official game icons</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2442,6 +2443,23 @@
 <ul><li>Bungie's robots.txt does not block the API, and Claude read the API Terms and Conditions section of Bungie's Terms of Use: non-commercial use with a website is allowed, and copies are kept only for that use. Bungie is credited in <code>assets/credits.md</code>.</li><li>All 7 test files pass with the new counts pinned, and all 8 browser scenarios pass. Claude did not take a screenshot of the Destiny 2 pickers themselves; they use the same picker as every other game.</li></ul>
   </div></div></div>
 </article>
+<article class="entry" id="entry-105">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-105-body">
+    <span class="num">105</span>
+    <span><span class="title">Looking for official game icons</span><span class="sum">I asked for official game icons, and Claude found no allowed source with sharp square ones, so I need to choose between Steam's small icons and saving them myself.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-105-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>I told Claude the badges should show each game's official icon or logo, not a character from the game. I picked Steam and Wikipedia as sources, then square app icons in high quality, and said to keep the character pictures until the real icons arrive.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Nothing on the site yet. Claude checked sources:<ul><li>SteamGridDB's robots.txt blocks ClaudeBot by name, so it's out.</li><li>Steam's store pages are allowed, but the official square app icon there is only 32 x 32 pixels. The bigger one is listed only by Steam's Web API, whose robots.txt disallows everything.</li><li>Steam's wide library logo (640 x 360) is sharp but is a wordmark that can't be read in a small square.</li><li>Apple's App Store search has 512 px icons, but its robots.txt disallows /search.</li></ul></li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>Nothing was saved from any of these.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>Waiting on me: Steam's 32 px icons (soft on phones), or I save the official icons myself and Claude wires them up.</li></ul>
+  </div></div></div>
+</article>
       </section>
 
       <section aria-labelledby="reflection-title">
@@ -2454,7 +2472,7 @@
     <span class="caret" aria-hidden="true"></span>
   </button></h3>
   <div class="body" id="reflection-misread-body"><div class="body-in"><div class="body-pad">
-<ul><li>Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.</li><li>Entry 35: Claude did it again in a smaller way. It read robots.txt on deadlock-api.com but not on its separate data host, fetched the hero list, and only then found that host disallows it. It deleted the copy, and the rule now says to check the exact host.</li></ul>
+<ul><li>Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.</li><li>Entry 35: Claude did it again in a smaller way. It read robots.txt on deadlock-api.com but not on its separate data host, fetched the hero list, and only then found that host disallows it. It deleted the copy, and the rule now says to check the exact host.</li><li>Entry 103: I asked for icons for each game, and Claude used a character from each game (Ahri, Jett) when I meant the game's official icon or logo.</li><li>Entry 105: Claude broke the robots.txt rule again. It printed Apple's robots.txt in the same command that ran 64 App Store searches, so the searches ran before it saw &quot;Disallow: /search*&quot;. Nothing was saved. The lesson: read robots.txt in its own step, before any other request to that host.</li></ul>
   </div></div></div>
 </article>
 <article class="entry" id="reflection-decisions">

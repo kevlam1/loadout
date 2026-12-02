@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  105: "I asked for official game icons, and Claude found no allowed source with sharp square ones, so I need to choose between Steam's small icons and saving them myself.",
   104: "Claude turned Destiny 2's exotic and raid boxes into pickers from Bungie's API, and stopped on Apex because its API only lists legends through one player's stats.",
   103: 'Claude put a real picture on the badges of the 25 games that already had an icon set, and the other 39 keep their letters until I pick a source.',
   102: 'I had Claude cut the to-do list to three items, with real game icons first, and stop refilling it.',
