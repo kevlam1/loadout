@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 91 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 92 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">10</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">11</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -711,6 +711,7 @@
     <li><a href="#entry-89"><span class="n">89</span><span>A color for my card</span></a></li>
     <li><a href="#entry-90"><span class="n">90</span><span>Save my card as a picture</span></a></li>
     <li><a href="#entry-91"><span class="n">91</span><span>Game order, and hiding a game</span></a></li>
+    <li><a href="#entry-92"><span class="n">92</span><span>Six example cards</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2230,6 +2231,21 @@
 <ul><li>Each game in the editor has ↑ and ↓ buttons now. The order there is the order on my card, so the games I put first lead the card and its &quot;Mains across games&quot; row.</li><li>&quot;Hide from my card&quot; keeps a game in my draft (marked &quot;Hidden&quot;, greyed out) but leaves it out of the card and its link, so I can take a game off without losing what I filled in. &quot;Show on my card&quot; brings it back. Nothing about it is in the link, so the card format didn't change.</li><li>C6 (pin up to 3 mains) was folded into this: the card already shows each game's main in game order, so ordering the games is the pin. The one-line auto summary was left out, since the side panel and the game tiles already say it.</li><li>The card scenario waited a fixed 1.2 seconds for Bob's card to open, and on a slow cold start it failed twice in two rounds. It now waits until the card is actually there, up to 4 seconds.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files and all 7 browser scenarios pass. In the browser, moving Valorant up turned lol, valorant, chess into valorant, lol, chess; hiding Chess left the preview with only Valorant and League, and the draft kept Chess marked hidden.</li><li>Screenshot of a hidden game in the editor at 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-92">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-92-body">
+    <span class="num">92</span>
+    <span><span class="title">Six example cards</span><span class="sum">Claude added four more made-up example players, so the home page shows six kinds of cards.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-92-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C8). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The home page now has six example cards instead of two, under &quot;Example cards (made-up players)&quot;, each button with a dot in that card's color. Bob and Mika are joined by four more kinds of player, all made up: Sora, a gacha collector (Honkai: Star Rail, Genshin, ZZZ; plum), Dex, a support main in shooters (Overwatch 2, CS2, Apex; blue), Juno, a cozy player (Animal Crossing, Stardew Valley, Minecraft; gold), and Rook, a strategy player (Chess, Age of Empires II, StarCraft II; rust).</li><li>Between them they show off most of what a card can do: colors, play times, voice chat, languages, inputs, team pickers, ranks and typed-in fields.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass; the sample checks (now 31) make sure every sample is a valid card with no warnings and survives a link. My first Juno listed her platforms as Switch then PC, and the check caught that cards keep platforms in a fixed order. All 7 browser scenarios pass.</li><li>Screenshots of the home page at 390 px and Juno's card at 1280 px in dark mode.</li></ul>
   </div></div></div>
 </article>
       </section>

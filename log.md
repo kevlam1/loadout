@@ -1936,6 +1936,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 92. Six example cards (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C8). Claude did it on its own.
+
+**What changed**
+- The home page now has six example cards instead of two, under "Example cards (made-up players)", each button with a dot in that card's color. Bob and Mika are joined by four more kinds of player, all made up: Sora, a gacha collector (Honkai: Star Rail, Genshin, ZZZ; plum), Dex, a support main in shooters (Overwatch 2, CS2, Apex; blue), Juno, a cozy player (Animal Crossing, Stardew Valley, Minecraft; gold), and Rook, a strategy player (Chess, Age of Empires II, StarCraft II; rust).
+- Between them they show off most of what a card can do: colors, play times, voice chat, languages, inputs, team pickers, ranks and typed-in fields.
+
+**What I checked**
+- All 6 test files pass; the sample checks (now 31) make sure every sample is a valid card with no warnings and survives a link. My first Juno listed her platforms as Switch then PC, and the check caught that cards keep platforms in a fixed order. All 7 browser scenarios pass.
+- Screenshots of the home page at 390 px and Juno's card at 1280 px in dark mode.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
