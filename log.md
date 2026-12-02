@@ -1966,6 +1966,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 94. My all-time favorite game (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C10). Claude did it on its own.
+
+**What changed**
+- A card can now name my all-time favorite game, typed in so it can be any game ever made, not just the 64 in the catalog. It's the first fact in the side panel, above "Plays on", because it says the most about who I am. In the editor it's a box under "Years gaming". Bob's favorite is Super Smash Bros. Melee.
+- It's checked like the setup line: up to 40 characters, plain text, no control or direction-override characters.
+
+**What I checked**
+- All 6 test files pass, with new checks for the field, and all 7 browser scenarios pass.
+- Screenshot of Bob's side panel at 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

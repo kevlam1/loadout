@@ -136,7 +136,7 @@ Racing and sports
 - [x] C7 (log entry 91; up and down buttons per game, and "Hide from my card" keeps a game in the draft only). Game order on the card, and hide a game from the card without deleting it.
 - [x] C8 (log entry 92; six made-up players with their own colors, as buttons under the main button). Sample gallery: 6 to 10 made-up cards (clearly labeled) showing different kinds of players, linked from the home page.
 - [x] C9 (log entry 93; three lines of text, no game attached; Mika has one. Left for later: a game badge per moment). "Hall of fame": up to 3 proud moments or achievements (text plus game).
-- [ ] C10. "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)
+- [x] C10 (log entry 94; typed, any game ever; Bob's is Melee). "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)
 - [ ] C11. Compare two cards side by side (paste two links): games in common, shared mains.
 - [ ] C12. Editor quality: undo (also for removing a game, which has no confirm today), keyboard shortcuts (`/` to search, Esc to close), recently picked items first, drag to reorder picks with a mouse (buttons work today), "Start from a sample card".
 - [ ] C13. Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
