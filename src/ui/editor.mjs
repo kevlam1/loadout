@@ -311,6 +311,8 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const found = q ? available.filter((g) => matches(g, q)) : available
     const shown = q || addAll ? found : found.slice(0, ADD_FIRST)
     replace(addList, shown.length ? shown.map(addButton) : h('p', { class: 'note' }, `No ready game matches “${q}” yet.`))
+    // A search narrows things down to what is about to be clicked, so its first few results' lists start loading.
+    if (q && shown.length <= 4) prefetch(shown.map((g) => g.id))
     addMore.hidden = Boolean(q) || addAll || found.length <= ADD_FIRST
     addMore.textContent = `Show all ${found.length} games`
     addSearch.placeholder = `Search ${available.length} games…`
@@ -583,9 +585,11 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), undoBar, gamesBox, addRow)),
       h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, withImageButton(share.el, saveImageButton(() => { const r = checkCard(draftToCard(draft), env); return r.ok ? { card: r.card, env } : null })), previewBox))))
   drawPreview()
-  // Snappy adding: fetch the ready games' lists in idle time, so "Add a game" rarely waits on the network.
+  // Snappy adding: fetch, in idle time, the lists of the games the add row shows first, so "Add a game" rarely waits on
+  // the network. Every other game's lists come when its button is pointed at or focused, or it shows up in a search.
+  // (Prefetching all 64 games' lists cost 1,086 KB on every visit to the editor; entry 100.)
   const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 400))
-  idle(() => prefetch(READY_IDS))
+  idle(() => prefetch(readyGames().slice(0, ADD_FIRST).map((g) => g.id)))
   if (addOnOpen && READY_IDS.includes(addOnOpen)) {
     if (draft.games.some((g) => g.id === addOnOpen)) drawGames(addOnOpen)
     else await addGame(addOnOpen)
