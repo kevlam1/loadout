@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 97 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 98 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">16</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">17</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -717,6 +717,7 @@
     <li><a href="#entry-95"><span class="n">95</span><span>Polish: the editor after all the new fields</span></a></li>
     <li><a href="#entry-96"><span class="n">96</span><span>Refilling the to-do list</span></a></li>
     <li><a href="#entry-97"><span class="n">97</span><span>How do you match?</span></a></li>
+    <li><a href="#entry-98"><span class="n">98</span><span>Undo, and a shortcut</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2326,6 +2327,21 @@
 <ul><li>A shared card now ends with a &quot;How do you match?&quot; panel: paste your own card link, press Compare, and it lists the games you both play, and for each one the mains you both pick (&quot;League of Legends · both pick Thresh, Karma&quot;). If there's nothing in common, it says so; if the text isn't a card link, it says that instead.</li><li>The comparing is a small new module, <code>src/compare.mjs</code>, with its own tests (<code>scripts/test-compare.mjs</code>, 20 checks: shared games, shared mains, a matching race or role, no overlap, and full links, bare codes and junk). The pasted card goes through the same checked link reader as any card, and everything from it is shown as plain text.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 7 test files pass, the new one included. All 7 browser scenarios pass; the card scenario now pastes Bob's own link and expects a match, then pastes junk and expects the plain message. The catalog scenario failed once on its tile count and passed twice when run again.</li><li>In the browser: Mika's link against Bob's card found Valorant; Bob against himself found all 4 games with every main. Screenshots at 1280 and 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-98">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-98-body">
+    <span class="num">98</span>
+    <span><span class="title">Undo, and a shortcut</span><span class="sum">Claude added an Undo after removing a game, and a slash key shortcut to the game search.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-98-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C12, editor quality). Claude did it on its own, taking the two most useful parts.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Removing a game used to take one click and drop everything I'd filled in for it, with no way back. Now a bar appears at the top of &quot;Your games&quot; for 10 seconds (&quot;Removed League of Legends. Undo&quot;), and Undo puts the game back where it was, with everything in it.</li><li>Pressing &quot;/&quot; in the editor jumps to the game search, unless I'm already typing in a box.</li><li>The rest of C12 (recently picked items first, drag to reorder, Esc to close a picker) is now its own item, C12b.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 7 test files pass. All 7 browser scenarios pass; the editor scenario now removes a game, checks the Undo bar, undoes it, and checks that &quot;/&quot; focuses the search.</li><li>In the browser, Undo restored League with its mains in its old place. Screenshot of the Undo bar at 390 px in dark mode.</li></ul>
   </div></div></div>
 </article>
       </section>

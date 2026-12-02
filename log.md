@@ -2028,6 +2028,22 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 98. Undo, and a shortcut (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C12, editor quality). Claude did it on its own, taking the two most useful parts.
+
+**What changed**
+- Removing a game used to take one click and drop everything I'd filled in for it, with no way back. Now a bar appears at the top of "Your games" for 10 seconds ("Removed League of Legends. Undo"), and Undo puts the game back where it was, with everything in it.
+- Pressing "/" in the editor jumps to the game search, unless I'm already typing in a box.
+- The rest of C12 (recently picked items first, drag to reorder, Esc to close a picker) is now its own item, C12b.
+
+**What I checked**
+- All 7 test files pass. All 7 browser scenarios pass; the editor scenario now removes a game, checks the Undo bar, undoes it, and checks that "/" focuses the search.
+- In the browser, Undo restored League with its mains in its old place. Screenshot of the Undo bar at 390 px in dark mode.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

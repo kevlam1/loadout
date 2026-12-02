@@ -138,7 +138,8 @@ Racing and sports
 - [x] C9 (log entry 93; three lines of text, no game attached; Mika has one. Left for later: a game badge per moment). "Hall of fame": up to 3 proud moments or achievements (text plus game).
 - [x] C10 (log entry 94; typed, any game ever; Bob's is Melee). "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)
 - [x] C11 (log entry 97; a "How do you match?" panel on a shared card: paste your link, see the games you share and the mains you both pick. Also covers G2). Compare two cards side by side (paste two links): games in common, shared mains.
-- [ ] C12. Editor quality: undo (also for removing a game, which has no confirm today), keyboard shortcuts (`/` to search, Esc to close), recently picked items first, drag to reorder picks with a mouse (buttons work today), "Start from a sample card".
+- [x] C12 (log entry 98; undo for 10 seconds after removing a game, and "/" jumps to the game search). Editor quality: undo for removing a game, a keyboard shortcut.
+- [ ] C12b. Editor quality, the rest: recently picked items first in pickers, drag to reorder picks with a mouse (buttons work today), Esc closes an open picker. ("Start from a sample card" is C22, "Edit a copy".)
 - [ ] C13. Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
 - [ ] C14. Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
 - [ ] C15. Favicon and page meta (title, description, a static preview image for shared links).
