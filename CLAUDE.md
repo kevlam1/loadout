@@ -108,7 +108,7 @@ Before public launch (real accounts): full security review of code and Supabase 
 ## Think big: the expression question (Kevin, 2026-11-28)
 - A card shows who someone is as a player, not just a rank. For **every** game, and again on later passes, ask: what else do this game's players use to show who they are? League is not just top 3 champions: also main role, favorite item, rune, skin, the champ they're learning. Monster Hunter is not just a weapon: also their top 3 monsters. The full prompt list is in `docs/todo.md`.
 - Games are built as **slots** (`src/slots.mjs`: rank, pick, multi-pick, choice, chips, text, number), so a new way to express yourself is data, not a new form.
-- Work carefully and slowly. The to-do list is meant to outlast a night; keep it full (Part F of `docs/todo.md`).
+- Usage is tight (Kevin, 2026-12-01): build only what is on the to-do list, and do not refill it on your own. When it is empty, stop the loop and say so.
 
 ## UI principles
 - **Snappy:** every click answers at once (under 100 ms), local data never shows a spinner, transitions under 200 ms and off under `prefers-reduced-motion`.

@@ -2090,6 +2090,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 102. Trimming the to-do list, and game icons next (2026-12-01)
+
+**What I asked for**
+- I told Claude to cut the to-do list down to what's needed, because I don't have usage to spare, and that it for sure needs to put real icons on each game instead of letters.
+
+**What changed**
+- 24 open items were dropped: C12b, C16 to C27 (editor extras, a 404 page, a QR code, short links, goals, a genre bar, drafts, a print view, a badge view), D1 (a second pass on every game), E2, E4 and E9 to E12 (UI extras), and G1, G3 and G4 (fun extras). They stay readable in this log if I ever want one back.
+- Three items are left: H1, a real icon on every game's badge instead of letters like "LoL" (the top item), and D2 and D3, which use the Apex and Bungie API keys I gave.
+- The list no longer refills itself: `docs/todo.md` and `CLAUDE.md` now say to stop the loop when it's empty instead of brainstorming more work.
+
+**What I checked**
+- All 6 test files pass (no site code changed in this entry).
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

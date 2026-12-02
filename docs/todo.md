@@ -127,6 +127,9 @@ Racing and sports
 - [x] B63 (log entry 82; 6 slots, nothing copied: weight class as the headline, the combo typed in. Left for its second pass: racer, kart, wheel and glider pickers from a source that allows it). Mario Kart 8 Deluxe: character + kart + wheels + glider combo, favorite track, VR rating.
 - [x] B64 (log entry 83; 7 slots, nothing copied: Driver and Sportsmanship Rating as stats, cars and tracks typed in. Left for its second pass: a car list from a source that allows it). Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
 
+## Next (Kevin, 2026-12-01: "for sure need you to update the icons for each game instead of letters")
+- [ ] H1. A real icon for each game on its badge (home grid, editor add row, game tiles, mains-across-games fallback), instead of the short letters ("LoL", "VA"). Find a source per game whose robots.txt and terms allow copying; keep the letters as the fallback when a game has no icon; credit every source. Copy small square icons into assets/icons/games/<id>.webp.
+
 ## Part C: the card and the site (between games when a game is blocked, then after Part B)
 - [x] C2 (log entry 87; when, time zone as a UTC offset, voice chat, languages, looking for; playstyle tags were already the free tags). Playstyle and availability: tags (Casual, Ranked grinder, Tournament, Lore nerd, Completionist...), time zone and usual play times (no exact location), voice chat yes/no, languages, "looking for".
 - [x] C3 (log entry 88; what I play with and a setup line; platforms were already there. Left for later: platform icons). Platforms and setup: PC/PlayStation/Xbox/Switch/mobile icons, input device, "my setup" (mouse, keyboard, controller, headset as text).
@@ -139,54 +142,29 @@ Racing and sports
 - [x] C10 (log entry 94; typed, any game ever; Bob's is Melee). "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)
 - [x] C11 (log entry 97; a "How do you match?" panel on a shared card: paste your link, see the games you share and the mains you both pick. Also covers G2). Compare two cards side by side (paste two links): games in common, shared mains.
 - [x] C12 (log entry 98; undo for 10 seconds after removing a game, and "/" jumps to the game search). Editor quality: undo for removing a game, a keyboard shortcut.
-- [ ] C12b. Editor quality, the rest: recently picked items first in pickers, drag to reorder picks with a mouse (buttons work today), Esc closes an open picker. ("Start from a sample card" is C22, "Edit a copy".)
 - [x] C13 (log entry 99; muted, warm and rust text darkened to pass 4.5:1 in light mode; a saved a11y scenario checks names, focus styles and reduced motion. Not done: a manual screen reader run). Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
 - [x] C14 (log entry 100; the editor downloaded 1,086 KB of lists in idle time, now 208 KB: only the first 8 games, the rest on hover, focus or search; home 252 KB, a card 120 KB). Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
 - [x] C15 (log entry 101; favicon.svg, description, theme colors, Open Graph with og.png from scripts/make-og-image.mjs). Favicon and page meta (title, description, a static preview image for shared links).
-- [ ] C16. A 404 page in the site's style.
-- [ ] C17. QR code for the card link, drawn by our own code (the QR algorithm is public; no packages), so a card can be shown at an event.
 - [x] C19 (log entry 40; `ign` in a game file, a hint only, the 40-character limit stays the same for every game). Per-game in-game name hint: the field says "Name#TAG" for every game, but only Riot games use tags (Marvel Snap, Chess, Clash Royale do not). Put a placeholder and max length per game in `src/games/<id>.mjs`.
 - [x] C20 (log entry 52; the editor's add row now shows 8 games, a search and "Show all", the full-card note stays, and 12 stays the limit). A card holds 12 games (`LIMITS.games`). With more than 12 ready games, check the home grid and editor still make that clear, and decide whether 12 stays right once there are dozens of ready games.
-- [ ] C18. Short links without a server: shrink the link (shorter keys, number packing) and measure it on a full card.
 
-Brainstorm, 2026-12-01 (F1, log entry 96): card features.
-- [ ] C19. A game badge on each hall of fame moment (pick from the card's games), shown as the game's dot before the line.
-- [ ] C20. "Now grinding": one current goal with a progress bar ("Diamond by March", 60%), in the card's color.
-- [ ] C21. Genre mix: a small bar on the card showing how its games split across the catalog's categories (shooters, fighting, cozy...), worked out from the games, nothing typed.
-- [ ] C22. "Edit a copy": a button on any card that opens it in the editor as a new draft (asks before replacing an existing draft).
-- [ ] C23. Named drafts in this browser: keep a main card and an alt (or a card per friend group) and switch between them; still no accounts.
-- [ ] C24. Start over: clear the draft with a confirm, and an undo for a few seconds after.
-- [ ] C25. A rival or nemesis line ("Who always beats me"), typed, with an optional link to their card.
-- [ ] C26. Print view: a clean one-page card for events (CSS print styles; no buttons, icons kept).
-- [ ] C27. A compact badge view of a card (#card=...&view=mini): name, color and top three mains, sized for a stream overlay or a bio link preview.
 
 ## Part D: second pass on every game (after Part B)
-- [ ] D1. For each ready game, ask the expression question again with fresh eyes, add at least two new slots, and better icons where they exist. One game per round; add a line here for each game as you start it.
 - [ ] D2. Apex Legends with the API key Kevin gave (2026-11-28, `.env` APEX_API_KEY): read the API's terms first; if it allows a fetch script, use it for legend names (no EA art unless its terms say so). Only `scripts/fetch-data.mjs` reads the key; never in the page.
 - [ ] D3. Destiny 2 with the Bungie API key Kevin gave (2026-11-28, `.env` BUNGIE_API_KEY): read Bungie's API terms, then fetch exotic and raid names from the manifest in `scripts/fetch-data.mjs` and turn those typed slots into pickers. The key never reaches the page.
 
 ## Part E: UI and polish (mix one in every 5 rounds)
 - [x] E1 (log entry 21; `scripts/checks/speed.js` keeps measuring it). Snappiness audit: every click responds in under 100 ms, no spinner for local data, transitions under 200 ms.
-- [ ] E2. Editor on phones: bottom-sheet pickers, big touch targets, no sideways scroll.
 - [x] E3 (log entry 46; the hero has one main button and two example cards; the name lookup that could only find the samples is gone until accounts). Empty states and first-time help: a new visitor knows what to do within 5 seconds.
 - [x] E7 (log entry 58; plain buttons for Wild Rift, Overwatch 2, Halo Infinite and 2XKO). Rank tiers without pictures (2XKO, entry 57) show as small text buttons about 30 px tall: under the 44 px touch target, and smaller than the choice buttons right above them. Give icon-less tiers the choice button's size and type; check Halo and every rank slot after.
 - [x] E8 (log entry 76; measured, not changed). The speed check's first, cold run sometimes misses 100 ms when adding a game. Three runs each with 48 and 24 picker icons drawn first gave the same 76-88 ms, so the icon count is not the cause; the misses are occasional spikes (once 474 ms) that pass on a rerun. The rule in CLAUDE.md: rerun once before treating a miss as real. (Entry 67 fixed the other E8 items.)
-- [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
 - [x] E6 (log entry 34). Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.
-- [ ] E9. Tile switches animate (under 200 ms, off with prefers-reduced-motion), so changing games on a card feels quick but clear.
-- [ ] E10. Designed empty states: a card with no games yet, a picker search with no results, a broken link; each with one clear next step.
-- [ ] E11. Dark-mode check of every icon set: list sets whose art vanishes on the dark card and give them the backdrop.
-- [ ] E12. "Save as image" in a dark style too, chosen next to the button.
 
-## Fun extras (brainstorm, 2026-12-01, log entry 96)
-- [ ] G1. "Surprise me" on the home page: opens a random example card.
 - [x] G2 (log entry 97, with C11). "How you match": paste a friend's card link next to yours and see the games you share and any mains in common (the start of C11).
-- [ ] G3. A gaming-years line under the name ("Playing since 2015"), worked out from years gaming and today's date.
-- [ ] G4. A small celebration when a card is first shared (a short burst in the card's color, off with prefers-reduced-motion).
 
 ## Part F: keep this list full
-- [ ] F1. Whenever fewer than 20 items are open, spend one round brainstorming new card features, UI ideas and fun extras, and add them to the right part.
+- Kevin, 2026-12-01: usage is tight, so the list is NOT refilled automatically any more. When it runs out, stop the loop and say so; add ideas only when Kevin asks.
 
 ## Needs Kevin (do not start alone)
 - Deadlock hero list (B17): deadlock-api.com's data API (api.deadlock-api.com/v1/assets, MIT code) is built for apps to use, but its robots.txt disallows everything except its docs, and deadlock.wiki blocks ClaudeBot. Options: Kevin reads the API's docs and decides whether app use is welcome despite robots.txt, or keep Deadlock typed in. Kevin pointed to github.com/deadlock-api/openapi-clients (2026-11-28); those clients call the same api.deadlock-api.com host, whose robots.txt disallows it, so this still needs Kevin's explicit OK to use it despite robots.txt.
