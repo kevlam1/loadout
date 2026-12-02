@@ -259,6 +259,18 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
 
   // ----- games -----
   const gamesBox = h('div', { class: 'ed-games' })
+  // Undo (entry 98): removing a game takes one click and drops everything filled in for it, so for 10 seconds a bar
+  // offers it back, in the same place. A newer removal replaces the offer.
+  const undoBar = h('div', { class: 'undo-bar', role: 'status', hidden: true })
+  let undoTimer = 0
+  function offerUndo(name, undo) {
+    clearTimeout(undoTimer)
+    const btn = h('button', { type: 'button', class: 'link-btn' }, 'Undo')
+    btn.addEventListener('click', () => { clearTimeout(undoTimer); undoBar.hidden = true; undo() })
+    replace(undoBar, h('span', null, `Removed ${name}.`), btn)
+    undoBar.hidden = false
+    undoTimer = setTimeout(() => { undoBar.hidden = true }, 10000)
+  }
   const addRow = h('div', { class: 'add-game' })
   async function addGame(id) {
     if (draft.games.some((g) => g.id === id) || draft.games.length >= LIMITS.games) return
@@ -277,8 +289,18 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   const ADD_FIRST = 8
   let addQuery = ''
   let addAll = false
-  const addSearch = h('input', { type: 'search', class: 'add-search', autocomplete: 'off', 'aria-label': 'Search games to add' })
+  const addSearch = h('input', { type: 'search', class: 'add-search', autocomplete: 'off', 'aria-label': 'Search games to add', 'aria-keyshortcuts': '/' })
   addSearch.addEventListener('input', () => { addQuery = addSearch.value; drawAddList() })
+  // "/" jumps to this search (entry 98), unless someone is typing somewhere already. Only while the editor is open.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || !document.body.classList.contains('editing') || e.ctrlKey || e.metaKey || e.altKey) return
+    const t = e.target
+    if (t && (t.isContentEditable || /^(input|textarea|select)$/i.test(t.tagName))) return
+    if (!addSearch.isConnected || addSearch.offsetParent === null) return
+    e.preventDefault()
+    addSearch.focus()
+    addSearch.scrollIntoView({ block: 'center' })
+  })
   const addList = h('div', { class: 'tog-row' })
   const addMore = h('button', { type: 'button', class: 'link-btn', on: { click: () => { addAll = true; drawAddList() } } })
   const addButton = (g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id), pointerenter: () => prefetch([g.id]), focus: () => prefetch([g.id]) } },
@@ -317,7 +339,8 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     const optional = def.slots.filter((s) => s.optional)
     const filledOptional = optional.filter((s) => game.values[s.id] !== undefined).length
     const remove = h('button', { type: 'button', class: 'link-btn danger', on: { click: () => {
-      draft.games.splice(index, 1); activePreview = null; drawGames(); changed()
+      const [gone] = draft.games.splice(index, 1); activePreview = null; drawGames(); changed()
+      offerUndo(def.name, () => { draft.games.splice(Math.min(index, draft.games.length), 0, gone); drawGames(gone.id); changed() })
     } } }, `Remove ${def.name.length <= 24 ? def.name : 'this game'}`) // the full name, not the tile label ("Remove FZ" was unclear)
     // Order and hiding (entry 91). The order here is the order on the card, so the first games lead the card and its
     // "Mains across games". A hidden game stays in this draft but is left out of the card and its link.
@@ -557,7 +580,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   replace(container, h('div', { class: 'ed' },
     h('div', { class: 'ed-head' }, h('h2', null, 'Make your card'), h('p', { class: 'lead' }, 'Fill in what you like. Your card updates as you go, and it stays in this browser.')),
     h('div', { class: 'ed-grid' },
-      h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), gamesBox, addRow)),
+      h('div', { class: 'ed-form' }, profile, h('section', { class: 'ed-section' }, h('h3', null, 'Your games'), undoBar, gamesBox, addRow)),
       h('aside', { class: 'ed-preview', 'aria-label': 'Preview' }, h('div', { class: 'ed-preview-head' }, h('span', { class: 'label' }, 'Preview'), viewBtn), status, withImageButton(share.el, saveImageButton(() => { const r = checkCard(draftToCard(draft), env); return r.ok ? { card: r.card, env } : null })), previewBox))))
   drawPreview()
   // Snappy adding: fetch the ready games' lists in idle time, so "Add a game" rarely waits on the network.

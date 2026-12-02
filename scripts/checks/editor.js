@@ -126,6 +126,19 @@
   }
   location.hash = '#edit'
   await wait(900)
+  // Undo a removed game, and "/" jumps to the game search (entry 98).
+  const before = $$('.ed-game').length
+  $('.ed-game .link-btn.danger').click()
+  await wait(150)
+  expect($$('.ed-game').length === before - 1 && !$('.undo-bar').hidden, 'removing a game offers Undo')
+  $('.undo-bar button').click()
+  await wait(150)
+  expect($$('.ed-game').length === before && $('.undo-bar').hidden, 'Undo brings the game back')
+  document.activeElement?.blur()
+  document.dispatchEvent(new KeyboardEvent('keydown', { key: '/', bubbles: true }))
+  await wait(50)
+  expect(document.activeElement === $('.add-search'), 'the / key focuses the game search')
+  document.activeElement.blur()
   window.scrollTo(0, $('.ed-game').getBoundingClientRect().top + scrollY - 10)
   return 'editor scenario passed'
 })()
