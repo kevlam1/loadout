@@ -2124,6 +2124,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 104. Destiny 2 pickers from Bungie's API, and Apex on hold (2026-12-01)
+
+**What I asked for**
+- The last two to-do items: D2 (Apex Legends with the API key I gave) and D3 (Destiny 2 with my Bungie key). Claude did both on its own while I was away.
+
+**What changed**
+- Destiny 2's favorite exotic weapon, favorite exotic armor and favorite raid are now pickers instead of typed boxes: 141 weapons, 141 armor pieces (each tagged with its class) and 15 raids, copied from Bungie's API manifest by `scripts/fetch-data.mjs`. Names only, no Bungie art. Raid playlists ("Featured Encore") and the Pantheon boss rush were left out, and "(Epic)" versions were folded into their raid.
+- `scripts/fetch-data.mjs` now reads keys from my gitignored `.env` itself (no package). The key goes in a request header only, never in a saved file or URL; Claude checked that neither key appears in any repo file.
+- A card link made before this with a typed exotic or raid loses only those slots, with a warning; the rest of the card opens.
+- Apex is on hold, not built. The Apex API's usage rules allow fair use, and its robots.txt has no rules, but it has no list of legends: the only way to get them is one player's stats. Claude did not look up a stranger and never used the key. It's on the Needs Kevin list: I can give my own EA name for a one-time run, or Apex stays typed in.
+
+**What I checked**
+- Bungie's robots.txt does not block the API, and Claude read the API Terms and Conditions section of Bungie's Terms of Use: non-commercial use with a website is allowed, and copies are kept only for that use. Bungie is credited in `assets/credits.md`.
+- All 7 test files pass with the new counts pinned, and all 8 browser scenarios pass. Claude did not take a screenshot of the Destiny 2 pickers themselves; they use the same picker as every other game.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
