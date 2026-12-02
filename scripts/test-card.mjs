@@ -52,6 +52,7 @@ const full = {
   inputs: ['mkb', 'controller'],
   setup: 'Viper V2, Wooting 60HE, HD 6XX',
   accent: 'plum',
+  fame: ['Top 500 in season 9', 'First local win with Ken'],
   games: [
     { id: 'lol', values: { 'solo-rank': { tier: 'gold', division: 0, points: 72, peak: { tier: 'master' } }, mains: [{ id: 'thresh', role: 'Main' }, { id: 'karma', role: 'Pocket' }, { id: 'nunu-willump' }], position: 'support', 'hot-take': 'Yuumi is <b>fine</b> & "balanced"' } },
     { id: 'valorant', values: { agents: [{ id: 'kayo' }, { id: 'sage' }], hours: 640 } },
@@ -102,6 +103,12 @@ check(() => assert.deepEqual(withName({ langs: ['English', 'english'] }).card.la
 check(() => assert.equal(withName({ langs: Array(LIMITS.langs + 1).fill('a').map((a, i) => a + i) }).ok, false))
 check(() => assert.equal(withName({ langs: ['x'.repeat(LIMITS.lang + 1)] }).ok, false))
 check(() => assert.equal(withName({ langs: ['<script>'] }).card.langs[0], '<script>', 'kept as plain text; the page never parses it as HTML'))
+// Hall of fame (entry 93).
+check(() => assert.equal(withName({ fame: Array(LIMITS.fame + 1).fill('a') }).ok, false))
+check(() => assert.equal(withName({ fame: ['x'.repeat(LIMITS.moment + 1)] }).ok, false))
+check(() => assert.equal(withName({ fame: [''] }).ok, false))
+check(() => assert.equal(withName({ fame: ['won‮'] }).ok, false, 'direction override in a moment'))
+check(() => assert.equal(withName({ fame: ['<img src=x>'] }).card.fame[0], '<img src=x>', 'kept as plain text'))
 // Accent color (entry 89): green is the default and is left out; anything unknown fails.
 check(() => assert.deepEqual(withName({ accent: 'green' }).card, { name: 'Bob', games: [] }, 'the default accent is not stored'))
 check(() => assert.equal(withName({ accent: 'blue' }).card.accent, 'blue'))
