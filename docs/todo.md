@@ -142,7 +142,7 @@ Racing and sports
 - [ ] C12b. Editor quality, the rest: recently picked items first in pickers, drag to reorder picks with a mouse (buttons work today), Esc closes an open picker. ("Start from a sample card" is C22, "Edit a copy".)
 - [x] C13 (log entry 99; muted, warm and rust text darkened to pass 4.5:1 in light mode; a saved a11y scenario checks names, focus styles and reduced motion. Not done: a manual screen reader run). Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
 - [x] C14 (log entry 100; the editor downloaded 1,086 KB of lists in idle time, now 208 KB: only the first 8 games, the rest on hover, focus or search; home 252 KB, a card 120 KB). Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
-- [ ] C15. Favicon and page meta (title, description, a static preview image for shared links).
+- [x] C15 (log entry 101; favicon.svg, description, theme colors, Open Graph with og.png from scripts/make-og-image.mjs). Favicon and page meta (title, description, a static preview image for shared links).
 - [ ] C16. A 404 page in the site's style.
 - [ ] C17. QR code for the card link, drawn by our own code (the QR algorithm is public; no packages), so a card can be shown at an event.
 - [x] C19 (log entry 40; `ign` in a game file, a hint only, the 40-character limit stays the same for every game). Per-game in-game name hint: the field says "Name#TAG" for every game, but only Riot games use tags (Marvel Snap, Chess, Clash Royale do not). Put a placeholder and max length per game in `src/games/<id>.mjs`.

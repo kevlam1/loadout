@@ -2075,6 +2075,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 101. Favicon and link previews (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C15). Claude did it on its own.
+
+**What changed**
+- The site has a favicon now (`favicon.svg`: an "L" in the site's serif on the accent green), a description for search results, and theme colors for phone browser bars in light and dark.
+- Shared links now show a preview in chat apps: a title, a line of text, and a 1200 by 630 picture (`og.png`) with the logo, "Your games. One profile." and a row of game badges. The picture is drawn once by `scripts/make-og-image.mjs` in headless Chrome.
+- One limit, noted in the page's head: a card lives after the # in its link, which never reaches a server, so every shared card link shows this same preview, not the card's own; the card opens when the link is clicked.
+
+**What I checked**
+- The favicon and picture are served (200, the favicon as image/svg+xml). All 7 test files and all 8 browser scenarios pass, and the home page and `/logs/` load cleanly. I looked at og.png.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
