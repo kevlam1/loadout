@@ -32,6 +32,15 @@
   $('#profile .save-image button').click()
   for (let i = 0; i < 60 && !/Saved/.test($('#profile .save-image .share-status').textContent); i++) await wait(50)
   expect(/Saved/.test($('#profile .save-image .share-status').textContent), 'Save as image draws and downloads the card')
+  // "How do you match?" (entry 97): Bob's own link matches every game; junk says it isn't a card.
+  $('.match-form input').value = location.href
+  $('.match-form button').click()
+  for (let i = 0; i < 60 && !$('.match-out li'); i++) await wait(50)
+  expect(/both play \d+ games/.test($('.match-out').textContent), 'pasting a card link shows the games in common')
+  $('.match-form input').value = 'not a link'
+  $('.match-form button').click()
+  await wait(100)
+  expect(/look like a card link/.test($('.match-out').textContent), 'junk in the compare box gets a plain message')
   // ...and when every way of copying is blocked, the link is shown to copy by hand.
   Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async () => { throw new Error('blocked') } } })
   const realExec = document.execCommand

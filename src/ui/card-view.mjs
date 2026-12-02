@@ -2,9 +2,35 @@
 // counts, copy link), "Mains across games", the game tiles, and the chosen game's detail.
 import { h, replace, initial } from './dom.mjs'
 import { renderGameDetail, headlineOf } from './slot-view.mjs'
-import { PLATFORMS, WHEN, LOOKING, INPUTS, tzLabel } from '../card.mjs'
+import { PLATFORMS, WHEN, LOOKING, INPUTS, tzLabel, decodeCard, peekGameIds } from '../card.mjs'
+import { compareCards, linkCode } from '../compare.mjs'
+import { envFor } from './data.mjs'
 import { shareBlock } from './share.mjs'
 import { saveImageButton, withImageButton } from './card-image.mjs'
+
+// "How do you match?" (C11 and G2, entry 97): paste your own card link to see the games you both play and the mains
+// you share. The pasted card goes through decodeCard like any link, and everything from it is shown as text.
+function matchPanel(card, env) {
+  const input = h('input', { type: 'text', placeholder: 'Paste your card link', 'aria-label': 'Your card link', autocomplete: 'off' })
+  const out = h('div', { class: 'match-out', 'aria-live': 'polite' })
+  async function run(e) {
+    e.preventDefault()
+    const code = linkCode(input.value)
+    if (!code) { replace(out, h('p', { class: 'note' }, 'That doesn’t look like a card link.')); return }
+    const ids = [...new Set([...card.games.map((g) => g.id), ...peekGameIds(code)])]
+    const env2 = await envFor(ids)
+    const theirs = decodeCard(code, env2)
+    if (!theirs.ok) { replace(out, h('p', { class: 'note' }, 'That link doesn’t open a card.')); return }
+    const result = compareCards(card, theirs.card, env2)
+    const who = theirs.card.name
+    replace(out, result.shared.length
+      ? [h('p', null, `You and ${card.name} both play ${result.shared.length} ${result.shared.length === 1 ? 'game' : 'games'}`, who !== card.name ? ` (as ${who})` : '', '.'),
+        h('ul', { class: 'match-list' }, result.shared.map((s) => h('li', null, h('b', null, s.name), s.common.length ? ` · both pick ${s.common.join(', ')}` : '')))]
+      : h('p', null, `No games in common with ${card.name} yet.`))
+  }
+  return h('div', { class: 'panel match' }, h('h4', null, 'How do you match?'),
+    h('form', { class: 'match-form', on: { submit: run } }, input, h('button', { type: 'submit', class: 'btn ghost' }, 'Compare')), out)
+}
 
 const line = (label, text) => h('p', { class: 'platforms' }, h('span', { class: 'label' }, label), text)
 const names = (set, ids) => ids.map((id) => set.find((o) => o.id === id)?.name ?? id)
@@ -73,5 +99,5 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
   const famePanel = card.fame?.length
     ? h('div', { class: 'panel fame' }, h('h4', null, 'Hall of fame'), h('ul', null, card.fame.map((m) => h('li', null, m))))
     : null
-  replace(container, h('div', { class: 'pg' }, side, h('div', null, note, famePanel, mainsPanel, tiles, detail)))
+  replace(container, h('div', { class: 'pg' }, side, h('div', null, note, famePanel, mainsPanel, tiles, detail, link ? matchPanel(card, env) : null)))
 }
