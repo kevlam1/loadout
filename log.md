@@ -2044,6 +2044,22 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 99. Accessibility pass (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C13). Claude did it on its own.
+
+**What changed**
+- Contrast, measured from the design tokens: dark mode passes everywhere, but in light mode the muted gray (labels and hints) was 3.8 to 4.1 against its backgrounds, and the warm orange ("Add your name to share your card", remove links) was 3.3 to 4.0, under the 4.5 that small text needs. Both were darkened just enough to pass on every background they sit on (muted `#6b665d`, warm `#9c5230`), and the rust card color got the same treatment against its own tint. `CLAUDE.md`'s design tokens were updated to match, and so was the saved image.
+- A new saved scenario, `scripts/checks/a11y.js`, checks the home page, a card and the editor (with every fold open): every visible button, link and box needs a name a screen reader can say, and the page needs focus-visible styles and a reduced-motion rule. It found nothing to fix. To be sure it can fail, Claude ran a copy with a nameless button and a placeholder-only box planted on the page, and it caught both.
+- `CLAUDE.md` now says to run all eight scenarios after any UI change.
+
+**What I checked**
+- All 7 test files and all 8 browser scenarios pass. The muted color reads `#6b665d` in light mode and is unchanged in dark mode. Screenshot of the editor at 1280 px.
+- Not checked: a real screen reader run, and keyboard-only use end to end. Those need a person.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

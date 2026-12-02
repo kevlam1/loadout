@@ -60,6 +60,7 @@ export const SUMMARIES = {
   55: 'Claude made Virtua Fighter 5 R.E.V.O. ready with its 20 characters from Wikipedia, keeping the boss Dural because the article says Dural is DLC.',
   56: 'Claude made Under Night In-Birth II ready with the 27 characters in the series article, whose text says 28, and taught the roster reader to clean names before cutting long ones.',
   57: 'Claude made 2XKO ready with the 18 champions on Riot\'s own site, reusing League\'s icons, plus the six Fuses and ten tiers from Riot\'s patch notes.',
+  99: 'In an accessibility pass, Claude darkened the gray and orange text to pass contrast and added a saved check that every control has a name.',
   98: 'Claude added an Undo after removing a game, and a slash key shortcut to the game search.',
   97: 'Claude added How do you match, which compares my card with a pasted one: games in common and mains we both pick.',
   96: 'Claude refilled my to-do list with 17 card features, UI ideas and fun extras.',

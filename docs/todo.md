@@ -140,7 +140,7 @@ Racing and sports
 - [x] C11 (log entry 97; a "How do you match?" panel on a shared card: paste your link, see the games you share and the mains you both pick. Also covers G2). Compare two cards side by side (paste two links): games in common, shared mains.
 - [x] C12 (log entry 98; undo for 10 seconds after removing a game, and "/" jumps to the game search). Editor quality: undo for removing a game, a keyboard shortcut.
 - [ ] C12b. Editor quality, the rest: recently picked items first in pickers, drag to reorder picks with a mouse (buttons work today), Esc closes an open picker. ("Start from a sample card" is C22, "Edit a copy".)
-- [ ] C13. Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
+- [x] C13 (log entry 99; muted, warm and rust text darkened to pass 4.5:1 in light mode; a saved a11y scenario checks names, focus styles and reduced motion. Not done: a manual screen reader run). Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
 - [ ] C14. Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
 - [ ] C15. Favicon and page meta (title, description, a static preview image for shared links).
 - [ ] C16. A 404 page in the site's style.
