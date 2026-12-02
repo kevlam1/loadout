@@ -1951,6 +1951,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 93. A hall of fame (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C9). Claude did it on its own.
+
+**What changed**
+- A card can now have a hall of fame: up to three proud moments, each a line of up to 80 characters ("Top 500 in season 9", "First local tournament win"). On the card they're the first panel in the main column, each with a star in my card's color. In the editor they're three boxes in a folded "Hall of fame" section with a counter. Mika's sample card has three.
+- Each moment is plain text, checked like a bio line (no control or direction-override characters), and travels in the link. Moments aren't tied to a game yet; that's a possible later step.
+
+**What I checked**
+- All 6 test files pass, with new checks for the hall of fame (2,112 card checks), and all 7 browser scenarios pass.
+- Screenshots of Mika's card at 1280 px in dark mode and 390 px in light mode.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

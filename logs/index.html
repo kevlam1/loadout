@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 92 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 93 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">11</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">12</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -712,6 +712,7 @@
     <li><a href="#entry-90"><span class="n">90</span><span>Save my card as a picture</span></a></li>
     <li><a href="#entry-91"><span class="n">91</span><span>Game order, and hiding a game</span></a></li>
     <li><a href="#entry-92"><span class="n">92</span><span>Six example cards</span></a></li>
+    <li><a href="#entry-93"><span class="n">93</span><span>A hall of fame</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2246,6 +2247,21 @@
 <ul><li>The home page now has six example cards instead of two, under &quot;Example cards (made-up players)&quot;, each button with a dot in that card's color. Bob and Mika are joined by four more kinds of player, all made up: Sora, a gacha collector (Honkai: Star Rail, Genshin, ZZZ; plum), Dex, a support main in shooters (Overwatch 2, CS2, Apex; blue), Juno, a cozy player (Animal Crossing, Stardew Valley, Minecraft; gold), and Rook, a strategy player (Chess, Age of Empires II, StarCraft II; rust).</li><li>Between them they show off most of what a card can do: colors, play times, voice chat, languages, inputs, team pickers, ranks and typed-in fields.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass; the sample checks (now 31) make sure every sample is a valid card with no warnings and survives a link. My first Juno listed her platforms as Switch then PC, and the check caught that cards keep platforms in a fixed order. All 7 browser scenarios pass.</li><li>Screenshots of the home page at 390 px and Juno's card at 1280 px in dark mode.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-93">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-93-body">
+    <span class="num">93</span>
+    <span><span class="title">A hall of fame</span><span class="sum">Claude added a hall of fame of up to three proud moments to the card.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-93-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C9). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A card can now have a hall of fame: up to three proud moments, each a line of up to 80 characters (&quot;Top 500 in season 9&quot;, &quot;First local tournament win&quot;). On the card they're the first panel in the main column, each with a star in my card's color. In the editor they're three boxes in a folded &quot;Hall of fame&quot; section with a counter. Mika's sample card has three.</li><li>Each moment is plain text, checked like a bio line (no control or direction-override characters), and travels in the link. Moments aren't tied to a game yet; that's a possible later step.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass, with new checks for the hall of fame (2,112 card checks), and all 7 browser scenarios pass.</li><li>Screenshots of Mika's card at 1280 px in dark mode and 390 px in light mode.</li></ul>
   </div></div></div>
 </article>
       </section>
