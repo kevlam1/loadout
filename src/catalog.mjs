@@ -106,3 +106,20 @@ export const ALIAS_IDS = Object.keys(ALIASES)
 export const gameById = (id) => GAMES.find((g) => g.id === id)
 export const gameByName = (name) => GAMES.find((g) => g.name === name)
 export const categoryLabel = (id) => CATEGORIES.find((c) => c.id === id)?.label
+
+// The picture on each game's badge (to-do H1, log entry 103): one familiar pick from that game's own icon set, already
+// copied in and credited. Games not listed keep their short letters. FIT marks art that sits inside the colored square
+// (weapons, pieces, emblems) instead of filling it.
+export const GAME_ICONS = {
+  lol: 'lol/champions/ahri.webp', valorant: 'valorant/agents/jett.webp', tft: 'tft/champions/jinx.webp',
+  chess: 'chess/pieces/k.svg', 'marvel-rivals': 'marvel-rivals/heroes/spider-man.webp', 'r6-siege': 'r6-siege/operators/ash.webp',
+  tf2: 'tf2/classes/heavy.webp', '2xko': 'lol/champions/ekko.webp', ffxiv: 'ffxiv/jobs/warrior.png',
+  'monster-hunter': 'monster-hunter/monsters/rathalos.webp', 'overwatch-2': 'overwatch-2/heroes/tracer.webp',
+  cs2: 'cs2/weapons/ak-47.webp', 'dota-2': 'dota-2/heroes/pudge.webp', 'pokemon-unite': 'pokemon-unite/pokemon/pikachu.webp',
+  'wild-rift': 'wild-rift/champions/jinx.webp', 'clash-royale': 'clash-royale/cards/knight.webp',
+  'brawl-stars': 'brawl-stars/brawlers/shelly.webp', aoe2: 'aoe2/civs/britons.webp', hearthstone: 'hearthstone/classes/mage.webp',
+  'pokemon-vgc': 'pokemon-vgc/pokemon/charizard.webp', genshin: 'genshin/characters/raiden-shogun.webp',
+  hsr: 'hsr/characters/kafka.webp', zzz: 'zzz/agents/ellen.webp', 'elden-ring': 'elden-ring/weapons/moonveil.webp',
+  'animal-crossing': 'animal-crossing/villagers/raymond.webp',
+}
+export const GAME_ICON_FIT = new Set(['chess', 'cs2', 'elden-ring', 'aoe2', 'hearthstone', 'ffxiv', 'clash-royale'])

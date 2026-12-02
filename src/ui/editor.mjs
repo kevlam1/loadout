@@ -2,6 +2,7 @@
 // The draft is kept in this browser (localStorage, in try/catch: the editor works without it). Half-filled values stay
 // in the draft; the preview and the link use checkCard, which leaves out anything not complete or not valid.
 import { h, replace } from './dom.mjs'
+import { badge } from './badge.mjs'
 import { icon, isWide } from './slot-view.mjs'
 import { renderCard } from './card-view.mjs'
 import { shareBlock } from './share.mjs'
@@ -304,7 +305,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   const addList = h('div', { class: 'tog-row' })
   const addMore = h('button', { type: 'button', class: 'link-btn', on: { click: () => { addAll = true; drawAddList() } } })
   const addButton = (g) => h('button', { type: 'button', class: 'add-btn', on: { click: () => addGame(g.id), pointerenter: () => prefetch([g.id]), focus: () => prefetch([g.id]) } },
-    h('span', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color } }, g.short), g.name)
+    badge(g, 'span'), g.name)
   function drawAddList() {
     const available = readyGames().filter((g) => !draft.games.some((x) => x.id === g.id))
     const q = addQuery.trim()
@@ -356,7 +357,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
       changed()
     }
     return h('details', { class: 'ed-game' + (game.off ? ' off' : ''), open, 'data-game': game.id },
-      h('summary', null, h('span', { class: 'dot' + (def.short.length >= 4 ? ' long' : ''), style: { background: def.color } }, def.short), h('b', null, def.name),
+      h('summary', null, badge(def, 'span'), h('b', null, def.name),
         game.off ? h('span', { class: 'count-pill' }, 'Hidden') : null),
       h('div', { class: 'ed-game-body' },
         field('In-game name', ign, counted(ign, LIMITS.ign)),

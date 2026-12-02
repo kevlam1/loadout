@@ -128,7 +128,7 @@ Racing and sports
 - [x] B64 (log entry 83; 7 slots, nothing copied: Driver and Sportsmanship Rating as stats, cars and tracks typed in. Left for its second pass: a car list from a source that allows it). Gran Turismo 7: driver and sportsmanship rating, favorite car and manufacturer, favorite track.
 
 ## Next (Kevin, 2026-12-01: "for sure need you to update the icons for each game instead of letters")
-- [ ] H1. A real icon for each game on its badge (home grid, editor add row, game tiles, mains-across-games fallback), instead of the short letters ("LoL", "VA"). Find a source per game whose robots.txt and terms allow copying; keep the letters as the fallback when a game has no icon; credit every source. Copy small square icons into assets/icons/games/<id>.webp.
+- [x] H1 (log entry 103; 25 games get a familiar pick from their own icon set, the other 39 keep their letters until a source is chosen, see Needs Kevin). A real icon for each game on its badge (home grid, editor add row, game tiles, mains-across-games fallback), instead of the short letters ("LoL", "VA"). Find a source per game whose robots.txt and terms allow copying; keep the letters as the fallback when a game has no icon; credit every source. Copy small square icons into assets/icons/games/<id>.webp.
 
 ## Part C: the card and the site (between games when a game is blocked, then after Part B)
 - [x] C2 (log entry 87; when, time zone as a UTC offset, voice chat, languages, looking for; playstyle tags were already the free tags). Playstyle and availability: tags (Casual, Ranked grinder, Tournament, Lore nerd, Completionist...), time zone and usual play times (no exact location), voice chat yes/no, languages, "looking for".
@@ -167,6 +167,7 @@ Racing and sports
 - Kevin, 2026-12-01: usage is tight, so the list is NOT refilled automatically any more. When it runs out, stop the loop and say so; add ideas only when Kevin asks.
 
 ## Needs Kevin (do not start alone)
+- Badge icons for the 39 games with no icon set in the repo (H1, log entry 103: fighting games, Smash, Rocket League, MCSR, Minecraft, Fortnite, Apex and others). Simple Icons (CC0) has logos for only 4 of the 64 games. SteamGridDB covers most games, including Nintendo and mobile ones, but needs a free API key from Kevin and a read of its terms first. Or Kevin adds icons himself, like the FFXIV set.
 - Deadlock hero list (B17): deadlock-api.com's data API (api.deadlock-api.com/v1/assets, MIT code) is built for apps to use, but its robots.txt disallows everything except its docs, and deadlock.wiki blocks ClaudeBot. Options: Kevin reads the API's docs and decides whether app use is welcome despite robots.txt, or keep Deadlock typed in. Kevin pointed to github.com/deadlock-api/openapi-clients (2026-11-28); those clients call the same api.deadlock-api.com host, whose robots.txt disallows it, so this still needs Kevin's explicit OK to use it despite robots.txt.
 - EA games (Apex Legends B14, Battlefield, The Sims...): EA's robots.txt reserves its content against scraping, so their names and art are typed in. Kevin removed EA FC and Madden (2026-11-28). Kevin gave an Apex API key (in `.env` as APEX_API_KEY): see D2.
 - Accounts, username search, Supabase, Next.js, any npm package, anything paid, a custom domain.

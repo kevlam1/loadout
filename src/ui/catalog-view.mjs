@@ -2,6 +2,7 @@
 // nicknames ("lol", "ssbu", "csgo", "ff14"), ready games first as buttons that open the editor with that game added,
 // and the rest shown quieter as "Coming soon".
 import { h, replace } from './dom.mjs'
+import { badge as gameBadge } from './badge.mjs'
 import { GAMES, CATEGORIES } from '../catalog.mjs'
 
 export const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
@@ -35,7 +36,7 @@ export function setupCatalog({ search, chips, grid, lead }) {
 
   function tile(g) {
     const ready = g.status === 'ready'
-    const badge = h('div', { class: 'dot' + (g.short.length >= 4 ? ' long' : ''), style: { background: g.color }, 'aria-hidden': 'true' }, g.short)
+    const badge = gameBadge(g)
     // Almost every game is ready now, so only the exceptions get a label (a "Ready" on 63 of 64 tiles said nothing; entry 85).
     if (!ready) return h('div', { class: 'g soon' }, badge, h('b', null, g.name), h('small', null, 'Coming soon'))
     return h('a', { class: 'g ready', href: `#edit/${g.id}`, 'aria-label': `${g.name}: add it to your card` }, badge, h('b', null, g.name), h('span', { class: 'g-go', 'aria-hidden': 'true' }, 'Add to my card →'))

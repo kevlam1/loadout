@@ -127,4 +127,16 @@ console.log(`  ${Math.min(READY_IDS.length, LIMITS.games)} ready games, every sl
 // One game too many is refused as a whole card, not trimmed.
 if (READY_IDS.length > LIMITS.games) check(() => assert.equal(checkCard({ name: 'Tester', games: READY_IDS.slice(0, LIMITS.games + 1).map(fullGame) }, env).ok, false, 'a 13th game is refused'))
 
+
+// Badge icons (log entry 103): every listed game exists and its picture is in the repo.
+{
+  const { GAME_ICONS, GAME_ICON_FIT } = await import('../src/catalog.mjs')
+  for (const [id, path] of Object.entries(GAME_ICONS)) {
+    check(() => assert.ok(gameById(id), `badge icon for a real game: ${id}`))
+    check(() => assert.ok(existsSync(root + 'assets/icons/' + path), `badge icon exists: ${path}`))
+  }
+  for (const id of GAME_ICON_FIT) check(() => assert.ok(GAME_ICONS[id], `fit only on games with an icon: ${id}`))
+  console.log(`  ${Object.keys(GAME_ICONS).length} games have a badge icon; the rest keep their letters`)
+}
+
 console.log(`All catalog checks passed (${checks} checks).`)
