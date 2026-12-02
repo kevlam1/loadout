@@ -582,11 +582,11 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 105 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 106 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
-          <li>27 November to 1 December 2026</li>
+          <li>27 November to 2 December 2026</li>
           <li>Claude Code</li>
           <li>Hosted on Vercel</li>
         </ul>
@@ -725,6 +725,12 @@
     <li><a href="#entry-103"><span class="n">103</span><span>Game icons on the badges</span></a></li>
     <li><a href="#entry-104"><span class="n">104</span><span>Destiny 2 pickers from Bungie's API, and Apex on hold</span></a></li>
     <li><a href="#entry-105"><span class="n">105</span><span>Looking for official game icons</span></a></li>
+  </ul></div>
+</div>
+<div class="toc-group is-open">
+  <button class="toc-head" type="button" aria-expanded="true">Wednesday 2 December <span class="count">1</span></button>
+  <div class="toc-list-wrap"><ul class="toc-list">
+    <li><a href="#entry-106"><span class="n">106</span><span>Official Steam icons on the badges</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2458,6 +2464,22 @@
 <ul><li>Nothing was saved from any of these.</li></ul>
 <p class="sub"><strong>Decisions</strong></p>
 <ul><li>Waiting on me: Steam's 32 px icons (soft on phones), or I save the official icons myself and Claude wires them up.</li></ul>
+  </div></div></div>
+</article>
+<h3 class="day">Wednesday 2 December</h3>
+<article class="entry" id="entry-106">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-106-body">
+    <span class="num">106</span>
+    <span><span class="title">Official Steam icons on the badges</span><span class="sum">Claude put the official Steam app icon on the badges of the 37 games that are on Steam.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-106-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>I said I thought Claude could just look the icons up, without going through Apple, and to use the Steam icons.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Claude found each game on Steam with the store's own search, checked every store page title, and copied the official app icon from 37 pages into <code>assets/icons/games/</code> (32 x 32 JPEGs, about 1 KB each). Those badges now show the official icon. Stardew Valley's page had no icon in the usual spot, and games not on Steam (League, Valorant, Nintendo and mobile games, Minecraft, Fortnite) keep their character picture or letters. Steam is credited.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 7 test files pass; the catalog, card and accessibility scenarios pass; the phone screenshot shows the icons sharp enough to read.</li></ul>
   </div></div></div>
 </article>
       </section>

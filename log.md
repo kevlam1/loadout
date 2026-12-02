@@ -2161,6 +2161,19 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 106. Official Steam icons on the badges (2026-12-02)
+
+**What I asked for**
+- I said I thought Claude could just look the icons up, without going through Apple, and to use the Steam icons.
+
+**What changed**
+- Claude found each game on Steam with the store's own search, checked every store page title, and copied the official app icon from 37 pages into `assets/icons/games/` (32 x 32 JPEGs, about 1 KB each). Those badges now show the official icon. Stardew Valley's page had no icon in the usual spot, and games not on Steam (League, Valorant, Nintendo and mobile games, Minecraft, Fortnite) keep their character picture or letters. Steam is credited.
+
+**What I checked**
+- All 7 test files pass; the catalog, card and accessibility scenarios pass; the phone screenshot shows the icons sharp enough to read.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
