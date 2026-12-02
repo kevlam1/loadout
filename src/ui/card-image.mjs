@@ -7,12 +7,12 @@ import { headlineOf } from './slot-view.mjs'
 const W = 1200
 const H = 630
 const INK = '#1f1d1a'
-const MUTE = '#7a746a'
+const MUTE = '#6b665d'
 const CARD = '#fffdf9'
 const BG = '#f3f0ea'
 const CHIP = '#f3f0ea'
 // The light-mode accents from index.html ([data-accent] rules); green is the site's own.
-const ACCENT = { green: ['#2f6f5e', '#e1eee9'], blue: ['#2f5f8f', '#e1e9f2'], plum: ['#6a4a7a', '#ece3f0'], rust: ['#a5532f', '#f5e6dd'], gold: ['#82631c', '#f2ead6'], rose: ['#9a3f55', '#f4e1e6'] }
+const ACCENT = { green: ['#2f6f5e', '#e1eee9'], blue: ['#2f5f8f', '#e1e9f2'], plum: ['#6a4a7a', '#ece3f0'], rust: ['#a0512e', '#f5e6dd'], gold: ['#82631c', '#f2ead6'], rose: ['#9a3f55', '#f4e1e6'] }
 const SERIF = '"Iowan Old Style", Palatino, Georgia, serif'
 const SANS = 'Inter, system-ui, -apple-system, "Segoe UI", sans-serif'
 
