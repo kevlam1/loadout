@@ -141,7 +141,7 @@ Racing and sports
 - [x] C12 (log entry 98; undo for 10 seconds after removing a game, and "/" jumps to the game search). Editor quality: undo for removing a game, a keyboard shortcut.
 - [ ] C12b. Editor quality, the rest: recently picked items first in pickers, drag to reorder picks with a mouse (buttons work today), Esc closes an open picker. ("Start from a sample card" is C22, "Edit a copy".)
 - [x] C13 (log entry 99; muted, warm and rust text darkened to pass 4.5:1 in light mode; a saved a11y scenario checks names, focus styles and reduced motion. Not done: a manual screen reader run). Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
-- [ ] C14. Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
+- [x] C14 (log entry 100; the editor downloaded 1,086 KB of lists in idle time, now 208 KB: only the first 8 games, the rest on hover, focus or search; home 252 KB, a card 120 KB). Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
 - [ ] C15. Favicon and page meta (title, description, a static preview image for shared links).
 - [ ] C16. A 404 page in the site's style.
 - [ ] C17. QR code for the card link, drawn by our own code (the QR algorithm is public; no packages), so a card can be shown at an event.

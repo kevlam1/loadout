@@ -2060,6 +2060,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 100. Speed pass: the editor was downloading everything (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C14). Claude did it on its own, measuring first.
+
+**What changed**
+- Measured in the browser: the home page is 252 KB in 82 requests (mostly the site's own code), and Bob's card is 120 KB (its four games' lists and icons). The editor was the problem: six seconds after opening it had downloaded 1,086 KB of game lists, every ready game's, because of the idle-time prefetch from entry 21, which made "Add a game" instant back when there were two games. Three lists alone (Fortnite outfits, CS2 skins, Pokémon) were 584 KB.
+- Now the editor fetches, in idle time, only the lists of the 8 games its add row shows first. Any other game's lists start loading when its button is pointed at or focused (that was already there), or when a search narrows the row to four games or fewer. Opening the editor now costs 208 KB, and searching "fortnite" fetches just that one list.
+- The rest of C14 was already in place: icons load lazily, and a card only fetches the lists for its own games.
+
+**What I checked**
+- The byte counts above, before and after, from the browser's own resource timings. All 7 test files and all 8 browser scenarios pass; adding a game still takes 80 ms on the cold first run and about 30 ms after.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
