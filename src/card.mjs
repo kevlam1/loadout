@@ -8,7 +8,7 @@
 //   { v: 1, n: name, b: bio, t: [tags], p: [platforms], y: years, w: [when], z: tz, vc: voice, l: [langs], lf: [looking],
 //     i: [inputs], s: setup, g: [[gameId, { slotId: encodedValue }, ign?]] }
 //   (w, z, vc, l and lf were added 2026-12-01, entry 87; i and s in entry 88; a, the accent color, in entry 89;
-//    hf, the hall of fame, in entry 93)
+//    hf, the hall of fame, in entry 93; fg, the all-time favorite game, in entry 94)
 // (ign, the in-game name, was added 2026-11-28 as an optional third item, so links without it still read.)
 //
 // env (given by the page or the tests):
@@ -22,7 +22,7 @@
 import { checkValue, encodeValue, decodeValue, cleanText, ID_PATTERN } from './slots.mjs'
 
 export const CARD_VERSION = 1
-export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, langs: 4, lang: 20, setup: 80, fame: 3, moment: 80, link: 12000 }
+export const LIMITS = { name: 32, bio: 200, tags: 6, tag: 24, games: 12, years: 60, ign: 40, langs: 4, lang: 20, setup: 80, fame: 3, moment: 80, favorite: 40, link: 12000 }
 // The card's accent color (entry 89); green is the default and is never stored. The colors themselves are in index.html.
 export const ACCENTS = [
   { id: 'green', name: 'Green' }, { id: 'blue', name: 'Blue' }, { id: 'plum', name: 'Plum' },
@@ -99,6 +99,12 @@ function checkProfile(input, problems) {
     return true
   }
   if (!fromSet('when', WHEN, 'when') || !fromSet('looking', LOOKING, 'looking for') || !fromSet('inputs', INPUTS, 'inputs')) return null
+  // All-time favorite game (entry 94): typed, so it can be any game, not only the catalog's.
+  if (input.favorite !== undefined && input.favorite !== '') {
+    const favorite = cleanText(input.favorite, LIMITS.favorite)
+    if (!favorite) { problems.push(`favorite game: up to ${LIMITS.favorite} characters, no control characters`); return null }
+    out.favorite = favorite
+  }
   // Hall of fame (entry 93): up to three proud moments, each a line of plain text.
   if (input.fame !== undefined) {
     if (!Array.isArray(input.fame) || input.fame.length > LIMITS.fame) { problems.push(`hall of fame: up to ${LIMITS.fame} moments`); return null }
@@ -208,6 +214,7 @@ export function encodeCard(card, env) {
   if (card.setup) compact.s = card.setup
   if (card.accent) compact.a = card.accent
   if (card.fame?.length) compact.hf = card.fame
+  if (card.favorite) compact.fg = card.favorite
   if (card.games.length) {
     compact.g = card.games.map((g) => {
       const def = env.game(g.id)
@@ -245,6 +252,7 @@ export function decodeCard(text, env) {
     if (own(compact, 's')) input.setup = compact.s
     if (own(compact, 'a')) input.accent = compact.a
     if (own(compact, 'hf')) input.fame = compact.hf
+    if (own(compact, 'fg')) input.favorite = compact.fg
     return checkCardWith(input, env, (slot, raw) => decodeValue(slot, raw, env))
   } catch (err) {
     return { ok: false, problems: ['could not read the link'] }

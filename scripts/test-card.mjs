@@ -53,6 +53,7 @@ const full = {
   setup: 'Viper V2, Wooting 60HE, HD 6XX',
   accent: 'plum',
   fame: ['Top 500 in season 9', 'First local win with Ken'],
+  favorite: 'Chrono Trigger',
   games: [
     { id: 'lol', values: { 'solo-rank': { tier: 'gold', division: 0, points: 72, peak: { tier: 'master' } }, mains: [{ id: 'thresh', role: 'Main' }, { id: 'karma', role: 'Pocket' }, { id: 'nunu-willump' }], position: 'support', 'hot-take': 'Yuumi is <b>fine</b> & "balanced"' } },
     { id: 'valorant', values: { agents: [{ id: 'kayo' }, { id: 'sage' }], hours: 640 } },
@@ -103,6 +104,11 @@ check(() => assert.deepEqual(withName({ langs: ['English', 'english'] }).card.la
 check(() => assert.equal(withName({ langs: Array(LIMITS.langs + 1).fill('a').map((a, i) => a + i) }).ok, false))
 check(() => assert.equal(withName({ langs: ['x'.repeat(LIMITS.lang + 1)] }).ok, false))
 check(() => assert.equal(withName({ langs: ['<script>'] }).card.langs[0], '<script>', 'kept as plain text; the page never parses it as HTML'))
+// All-time favorite game (entry 94).
+check(() => assert.equal(withName({ favorite: 'x'.repeat(LIMITS.favorite) }).ok, true))
+check(() => assert.equal(withName({ favorite: 'x'.repeat(LIMITS.favorite + 1) }).ok, false))
+check(() => assert.deepEqual(withName({ favorite: '' }).card, { name: 'Bob', games: [] }, 'an empty favorite is left out'))
+check(() => assert.equal(withName({ favorite: 'Zelda‮' }).ok, false, 'direction override in the favorite'))
 // Hall of fame (entry 93).
 check(() => assert.equal(withName({ fame: Array(LIMITS.fame + 1).fill('a') }).ok, false))
 check(() => assert.equal(withName({ fame: ['x'.repeat(LIMITS.moment + 1)] }).ok, false))

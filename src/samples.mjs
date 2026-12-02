@@ -10,6 +10,7 @@ export const SAMPLES = {
     tags: ['Support main', 'Ranked grinder', 'Casual Smash'],
     platforms: ['pc', 'switch'],
     years: 9,
+    favorite: 'Super Smash Bros. Melee',
     when: ['evenings', 'weekends'],
     tz: -480,
     voice: 'yes',

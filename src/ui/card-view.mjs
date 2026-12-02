@@ -29,6 +29,8 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
     h('div', { class: 'counts' },
       h('div', null, h('b', null, String(games.length)), h('span', null, games.length === 1 ? 'Game' : 'Games')),
       card.years !== undefined ? h('div', null, h('b', null, String(card.years)), h('span', null, card.years === 1 ? 'Year gaming' : 'Years gaming')) : null),
+    // All-time favorite game (entry 94) leads the facts: it says the most about who they are.
+    card.favorite ? line('All-time favorite', card.favorite) : null,
     facts([
       platformNames.length ? line('Plays on', platformNames.join(' · ')) : null,
       // When and how they play (entry 87): short facts, two to a row so the share button stays in reach.

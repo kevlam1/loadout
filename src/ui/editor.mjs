@@ -36,12 +36,13 @@ function loadDraft() {
         inputs: Array.isArray(d.inputs) ? d.inputs.filter((x) => INPUTS.some((l) => l.id === x)) : [],
         setup: typeof d.setup === 'string' ? d.setup : '',
         accent: ACCENTS.some((a) => a.id === d.accent) ? d.accent : 'green',
+        favorite: typeof d.favorite === 'string' ? d.favorite : '',
         fame: Array.from({ length: LIMITS.fame }, (_, i) => (Array.isArray(d.fame) && typeof d.fame[i] === 'string' ? d.fame[i] : '')),
         games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values }, ...(g.off === true ? { off: true } : {}) })) : [],
       }
     }
   } catch { /* storage blocked or damaged: start fresh */ }
-  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', accent: 'green', fame: ['', '', ''], games: [] }
+  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', accent: 'green', favorite: '', fame: ['', '', ''], games: [] }
 }
 function saveDraft(draft) {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(draft)) } catch { /* storage blocked: the editor still works */ }
@@ -63,6 +64,7 @@ function draftToCard(d) {
   if (d.inputs.length) card.inputs = d.inputs
   if (d.setup.trim()) card.setup = d.setup
   if (d.accent !== 'green') card.accent = d.accent
+  if (d.favorite.trim()) card.favorite = d.favorite
   const fame = d.fame.filter((m) => m.trim())
   if (fame.length) card.fame = fame
   return card
@@ -227,6 +229,10 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   }
   drawAccents()
 
+  // All-time favorite game (entry 94): any game, typed.
+  const favInput = h('input', { type: 'text', maxlength: LIMITS.favorite * 2, value: draft.favorite, placeholder: 'Chrono Trigger, Minecraft, Halo 3...' })
+  favInput.addEventListener('input', () => { draft.favorite = favInput.value; changed() })
+
   // Hall of fame (entry 93): three proud moments, folded away until one is filled.
   const famePill = h('span', { class: 'count-pill' })
   const fameFilled = () => draft.fame.filter((m) => m.trim()).length
@@ -246,6 +252,7 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     field('Tags', tagInput), tagList,
     h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Plays on')), platformRow),
     h('div', { class: 'field narrow' }, field('Years gaming', yearsInput)),
+    field('All-time favorite game', favInput, counted(favInput, LIMITS.favorite)),
     h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Card color')), accentRow),
     playstyle,
     fameFold)
