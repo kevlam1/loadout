@@ -36,11 +36,12 @@ function loadDraft() {
         inputs: Array.isArray(d.inputs) ? d.inputs.filter((x) => INPUTS.some((l) => l.id === x)) : [],
         setup: typeof d.setup === 'string' ? d.setup : '',
         accent: ACCENTS.some((a) => a.id === d.accent) ? d.accent : 'green',
+        fame: Array.from({ length: LIMITS.fame }, (_, i) => (Array.isArray(d.fame) && typeof d.fame[i] === 'string' ? d.fame[i] : '')),
         games: Array.isArray(d.games) ? d.games.filter((g) => g && READY_IDS.includes(g.id) && typeof g.values === 'object' && g.values).map((g) => ({ id: g.id, ign: typeof g.ign === 'string' ? g.ign : '', values: { ...g.values }, ...(g.off === true ? { off: true } : {}) })) : [],
       }
     }
   } catch { /* storage blocked or damaged: start fresh */ }
-  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', accent: 'green', games: [] }
+  return { name: '', bio: '', tags: [], platforms: [], years: undefined, when: [], tz: undefined, voice: '', langs: [], looking: [], inputs: [], setup: '', accent: 'green', fame: ['', '', ''], games: [] }
 }
 function saveDraft(draft) {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(draft)) } catch { /* storage blocked: the editor still works */ }
@@ -62,6 +63,8 @@ function draftToCard(d) {
   if (d.inputs.length) card.inputs = d.inputs
   if (d.setup.trim()) card.setup = d.setup
   if (d.accent !== 'green') card.accent = d.accent
+  const fame = d.fame.filter((m) => m.trim())
+  if (fame.length) card.fame = fame
   return card
 }
 
@@ -224,6 +227,18 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
   }
   drawAccents()
 
+  // Hall of fame (entry 93): three proud moments, folded away until one is filled.
+  const famePill = h('span', { class: 'count-pill' })
+  const fameFilled = () => draft.fame.filter((m) => m.trim()).length
+  const updateFamePill = () => { const n = fameFilled(); famePill.textContent = n ? `${n} of ${LIMITS.fame}` : `${LIMITS.fame} more` }
+  const fameInputs = draft.fame.map((m, i) => {
+    const input = h('input', { type: 'text', maxlength: LIMITS.moment * 2, value: m, placeholder: ['Top 500 in season 9', 'First local tournament win', 'Beat Malenia without summons'][i] })
+    input.addEventListener('input', () => { draft.fame[i] = input.value; updateFamePill(); changed() })
+    return field(`Moment ${i + 1}`, input, counted(input, LIMITS.moment))
+  })
+  updateFamePill()
+  const fameFold = h('details', { class: 'more', open: fameFilled() > 0 }, h('summary', null, 'Hall of fame', famePill), fameInputs)
+
   const profile = h('section', { class: 'ed-section' },
     h('h3', null, 'About you'),
     field('Display name', nameInput, counted(nameInput, LIMITS.name)),
@@ -232,7 +247,8 @@ export async function renderEditor(container, { onView, addGame: addOnOpen } = {
     h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Plays on')), platformRow),
     h('div', { class: 'field narrow' }, field('Years gaming', yearsInput)),
     h('div', { class: 'field' }, h('div', { class: 'field-head' }, h('span', { class: 'label' }, 'Card color')), accentRow),
-    playstyle)
+    playstyle,
+    fameFold)
 
   // ----- games -----
   const gamesBox = h('div', { class: 'ed-games' })

@@ -76,6 +76,7 @@ export const SAMPLES = {
     platforms: ['pc'],
     years: 11,
     accent: 'rose',
+    fame: ['Top 8 at a regional Melee tournament', 'Reached Emperor in Tekken 8', 'Ran a weekly bracket for two years'],
     games: [
       {
         id: 'valorant',

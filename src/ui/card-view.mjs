@@ -67,5 +67,9 @@ export function renderCard(container, card, env, { active, warnings = [], onSele
 
   const note = warnings.length ? h('p', { class: 'note warn' }, `Some parts of this card couldn't be shown (${warnings.length}). It may have been made with an older version of Loadout.`) : null
 
-  replace(container, h('div', { class: 'pg' }, side, h('div', null, note, mainsPanel, tiles, detail)))
+  // Hall of fame (entry 93): up to three proud moments, as a short list with a star in the card's color.
+  const famePanel = card.fame?.length
+    ? h('div', { class: 'panel fame' }, h('h4', null, 'Hall of fame'), h('ul', null, card.fame.map((m) => h('li', null, m))))
+    : null
+  replace(container, h('div', { class: 'pg' }, side, h('div', null, note, famePanel, mainsPanel, tiles, detail)))
 }
