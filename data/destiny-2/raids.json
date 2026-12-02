@@ -1,0 +1,68 @@
+{
+ "source": "https://www.bungie.net/Platform/Destiny2/Manifest/ (version 245114.26.10.13.2000-1-bnet.66137)",
+ "note": "DestinyActivityDefinition: activity type Raid, name before any \":\"",
+ "checked": "2026-12-02",
+ "count": 15,
+ "items": [
+  {
+   "id": "crotas-end",
+   "name": "Crota's End"
+  },
+  {
+   "id": "crown-of-sorrow",
+   "name": "Crown of Sorrow"
+  },
+  {
+   "id": "deep-stone-crypt",
+   "name": "Deep Stone Crypt"
+  },
+  {
+   "id": "garden-of-salvation",
+   "name": "Garden of Salvation"
+  },
+  {
+   "id": "kings-fall",
+   "name": "King's Fall"
+  },
+  {
+   "id": "last-wish",
+   "name": "Last Wish"
+  },
+  {
+   "id": "leviathan",
+   "name": "Leviathan"
+  },
+  {
+   "id": "leviathan-eater-of-worlds",
+   "name": "Leviathan, Eater of Worlds"
+  },
+  {
+   "id": "leviathan-spire-of-stars",
+   "name": "Leviathan, Spire of Stars"
+  },
+  {
+   "id": "root-of-nightmares",
+   "name": "Root of Nightmares"
+  },
+  {
+   "id": "salvations-edge",
+   "name": "Salvation's Edge"
+  },
+  {
+   "id": "scourge-of-the-past",
+   "name": "Scourge of the Past"
+  },
+  {
+   "id": "the-desert-perpetual",
+   "name": "The Desert Perpetual"
+  },
+  {
+   "id": "vault-of-glass",
+   "name": "Vault of Glass"
+  },
+  {
+   "id": "vow-of-the-disciple",
+   "name": "Vow of the Disciple"
+  }
+ ]
+}

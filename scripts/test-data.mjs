@@ -51,6 +51,9 @@ const EXPECTED = {
   'data/2xko/champions.json': 18, // 2026-11-28, Riot's champion gallery (Wikipedia's table had 15)
   'data/rivals-2/characters.json': 18, // 2026-11-28, without Burnette (out December 1) and Mina (2027)
   'data/genshin/characters.json': 124, // 2026-11-28, Enka.Network's avatars.json with both Travelers
+  'data/destiny-2/exotic-weapons.json': 141, // 2026-12-01, Bungie API manifest (log entry 104)
+  'data/destiny-2/exotic-armor.json': 141,
+  'data/destiny-2/raids.json': 15,
   'data/zzz/agents.json': 62, // 2026-11-28, Enka.Network's store/zzz/avatars.json
   'data/elden-ring/classes.json': 10, // 2026-11-28, Elden Ring Fan API, the starting classes
   'data/elden-ring/weapons.json': 306, // 2026-11-28, base game

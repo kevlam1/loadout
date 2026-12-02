@@ -1,0 +1,713 @@
+{
+ "source": "https://www.bungie.net/Platform/Destiny2/Manifest/ (version 245114.26.10.13.2000-1-bnet.66137)",
+ "note": "DestinyInventoryItemDefinition: itemType 2, tierType 6, has a collectible; role is the class",
+ "checked": "2026-12-02",
+ "count": 141,
+ "items": [
+  {
+   "id": "abeyant-leap",
+   "name": "Abeyant Leap",
+   "role": "titan"
+  },
+  {
+   "id": "acd0-feedback-fence",
+   "name": "ACD/0 Feedback Fence",
+   "role": "titan"
+  },
+  {
+   "id": "actium-war-rig",
+   "name": "Actium War Rig",
+   "role": "titan"
+  },
+  {
+   "id": "aeon-safe",
+   "name": "Aeon Safe",
+   "role": "titan"
+  },
+  {
+   "id": "aeon-soul",
+   "name": "Aeon Soul",
+   "role": "warlock"
+  },
+  {
+   "id": "aeon-swift",
+   "name": "Aeon Swift",
+   "role": "hunter"
+  },
+  {
+   "id": "an-insurmountable-skullfort",
+   "name": "An Insurmountable Skullfort",
+   "role": "titan"
+  },
+  {
+   "id": "antaeus-wards",
+   "name": "Antaeus Wards",
+   "role": "titan"
+  },
+  {
+   "id": "apotheosis-veil",
+   "name": "Apotheosis Veil",
+   "role": "warlock"
+  },
+  {
+   "id": "arbor-warden",
+   "name": "Arbor Warden",
+   "role": "titan"
+  },
+  {
+   "id": "armamentarium",
+   "name": "Armamentarium",
+   "role": "titan"
+  },
+  {
+   "id": "ashen-wake",
+   "name": "Ashen Wake",
+   "role": "titan"
+  },
+  {
+   "id": "assassins-cowl",
+   "name": "Assassin's Cowl",
+   "role": "hunter"
+  },
+  {
+   "id": "astrocyte-verse",
+   "name": "Astrocyte Verse",
+   "role": "warlock"
+  },
+  {
+   "id": "athryss-embrace",
+   "name": "Athrys's Embrace",
+   "role": "hunter"
+  },
+  {
+   "id": "balance-of-power",
+   "name": "Balance of Power",
+   "role": "hunter"
+  },
+  {
+   "id": "ballidorse-wrathweavers",
+   "name": "Ballidorse Wrathweavers",
+   "role": "warlock"
+  },
+  {
+   "id": "blastwave-striders",
+   "name": "Blastwave Striders",
+   "role": "titan"
+  },
+  {
+   "id": "blight-ranger",
+   "name": "Blight Ranger",
+   "role": "hunter"
+  },
+  {
+   "id": "boots-of-the-assembler",
+   "name": "Boots of the Assembler",
+   "role": "warlock"
+  },
+  {
+   "id": "briarbinds",
+   "name": "Briarbinds",
+   "role": "warlock"
+  },
+  {
+   "id": "cadmus-ridge-lancecap",
+   "name": "Cadmus Ridge Lancecap",
+   "role": "titan"
+  },
+  {
+   "id": "calibans-hand",
+   "name": "Caliban's Hand",
+   "role": "hunter"
+  },
+  {
+   "id": "celestial-nighthawk",
+   "name": "Celestial Nighthawk",
+   "role": "hunter"
+  },
+  {
+   "id": "cenotaph-mask",
+   "name": "Cenotaph Mask",
+   "role": "warlock"
+  },
+  {
+   "id": "chromatic-fire",
+   "name": "Chromatic Fire",
+   "role": "warlock"
+  },
+  {
+   "id": "citans-ramparts",
+   "name": "Citan's Ramparts",
+   "role": "titan"
+  },
+  {
+   "id": "claws-of-ahamkara",
+   "name": "Claws of Ahamkara",
+   "role": "warlock"
+  },
+  {
+   "id": "contraverse-hold",
+   "name": "Contraverse Hold",
+   "role": "warlock"
+  },
+  {
+   "id": "crest-of-alpha-lupi",
+   "name": "Crest of Alpha Lupi",
+   "role": "titan"
+  },
+  {
+   "id": "crown-of-tempests",
+   "name": "Crown of Tempests",
+   "role": "warlock"
+  },
+  {
+   "id": "cuirass-of-the-falling-star",
+   "name": "Cuirass of the Falling Star",
+   "role": "titan"
+  },
+  {
+   "id": "cyrtarachnes-facade",
+   "name": "Cyrtarachne's Facade",
+   "role": "hunter"
+  },
+  {
+   "id": "dawn-chorus",
+   "name": "Dawn Chorus",
+   "role": "warlock"
+  },
+  {
+   "id": "deimosuffusion",
+   "name": "Deimosuffusion",
+   "role": "warlock"
+  },
+  {
+   "id": "doom-fang-pauldron",
+   "name": "Doom Fang Pauldron",
+   "role": "titan"
+  },
+  {
+   "id": "dunemarchers",
+   "name": "Dunemarchers",
+   "role": "titan"
+  },
+  {
+   "id": "eternal-warrior",
+   "name": "Eternal Warrior",
+   "role": "titan"
+  },
+  {
+   "id": "eunoia",
+   "name": "Eunoia",
+   "role": "warlock"
+  },
+  {
+   "id": "eye-of-another-world",
+   "name": "Eye of Another World",
+   "role": "warlock"
+  },
+  {
+   "id": "fallen-sunstar",
+   "name": "Fallen Sunstar",
+   "role": "warlock"
+  },
+  {
+   "id": "felwinters-helm",
+   "name": "Felwinter's Helm",
+   "role": "warlock"
+  },
+  {
+   "id": "foetracer",
+   "name": "Foetracer",
+   "role": "hunter"
+  },
+  {
+   "id": "fortunes-favor",
+   "name": "Fortune's Favor",
+   "role": "hunter"
+  },
+  {
+   "id": "fr0st-ee5",
+   "name": "Fr0st-EE5",
+   "role": "hunter"
+  },
+  {
+   "id": "gemini-jester",
+   "name": "Gemini Jester",
+   "role": "hunter"
+  },
+  {
+   "id": "geomag-stabilizers",
+   "name": "Geomag Stabilizers",
+   "role": "warlock"
+  },
+  {
+   "id": "getaway-artist",
+   "name": "Getaway Artist",
+   "role": "warlock"
+  },
+  {
+   "id": "gifted-conviction",
+   "name": "Gifted Conviction",
+   "role": "hunter"
+  },
+  {
+   "id": "graviton-forfeit",
+   "name": "Graviton Forfeit",
+   "role": "hunter"
+  },
+  {
+   "id": "gwisin-vest",
+   "name": "Gwisin Vest",
+   "role": "hunter"
+  },
+  {
+   "id": "gyrfalcons-hauberk",
+   "name": "Gyrfalcon's Hauberk",
+   "role": "hunter"
+  },
+  {
+   "id": "hallowfire-heart",
+   "name": "Hallowfire Heart",
+   "role": "titan"
+  },
+  {
+   "id": "hazardous-propulsion",
+   "name": "Hazardous Propulsion",
+   "role": "titan"
+  },
+  {
+   "id": "heart-of-inmost-light",
+   "name": "Heart of Inmost Light",
+   "role": "titan"
+  },
+  {
+   "id": "helm-of-saint-14",
+   "name": "Helm of Saint-14",
+   "role": "titan"
+  },
+  {
+   "id": "hoarfrost-z",
+   "name": "Hoarfrost-Z",
+   "role": "titan"
+  },
+  {
+   "id": "icefall-mantle",
+   "name": "Icefall Mantle",
+   "role": "titan"
+  },
+  {
+   "id": "karnstein-armlets",
+   "name": "Karnstein Armlets",
+   "role": "warlock"
+  },
+  {
+   "id": "khepris-horn",
+   "name": "Khepri's Horn",
+   "role": "titan"
+  },
+  {
+   "id": "khepris-sting",
+   "name": "Khepri's Sting",
+   "role": "hunter"
+  },
+  {
+   "id": "knucklehead-radar",
+   "name": "Knucklehead Radar",
+   "role": "hunter"
+  },
+  {
+   "id": "liars-handshake",
+   "name": "Liar's Handshake",
+   "role": "hunter"
+  },
+  {
+   "id": "lion-rampant",
+   "name": "Lion Rampant",
+   "role": "titan"
+  },
+  {
+   "id": "loreley-splendor-helm",
+   "name": "Loreley Splendor Helm",
+   "role": "titan"
+  },
+  {
+   "id": "lucky-pants",
+   "name": "Lucky Pants",
+   "role": "hunter"
+  },
+  {
+   "id": "lucky-raspberry",
+   "name": "Lucky Raspberry",
+   "role": "hunter"
+  },
+  {
+   "id": "lunafaction-boots",
+   "name": "Lunafaction Boots",
+   "role": "warlock"
+  },
+  {
+   "id": "mantle-of-battle-harmony",
+   "name": "Mantle of Battle Harmony",
+   "role": "warlock"
+  },
+  {
+   "id": "mask-of-bakris",
+   "name": "Mask of Bakris",
+   "role": "hunter"
+  },
+  {
+   "id": "mask-of-fealty",
+   "name": "Mask of Fealty",
+   "role": "hunter"
+  },
+  {
+   "id": "mask-of-the-quiet-one",
+   "name": "Mask of the Quiet One",
+   "role": "titan"
+  },
+  {
+   "id": "mataiodoxia",
+   "name": "Mataiodoxía",
+   "role": "warlock"
+  },
+  {
+   "id": "mechaneers-tricksleeves",
+   "name": "Mechaneer's Tricksleeves",
+   "role": "hunter"
+  },
+  {
+   "id": "melas-panoplia",
+   "name": "Melas Panoplia",
+   "role": "titan"
+  },
+  {
+   "id": "mk-44-stand-asides",
+   "name": "Mk. 44 Stand Asides",
+   "role": "titan"
+  },
+  {
+   "id": "moirai",
+   "name": "Moirai",
+   "role": "hunter"
+  },
+  {
+   "id": "mothkeepers-wraps",
+   "name": "Mothkeeper's Wraps",
+   "role": "hunter"
+  },
+  {
+   "id": "necrotic-grip",
+   "name": "Necrotic Grip",
+   "role": "warlock"
+  },
+  {
+   "id": "nezarecs-sin",
+   "name": "Nezarec's Sin",
+   "role": "warlock"
+  },
+  {
+   "id": "no-backup-plans",
+   "name": "No Backup Plans",
+   "role": "titan"
+  },
+  {
+   "id": "nothing-manacles",
+   "name": "Nothing Manacles",
+   "role": "warlock"
+  },
+  {
+   "id": "oathkeeper",
+   "name": "Oathkeeper",
+   "role": "hunter"
+  },
+  {
+   "id": "omnioculus",
+   "name": "Omnioculus",
+   "role": "hunter"
+  },
+  {
+   "id": "one-eyed-mask",
+   "name": "One-Eyed Mask",
+   "role": "titan"
+  },
+  {
+   "id": "ophidia-spathe",
+   "name": "Ophidia Spathe",
+   "role": "hunter"
+  },
+  {
+   "id": "ophidian-aspect",
+   "name": "Ophidian Aspect",
+   "role": "warlock"
+  },
+  {
+   "id": "orpheus-rig",
+   "name": "Orpheus Rig",
+   "role": "hunter"
+  },
+  {
+   "id": "osmiomancy-gloves",
+   "name": "Osmiomancy Gloves",
+   "role": "warlock"
+  },
+  {
+   "id": "peacekeepers",
+   "name": "Peacekeepers",
+   "role": "titan"
+  },
+  {
+   "id": "peregrine-greaves",
+   "name": "Peregrine Greaves",
+   "role": "titan"
+  },
+  {
+   "id": "phoenix-cradle",
+   "name": "Phoenix Cradle",
+   "role": "titan"
+  },
+  {
+   "id": "phoenix-protocol",
+   "name": "Phoenix Protocol",
+   "role": "warlock"
+  },
+  {
+   "id": "point-contact-cannon-brace",
+   "name": "Point-Contact Cannon Brace",
+   "role": "titan"
+  },
+  {
+   "id": "praxic-vestment",
+   "name": "Praxic Vestment",
+   "role": "titan"
+  },
+  {
+   "id": "precious-scars",
+   "name": "Precious Scars",
+   "role": "titan"
+  },
+  {
+   "id": "promethium-spur",
+   "name": "Promethium Spur",
+   "role": "warlock"
+  },
+  {
+   "id": "pyrogale-gauntlets",
+   "name": "Pyrogale Gauntlets",
+   "role": "titan"
+  },
+  {
+   "id": "radiant-dance-machines",
+   "name": "Radiant Dance Machines",
+   "role": "hunter"
+  },
+  {
+   "id": "raiden-flux",
+   "name": "Raiden Flux",
+   "role": "hunter"
+  },
+  {
+   "id": "raijus-harness",
+   "name": "Raiju's Harness",
+   "role": "hunter"
+  },
+  {
+   "id": "rain-of-fire",
+   "name": "Rain of Fire",
+   "role": "warlock"
+  },
+  {
+   "id": "relativism",
+   "name": "Relativism",
+   "role": "hunter"
+  },
+  {
+   "id": "renewal-grasps",
+   "name": "Renewal Grasps",
+   "role": "hunter"
+  },
+  {
+   "id": "rime-coat-raiment",
+   "name": "Rime-coat Raiment",
+   "role": "warlock"
+  },
+  {
+   "id": "sanguine-alchemy",
+   "name": "Sanguine Alchemy",
+   "role": "warlock"
+  },
+  {
+   "id": "sealed-ahamkara-grasps",
+   "name": "Sealed Ahamkara Grasps",
+   "role": "hunter"
+  },
+  {
+   "id": "secant-filaments",
+   "name": "Secant Filaments",
+   "role": "warlock"
+  },
+  {
+   "id": "second-chance",
+   "name": "Second Chance",
+   "role": "titan"
+  },
+  {
+   "id": "severance-enclosure",
+   "name": "Severance Enclosure",
+   "role": "titan"
+  },
+  {
+   "id": "shards-of-galanor",
+   "name": "Shards of Galanor",
+   "role": "hunter"
+  },
+  {
+   "id": "shinobus-vow",
+   "name": "Shinobu's Vow",
+   "role": "hunter"
+  },
+  {
+   "id": "skull-of-dire-ahamkara",
+   "name": "Skull of Dire Ahamkara",
+   "role": "warlock"
+  },
+  {
+   "id": "solipsism",
+   "name": "Solipsism",
+   "role": "warlock"
+  },
+  {
+   "id": "speakers-sight",
+   "name": "Speaker's Sight",
+   "role": "warlock"
+  },
+  {
+   "id": "speedloader-slacks",
+   "name": "Speedloader Slacks",
+   "role": "hunter"
+  },
+  {
+   "id": "st0mp-ee5",
+   "name": "St0mp-EE5",
+   "role": "hunter"
+  },
+  {
+   "id": "star-eater-scales",
+   "name": "Star-Eater Scales",
+   "role": "hunter"
+  },
+  {
+   "id": "starfire-protocol",
+   "name": "Starfire Protocol",
+   "role": "warlock"
+  },
+  {
+   "id": "stoicism",
+   "name": "Stoicism",
+   "role": "titan"
+  },
+  {
+   "id": "stormdancers-brace",
+   "name": "Stormdancer's Brace",
+   "role": "warlock"
+  },
+  {
+   "id": "stronghold",
+   "name": "Stronghold",
+   "role": "titan"
+  },
+  {
+   "id": "sunbracers",
+   "name": "Sunbracers",
+   "role": "warlock"
+  },
+  {
+   "id": "swarmers",
+   "name": "Swarmers",
+   "role": "warlock"
+  },
+  {
+   "id": "synthoceps",
+   "name": "Synthoceps",
+   "role": "titan"
+  },
+  {
+   "id": "the-bombardiers",
+   "name": "The Bombardiers",
+   "role": "hunter"
+  },
+  {
+   "id": "the-dragons-shadow",
+   "name": "The Dragon's Shadow",
+   "role": "hunter"
+  },
+  {
+   "id": "the-path-of-burning-steps",
+   "name": "The Path of Burning Steps",
+   "role": "titan"
+  },
+  {
+   "id": "the-sixth-coyote",
+   "name": "The Sixth Coyote",
+   "role": "hunter"
+  },
+  {
+   "id": "the-stag",
+   "name": "The Stag",
+   "role": "warlock"
+  },
+  {
+   "id": "transversive-steps",
+   "name": "Transversive Steps",
+   "role": "warlock"
+  },
+  {
+   "id": "triton-vice",
+   "name": "Triton Vice",
+   "role": "hunter"
+  },
+  {
+   "id": "ursa-furiosa",
+   "name": "Ursa Furiosa",
+   "role": "titan"
+  },
+  {
+   "id": "veritys-brow",
+   "name": "Verity's Brow",
+   "role": "warlock"
+  },
+  {
+   "id": "vesper-of-radius",
+   "name": "Vesper of Radius",
+   "role": "warlock"
+  },
+  {
+   "id": "wings-of-sacred-dawn",
+   "name": "Wings of Sacred Dawn",
+   "role": "warlock"
+  },
+  {
+   "id": "winters-guile",
+   "name": "Winter's Guile",
+   "role": "warlock"
+  },
+  {
+   "id": "wishful-ignorance",
+   "name": "Wishful Ignorance",
+   "role": "titan"
+  },
+  {
+   "id": "wormgod-caress",
+   "name": "Wormgod Caress",
+   "role": "titan"
+  },
+  {
+   "id": "wormhusk-crown",
+   "name": "Wormhusk Crown",
+   "role": "hunter"
+  },
+  {
+   "id": "young-ahamkaras-spine",
+   "name": "Young Ahamkara's Spine",
+   "role": "hunter"
+  }
+ ]
+}

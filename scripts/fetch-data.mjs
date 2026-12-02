@@ -22,6 +22,16 @@ async function getJson(url) {
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`)
   return res.json()
 }
+// A key from the gitignored .env (KEY=value lines). Only this script reads it; it is sent as a header, never put in a
+// saved URL, file or log message.
+async function envKey(name) {
+  const text = await readFile(join(root, '.env'), 'utf8').catch(() => '')
+  const line = text.split(/\r?\n/).find((l) => l.startsWith(name + '='))
+  const value = line ? line.slice(name.length + 1).trim() : ''
+  if (!value) throw new Error(`${name} is not set in .env`)
+  return value
+}
+
 const dataFile = (source, items, note) => ({ source, ...(note ? { note } : {}), checked: today, count: items.length, items })
 const out = (path) => join(root, path)
 
@@ -1246,7 +1256,51 @@ async function uni2() {
   return { files: { 'data/uni2/characters.json': dataFile(url, characters, 'the series article\'s list (27; its text says 28); role: Original and Exe:Late, New in II, Guest') }, icons: [], iconDirs: [] }
 }
 
-const FETCHERS = { lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv, 'monster-hunter': monsterHunter, 'animal-crossing': acnh }
+// Destiny 2: Bungie's own API (to-do D3, log entry 104), with the key Kevin registered (BUNGIE_API_KEY in .env).
+// Bungie's API Terms and Conditions (bungie.net/7/en/Legal/terms, read 2026-12-01) allow non-commercial use "in
+// connection with a website" and keeping "copies of API Data ... solely for uses permitted under this license"; the
+// key stays confidential. Names only, no Bungie art. robots.txt on www.bungie.net does not disallow /Platform/.
+// Rules: an item is an exotic weapon (itemType 3) or armor (itemType 2) at tierType 6 with a collectible (so ornaments,
+// dummies and duplicates drop out); a raid is an activity of the raid activity type, named without its ": Master" or
+// other suffix or a "(Epic)" tag; playlists ("Featured Encore") and the Pantheon boss-rush event are left out. Names that
+// repeat are kept once.
+async function destiny2() {
+  const key = await envKey('BUNGIE_API_KEY')
+  const base = 'https://www.bungie.net'
+  const getBungie = async (path) => {
+    const res = await fetch(base + path, { signal: AbortSignal.timeout(120000), headers: { 'X-API-Key': key, 'user-agent': 'loadout-data-script' } })
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${path}`)
+    return res.json()
+  }
+  const manifest = (await getBungie('/Platform/Destiny2/Manifest/')).Response
+  const paths = manifest.jsonWorldComponentContentPaths.en
+  const items = Object.values(await getBungie(paths.DestinyInventoryItemDefinition))
+  const activities = Object.values(await getBungie(paths.DestinyActivityDefinition))
+  const RAID = 2043403989 // DestinyActivityTypeDefinition "Raid"
+  const named = (list) => {
+    const seen = new Set()
+    return list.filter((x) => x.name && !seen.has(x.name.toLowerCase()) && seen.add(x.name.toLowerCase()))
+      .map((x) => ({ id: slug(x.name), ...x })).sort((a, b) => a.name.localeCompare(b.name))
+  }
+  const exotic = (type) => items.filter((i) => i.itemType === type && i.inventory?.tierType === 6 && i.collectibleHash && !i.redacted)
+  const CLASS = ['titan', 'hunter', 'warlock']
+  const weapons = named(exotic(3).map((i) => ({ name: i.displayProperties?.name?.trim() })))
+  const armor = named(exotic(2).map((i) => ({ name: i.displayProperties?.name?.trim(), ...(CLASS[i.classType] ? { role: CLASS[i.classType] } : {}) })))
+  const raids = named(activities.filter((a) => a.activityTypeHash === RAID && !a.redacted)
+    .map((a) => ({ name: (a.originalDisplayProperties?.name || a.displayProperties?.name || '').split(':')[0].replace(/ [(].*[)]$/, '').trim() }))
+    .filter((a) => !/^(Featured |The Pantheon$|Pantheon$)/.test(a.name)))
+  const src = base + '/Platform/Destiny2/Manifest/ (version ' + manifest.version + ')'
+  return {
+    files: {
+      'data/destiny-2/exotic-weapons.json': dataFile(src, weapons, 'DestinyInventoryItemDefinition: itemType 3, tierType 6, has a collectible'),
+      'data/destiny-2/exotic-armor.json': dataFile(src, armor, 'DestinyInventoryItemDefinition: itemType 2, tierType 6, has a collectible; role is the class'),
+      'data/destiny-2/raids.json': dataFile(src, raids, 'DestinyActivityDefinition: activity type Raid, name before any ":"'),
+    },
+    icons: [], iconDirs: [],
+  }
+}
+
+const FETCHERS = { 'destiny-2': destiny2, lol, valorant, tft, 'wild-rift': wildRift, 'dota-2': dota, 'pokemon-unite': pokemonUnite, 'clash-royale': clashRoyale, 'brawl-stars': brawlStars, chess, aoe2, hearthstone, 'pokemon-vgc': pokemonVgc, 'marvel-rivals': marvelRivals, 'overwatch-2': overwatch, 'r6-siege': r6siege, tf2, cs2, fortnite, sf6, 'tekken-8': tekken8, mk1, ggst, dbfz, 'kof-xv': kof15, gbvsr, 'fatal-fury-cotw': fatalFury, 'vf5-revo': vf5, uni2, '2xko': twoXko, 'rivals-2': rivals2, genshin, zzz, 'elden-ring': eldenRing, brawlhalla, mvc, skullgirls, 'melty-blood': meltyBlood, smash, hsr, ffxiv, 'monster-hunter': monsterHunter, 'animal-crossing': acnh }
 
 const wanted = process.argv.slice(2)
 for (const name of wanted) if (!FETCHERS[name]) { console.error(`Unknown game "${name}". Known: ${Object.keys(FETCHERS).join(', ')}`); process.exit(2) }

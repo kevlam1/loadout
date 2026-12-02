@@ -6,7 +6,8 @@
 //   Prismatic from Bungie's own article "Dev Insights: Prismatic Deep Dive" (bungie.net).
 // - Activities: d2-additional-info's source keys include raid, dungeon, crucible, trials, ironbanner, gambit,
 //   nightfall and strikes.
-// - Exotic and raid names have no key-free list with proper spelling, so they are typed in.
+// - Exotic weapons, exotic armor and raids: Bungie's API manifest with Kevin's key (to-do D3, log entry 104, 2026-12-01):
+//   141 weapons, 141 armor pieces (role = class), 15 raids, names only (rules in scripts/fetch-data.mjs).
 export default {
   id: 'destiny-2',
   mainsLabel: 'Class',
@@ -19,11 +20,11 @@ export default {
       { id: 'arc', name: 'Arc' }, { id: 'solar', name: 'Solar' }, { id: 'void', name: 'Void' },
       { id: 'stasis', name: 'Stasis' }, { id: 'strand', name: 'Strand' }, { id: 'prismatic', name: 'Prismatic' },
     ] },
-    { id: 'exotic-weapon', type: 'text', display: 'fav', label: 'Favorite exotic weapon', max: 40, placeholder: 'The one you always equip' },
+    { id: 'exotic-weapon', type: 'pick', label: 'Favorite exotic weapon', source: 'destiny-2/exotic-weapons' },
     { id: 'raid-clears', type: 'number', label: 'Raid clears', optional: true, min: 0, max: 100000, integer: true },
-    { id: 'exotic-armor', type: 'text', display: 'fav', label: 'Favorite exotic armor', optional: true, max: 40, placeholder: 'Your build starts here' },
+    { id: 'exotic-armor', type: 'pick', label: 'Favorite exotic armor', source: 'destiny-2/exotic-armor', optional: true },
     { id: 'title', type: 'text', display: 'fav', label: 'Title I wear', optional: true, max: 30, placeholder: 'The seal you show off' },
-    { id: 'raid', type: 'text', display: 'fav', label: 'Favorite raid', optional: true, max: 40, placeholder: 'The one you would run again tonight' },
+    { id: 'raid', type: 'pick', label: 'Favorite raid', source: 'destiny-2/raids', optional: true },
     { id: 'activities', type: 'chips', label: 'What I play', optional: true, max: 3, options: [
       { id: 'raids', name: 'Raids' }, { id: 'dungeons', name: 'Dungeons' }, { id: 'crucible', name: 'Crucible' },
       { id: 'trials', name: 'Trials' }, { id: 'iron-banner', name: 'Iron Banner' }, { id: 'gambit', name: 'Gambit' },

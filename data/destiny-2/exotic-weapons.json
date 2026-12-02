@@ -1,0 +1,572 @@
+{
+ "source": "https://www.bungie.net/Platform/Destiny2/Manifest/ (version 245114.26.10.13.2000-1-bnet.66137)",
+ "note": "DestinyInventoryItemDefinition: itemType 3, tierType 6, has a collectible",
+ "checked": "2026-12-02",
+ "count": 141,
+ "items": [
+  {
+   "id": "ace-of-spades",
+   "name": "Ace of Spades"
+  },
+  {
+   "id": "agers-scepter",
+   "name": "Ager's Scepter"
+  },
+  {
+   "id": "alethonym",
+   "name": "Alethonym"
+  },
+  {
+   "id": "anarchy",
+   "name": "Anarchy"
+  },
+  {
+   "id": "arbalest",
+   "name": "Arbalest"
+  },
+  {
+   "id": "bad-juju",
+   "name": "Bad Juju"
+  },
+  {
+   "id": "barrow-dyad",
+   "name": "Barrow-Dyad"
+  },
+  {
+   "id": "bastion",
+   "name": "Bastion"
+  },
+  {
+   "id": "black-talon",
+   "name": "Black Talon"
+  },
+  {
+   "id": "borealis",
+   "name": "Borealis"
+  },
+  {
+   "id": "buried-bloodline",
+   "name": "Buried Bloodline"
+  },
+  {
+   "id": "centrifuse",
+   "name": "Centrifuse"
+  },
+  {
+   "id": "cerberus-1",
+   "name": "Cerberus+1"
+  },
+  {
+   "id": "choir-of-one",
+   "name": "Choir of One"
+  },
+  {
+   "id": "cloudstrike",
+   "name": "Cloudstrike"
+  },
+  {
+   "id": "coldheart",
+   "name": "Coldheart"
+  },
+  {
+   "id": "collective-obligation",
+   "name": "Collective Obligation"
+  },
+  {
+   "id": "conditional-finality",
+   "name": "Conditional Finality"
+  },
+  {
+   "id": "crimson",
+   "name": "Crimson"
+  },
+  {
+   "id": "cryosthesia-77k",
+   "name": "Cryosthesia 77K"
+  },
+  {
+   "id": "culls-shadow",
+   "name": "Cull's Shadow"
+  },
+  {
+   "id": "darci",
+   "name": "D.A.R.C.I."
+  },
+  {
+   "id": "dead-mans-tale",
+   "name": "Dead Man's Tale"
+  },
+  {
+   "id": "dead-messenger",
+   "name": "Dead Messenger"
+  },
+  {
+   "id": "deathbringer",
+   "name": "Deathbringer"
+  },
+  {
+   "id": "delicate-tomb",
+   "name": "Delicate Tomb"
+  },
+  {
+   "id": "deterministic-chaos",
+   "name": "Deterministic Chaos"
+  },
+  {
+   "id": "devils-ruin",
+   "name": "Devil's Ruin"
+  },
+  {
+   "id": "divinity",
+   "name": "Divinity"
+  },
+  {
+   "id": "dragons-breath",
+   "name": "Dragon's Breath"
+  },
+  {
+   "id": "duality",
+   "name": "Duality"
+  },
+  {
+   "id": "edge-of-action",
+   "name": "Edge of Action"
+  },
+  {
+   "id": "edge-of-concurrence",
+   "name": "Edge of Concurrence"
+  },
+  {
+   "id": "edge-of-intent",
+   "name": "Edge of Intent"
+  },
+  {
+   "id": "ergo-sum",
+   "name": "Ergo Sum"
+  },
+  {
+   "id": "erianas-vow",
+   "name": "Eriana's Vow"
+  },
+  {
+   "id": "euphony",
+   "name": "Euphony"
+  },
+  {
+   "id": "ex-diris",
+   "name": "Ex Diris"
+  },
+  {
+   "id": "eyes-of-tomorrow",
+   "name": "Eyes of Tomorrow"
+  },
+  {
+   "id": "fafnir",
+   "name": "Fafnir"
+  },
+  {
+   "id": "fighting-lion",
+   "name": "Fighting Lion"
+  },
+  {
+   "id": "final-warning",
+   "name": "Final Warning"
+  },
+  {
+   "id": "finalitys-auger",
+   "name": "Finality's Auger"
+  },
+  {
+   "id": "forerunner",
+   "name": "Forerunner"
+  },
+  {
+   "id": "gjallarhorn",
+   "name": "Gjallarhorn"
+  },
+  {
+   "id": "grand-overture",
+   "name": "Grand Overture"
+  },
+  {
+   "id": "graviton-lance",
+   "name": "Graviton Lance"
+  },
+  {
+   "id": "graviton-spike",
+   "name": "Graviton Spike"
+  },
+  {
+   "id": "hard-light",
+   "name": "Hard Light"
+  },
+  {
+   "id": "hawkmoon",
+   "name": "Hawkmoon"
+  },
+  {
+   "id": "heartshadow",
+   "name": "Heartshadow"
+  },
+  {
+   "id": "heir-apparent",
+   "name": "Heir Apparent"
+  },
+  {
+   "id": "heirloom",
+   "name": "Heirloom"
+  },
+  {
+   "id": "hierarchy-of-needs",
+   "name": "Hierarchy of Needs"
+  },
+  {
+   "id": "ice-breaker",
+   "name": "Ice Breaker"
+  },
+  {
+   "id": "izanagis-burden",
+   "name": "Izanagi's Burden"
+  },
+  {
+   "id": "jotunn",
+   "name": "Jötunn"
+  },
+  {
+   "id": "khvostov-7g-0x",
+   "name": "Khvostov 7G-0X"
+  },
+  {
+   "id": "le-monarque",
+   "name": "Le Monarque"
+  },
+  {
+   "id": "legend-of-acrius",
+   "name": "Legend of Acrius"
+  },
+  {
+   "id": "leviathans-breath",
+   "name": "Leviathan's Breath"
+  },
+  {
+   "id": "lodestar",
+   "name": "Lodestar"
+  },
+  {
+   "id": "lord-of-wolves",
+   "name": "Lord of Wolves"
+  },
+  {
+   "id": "lorentz-driver",
+   "name": "Lorentz Driver"
+  },
+  {
+   "id": "lumina",
+   "name": "Lumina"
+  },
+  {
+   "id": "malfeasance",
+   "name": "Malfeasance"
+  },
+  {
+   "id": "merciless",
+   "name": "Merciless"
+  },
+  {
+   "id": "microcosm",
+   "name": "Microcosm"
+  },
+  {
+   "id": "mida-multi-tool",
+   "name": "MIDA Multi-Tool"
+  },
+  {
+   "id": "monte-carlo",
+   "name": "Monte Carlo"
+  },
+  {
+   "id": "necrochasm",
+   "name": "Necrochasm"
+  },
+  {
+   "id": "new-land-beyond",
+   "name": "New Land Beyond"
+  },
+  {
+   "id": "new-malpais",
+   "name": "New Malpais"
+  },
+  {
+   "id": "no-time-to-explain",
+   "name": "No Time to Explain"
+  },
+  {
+   "id": "one-thousand-voices",
+   "name": "One Thousand Voices"
+  },
+  {
+   "id": "osteo-striga",
+   "name": "Osteo Striga"
+  },
+  {
+   "id": "outbreak-perfected",
+   "name": "Outbreak Perfected"
+  },
+  {
+   "id": "parasite",
+   "name": "Parasite"
+  },
+  {
+   "id": "polaris-lance",
+   "name": "Polaris Lance"
+  },
+  {
+   "id": "praxic-blade",
+   "name": "Praxic Blade"
+  },
+  {
+   "id": "prometheus-lens",
+   "name": "Prometheus Lens"
+  },
+  {
+   "id": "quicksilver-storm",
+   "name": "Quicksilver Storm"
+  },
+  {
+   "id": "rat-king",
+   "name": "Rat King"
+  },
+  {
+   "id": "red-death-reformed",
+   "name": "Red Death Reformed"
+  },
+  {
+   "id": "revision-zero",
+   "name": "Revision Zero"
+  },
+  {
+   "id": "riskrunner",
+   "name": "Riskrunner"
+  },
+  {
+   "id": "ruinous-effigy",
+   "name": "Ruinous Effigy"
+  },
+  {
+   "id": "salvations-grip",
+   "name": "Salvation's Grip"
+  },
+  {
+   "id": "service-of-luzaku",
+   "name": "Service of Luzaku"
+  },
+  {
+   "id": "skyburners-oath",
+   "name": "Skyburner's Oath"
+  },
+  {
+   "id": "slayers-fang",
+   "name": "Slayer's Fang"
+  },
+  {
+   "id": "sleeper-simulant",
+   "name": "Sleeper Simulant"
+  },
+  {
+   "id": "still-hunt",
+   "name": "Still Hunt"
+  },
+  {
+   "id": "sturm",
+   "name": "Sturm"
+  },
+  {
+   "id": "sunshot",
+   "name": "Sunshot"
+  },
+  {
+   "id": "suros-regime",
+   "name": "SUROS Regime"
+  },
+  {
+   "id": "sweet-business",
+   "name": "Sweet Business"
+  },
+  {
+   "id": "symmetry",
+   "name": "Symmetry"
+  },
+  {
+   "id": "tarrabah",
+   "name": "Tarrabah"
+  },
+  {
+   "id": "telesto",
+   "name": "Telesto"
+  },
+  {
+   "id": "tessellation",
+   "name": "Tessellation"
+  },
+  {
+   "id": "the-chaperone",
+   "name": "The Chaperone"
+  },
+  {
+   "id": "the-colony",
+   "name": "The Colony"
+  },
+  {
+   "id": "the-fourth-horseman",
+   "name": "The Fourth Horseman"
+  },
+  {
+   "id": "the-huckleberry",
+   "name": "The Huckleberry"
+  },
+  {
+   "id": "the-jade-rabbit",
+   "name": "The Jade Rabbit"
+  },
+  {
+   "id": "the-lament",
+   "name": "The Lament"
+  },
+  {
+   "id": "the-last-word",
+   "name": "The Last Word"
+  },
+  {
+   "id": "the-manticore",
+   "name": "The Manticore"
+  },
+  {
+   "id": "the-navigator",
+   "name": "The Navigator"
+  },
+  {
+   "id": "the-prospector",
+   "name": "The Prospector"
+  },
+  {
+   "id": "the-queenbreaker",
+   "name": "The Queenbreaker"
+  },
+  {
+   "id": "the-wardcliff-coil",
+   "name": "The Wardcliff Coil"
+  },
+  {
+   "id": "third-iteration",
+   "name": "Third Iteration"
+  },
+  {
+   "id": "thorn",
+   "name": "Thorn"
+  },
+  {
+   "id": "thunderlord",
+   "name": "Thunderlord"
+  },
+  {
+   "id": "ticuus-divination",
+   "name": "Ticuu's Divination"
+  },
+  {
+   "id": "tommys-matchbook",
+   "name": "Tommy's Matchbook"
+  },
+  {
+   "id": "touch-of-malice",
+   "name": "Touch of Malice"
+  },
+  {
+   "id": "tractor-cannon",
+   "name": "Tractor Cannon"
+  },
+  {
+   "id": "travelers-chosen",
+   "name": "Traveler's Chosen"
+  },
+  {
+   "id": "trespasser",
+   "name": "Trespasser"
+  },
+  {
+   "id": "trinity-ghoul",
+   "name": "Trinity Ghoul"
+  },
+  {
+   "id": "truth",
+   "name": "Truth"
+  },
+  {
+   "id": "turncoat",
+   "name": "Turncoat"
+  },
+  {
+   "id": "two-tailed-fox",
+   "name": "Two-Tailed Fox"
+  },
+  {
+   "id": "verglas-curve",
+   "name": "Verglas Curve"
+  },
+  {
+   "id": "vex-mythoclast",
+   "name": "Vex Mythoclast"
+  },
+  {
+   "id": "vexcalibur",
+   "name": "Vexcalibur"
+  },
+  {
+   "id": "vigilance-wing",
+   "name": "Vigilance Wing"
+  },
+  {
+   "id": "wavesplitter",
+   "name": "Wavesplitter"
+  },
+  {
+   "id": "whirling-ovation",
+   "name": "Whirling Ovation"
+  },
+  {
+   "id": "whisper-of-the-worm",
+   "name": "Whisper of the Worm"
+  },
+  {
+   "id": "wicked-implement",
+   "name": "Wicked Implement"
+  },
+  {
+   "id": "winterbite",
+   "name": "Winterbite"
+  },
+  {
+   "id": "wish-ender",
+   "name": "Wish-Ender"
+  },
+  {
+   "id": "wish-keeper",
+   "name": "Wish-Keeper"
+  },
+  {
+   "id": "witherhoard",
+   "name": "Witherhoard"
+  },
+  {
+   "id": "wolfsbane",
+   "name": "Wolfsbane"
+  },
+  {
+   "id": "worldline-zero",
+   "name": "Worldline Zero"
+  },
+  {
+   "id": "xenophage",
+   "name": "Xenophage"
+  }
+ ]
+}
