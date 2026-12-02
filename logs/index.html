@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 102 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 103 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">21</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">22</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -722,6 +722,7 @@
     <li><a href="#entry-100"><span class="n">100</span><span>Speed pass: the editor was downloading everything</span></a></li>
     <li><a href="#entry-101"><span class="n">101</span><span>Favicon and link previews</span></a></li>
     <li><a href="#entry-102"><span class="n">102</span><span>Trimming the to-do list, and game icons next</span></a></li>
+    <li><a href="#entry-103"><span class="n">103</span><span>Game icons on the badges</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2406,6 +2407,23 @@
 <ul><li>24 open items were dropped: C12b, C16 to C27 (editor extras, a 404 page, a QR code, short links, goals, a genre bar, drafts, a print view, a badge view), D1 (a second pass on every game), E2, E4 and E9 to E12 (UI extras), and G1, G3 and G4 (fun extras). They stay readable in this log if I ever want one back.</li><li>Three items are left: H1, a real icon on every game's badge instead of letters like &quot;LoL&quot; (the top item), and D2 and D3, which use the Apex and Bungie API keys I gave.</li><li>The list no longer refills itself: <code>docs/todo.md</code> and <code>CLAUDE.md</code> now say to stop the loop when it's empty instead of brainstorming more work.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass (no site code changed in this entry).</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-103">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-103-body">
+    <span class="num">103</span>
+    <span><span class="title">Game icons on the badges</span><span class="sum">Claude put a real picture on the badges of the 25 games that already had an icon set, and the other 39 keep their letters until I pick a source.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-103-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>The first item left on the to-do list (H1): real icons on each game's badge instead of letters. Claude built this on its own while I was away.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>The 25 games that already had an icon set in the repo now show one familiar pick from it on their badge: Ahri for League, Jett for Valorant, Pikachu for Pokémon Unite, the king for chess, Britons for Age of Empires II, and so on. The list is <code>GAME_ICONS</code> in <code>src/catalog.mjs</code>, and one helper, <code>src/ui/badge.mjs</code>, draws every badge (home grid, editor, game tiles, mains across games). Weapons, pieces, emblems and crests sit inside the colored square; faces fill it.</li><li>No new downloads and no new sources: every picture was already copied in and credited.</li><li>The other 39 games keep their letters. They have no icon set, and the one free logo set Claude checked (Simple Icons, CC0) only has 4 of our 64 games. Picking a source for them is on the Needs Kevin list (SteamGridDB needs an API key from me).</li><li>If a picture fails to load, the badge falls back to the letters.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 7 test files pass; the catalog test now checks every badge icon exists and belongs to a real game. All 8 browser scenarios pass, and the speed check stayed far under 100 ms. Claude looked at the full card at 1280 px light and 390 px dark.</li></ul>
+<p class="sub"><strong>Decisions</strong></p>
+<ul><li>One style (a picture from the game itself) beat mixing 4 logos with 21 character faces.</li></ul>
   </div></div></div>
 </article>
       </section>

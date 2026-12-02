@@ -2105,6 +2105,25 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 103. Game icons on the badges (2026-12-01)
+
+**What I asked for**
+- The first item left on the to-do list (H1): real icons on each game's badge instead of letters. Claude built this on its own while I was away.
+
+**What changed**
+- The 25 games that already had an icon set in the repo now show one familiar pick from it on their badge: Ahri for League, Jett for Valorant, Pikachu for Pokémon Unite, the king for chess, Britons for Age of Empires II, and so on. The list is `GAME_ICONS` in `src/catalog.mjs`, and one helper, `src/ui/badge.mjs`, draws every badge (home grid, editor, game tiles, mains across games). Weapons, pieces, emblems and crests sit inside the colored square; faces fill it.
+- No new downloads and no new sources: every picture was already copied in and credited.
+- The other 39 games keep their letters. They have no icon set, and the one free logo set Claude checked (Simple Icons, CC0) only has 4 of our 64 games. Picking a source for them is on the Needs Kevin list (SteamGridDB needs an API key from me).
+- If a picture fails to load, the badge falls back to the letters.
+
+**What I checked**
+- All 7 test files pass; the catalog test now checks every badge icon exists and belongs to a real game. All 8 browser scenarios pass, and the speed check stayed far under 100 ms. Claude looked at the full card at 1280 px light and 390 px dark.
+
+**Decisions**
+- One style (a picture from the game itself) beat mixing 4 logos with 21 character faces.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.
