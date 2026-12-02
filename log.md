@@ -1981,6 +1981,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 95. Polish: the editor after all the new fields (2026-12-01)
+
+**What I asked for**
+- Nothing new; the polish round that comes every few rounds. Claude did it on its own.
+
+**What changed**
+- Design review of the editor after rounds 87 to 94 added color, play times, setup, a hall of fame and a favorite game. "About you" still reads top to bottom in a sensible order, and the two folds ("When and how I play", "Hall of fame") keep it short; nothing needed to move.
+- One inconsistency: before a name is typed, "Copy card link" and "Share…" are greyed out, but "Save as image" looked ready to click. It now follows the same rule, because the share block's refresh also greys out the image button that lives inside it.
+
+**What I checked**
+- In the browser: the image button is disabled before a name, enabled after typing one, and disabled again when the name is cleared. All 6 test files and all 7 browser scenarios pass.
+- Screenshots of the editor at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

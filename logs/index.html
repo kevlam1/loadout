@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 94 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 95 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">13</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">14</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -714,6 +714,7 @@
     <li><a href="#entry-92"><span class="n">92</span><span>Six example cards</span></a></li>
     <li><a href="#entry-93"><span class="n">93</span><span>A hall of fame</span></a></li>
     <li><a href="#entry-94"><span class="n">94</span><span>My all-time favorite game</span></a></li>
+    <li><a href="#entry-95"><span class="n">95</span><span>Polish: the editor after all the new fields</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2278,6 +2279,21 @@
 <ul><li>A card can now name my all-time favorite game, typed in so it can be any game ever made, not just the 64 in the catalog. It's the first fact in the side panel, above &quot;Plays on&quot;, because it says the most about who I am. In the editor it's a box under &quot;Years gaming&quot;. Bob's favorite is Super Smash Bros. Melee.</li><li>It's checked like the setup line: up to 40 characters, plain text, no control or direction-override characters.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass, with new checks for the field, and all 7 browser scenarios pass.</li><li>Screenshot of Bob's side panel at 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-95">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-95-body">
+    <span class="num">95</span>
+    <span><span class="title">Polish: the editor after all the new fields</span><span class="sum">In a polish round, Claude made Save as image wait for a name like the other share buttons.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-95-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; the polish round that comes every few rounds. Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>Design review of the editor after rounds 87 to 94 added color, play times, setup, a hall of fame and a favorite game. &quot;About you&quot; still reads top to bottom in a sensible order, and the two folds (&quot;When and how I play&quot;, &quot;Hall of fame&quot;) keep it short; nothing needed to move.</li><li>One inconsistency: before a name is typed, &quot;Copy card link&quot; and &quot;Share…&quot; are greyed out, but &quot;Save as image&quot; looked ready to click. It now follows the same rule, because the share block's refresh also greys out the image button that lives inside it.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>In the browser: the image button is disabled before a name, enabled after typing one, and disabled again when the name is cleared. All 6 test files and all 7 browser scenarios pass.</li><li>Screenshots of the editor at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>
