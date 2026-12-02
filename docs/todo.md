@@ -148,6 +148,17 @@ Racing and sports
 - [x] C20 (log entry 52; the editor's add row now shows 8 games, a search and "Show all", the full-card note stays, and 12 stays the limit). A card holds 12 games (`LIMITS.games`). With more than 12 ready games, check the home grid and editor still make that clear, and decide whether 12 stays right once there are dozens of ready games.
 - [ ] C18. Short links without a server: shrink the link (shorter keys, number packing) and measure it on a full card.
 
+Brainstorm, 2026-12-01 (F1, log entry 96): card features.
+- [ ] C19. A game badge on each hall of fame moment (pick from the card's games), shown as the game's dot before the line.
+- [ ] C20. "Now grinding": one current goal with a progress bar ("Diamond by March", 60%), in the card's color.
+- [ ] C21. Genre mix: a small bar on the card showing how its games split across the catalog's categories (shooters, fighting, cozy...), worked out from the games, nothing typed.
+- [ ] C22. "Edit a copy": a button on any card that opens it in the editor as a new draft (asks before replacing an existing draft).
+- [ ] C23. Named drafts in this browser: keep a main card and an alt (or a card per friend group) and switch between them; still no accounts.
+- [ ] C24. Start over: clear the draft with a confirm, and an undo for a few seconds after.
+- [ ] C25. A rival or nemesis line ("Who always beats me"), typed, with an optional link to their card.
+- [ ] C26. Print view: a clean one-page card for events (CSS print styles; no buttons, icons kept).
+- [ ] C27. A compact badge view of a card (#card=...&view=mini): name, color and top three mains, sized for a stream overlay or a bio link preview.
+
 ## Part D: second pass on every game (after Part B)
 - [ ] D1. For each ready game, ask the expression question again with fresh eyes, add at least two new slots, and better icons where they exist. One game per round; add a line here for each game as you start it.
 - [ ] D2. Apex Legends with the API key Kevin gave (2026-11-28, `.env` APEX_API_KEY): read the API's terms first; if it allows a fetch script, use it for legend names (no EA art unless its terms say so). Only `scripts/fetch-data.mjs` reads the key; never in the page.
@@ -162,6 +173,16 @@ Racing and sports
 - [ ] E4. Consistency pass: one button style, one chip style, one icon size per context, spacing scale. (Done in entry 16: four-letter badges like "SSBU" use smaller text.)
 - [x] E5 (log entry 28; `scripts/checks/big-card.js` keeps checking a card with every ready game). Card layout pass: the card looks great with 1 game and with 8.
 - [x] E6 (log entry 34). Stats on phones: a game's stats (rank, peak, records) stack one per row at 390 px and push everything else down (seen on Apex, log entry 31). Try two per row, keeping long typed ranks readable.
+- [ ] E9. Tile switches animate (under 200 ms, off with prefers-reduced-motion), so changing games on a card feels quick but clear.
+- [ ] E10. Designed empty states: a card with no games yet, a picker search with no results, a broken link; each with one clear next step.
+- [ ] E11. Dark-mode check of every icon set: list sets whose art vanishes on the dark card and give them the backdrop.
+- [ ] E12. "Save as image" in a dark style too, chosen next to the button.
+
+## Fun extras (brainstorm, 2026-12-01, log entry 96)
+- [ ] G1. "Surprise me" on the home page: opens a random example card.
+- [ ] G2. "How you match": paste a friend's card link next to yours and see the games you share and any mains in common (the start of C11).
+- [ ] G3. A gaming-years line under the name ("Playing since 2015"), worked out from years gaming and today's date.
+- [ ] G4. A small celebration when a card is first shared (a short burst in the card's color, off with prefers-reduced-motion).
 
 ## Part F: keep this list full
 - [ ] F1. Whenever fewer than 20 items are open, spend one round brainstorming new card features, UI ideas and fun extras, and add them to the right part.

@@ -1996,6 +1996,23 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 96. Refilling the to-do list (2026-12-01)
+
+**What I asked for**
+- Nothing new: my to-do list says to brainstorm when fewer than 20 items are open, and only 14 were. Claude did it on its own, sticking to what I narrowed Part F to on 2026-11-28: card features, UI ideas and fun extras.
+
+**What changed**
+- 17 new items in `docs/todo.md`, taking it to 31 open:
+  - Card features (C19 to C27): a game badge on each hall of fame moment, a "now grinding" goal with a progress bar, a genre mix bar worked out from the games, "edit a copy" of any card, named drafts (a main card and an alt), start over with undo, a rival line, a print view, and a compact badge view for streams and bio links.
+  - UI ideas (E9 to E12): animated tile switches, designed empty states, a dark-mode check of every icon set, and a dark style for the saved image.
+  - Fun extras (G1 to G4, a new section): "Surprise me" for a random example card, "how you match" with a friend's card, a "playing since" line, and a small celebration on first share.
+- Nothing needs accounts, a server or a package.
+
+**What I checked**
+- All 6 test files pass. No site code changed this round.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

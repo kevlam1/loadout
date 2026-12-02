@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 95 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 96 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">14</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">15</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -715,6 +715,7 @@
     <li><a href="#entry-93"><span class="n">93</span><span>A hall of fame</span></a></li>
     <li><a href="#entry-94"><span class="n">94</span><span>My all-time favorite game</span></a></li>
     <li><a href="#entry-95"><span class="n">95</span><span>Polish: the editor after all the new fields</span></a></li>
+    <li><a href="#entry-96"><span class="n">96</span><span>Refilling the to-do list</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2294,6 +2295,21 @@
 <ul><li>Design review of the editor after rounds 87 to 94 added color, play times, setup, a hall of fame and a favorite game. &quot;About you&quot; still reads top to bottom in a sensible order, and the two folds (&quot;When and how I play&quot;, &quot;Hall of fame&quot;) keep it short; nothing needed to move.</li><li>One inconsistency: before a name is typed, &quot;Copy card link&quot; and &quot;Share…&quot; are greyed out, but &quot;Save as image&quot; looked ready to click. It now follows the same rule, because the share block's refresh also greys out the image button that lives inside it.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>In the browser: the image button is disabled before a name, enabled after typing one, and disabled again when the name is cleared. All 6 test files and all 7 browser scenarios pass.</li><li>Screenshots of the editor at 1280 and 390 px.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-96">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-96-body">
+    <span class="num">96</span>
+    <span><span class="title">Refilling the to-do list</span><span class="sum">Claude refilled my to-do list with 17 card features, UI ideas and fun extras.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-96-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new: my to-do list says to brainstorm when fewer than 20 items are open, and only 14 were. Claude did it on its own, sticking to what I narrowed Part F to on 2026-11-28: card features, UI ideas and fun extras.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>17 new items in <code>docs/todo.md</code>, taking it to 31 open:<ul><li>Card features (C19 to C27): a game badge on each hall of fame moment, a &quot;now grinding&quot; goal with a progress bar, a genre mix bar worked out from the games, &quot;edit a copy&quot; of any card, named drafts (a main card and an alt), start over with undo, a rival line, a print view, and a compact badge view for streams and bio links.</li><li>UI ideas (E9 to E12): animated tile switches, designed empty states, a dark-mode check of every icon set, and a dark style for the saved image.</li><li>Fun extras (G1 to G4, a new section): &quot;Surprise me&quot; for a random example card, &quot;how you match&quot; with a friend's card, a &quot;playing since&quot; line, and a small celebration on first share.</li></ul></li><li>Nothing needs accounts, a server or a package.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 6 test files pass. No site code changed this round.</li></ul>
   </div></div></div>
 </article>
       </section>
