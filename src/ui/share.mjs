@@ -69,6 +69,9 @@ export function shareBlock(getLink, { primary = true, whyNot = 'Add your name to
     const link = getLink()
     copyBtn.disabled = !link
     if (shareBtn) shareBtn.disabled = !link
+    // "Save as image" sits inside this block (entry 90) and has the same rule: nothing to save until there's a card.
+    const imageBtn = el.querySelector('.save-image button')
+    if (imageBtn) imageBtn.disabled = !link
     if (!link) { info.textContent = ''; return }
     manual.hidden = true
     info.textContent = link.length > LONG_LINK
@@ -76,6 +79,7 @@ export function shareBlock(getLink, { primary = true, whyNot = 'Add your name to
       : `Your link is ${lengthWords(link.length)}. Everything on your card is inside it.`
     info.classList.toggle('long', link.length > LONG_LINK)
   }
+  const el = h('div', { class: 'share' }, h('div', { class: 'share-btns' }, copyBtn, shareBtn), status, manual, info)
   refresh()
-  return { el: h('div', { class: 'share' }, h('div', { class: 'share-btns' }, copyBtn, shareBtn), status, manual, info), refresh }
+  return { el, refresh }
 }
