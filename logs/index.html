@@ -582,7 +582,7 @@
         <h1>Loadout: build log</h1>
         <p class="intro">
           A profile site that works like a card for your gaming personality: the games you play, your mains, and who you play,
-          looked up by your Loadout username. Built with Claude Code. Here are the 96 entries of my log with
+          looked up by your Loadout username. Built with Claude Code. Here are the 97 entries of my log with
           one sentence on each. Open an entry to read everything I wrote for it.
         </p>
         <ul class="facts" aria-label="Project facts">
@@ -699,7 +699,7 @@
   </ul></div>
 </div>
 <div class="toc-group is-open">
-  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">15</span></button>
+  <button class="toc-head" type="button" aria-expanded="true">Tuesday 1 December <span class="count">16</span></button>
   <div class="toc-list-wrap"><ul class="toc-list">
     <li><a href="#entry-82"><span class="n">82</span><span>Mario Kart 8 Deluxe</span></a></li>
     <li><a href="#entry-83"><span class="n">83</span><span>Gran Turismo 7, and choices that are ratings</span></a></li>
@@ -716,6 +716,7 @@
     <li><a href="#entry-94"><span class="n">94</span><span>My all-time favorite game</span></a></li>
     <li><a href="#entry-95"><span class="n">95</span><span>Polish: the editor after all the new fields</span></a></li>
     <li><a href="#entry-96"><span class="n">96</span><span>Refilling the to-do list</span></a></li>
+    <li><a href="#entry-97"><span class="n">97</span><span>How do you match?</span></a></li>
   </ul></div>
 </div>
 <div class="toc-group is-open">
@@ -2310,6 +2311,21 @@
 <ul><li>17 new items in <code>docs/todo.md</code>, taking it to 31 open:<ul><li>Card features (C19 to C27): a game badge on each hall of fame moment, a &quot;now grinding&quot; goal with a progress bar, a genre mix bar worked out from the games, &quot;edit a copy&quot; of any card, named drafts (a main card and an alt), start over with undo, a rival line, a print view, and a compact badge view for streams and bio links.</li><li>UI ideas (E9 to E12): animated tile switches, designed empty states, a dark-mode check of every icon set, and a dark style for the saved image.</li><li>Fun extras (G1 to G4, a new section): &quot;Surprise me&quot; for a random example card, &quot;how you match&quot; with a friend's card, a &quot;playing since&quot; line, and a small celebration on first share.</li></ul></li><li>Nothing needs accounts, a server or a package.</li></ul>
 <p class="sub"><strong>What I checked</strong></p>
 <ul><li>All 6 test files pass. No site code changed this round.</li></ul>
+  </div></div></div>
+</article>
+<article class="entry" id="entry-97">
+  <h3 class="entry-head"><button type="button" aria-expanded="false" aria-controls="entry-97-body">
+    <span class="num">97</span>
+    <span><span class="title">How do you match?</span><span class="sum">Claude added How do you match, which compares my card with a pasted one: games in common and mains we both pick.</span></span>
+    <span class="caret" aria-hidden="true"></span>
+  </button></h3>
+  <div class="body" id="entry-97-body"><div class="body-in"><div class="body-pad">
+<p class="sub"><strong>What I asked for</strong></p>
+<ul><li>Nothing new; next on the list (C11, which also covers the G2 idea). Claude did it on its own.</li></ul>
+<p class="sub"><strong>What changed</strong></p>
+<ul><li>A shared card now ends with a &quot;How do you match?&quot; panel: paste your own card link, press Compare, and it lists the games you both play, and for each one the mains you both pick (&quot;League of Legends · both pick Thresh, Karma&quot;). If there's nothing in common, it says so; if the text isn't a card link, it says that instead.</li><li>The comparing is a small new module, <code>src/compare.mjs</code>, with its own tests (<code>scripts/test-compare.mjs</code>, 20 checks: shared games, shared mains, a matching race or role, no overlap, and full links, bare codes and junk). The pasted card goes through the same checked link reader as any card, and everything from it is shown as plain text.</li></ul>
+<p class="sub"><strong>What I checked</strong></p>
+<ul><li>All 7 test files pass, the new one included. All 7 browser scenarios pass; the card scenario now pastes Bob's own link and expects a match, then pastes junk and expects the plain message. The catalog scenario failed once on its tile count and passed twice when run again.</li><li>In the browser: Mika's link against Bob's card found Valorant; Bob against himself found all 4 games with every main. Screenshots at 1280 and 390 px.</li></ul>
   </div></div></div>
 </article>
       </section>

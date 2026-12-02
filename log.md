@@ -2013,6 +2013,21 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 97. How do you match? (2026-12-01)
+
+**What I asked for**
+- Nothing new; next on the list (C11, which also covers the G2 idea). Claude did it on its own.
+
+**What changed**
+- A shared card now ends with a "How do you match?" panel: paste your own card link, press Compare, and it lists the games you both play, and for each one the mains you both pick ("League of Legends · both pick Thresh, Karma"). If there's nothing in common, it says so; if the text isn't a card link, it says that instead.
+- The comparing is a small new module, `src/compare.mjs`, with its own tests (`scripts/test-compare.mjs`, 20 checks: shared games, shared mains, a matching race or role, no overlap, and full links, bare codes and junk). The pasted card goes through the same checked link reader as any card, and everything from it is shown as plain text.
+
+**What I checked**
+- All 7 test files pass, the new one included. All 7 browser scenarios pass; the card scenario now pastes Bob's own link and expects a match, then pastes junk and expects the plain message. The catalog scenario failed once on its tile count and passed twice when run again.
+- In the browser: Mika's link against Bob's card found Valorant; Bob against himself found all 4 games with every main. Screenshots at 1280 and 390 px.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

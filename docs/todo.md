@@ -137,7 +137,7 @@ Racing and sports
 - [x] C8 (log entry 92; six made-up players with their own colors, as buttons under the main button). Sample gallery: 6 to 10 made-up cards (clearly labeled) showing different kinds of players, linked from the home page.
 - [x] C9 (log entry 93; three lines of text, no game attached; Mika has one. Left for later: a game badge per moment). "Hall of fame": up to 3 proud moments or achievements (text plus game).
 - [x] C10 (log entry 94; typed, any game ever; Bob's is Melee). "All-time favorite game" on the card. (Kevin dropped "currently playing", 2026-11-28.)
-- [ ] C11. Compare two cards side by side (paste two links): games in common, shared mains.
+- [x] C11 (log entry 97; a "How do you match?" panel on a shared card: paste your link, see the games you share and the mains you both pick. Also covers G2). Compare two cards side by side (paste two links): games in common, shared mains.
 - [ ] C12. Editor quality: undo (also for removing a game, which has no confirm today), keyboard shortcuts (`/` to search, Esc to close), recently picked items first, drag to reorder picks with a mouse (buttons work today), "Start from a sample card".
 - [ ] C13. Accessibility pass: labels, focus order, focus styles, contrast in both themes, keyboard only, `prefers-reduced-motion`.
 - [ ] C14. Speed pass: icons lazy-loaded, data loaded only for games on the card, page weight before and after, no layout shift.
@@ -180,7 +180,7 @@ Brainstorm, 2026-12-01 (F1, log entry 96): card features.
 
 ## Fun extras (brainstorm, 2026-12-01, log entry 96)
 - [ ] G1. "Surprise me" on the home page: opens a random example card.
-- [ ] G2. "How you match": paste a friend's card link next to yours and see the games you share and any mains in common (the start of C11).
+- [x] G2 (log entry 97, with C11). "How you match": paste a friend's card link next to yours and see the games you share and any mains in common (the start of C11).
 - [ ] G3. A gaming-years line under the name ("Playing since 2015"), worked out from years gaming and today's date.
 - [ ] G4. A small celebration when a card is first shared (a short burst in the card's color, off with prefers-reduced-motion).
 
