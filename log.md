@@ -2174,6 +2174,19 @@ A profile site that works like a resume for your gaming personality. It is mostl
 
 ---
 
+## 107. League, Valorant and Fortnite logos (2026-12-02)
+
+**What I asked for**
+- I asked why League didn't have its logo, since I just want to submit this artifact.
+
+**What changed**
+- League, Valorant and Fortnite aren't on Steam, so Claude copied their official logos from Simple Icons (CC0) and draws them white on each game's color. Credited.
+
+**What I checked**
+- Tests pass, and the 1280 px dark screenshot of the game grid shows the logos.
+
+---
+
 ## Where AI misread me, or I had to correct course
 
 - Entry 29: Claude copied Marvel Snap Zone's card data before reading its robots.txt, which forbids exactly that and blocks AI crawlers. It deleted the copy and now reads robots.txt and terms before the first download from any new source.

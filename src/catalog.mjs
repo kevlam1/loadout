@@ -128,3 +128,6 @@ export const GAME_ICON_FIT = new Set(['chess', 'cs2', 'elden-ring', 'aoe2', 'hea
 // Kevin chose these over the character pictures above; games not on Steam keep their picture or letters.
 export const STEAM_ICONS = ['apex', 'marvel-rivals', 'deadlock', 'r6-siege', 'destiny-2', 'tf2', 'sf6', 'kof-xv', 'tekken-8', 'mk1', 'ggst', 'dbfz', 'gbvsr', 'fatal-fury-cotw', 'vf5-revo', 'uni2', 'rocket-league', 'war-thunder', 'ffxiv', 'monster-hunter', 'uma-musume', 'rivals-2', 'brawlhalla', 'mvc', 'skullgirls', 'melty-blood', 'overwatch-2', 'cs2', 'warzone', 'halo-infinite', 'splitgate-2', 'dota-2', 'smite-2', 'aoe2', 'marvel-snap', 'zzz', 'elden-ring']
 for (const id of STEAM_ICONS) { GAME_ICONS[id] = `games/${id}.jpg`; GAME_ICON_FIT.delete(id) }
+
+// Official logos from Simple Icons (CC0, log entry 107) for games not on Steam: white on the game's color.
+for (const id of ['lol', 'valorant', 'fortnite']) { GAME_ICONS[id] = `games/${id}.svg`; GAME_ICON_FIT.add(id) }
